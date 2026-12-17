@@ -2768,5 +2768,19 @@
       "en",
       "nl"
     ]
+  },
+  "academy.html": {
+    "native": [
+      "ar",
+      "en",
+      "nl"
+    ]
+  },
+  "sls-system.html": {
+    "native": [
+      "ar",
+      "en",
+      "nl"
+    ]
   }
 }
