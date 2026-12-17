@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="styles.css?v=430">
   <link rel="stylesheet" href="luxdot-arabic-ui.css?v=430">
   <link rel="stylesheet" href="luxdot-global-language.css?v=4399">
-  <link rel="stylesheet" href="media-news.css?v=43114"><link rel="stylesheet" href="luxdot-header-v43108.css?v=43114"><link rel="stylesheet" href="luxdot-radio.css?v=41819b">
+  <link rel="stylesheet" href="media-news.css?v=20261217savior1"><link rel="stylesheet" href="luxdot-header-v43108.css?v=43114"><link rel="stylesheet" href="luxdot-radio.css?v=41819b">
 <link rel="stylesheet" href="luxdot-typography-v41416.css?v=41416">
 <link rel="stylesheet" href="luxdot-ibm-plex-v41817.css?v=41817"></head><body data-lux-i18n-complete="global-content-core" class="lux-media-page" data-lux-reviewed-locales="ar,en,nl,he,jv,id,fr,es,de,tr">
 <div style="position:fixed;left:14px;bottom:14px;z-index:9997;font:800 9px Arial;color:#9beeb5;letter-spacing:.08em;pointer-events:none">SIGNAL · الإشارة</div>
@@ -52,6 +52,10 @@
     </section>
 
 
+    <section class="media-period-panel" aria-labelledby="periodHeading">
+      <div class="period-top"><div><h2 id="periodHeading">Monitoring period</h2><p id="periodRange" dir="ltr"></p></div><label class="period-choice"><span id="periodLabel">Period</span><select id="periodFilter"><option value="recent">Latest update</option><option value="all">All dates</option><option value="archive">Previous archive</option></select></label></div>
+      <div class="monitor-stats"><div><strong id="statItems">—</strong><span id="statItemsLabel">Items</span></div><div><strong id="statVideos">—</strong><span id="statVideosLabel">YouTube videos</span></div><div><strong id="statTraditions">—</strong><span id="statTraditionsLabel">Traditions represented</span></div></div>
+    </section>
     <section class="belief-radar" aria-label="Savior traditions radar">
       <div class="radar-head"><div><small id="radarKicker">LIVE RADAR</small><h2 id="radarTitle">Savior traditions now</h2></div><p id="radarNote"></p></div>
       <div id="beliefRail" class="belief-rail"></div>
@@ -59,10 +63,11 @@
 
     <section class="editorial-note"><span>◎</span><p id="editorialNote"></p></section>
     <section class="media-controls">
-      <input id="mediaSearch" type="search" placeholder="Search…" autocomplete="off">
+      <input id="mediaSearch" type="search" placeholder="Search…" autocomplete="off" aria-label="Search">
       <select id="beliefFilter"><option value="all">All traditions</option></select>
       <select id="typeFilter"><option value="all">All media</option></select>
       <select id="stanceFilter"><option value="all">All statuses</option></select>
+      <select id="sortFilter"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select>
     </section>
 
     <section class="media-meta">
@@ -79,20 +84,23 @@
         <span class="belief-pill"></span>
         <span class="type-pill"></span>
       </div>
+      <div class="media-preview" hidden></div>
       <h3></h3>
       <p class="claim"></p>
       <div class="source-line"></div>
+      <p class="review-basis" hidden></p>
       <div class="media-card-bottom">
         <span class="status-pill"></span>
         <div class="actions">
           <a class="research-link"></a>
           <a class="source-link" target="_blank" rel="noopener noreferrer"></a>
+          <a class="publisher-link" target="_blank" rel="noopener noreferrer" hidden></a>
         </div>
       </div>
     </article>
   </template>
 
-  <script defer src="media-news.js?v=43114"></script><script defer src="site-quality.js?v=4377"></script><script src="site-shell.js?v=41840"></script><script defer src="luxdot-radio.js?v=41819b"></script>
+  <script defer src="media-news.js?v=20261217savior1"></script><script defer src="site-quality.js?v=4377"></script><script src="site-shell.js?v=41840"></script><script defer src="luxdot-radio.js?v=41819b"></script>
 <script defer src="content-language-core.js?v=41837"></script><script src="luxdot-typography-density.js?v=41416"></script>
 <script src="arabic-surface-v4160.js?v=4160"></script><script src="luxdot-language-polish.js?v=41815"></script></body>
 </html>
