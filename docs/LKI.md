@@ -17,3 +17,7 @@ The reserved parent `RE00` now identifies the independent living cluster, with 1
 ## GI00 activated — 2026-12-17
 
 Activate GI00 and 20 child dossiers: GI01–GI14 and GI16–GI21. GI15 and GI22 remain reserved until the entities can be positively identified. GI14 is documented map folklore, not a verified geographic site; no coordinates. GI05 is a chinampa and uses a clearly labeled Xochimilco area reference; all other 18 geographic markers are approximate island or atoll reference positions. The graph cluster is organizational; in the universe view these Earth-related dossiers are allocated symbolically around Earth, not exact astronomical positions. Land geometry: Natural Earth 1:110m (public domain).
+
+## AU00 activated — 2026-12-17
+
+AU00 is an organizational parent for 21 child dossiers (16 archaeological/methodological, two geophysical, three historical/religious claims). Activate the positively identified draft codes AU01, AU02, AS01 and AS02; allocate unused codes for other subjects. AU03, AS03 and other reserved IDs remain reserved. AU05 and AM01 retain their prior assignments and are cross-linked, not duplicated. PG02/PG03 belong to general science; RE04 is a rejected physical claim, while DF09/DF10 document traditions rather than physical sites. The atlas depth control is discrete and non-linear; no unsupported numeric depths or coordinates are assigned.
