@@ -29,3 +29,14 @@ assert.equal(manifest['island-hy-brasil.html'].confidence,'C');
 for(const r of islands){assert(fs.existsSync(r.id),r.id);if(r.lki!=='GI00')assert(r.related.some(q=>q.id==='mysterious-islands-atlas.html'));}
 const atlas=fs.readFileSync('mysterious-islands-atlas.html','utf8');assert.equal((atlas.match(/data-pin="GI\d{2}"/g)||[]).length,19);assert(!atlas.includes('data-pin="GI14"'));assert(!atlas.includes('data-pin="GI15"'));assert(!atlas.includes('data-pin="GI22"'));
 console.log('GI00: 20 child dossiers, 19 geographic markers, 1 cartographic myth, 2 reserved IDs.');
+
+const underground=Object.values(manifest).filter(r=>r.cluster==='AU00');
+assert.equal(underground.length,22);
+assert.deepEqual(underground.map(r=>r.lki).sort(),["AC03","AM02","AM03","AO01","AS01","AS02","AS04","AS05","AS06","AU00","AU01","AU02","AU04","AU06","AU07","AU08","DF09","DF10","PG02","PG03","PH06","RE04"]);
+assert.equal(api.resolve('AU00').path,'underground-world-atlas.html');
+assert(data.reserved.includes('AU03'));assert(data.reserved.includes('AS03'));
+assert.equal(manifest['hollow-earth-theory.html'].confidence,'E');
+for(const r of underground){assert(fs.existsSync(r.id),r.id);if(r.lki!=='AU00')assert(r.related.some(q=>q.id==='underground-world-atlas.html'));}
+const au=fs.readFileSync('underground-world-atlas.html','utf8');
+assert.equal((au.match(/data-code="[A-Z]{2}\d{2}"/g)||[]).length,21);
+console.log('AU00: 21 child dossiers; stable identifiers, parent links, statuses and reserved slots validated.');

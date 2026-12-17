@@ -494,11 +494,16 @@
     "source_class_suggestions": {
       "E? · research lead / external": 12
     },
-    "internal_connections": 1,
+    "internal_connections": 2,
     "related": [
       {
         "id": "shaam-brabant-network.html",
         "title": "Shaam–Brabant Network · LuxDot"
+      },
+      {
+        "id": "underground-world-atlas.html",
+        "title": "العالم تحت أقدامنا",
+        "relationship": "thematic-comparison"
       }
     ],
     "lki": "AM01"
@@ -3159,9 +3164,15 @@
       {
         "id": "prewriting-egypt.html",
         "title": "Prewriting Egypt"
+      },
+      {
+        "id": "underground-world-atlas.html",
+        "title": "العالم تحت أقدامنا",
+        "relationship": "thematic-comparison"
       }
     ],
-    "lki": "AU05"
+    "lki": "AU05",
+    "internal_connections": 3
   },
   "biology-animals-galaxy.html": {
     "id": "biology-animals-galaxy.html",
@@ -3387,7 +3398,7 @@
     "source_class_suggestions": {
       "reference leads": 2
     },
-    "internal_connections": 16,
+    "internal_connections": 17,
     "related": [
       {
         "id": "luxdot-hypothesis-philadelphia.html",
@@ -3468,6 +3479,11 @@
         "id": "science-galaxy.html",
         "title": "مجرة العلوم",
         "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "underground-world-atlas.html",
+        "title": "العالم تحت أقدامنا",
+        "relationship": "thematic-comparison"
       }
     ],
     "lki": "RE00",
@@ -4057,7 +4073,7 @@
     "source_class_suggestions": {
       "reference leads": 1
     },
-    "internal_connections": 23,
+    "internal_connections": 24,
     "related": [
       {
         "id": "island-socotra.html",
@@ -4173,6 +4189,11 @@
         "id": "science-unknown-frontier.html",
         "title": "حدود العلم والمجهول",
         "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "underground-world-atlas.html",
+        "title": "العالم تحت أقدامنا",
+        "relationship": "thematic-comparison"
       }
     ],
     "lki": "GI00",
@@ -4978,5 +4999,1019 @@
     "lki": "GI21",
     "cluster": "GI00",
     "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+  },
+  "malta-hypogeum.html": {
+    "id": "malta-hypogeum.html",
+    "title": "هيبوغيوم مالطا · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 6,
+    "related": [
+      {
+        "id": "underground-world-atlas.html",
+        "title": "العالم تحت أقدامنا",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "oracle-room-malta.html",
+        "title": "غرفة العرافة في مالطا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "sleeping-lady-malta.html",
+        "title": "السيدة النائمة",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "archaeoacoustics.html",
+        "title": "علم الآثار الصوتي",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "ellora-caves.html",
+        "title": "كهوف إيلورا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "AU01",
+    "cluster": "AU00",
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+  },
+  "oracle-room-malta.html": {
+    "id": "oracle-room-malta.html",
+    "title": "غرفة العرافة في مالطا · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "underground-world-atlas.html",
+        "title": "العالم تحت أقدامنا",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "malta-hypogeum.html",
+        "title": "هيبوغيوم مالطا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "archaeoacoustics.html",
+        "title": "علم الآثار الصوتي",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "sleeping-lady-malta.html",
+        "title": "السيدة النائمة",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "AU02",
+    "cluster": "AU00",
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+  },
+  "gobekli-tepe.html": {
+    "id": "gobekli-tepe.html",
+    "title": "غوبيكلي تبه · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "underground-world-atlas.html",
+        "title": "العالم تحت أقدامنا",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "karahan-tepe.html",
+        "title": "كاراهان تبه",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "ellora-caves.html",
+        "title": "كهوف إيلورا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "archaeoacoustics.html",
+        "title": "علم الآثار الصوتي",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "AS01",
+    "cluster": "AU00",
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+  },
+  "karahan-tepe.html": {
+    "id": "karahan-tepe.html",
+    "title": "كاراهان تبه · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "underground-world-atlas.html",
+        "title": "العالم تحت أقدامنا",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "gobekli-tepe.html",
+        "title": "غوبيكلي تبه",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "malta-hypogeum.html",
+        "title": "هيبوغيوم مالطا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "lalibela.html",
+        "title": "كنائس لاليبيلا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "AS02",
+    "cluster": "AU00",
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+  },
+  "panga-ya-saidi.html": {
+    "id": "panga-ya-saidi.html",
+    "title": "بانغا يا سعيدي · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "underground-world-atlas.html",
+        "title": "العالم تحت أقدامنا",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "nuremberg-burials.html",
+        "title": "مدافن نورمبرغ التاريخية",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "malta-hypogeum.html",
+        "title": "هيبوغيوم مالطا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "sleeping-lady-malta.html",
+        "title": "السيدة النائمة",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "AM02",
+    "cluster": "AU00",
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+  },
+  "sleeping-lady-malta.html": {
+    "id": "sleeping-lady-malta.html",
+    "title": "السيدة النائمة · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "underground-world-atlas.html",
+        "title": "العالم تحت أقدامنا",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "malta-hypogeum.html",
+        "title": "هيبوغيوم مالطا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "oracle-room-malta.html",
+        "title": "غرفة العرافة في مالطا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "panga-ya-saidi.html",
+        "title": "بانغا يا سعيدي",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "AO01",
+    "cluster": "AU00",
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+  },
+  "roman-london-buried.html": {
+    "id": "roman-london-buried.html",
+    "title": "لندن الرومانية المدفونة · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "underground-world-atlas.html",
+        "title": "العالم تحت أقدامنا",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "malta-hypogeum.html",
+        "title": "هيبوغيوم مالطا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "abu-simbel.html",
+        "title": "أبو سمبل",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "maastricht-underground.html",
+        "title": "محاجر ماستريخت الجوفية",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "AC03",
+    "cluster": "AU00",
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+  },
+  "nuremberg-burials.html": {
+    "id": "nuremberg-burials.html",
+    "title": "مدافن نورمبرغ التاريخية · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "underground-world-atlas.html",
+        "title": "العالم تحت أقدامنا",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "panga-ya-saidi.html",
+        "title": "بانغا يا سعيدي",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "roman-london-buried.html",
+        "title": "لندن الرومانية المدفونة",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "malta-hypogeum.html",
+        "title": "هيبوغيوم مالطا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "AM03",
+    "cluster": "AU00",
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+  },
+  "derinkuyu.html": {
+    "id": "derinkuyu.html",
+    "title": "ديرينكويو · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "underground-world-atlas.html",
+        "title": "العالم تحت أقدامنا",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "malta-hypogeum.html",
+        "title": "هيبوغيوم مالطا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "longyou-grottoes.html",
+        "title": "كهوف لونغيو",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "maastricht-underground.html",
+        "title": "محاجر ماستريخت الجوفية",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "AU04",
+    "cluster": "AU00",
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+  },
+  "ellora-caves.html": {
+    "id": "ellora-caves.html",
+    "title": "كهوف إيلورا · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "underground-world-atlas.html",
+        "title": "العالم تحت أقدامنا",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "lalibela.html",
+        "title": "كنائس لاليبيلا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "abu-simbel.html",
+        "title": "أبو سمبل",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "longyou-grottoes.html",
+        "title": "كهوف لونغيو",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "AS04",
+    "cluster": "AU00",
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+  },
+  "lalibela.html": {
+    "id": "lalibela.html",
+    "title": "كنائس لاليبيلا · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "underground-world-atlas.html",
+        "title": "العالم تحت أقدامنا",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "ellora-caves.html",
+        "title": "كهوف إيلورا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "abu-simbel.html",
+        "title": "أبو سمبل",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "karahan-tepe.html",
+        "title": "كاراهان تبه",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "AS05",
+    "cluster": "AU00",
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+  },
+  "abu-simbel.html": {
+    "id": "abu-simbel.html",
+    "title": "أبو سمبل · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "underground-world-atlas.html",
+        "title": "العالم تحت أقدامنا",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "ellora-caves.html",
+        "title": "كهوف إيلورا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "lalibela.html",
+        "title": "كنائس لاليبيلا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "archaeoacoustics.html",
+        "title": "علم الآثار الصوتي",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "AS06",
+    "cluster": "AU00",
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+  },
+  "longyou-grottoes.html": {
+    "id": "longyou-grottoes.html",
+    "title": "كهوف لونغيو · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "underground-world-atlas.html",
+        "title": "العالم تحت أقدامنا",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "derinkuyu.html",
+        "title": "ديرينكويو",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "maastricht-underground.html",
+        "title": "محاجر ماستريخت الجوفية",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "ellora-caves.html",
+        "title": "كهوف إيلورا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "AU06",
+    "cluster": "AU00",
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+  },
+  "maastricht-underground.html": {
+    "id": "maastricht-underground.html",
+    "title": "محاجر ماستريخت الجوفية · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "underground-world-atlas.html",
+        "title": "العالم تحت أقدامنا",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "valkenburg-underground.html",
+        "title": "محاجر فالكنبورخ",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "longyou-grottoes.html",
+        "title": "كهوف لونغيو",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "roman-london-buried.html",
+        "title": "لندن الرومانية المدفونة",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "AU07",
+    "cluster": "AU00",
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+  },
+  "valkenburg-underground.html": {
+    "id": "valkenburg-underground.html",
+    "title": "محاجر فالكنبورخ · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "underground-world-atlas.html",
+        "title": "العالم تحت أقدامنا",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "maastricht-underground.html",
+        "title": "محاجر ماستريخت الجوفية",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "longyou-grottoes.html",
+        "title": "كهوف لونغيو",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "ellora-caves.html",
+        "title": "كهوف إيلورا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "AU08",
+    "cluster": "AU00",
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+  },
+  "archaeoacoustics.html": {
+    "id": "archaeoacoustics.html",
+    "title": "علم الآثار الصوتي · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "underground-world-atlas.html",
+        "title": "العالم تحت أقدامنا",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "oracle-room-malta.html",
+        "title": "غرفة العرافة في مالطا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "malta-hypogeum.html",
+        "title": "هيبوغيوم مالطا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "abu-simbel.html",
+        "title": "أبو سمبل",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "PH06",
+    "cluster": "AU00",
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+  },
+  "earth-interior.html": {
+    "id": "earth-interior.html",
+    "title": "بنية الأرض الداخلية · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "underground-world-atlas.html",
+        "title": "العالم تحت أقدامنا",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "kola-superdeep-borehole.html",
+        "title": "بئر كولا العميق",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hollow-earth-theory.html",
+        "title": "فرضية الأرض المجوفة",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "archaeoacoustics.html",
+        "title": "علم الآثار الصوتي",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "PG02",
+    "cluster": "AU00",
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+  },
+  "kola-superdeep-borehole.html": {
+    "id": "kola-superdeep-borehole.html",
+    "title": "بئر كولا العميق · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "underground-world-atlas.html",
+        "title": "العالم تحت أقدامنا",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "earth-interior.html",
+        "title": "بنية الأرض الداخلية",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hollow-earth-theory.html",
+        "title": "فرضية الأرض المجوفة",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "PG03",
+    "cluster": "AU00",
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+  },
+  "hollow-earth-theory.html": {
+    "id": "hollow-earth-theory.html",
+    "title": "فرضية الأرض المجوفة · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "E",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "underground-world-atlas.html",
+        "title": "العالم تحت أقدامنا",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "earth-interior.html",
+        "title": "بنية الأرض الداخلية",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "kola-superdeep-borehole.html",
+        "title": "بئر كولا العميق",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "agartha-tradition.html",
+        "title": "أغارثا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "thematic-comparison"
+      }
+    ],
+    "lki": "RE04",
+    "cluster": "AU00",
+    "epistemic_scope": "Rejected by modern geophysical evidence; historical hypothesis only"
+  },
+  "agartha-tradition.html": {
+    "id": "agartha-tradition.html",
+    "title": "أغارثا · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "C",
+    "external_sources": 1,
+    "source_class_suggestions": {
+      "reference leads": 1
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "underground-world-atlas.html",
+        "title": "العالم تحت أقدامنا",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "shambhala-tradition.html",
+        "title": "شامبالا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hollow-earth-theory.html",
+        "title": "فرضية الأرض المجوفة",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "thematic-comparison"
+      }
+    ],
+    "lki": "DF09",
+    "cluster": "AU00",
+    "epistemic_scope": "Historical or religious tradition only; no verified coordinates or depth"
+  },
+  "shambhala-tradition.html": {
+    "id": "shambhala-tradition.html",
+    "title": "شامبالا · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "C",
+    "external_sources": 1,
+    "source_class_suggestions": {
+      "reference leads": 1
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "underground-world-atlas.html",
+        "title": "العالم تحت أقدامنا",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "agartha-tradition.html",
+        "title": "أغارثا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hollow-earth-theory.html",
+        "title": "فرضية الأرض المجوفة",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "thematic-comparison"
+      }
+    ],
+    "lki": "DF10",
+    "cluster": "AU00",
+    "epistemic_scope": "Historical or religious tradition only; no verified coordinates or depth"
+  },
+  "underground-world-atlas.html": {
+    "id": "underground-world-atlas.html",
+    "title": "العالم تحت أقدامنا · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 25,
+    "related": [
+      {
+        "id": "malta-hypogeum.html",
+        "title": "هيبوغيوم مالطا",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "oracle-room-malta.html",
+        "title": "غرفة العرافة في مالطا",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "gobekli-tepe.html",
+        "title": "غوبيكلي تبه",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "karahan-tepe.html",
+        "title": "كاراهان تبه",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "panga-ya-saidi.html",
+        "title": "بانغا يا سعيدي",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "sleeping-lady-malta.html",
+        "title": "السيدة النائمة",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "roman-london-buried.html",
+        "title": "لندن الرومانية المدفونة",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "nuremberg-burials.html",
+        "title": "مدافن نورمبرغ التاريخية",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "derinkuyu.html",
+        "title": "ديرينكويو",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "ellora-caves.html",
+        "title": "كهوف إيلورا",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "lalibela.html",
+        "title": "كنائس لاليبيلا",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "abu-simbel.html",
+        "title": "أبو سمبل",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "longyou-grottoes.html",
+        "title": "كهوف لونغيو",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "maastricht-underground.html",
+        "title": "محاجر ماستريخت الجوفية",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "valkenburg-underground.html",
+        "title": "محاجر فالكنبورخ",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "archaeoacoustics.html",
+        "title": "علم الآثار الصوتي",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "earth-interior.html",
+        "title": "بنية الأرض الداخلية",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "kola-superdeep-borehole.html",
+        "title": "بئر كولا العميق",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "hollow-earth-theory.html",
+        "title": "فرضية الأرض المجوفة",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "agartha-tradition.html",
+        "title": "أغارثا",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "shambhala-tradition.html",
+        "title": "شامبالا",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "ancient-megastructures-rockcut-axis.html",
+        "title": "محور العمارة الصخرية والضخامة القديمة",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "burial-settlement-layers.html",
+        "title": "Burial & Settlement Layers",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "mysterious-islands-atlas.html",
+        "title": "أطلس الجزر الغامضة",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "science-unknown-frontier.html",
+        "title": "حدود العلم والمجهول",
+        "relationship": "thematic-comparison"
+      }
+    ],
+    "lki": "AU00",
+    "cluster": "AU00",
+    "epistemic_scope": "Educational depth schematic and annotated index; archaeology, scientific measurements and traditions are separate layers"
   }
 }
