@@ -12,3 +12,8 @@ LKI identifies existing knowledge records in `luxdot-sls-spectrum.js` (`LKI_DATA
 ## RE00 activated — 2026-12-17
 
 The reserved parent `RE00` now identifies the independent living cluster, with 14 child dossiers. Explicitly activate `RE02`, `RE03`, `RM01`, `RM02`, `PH02`, `PH03`, `RP01`–`RP04`, `RC01`; allocate previously unassigned `DF08` to Ningyo folklore. Retain `RE01` and `PH01` without renumbering. This is a source-reviewed initial publication, not evidence that extraordinary claims are true. The graph manifest `cluster` field is an organizational relationship, not an assertion of physical or causal connection.
+
+
+## GI00 activated — 2026-12-17
+
+Activate GI00 and 20 child dossiers: GI01–GI14 and GI16–GI21. GI15 and GI22 remain reserved until the entities can be positively identified. GI14 is documented map folklore, not a verified geographic site; no coordinates. GI05 is a chinampa and uses a clearly labeled Xochimilco area reference; all other 18 geographic markers are approximate island or atoll reference positions. The graph cluster is organizational; in the universe view these Earth-related dossiers are allocated symbolically around Earth, not exact astronomical positions. Land geometry: Natural Earth 1:110m (public domain).
