@@ -44,7 +44,7 @@ function setLang(l){lang=SUP.includes(l)?l:'en';try{localStorage.setItem('luxdot
  $('#mediaSearch').placeholder=t.search;$('#mediaSearch').setAttribute('aria-label',t.search);
  [['beliefFilter',t.allBeliefs],['typeFilter',t.allTypes],['stanceFilter',t.allStatus]].forEach(([id,label])=>{const e=$('#'+id);e.options[0].textContent=label;e.setAttribute('aria-label',label)});
  $('#sortFilter').options[0].textContent=t.newest;$('#sortFilter').options[1].textContent=t.oldest;$('#sortFilter').setAttribute('aria-label',t.newest+' / '+t.oldest);
- $('#mediaLang').value=lang;renderPeriods();renderOptions();render();
+ const langSelect=$('#mediaLang');if(langSelect)langSelect.value=lang;renderPeriods();renderOptions();render();
 }
 function renderRadar(rows){const rail=$('#beliefRail'),bf=$('#beliefFilter');rail.replaceChildren();const counts=Object.entries(beliefs).map(([key,b])=>[key,b,rows.filter(x=>x.belief===key).length]);const max=Math.max(1,...counts.map(x=>x[2]));
  counts.forEach(([key,b,count])=>{
@@ -90,7 +90,7 @@ function render(){
  $('#resultCount').textContent=rows.length+' '+t.results;$('#updatedAt').textContent=t.updated+': '+updated;
 }
 lang=queryLang();
-fetch('data/media-news.json?v=20261217savior1',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(j=>{data=j.items||[];updated=j.updated;beliefs=j.beliefs||{};editorialNote=j.editorial_note||{};windowRange=j.window||windowRange;loaded=true;setLang(queryLang())}).catch(e=>{console.error(e);$('#mediaGrid').textContent=T().failure});
+fetch('data/media-news.json?v=20261217savior2',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(j=>{data=j.items||[];updated=j.updated;beliefs=j.beliefs||{};editorialNote=j.editorial_note||{};windowRange=j.window||windowRange;loaded=true;setLang(queryLang())}).catch(e=>{console.error(e);$('#mediaGrid').textContent=T().failure});
 $('#mediaLang')?.addEventListener('change',e=>{const u=new URL(location.href);u.searchParams.set('lang',e.target.value);history.replaceState(null,'',u);setLang(e.target.value)});
 ['mediaSearch','beliefFilter','typeFilter','stanceFilter','periodFilter','sortFilter'].forEach(id=>$('#'+id).addEventListener(id==='mediaSearch'?'input':'change',render));
 })();
