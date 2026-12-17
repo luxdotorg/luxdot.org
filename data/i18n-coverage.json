@@ -2754,5 +2754,19 @@
     "native": [
       "en"
     ]
+  },
+  "cos.html": {
+    "native": [
+      "ar",
+      "en",
+      "nl"
+    ]
+  },
+  "luxicon.html": {
+    "native": [
+      "ar",
+      "en",
+      "nl"
+    ]
   }
 }
