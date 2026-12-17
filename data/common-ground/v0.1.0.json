@@ -1,0 +1,761 @@
+{
+  "version": "0.1.0",
+  "date": "2026-12-17",
+  "traditions": [
+    {
+      "id": "jewish",
+      "ar": "اليهودية",
+      "en": "Judaism",
+      "nl": "Jodendom",
+      "color": "#c8b174",
+      "library": "tanakh.html"
+    },
+    {
+      "id": "christian",
+      "ar": "المسيحية",
+      "en": "Christianity",
+      "nl": "Christendom",
+      "color": "#93afd7",
+      "library": "new-testament.html"
+    },
+    {
+      "id": "muslim",
+      "ar": "الإسلام",
+      "en": "Islam",
+      "nl": "Islam",
+      "color": "#81c39b",
+      "library": "quran.html"
+    },
+    {
+      "id": "buddhist",
+      "ar": "البوذية",
+      "en": "Buddhism",
+      "nl": "Boeddhisme",
+      "color": "#e4b47e",
+      "library": "buddhist.html"
+    },
+    {
+      "id": "hindu",
+      "ar": "الهندوسية",
+      "en": "Hindu traditions",
+      "nl": "Hindoeïstische tradities",
+      "color": "#d5a5cc",
+      "library": "gita.html"
+    },
+    {
+      "id": "humanist",
+      "ar": "الإنسانية الحديثة",
+      "en": "Modern humanism",
+      "nl": "Modern humanisme",
+      "color": "#a7cdd0",
+      "library": null
+    }
+  ],
+  "themes": [
+    {
+      "id": "compassion",
+      "ar": [
+        "الرحمة والرعاية",
+        "التفات النصوص إلى معاناة الآخر، وتحويل الاهتمام إلى مساعدة أو موقف داخلي من الرفق.",
+        "بعض النصوص تعالج حقوق الجار والغريب والحاجة المادية، وأخرى تتحدث عن الرفق بجميع الكائنات أو عن الأخلاق الإنسانية دون مرجعية دينية. نطاق الرعاية وأساسها ليسا متطابقين.",
+        "كيف نساعد إنساناً لا يشترك معنا في معتقدنا؟"
+      ],
+      "en": [
+        "Compassion and care",
+        "Attending to another’s suffering, with care expressed as assistance or an attitude of kindness.",
+        "Some texts focus on neighbors, strangers and material need; others discuss kindness toward all beings or ethics without religious authority. The scope and foundation of care are not identical.",
+        "How can we help a person who does not share our beliefs?"
+      ],
+      "nl": [
+        "Mededogen en zorg",
+        "Aandacht voor het lijden van een ander, in de vorm van hulp of een houding van vriendelijkheid.",
+        "Sommige teksten gaan over buren, vreemdelingen en materiële nood; andere over vriendelijkheid jegens alle wezens of ethiek zonder religieus gezag. Reikwijdte en grondslag verschillen.",
+        "Hoe helpen we iemand die onze overtuigingen niet deelt?"
+      ]
+    },
+    {
+      "id": "reciprocity",
+      "ar": [
+        "المعاملة بالمثل",
+        "أخذ تجربة الآخر ومصلحته في الحسبان بمقارنتها بما نطلبه لأنفسنا.",
+        "تختلف صيغة الأمر بالفعل الإيجابي عن الامتناع عن الضرر، كما يختلف خطاب الأخوة الدينية عن التأمل اليوغي في الألم والسرور. هذه قرابات أخلاقية لا صيغ متطابقة.",
+        "هل ما أريده لنفسي هو بالضرورة ما يحتاجه الآخر؟"
+      ],
+      "en": [
+        "Reciprocity",
+        "Taking another person’s experience and interests into account by comparison with our own.",
+        "Positive action is different from refraining from harm; religious brotherhood differs from a yogic contemplation of pleasure and pain. These are ethical affinities, not identical formulations.",
+        "Is what I want for myself necessarily what another person needs?"
+      ],
+      "nl": [
+        "Wederkerigheid",
+        "Rekening houden met de ervaring en belangen van een ander door vergelijking met die van onszelf.",
+        "Positief handelen verschilt van het vermijden van schade; religieuze broederschap verschilt van yogische beschouwing van vreugde en pijn. Het zijn ethische raakvlakken, geen identieke formuleringen.",
+        "Is wat ik voor mezelf wil noodzakelijkerwijs wat een ander nodig heeft?"
+      ]
+    },
+    {
+      "id": "truth",
+      "ar": [
+        "الصدق ومسؤولية الكلمة",
+        "تظهر قيمة القول المسؤول ومقاومة الخداع في نصوص ذات سياقات متنوعة.",
+        "بعضها يجعل الصدق جزءاً من الالتزام الديني أو وحدة الجماعة، وبعضها يربط الكلام بضبط الغضب أو تهذيب الخطاب ونفعه. لا يُحسم كل خلاف حول الحقيقة بمجرد هذه المقارنة.",
+        "كيف نقول حقيقة صعبة بوضوح دون تجريح أو خداع؟"
+      ],
+      "en": [
+        "Truthfulness and responsible speech",
+        "Responsible speech and opposition to deception appear in texts with diverse contexts.",
+        "Some link honesty to religious obligation or communal unity; others connect speech with restraint, anger or beneficial communication. This comparison does not resolve every disagreement over truth.",
+        "How can we communicate a difficult truth clearly without cruelty or deception?"
+      ],
+      "nl": [
+        "Waarachtigheid en verantwoord spreken",
+        "Verantwoord spreken en het tegengaan van misleiding komen voor in teksten met uiteenlopende contexten.",
+        "Sommige verbinden eerlijkheid met religieuze plicht of gemeenschap; andere met zelfbeheersing, woede of heilzame communicatie. Deze vergelijking beslecht niet elk meningsverschil over waarheid.",
+        "Hoe verwoorden we een moeilijke waarheid duidelijk, zonder wreedheid of bedrog?"
+      ]
+    },
+    {
+      "id": "justice",
+      "ar": [
+        "العدل والإنصاف",
+        "عدم تحويل الغنى أو الفقر أو الخصومة أو التحيز إلى معيار غير منصف في التعامل والحكم.",
+        "تتناول النصوص المختارة القضاء، ومعاملة الناس داخل الجماعة، والشهادة، والحكم المتأني، ورفض التمييز. لا تمثل هذه المقارنة نظاماً قانونياً موحداً ولا تُلغي الفروق في مبادئ السلطة والحقوق.",
+        "ما المعيار الذي أطبقه على الصديق والخصم على حد سواء؟"
+      ],
+      "en": [
+        "Justice and fairness",
+        "Refusing to make wealth, poverty, hostility or bias an unfair criterion in treatment or judgment.",
+        "The selections address adjudication, treatment within a community, testimony, considered judgment and opposition to discrimination. They do not form one legal system or erase differences in authority and rights.",
+        "What standard would I apply equally to a friend and an opponent?"
+      ],
+      "nl": [
+        "Rechtvaardigheid en eerlijkheid",
+        "Rijkdom, armoede, vijandigheid of vooringenomenheid niet als onbillijk criterium gebruiken bij behandeling of beoordeling.",
+        "De selectie betreft rechtspraak, behandeling binnen een gemeenschap, getuigenis, zorgvuldig oordelen en verzet tegen discriminatie. Ze vormen geen gezamenlijk rechtsstelsel en wissen verschillen in gezag en rechten niet uit.",
+        "Welke maatstaf zou ik zowel op een vriend als een tegenstander toepassen?"
+      ]
+    },
+    {
+      "id": "peace",
+      "ar": [
+        "السلام وعدم الإيذاء",
+        "مسارات لمقاومة تصعيد العداوة والانتقام، والعمل على الرفق والمصالحة.",
+        "طلب السلام في سياق التوراة يختلف عن عدم مقابلة الشر بالشر، وعن تهذيب الغضب والكراهية أو مفهوم اللاعنف ضمن صفات روحية. لا تعني هذه المقارنة وجوب الصمت عن الظلم أو التخلي عن السلامة.",
+        "كيف نرفض الأذى ونحمي الحقوق بلا تصعيد غير ضروري؟"
+      ],
+      "en": [
+        "Peace and non-harm",
+        "Ways to resist escalating hostility and retaliation, and to cultivate kindness or reconciliation.",
+        "Pursuing peace in a Torah-centered setting differs from refusing retaliation, transforming hatred or cultivating non-injury as a spiritual virtue. The comparison does not require silence about injustice or giving up safety.",
+        "How can we resist harm and protect rights without unnecessary escalation?"
+      ],
+      "nl": [
+        "Vrede en niet-schaden",
+        "Manieren om escalatie van vijandigheid en vergelding tegen te gaan, en vriendelijkheid of verzoening te bevorderen.",
+        "Vrede nastreven in een op de Tora gerichte context verschilt van vergelding afwijzen, haat omvormen of geweldloosheid als spirituele deugd. De vergelijking vraagt niet om zwijgen over onrecht of afzien van veiligheid.",
+        "Hoe gaan we schade tegen en beschermen we rechten zonder onnodige escalatie?"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "id": "cg-001",
+      "tradition": "jewish",
+      "theme": "compassion",
+      "ref": "Leviticus 19:33–34",
+      "url": "https://www.sefaria.org/Leviticus.19.34?lang2=en&with=all",
+      "publisher": "Sefaria",
+      "kind": "scripture",
+      "ar": [
+        "يتناول النص المقيم الغريب، فيرفض الإساءة إليه ويدعو إلى محبته مع تذكّر تجربة الغربة في مصر.",
+        "وصية في سياق التوراة وذاكرة جماعة إسرائيل؛ لا يُختزل مفهوم الغريب فيها إلى تعريف حديث للمواطنة."
+      ],
+      "en": [
+        "The passage asks that a resident stranger be treated with love rather than mistreatment, recalling Israel’s experience as strangers in Egypt.",
+        "A Torah commandment grounded in communal memory; its category of resident stranger should not be equated automatically with modern citizenship."
+      ],
+      "nl": [
+        "De tekst vraagt om liefdevolle behandeling van inwonende vreemdelingen, met herinnering aan Israëls eigen vreemdelingschap in Egypte.",
+        "Een voorschrift uit de Tora en de herinnering van Israël; het begrip vreemdeling is niet automatisch gelijk aan modern burgerschap."
+      ],
+      "refAr": "اللاويين 19:33–34",
+      "refNl": "Leviticus 19:33–34"
+    },
+    {
+      "id": "cg-002",
+      "tradition": "christian",
+      "theme": "compassion",
+      "ref": "Luke 10:25–37",
+      "url": "https://bible.usccb.org/bible/luke/10",
+      "publisher": "USCCB",
+      "kind": "scripture",
+      "ar": [
+        "في مثل السامري، يتوقف مسافر لمساعدة مصاب ويتكفل برعايته، ثم تُطرح مسألة من يكون القريب.",
+        "مثل في إنجيل لوقا ضمن سؤال عن الحياة الأبدية ومحبة القريب، لا مجرد تعريف عام للعطاء."
+      ],
+      "en": [
+        "In the Samaritan parable, a traveler helps an injured person and arranges care; the story reframes who counts as a neighbor.",
+        "A parable in Luke within a discussion of eternal life and love of neighbor, rather than a generic definition of charity."
+      ],
+      "nl": [
+        "In de gelijkenis helpt een Samaritaanse reiziger een gewonde en regelt zorg; het verhaal stelt de vraag wie de naaste is.",
+        "Een gelijkenis in Lucas, in een gesprek over eeuwig leven en naastenliefde, niet enkel een algemene definitie van liefdadigheid."
+      ],
+      "refAr": "لوقا 10:25–37",
+      "refNl": "Lucas 10:25–37"
+    },
+    {
+      "id": "cg-003",
+      "tradition": "muslim",
+      "theme": "compassion",
+      "ref": "Qur’an 4:36",
+      "url": "https://quran.com/4/36",
+      "publisher": "Quran.com",
+      "kind": "scripture",
+      "ar": [
+        "تجمع الآية عبادة الله مع الإحسان إلى الوالدين والأقارب واليتامى والمساكين والجيران وغيرهم.",
+        "الوصية مرتبطة بالتوحيد، وتسرد علاقات اجتماعية في سياقها التاريخي، بما فيها فئات كانت موجودة آنذاك؛ لا نزعم اختفاء الفروق بين تلك الفئات."
+      ],
+      "en": [
+        "The verse joins worship of God with kindness to parents, relatives, orphans, people in need and neighbors, among others.",
+        "The duty is connected with monotheism and a list of relationships in its historical context; the distinct categories are not interchangeable."
+      ],
+      "nl": [
+        "Het vers verbindt aanbidding van God met vriendelijkheid tegenover ouders, verwanten, wezen, behoeftigen en buren, onder anderen.",
+        "De plicht is verbonden met monotheïsme en sociale betrekkingen in hun historische context; de genoemde categorieën zijn niet onderling uitwisselbaar."
+      ],
+      "refAr": "القرآن · النساء 4:36",
+      "refNl": "Koran 4:36"
+    },
+    {
+      "id": "cg-004",
+      "tradition": "buddhist",
+      "theme": "compassion",
+      "ref": "Aṅguttara Nikāya 8.1",
+      "url": "https://suttacentral.net/an8.1/en/sujato",
+      "publisher": "SuttaCentral · Bhikkhu Sujato",
+      "kind": "discourse",
+      "ar": [
+        "يصف الخطاب تنمية المحبة الواسعة للكائنات ونبذ العداوة، ضمن ممارسة ذهنية وأخلاقية.",
+        "نص بوذي مبكر يعرض فوائد ممارسة المحبة (mettā) في إطار تعاليمه الروحية؛ لا نقدّم تلك الفوائد كضمانات طبية أو تجريبية."
+      ],
+      "en": [
+        "The discourse describes cultivating expansive loving-kindness toward beings and letting go of enmity as a mental and ethical practice.",
+        "An early Buddhist discourse placing mettā within spiritual training; its stated benefits are not presented here as clinical or empirical guarantees."
+      ],
+      "nl": [
+        "De rede beschrijft het oefenen van ruime liefdevolle vriendelijkheid voor wezens en het loslaten van vijandigheid als mentale en ethische praktijk.",
+        "Een vroegboeddhistische rede over mettā binnen spirituele oefening; de genoemde voordelen worden hier niet als medische of empirische garanties gepresenteerd."
+      ],
+      "refAr": "أنغوتارا نيكايا 8.1",
+      "refNl": "Aṅguttara Nikāya 8.1"
+    },
+    {
+      "id": "cg-005",
+      "tradition": "hindu",
+      "theme": "compassion",
+      "ref": "Bhagavad Gītā 12.13",
+      "url": "https://heritage.iitk.ac.in/SBG/12.13",
+      "publisher": "Heritage · IIT Kanpur",
+      "kind": "scripture",
+      "ar": [
+        "يعرض كريشنا الرفق بالكائنات، وترك الكراهية والأنانية، والصبر، بين صفات المتعبّد.",
+        "المقطع في فصل البهاكتي، حيث تُفهم الصفات في علاقة المتعبّد بالرب؛ وهو صوت نص محدد لا خلاصة لجميع التقاليد الهندوسية."
+      ],
+      "en": [
+        "Krishna describes kindness toward beings, absence of hatred and egotism, and patience among a devotee’s qualities.",
+        "The passage belongs to the bhakti chapter, framing the qualities in the devotee’s relationship to the Lord; it does not summarize all Hindu traditions."
+      ],
+      "nl": [
+        "Krishna noemt vriendelijkheid tegenover wezens, afwezigheid van haat en egoïsme en geduld als eigenschappen van een toegewijde.",
+        "Het vers staat in het bhakti-hoofdstuk, in de relatie tussen toegewijde en Heer; het vat niet alle hindoeïstische tradities samen."
+      ],
+      "refAr": "بهاغافاد غيتا 12.13",
+      "refNl": "Bhagavad Gītā 12.13"
+    },
+    {
+      "id": "cg-006",
+      "tradition": "humanist",
+      "theme": "compassion",
+      "ref": "Amsterdam Declaration (2022), §1",
+      "url": "https://humanists.international/policy/declaration-of-modern-humanism/",
+      "publisher": "Humanists International",
+      "kind": "declaration",
+      "ar": [
+        "يضع الإعلان الاهتمام بمعاناة الكائنات وازدهارها في أساس الأخلاق، ويربط المساعدة وتقليل الأذى بالعقل والرحمة.",
+        "هذا إعلان معاصر لحركة إنسانية غير دينية، لا نص مقدّس، ويصرّح بأن الأخلاق لا تحتاج إلى مصدر خارج الإنسانية."
+      ],
+      "en": [
+        "The declaration grounds ethics in suffering and flourishing, linking help and harm reduction to reason and compassion.",
+        "A contemporary nonreligious humanist statement, not scripture; it explicitly locates moral foundations within humanity."
+      ],
+      "nl": [
+        "De verklaring fundeert ethiek in lijden en floreren en verbindt hulp en schadebeperking met rede en mededogen.",
+        "Een hedendaagse niet-religieuze humanistische verklaring, geen heilige tekst; zij situeert de grondslag van moraal binnen de mensheid."
+      ],
+      "refAr": "إعلان أمستردام (2022)، القسم 1",
+      "refNl": "Verklaring van Amsterdam (2022), §1"
+    },
+    {
+      "id": "cg-007",
+      "tradition": "jewish",
+      "theme": "reciprocity",
+      "ref": "Leviticus 19:18",
+      "url": "https://www.sefaria.org/Leviticus.19?lang2=en&with=Translations",
+      "publisher": "Sefaria",
+      "kind": "scripture",
+      "ar": [
+        "تأتي محبة القريب ضمن نهي عن الانتقام وحمل الضغينة، مع اتخاذ محبة المرء لنفسه معياراً للمقارنة.",
+        "نص توراتي محدد؛ يظل معنى القريب ونطاق تطبيق الوصية مجالاً للتفسير."
+      ],
+      "en": [
+        "Love of neighbor appears alongside prohibitions on vengeance and grudges, with self-regard as a point of comparison.",
+        "A specific Torah passage; the meaning of neighbor and the commandment’s scope remain matters of interpretation."
+      ],
+      "nl": [
+        "Naastenliefde staat naast verboden op wraak en wrok, waarbij zelfliefde als vergelijkingspunt dient.",
+        "Een specifieke passage uit de Tora; de betekenis van naaste en de reikwijdte van het gebod blijven voorwerp van uitleg."
+      ],
+      "refAr": "اللاويين 19:18",
+      "refNl": "Leviticus 19:18"
+    },
+    {
+      "id": "cg-008",
+      "tradition": "christian",
+      "theme": "reciprocity",
+      "ref": "Matthew 7:12",
+      "url": "https://bible.usccb.org/bible/matthew/7",
+      "publisher": "USCCB",
+      "kind": "scripture",
+      "ar": [
+        "يدعو النص إلى المبادرة بمعاملة الآخرين على النحو الذي نتمنى أن يعاملونا به.",
+        "جزء من الموعظة على الجبل، ويربط الإنجيل ذلك بالناموس والأنبياء؛ ليس مجرد قاعدة تبادل مصلحة."
+      ],
+      "en": [
+        "The text calls for actively treating others in the manner one would want to be treated.",
+        "Part of the Sermon on the Mount; Matthew connects it to the Law and the Prophets, not merely a transaction of mutual benefit."
+      ],
+      "nl": [
+        "De tekst roept op anderen actief te behandelen zoals men zelf behandeld wil worden.",
+        "Onderdeel van de Bergrede; Matteüs verbindt dit met de Wet en de Profeten, niet alleen met wederzijds voordeel."
+      ],
+      "refAr": "متى 7:12",
+      "refNl": "Matteüs 7:12"
+    },
+    {
+      "id": "cg-009",
+      "tradition": "muslim",
+      "theme": "reciprocity",
+      "ref": "Ṣaḥīḥ al-Bukhārī 13",
+      "url": "https://sunnah.com/bukhari/2/6",
+      "publisher": "Sunnah.com",
+      "kind": "hadith",
+      "ar": [
+        "يربط الحديث كمال الإيمان بأن يحب المرء لأخيه ما يحب لنفسه.",
+        "حديث في مجموعة سنّية، وليس آية قرآنية. لفظ الأخ ونطاقه يحتاجان إلى قراءة في شروح الحديث؛ لا نفترض إجماعاً على كل تفسير."
+      ],
+      "en": [
+        "The hadith connects faith with wishing for one’s brother what one wishes for oneself.",
+        "A report in a Sunni hadith collection, not a Qur’anic verse. The scope of brotherhood calls for commentary rather than an assumed universal interpretation."
+      ],
+      "nl": [
+        "De hadith verbindt geloof met voor de broeder wensen wat men voor zichzelf wenst.",
+        "Een overlevering in een soennitische hadithverzameling, geen Koranvers. De reikwijdte van broederschap vraagt om uitleg, niet om een veronderstelde uniforme interpretatie."
+      ],
+      "refAr": "صحيح البخاري 13",
+      "refNl": "Ṣaḥīḥ al-Bukhārī 13"
+    },
+    {
+      "id": "cg-010",
+      "tradition": "buddhist",
+      "theme": "reciprocity",
+      "ref": "Dhammapada 129–130",
+      "url": "https://suttacentral.net/dhp129-145/en/anandajoti?lang=en",
+      "publisher": "SuttaCentral · Bhikkhu Ānandajoti",
+      "kind": "verse",
+      "ar": [
+        "يستدعي المقطع خوف الكائنات من الأذى وحرصها على الحياة، ويتخذ المقارنة بالنفس أساساً لعدم الإيذاء.",
+        "صيغة امتناع عن الإيذاء، لا أمر تبادلي بفعل كل ما يرغب فيه المرء لنفسه."
+      ],
+      "en": [
+        "The verses appeal to beings’ fear of injury and attachment to life, using self-comparison as a reason not to harm.",
+        "This is a non-harm formulation rather than a reciprocal command to enact everything one desires for oneself."
+      ],
+      "nl": [
+        "De verzen verwijzen naar de vrees van wezens voor schade en hun gehechtheid aan het leven, met vergelijking met zichzelf als reden niet te schaden.",
+        "Een formulering van niet-schaden, geen opdracht om alles wat men zelf wenst voor de ander te doen."
+      ],
+      "refAr": "الدهامابادا 129–130",
+      "refNl": "Dhammapada 129–130"
+    },
+    {
+      "id": "cg-011",
+      "tradition": "hindu",
+      "theme": "reciprocity",
+      "ref": "Bhagavad Gītā 6.32",
+      "url": "https://heritage.iitk.ac.in/SBG/6.32/read",
+      "publisher": "Heritage · IIT Kanpur",
+      "kind": "scripture",
+      "ar": [
+        "يربط النص منزلة اليوغي بالإدراك المتساوي لألم الآخرين وسرورهم من خلال المقارنة بالنفس.",
+        "يتعلق بالممارسة اليوغية ورؤية المماثلة؛ ليس أمراً حرفياً بالمعاملة بالمثل، بل نقطة تقاطع في إدراك تجربة الآخر."
+      ],
+      "en": [
+        "The verse identifies an elevated yogi through equal regard for others’ pleasure and pain by comparison with oneself.",
+        "A yogic insight about perceiving equality, not a literal reciprocal command; its affinity concerns recognition of another’s experience."
+      ],
+      "nl": [
+        "Het vers kenmerkt een verheven yogi door gelijke aandacht voor andermans vreugde en pijn via vergelijking met zichzelf.",
+        "Een yogisch inzicht over gelijkwaardigheid, geen letterlijk wederkerigheidsgebod; het raakvlak ligt in de erkenning van andermans ervaring."
+      ],
+      "refAr": "بهاغافاد غيتا 6.32",
+      "refNl": "Bhagavad Gītā 6.32"
+    },
+    {
+      "id": "cg-012",
+      "tradition": "jewish",
+      "theme": "truth",
+      "ref": "Leviticus 19:11",
+      "url": "https://www.sefaria.org/Leviticus.19?lang2=en&with=Translations",
+      "publisher": "Sefaria",
+      "kind": "scripture",
+      "ar": [
+        "ينهى النص عن السرقة والغش والكذب في التعامل بين الناس.",
+        "وصايا في سياق القداسة والالتزامات الاجتماعية في التوراة."
+      ],
+      "en": [
+        "The verse prohibits theft, deception and false dealing in human relations.",
+        "Commands within the Torah’s framework of holiness and social obligations."
+      ],
+      "nl": [
+        "Het vers verbiedt diefstal, bedrog en leugenachtig handelen in menselijke relaties.",
+        "Geboden binnen het kader van heiligheid en maatschappelijke verplichtingen in de Tora."
+      ],
+      "refAr": "اللاويين 19:11",
+      "refNl": "Leviticus 19:11"
+    },
+    {
+      "id": "cg-013",
+      "tradition": "christian",
+      "theme": "truth",
+      "ref": "Ephesians 4:25",
+      "url": "https://bible.usccb.org/bible/ephesians/4",
+      "publisher": "USCCB",
+      "kind": "epistle",
+      "ar": [
+        "يربط النص نبذ الكذب والقول الصادق بكون المخاطَبين أعضاء بعضهم لبعض.",
+        "رسالة في العهد الجديد، في سياق السلوك ووحدة الجماعة في المسيح."
+      ],
+      "en": [
+        "The verse connects rejecting falsehood and speaking honestly with the addressees’ membership in one another.",
+        "A New Testament epistle addressing conduct and unity of the community in Christ."
+      ],
+      "nl": [
+        "Het vers verbindt het afwijzen van leugens en eerlijk spreken met het onderling verbonden zijn van de aangesprokenen.",
+        "Een nieuwtestamentische brief over gedrag en eenheid van de gemeenschap in Christus."
+      ],
+      "refAr": "أفسس 4:25",
+      "refNl": "Efeziërs 4:25"
+    },
+    {
+      "id": "cg-014",
+      "tradition": "muslim",
+      "theme": "truth",
+      "ref": "Qur’an 33:70",
+      "url": "https://quran.com/al-ahzab/70",
+      "publisher": "Quran.com",
+      "kind": "scripture",
+      "ar": [
+        "تخاطب الآية المؤمنين بالتقوى والقول السديد.",
+        "تجعل مسؤولية الكلام في سياق ديني يتعلق بالتقوى؛ لا تُعدّ الآية بمفردها منهجاً كاملاً للتحقق التجريبي."
+      ],
+      "en": [
+        "The verse addresses believers, urging mindfulness of God and upright speech.",
+        "Speech responsibility is framed by God-consciousness; the verse alone is not a full method for empirical verification."
+      ],
+      "nl": [
+        "Het vers spreekt gelovigen aan en roept op tot godsbewustzijn en oprecht spreken.",
+        "Verantwoord spreken staat in het kader van godsbewustzijn; het vers alleen is geen volledige methode voor empirische verificatie."
+      ],
+      "refAr": "القرآن · الأحزاب 33:70",
+      "refNl": "Koran 33:70"
+    },
+    {
+      "id": "cg-015",
+      "tradition": "buddhist",
+      "theme": "truth",
+      "ref": "Dhammapada 223–224",
+      "url": "https://suttacentral.net/dhp221-234/en/sujato",
+      "publisher": "SuttaCentral · Bhikkhu Sujato",
+      "kind": "verse",
+      "ar": [
+        "يقدّم المقطع الصدق في مواجهة الكذب، مع ضبط الغضب والكرم.",
+        "أبيات من فصل الغضب ضمن أدب الدهامابادا؛ يرتبط الصدق بالتهذيب الأخلاقي والذهني."
+      ],
+      "en": [
+        "The passage places truthfulness against lying, alongside restraint of anger and generosity.",
+        "Verses from the Dhammapada’s chapter on anger, linking truthful speech with ethical and mental cultivation."
+      ],
+      "nl": [
+        "De passage stelt waarachtigheid tegenover leugen, naast beheersing van woede en vrijgevigheid.",
+        "Verzen uit het Dhammapada-hoofdstuk over woede, waarin waarachtig spreken samengaat met ethische en mentale oefening."
+      ],
+      "refAr": "الدهامابادا 223–224",
+      "refNl": "Dhammapada 223–224"
+    },
+    {
+      "id": "cg-016",
+      "tradition": "hindu",
+      "theme": "truth",
+      "ref": "Bhagavad Gītā 17.15",
+      "url": "https://vedabase.io/en/library/bg/17/15/",
+      "publisher": "Vedabase · Bhaktivedanta translation",
+      "kind": "scripture",
+      "ar": [
+        "يعرض النص تهذيب الكلام من حيث صدقه ونفعه وألا يسبب اضطراباً غير لازم، ويضم تلاوة النصوص الفيدية.",
+        "تندرج الصفات ضمن تقشف الكلام (tapas) في نص محدد. الترجمة المشروحة هنا من تقليد فايشنافي، وهناك قراءات أخرى."
+      ],
+      "en": [
+        "The verse frames disciplined speech in terms of truth, benefit and avoiding needless agitation, together with Vedic recitation.",
+        "These qualities belong to verbal austerity (tapas). The linked translation and commentary are from a Vaishnava tradition; other readings exist."
+      ],
+      "nl": [
+        "Het vers beschrijft gedisciplineerd spreken als waarachtig, heilzaam en zonder onnodige onrust, naast vedische recitatie.",
+        "Deze kwaliteiten behoren tot verbale ascese (tapas). De gelinkte vertaling en uitleg komen uit een vaishnavistische traditie; andere lezingen bestaan."
+      ],
+      "refAr": "بهاغافاد غيتا 17.15",
+      "refNl": "Bhagavad Gītā 17.15"
+    },
+    {
+      "id": "cg-017",
+      "tradition": "jewish",
+      "theme": "justice",
+      "ref": "Leviticus 19:15",
+      "url": "https://www.sefaria.org/Leviticus.19?lang2=en&with=Translations",
+      "publisher": "Sefaria",
+      "kind": "scripture",
+      "ar": [
+        "ينهى النص عن المحاباة في القضاء سواء بسبب الفقر أو المكانة والغنى.",
+        "وصية قضائية في التوراة؛ لا تدّعي وحدها وصف كل تاريخ القضاء أو تطبيقاته."
+      ],
+      "en": [
+        "The verse rejects judicial favoritism based on poverty or social standing and wealth.",
+        "A judicial command in the Torah; it does not by itself describe the full history or practice of adjudication."
+      ],
+      "nl": [
+        "Het vers wijst partijdigheid in rechtspraak op grond van armoede of maatschappelijke positie en rijkdom af.",
+        "Een rechterlijk voorschrift in de Tora, geen volledige beschrijving van rechtspraak of haar geschiedenis."
+      ],
+      "refAr": "اللاويين 19:15",
+      "refNl": "Leviticus 19:15"
+    },
+    {
+      "id": "cg-018",
+      "tradition": "christian",
+      "theme": "justice",
+      "ref": "James 2:1–9",
+      "url": "https://bible.usccb.org/bible/james/2",
+      "publisher": "USCCB",
+      "kind": "epistle",
+      "ar": [
+        "ينتقد المقطع تفضيل صاحب الثياب الفاخرة على الفقير عند دخولهما الجماعة.",
+        "رسالة يعقوب تعالج التمييز داخل الجماعة المؤمنة وتربطه بمحبة القريب؛ ليست قانوناً قضائياً حديثاً."
+      ],
+      "en": [
+        "The passage criticizes favoring a finely dressed visitor over a poor visitor entering the assembly.",
+        "James addresses partiality within the believing community and links it to love of neighbor; it is not a modern judicial code."
+      ],
+      "nl": [
+        "De passage bekritiseert het voortrekken van een rijk geklede bezoeker boven een arme bezoeker in de samenkomst.",
+        "Jakobus bespreekt partijdigheid binnen de geloofsgemeenschap en verbindt die met naastenliefde; het is geen modern wetboek."
+      ],
+      "refAr": "يعقوب 2:1–9",
+      "refNl": "Jakobus 2:1–9"
+    },
+    {
+      "id": "cg-019",
+      "tradition": "muslim",
+      "theme": "justice",
+      "ref": "Qur’an 5:8",
+      "url": "https://quran.com/5/8",
+      "publisher": "Quran.com",
+      "kind": "scripture",
+      "ar": [
+        "تدعو الآية إلى الشهادة بالقسط وترفض أن تكون الخصومة أو الكراهية مبرراً لترك العدل.",
+        "يتصل العدل هنا بالشهادة والتقوى؛ لا يعني الاتفاق على جميع تفاصيل القانون بين القراءات الدينية."
+      ],
+      "en": [
+        "The verse calls for fair testimony and rejects letting hostility become a reason for unjust treatment.",
+        "Justice is connected here with testimony and God-consciousness, not with agreement on every legal detail across traditions."
+      ],
+      "nl": [
+        "Het vers roept op tot rechtvaardig getuigen en wijst vijandigheid af als reden voor onrechtvaardig handelen.",
+        "Rechtvaardigheid staat hier in verband met getuigenis en godsbewustzijn, niet met overeenstemming over alle juridische details."
+      ],
+      "refAr": "القرآن · المائدة 5:8",
+      "refNl": "Koran 5:8"
+    },
+    {
+      "id": "cg-020",
+      "tradition": "buddhist",
+      "theme": "justice",
+      "ref": "Dhammapada 256–257",
+      "url": "https://suttacentral.net/dhp256-272/en/buddharakkhita",
+      "publisher": "SuttaCentral · Ācāriya Buddharakkhita",
+      "kind": "verse",
+      "ar": [
+        "يميّز المقطع الحكم الحكيم المتأني من الحكم الاعتباطي، ويثني على التقييم المنصف.",
+        "أبيات أخلاقية عن الحكم وفق الدهاما، لا مساواة تلقائية بمؤسسة القضاء الحديثة."
+      ],
+      "en": [
+        "The verses contrast considered, wise judgment with arbitrary decisions and commend impartial assessment.",
+        "Ethical verses about judgment in accordance with Dhamma, not an automatic equivalent of a modern court system."
+      ],
+      "nl": [
+        "De verzen stellen weloverwogen, wijs oordelen tegenover willekeurige beslissingen en prijzen onpartijdigheid.",
+        "Ethische verzen over oordelen volgens de Dhamma, niet automatisch gelijk aan moderne rechtspraak."
+      ],
+      "refAr": "الدهامابادا 256–257",
+      "refNl": "Dhammapada 256–257"
+    },
+    {
+      "id": "cg-021",
+      "tradition": "humanist",
+      "theme": "justice",
+      "ref": "Amsterdam Declaration (2022), §1",
+      "url": "https://humanists.international/policy/declaration-of-modern-humanism/",
+      "publisher": "Humanists International",
+      "kind": "declaration",
+      "ar": [
+        "يرفض الإعلان المعاصر التحيز والعنصرية ونتائجهما الظالمة، ويؤكد قيمة الفرد وكرامته.",
+        "هذا موقف معلن لحركة إنسانية معاصرة، لا تشريع دولي ملزم ولا وصف لكل غير المتدينين."
+      ],
+      "en": [
+        "The contemporary declaration opposes prejudice, racism and resulting injustice while affirming individual dignity.",
+        "A stated position of a modern humanist movement, not binding international law or a description of all nonreligious people."
+      ],
+      "nl": [
+        "De hedendaagse verklaring verwerpt vooroordelen, racisme en het daaruit voortvloeiende onrecht en bevestigt individuele waardigheid.",
+        "Een positie van een moderne humanistische beweging, geen bindend internationaal recht of beschrijving van alle niet-religieuze mensen."
+      ],
+      "refAr": "إعلان أمستردام (2022)، القسم 1",
+      "refNl": "Verklaring van Amsterdam (2022), §1"
+    },
+    {
+      "id": "cg-022",
+      "tradition": "jewish",
+      "theme": "peace",
+      "ref": "Pirkei Avot 1:12",
+      "url": "https://www.sefaria.org/Pirkei_Avot.1.12?lang2=en&with=Ikar+Tosafot+Yom+Tov",
+      "publisher": "Sefaria",
+      "kind": "rabbinic",
+      "ar": [
+        "ينسب النص لهليل دعوة إلى محبة السلام والسعي إليه ومحبة الناس وتقريبهم إلى التوراة.",
+        "قول ضمن المشناه والأدب الرباني، وليس آية من التوراة؛ للسعي إلى السلام هنا أيضاً سياق تعليمي ديني."
+      ],
+      "en": [
+        "The text attributes to Hillel an invitation to cherish and actively pursue peace, love people and bring them toward Torah.",
+        "A saying from the Mishnah and rabbinic tradition, not a Torah verse; peace-seeking also has a religious educational setting."
+      ],
+      "nl": [
+        "De tekst schrijft aan Hillel een oproep toe om vrede lief te hebben en na te streven, mensen lief te hebben en hen tot de Tora te brengen.",
+        "Een uitspraak uit de Misjna en rabbijnse traditie, geen Toravers; vredestichten heeft ook een religieuze onderwijscontext."
+      ],
+      "refAr": "پيركي أفوت 1:12",
+      "refNl": "Pirkei Avot 1:12"
+    },
+    {
+      "id": "cg-023",
+      "tradition": "christian",
+      "theme": "peace",
+      "ref": "Romans 12:17–21",
+      "url": "https://bible.usccb.org/bible/romans/12",
+      "publisher": "USCCB",
+      "kind": "epistle",
+      "ar": [
+        "يدعو المقطع إلى عدم رد الشر بالشر وإلى السعي للسلام قدر الإمكان، مع تجاوز الانتقام الشخصي.",
+        "رسالة بولسية تربط التدبير الأخلاقي بالرب، وتضع شرط الاستطاعة في السعي إلى السلام."
+      ],
+      "en": [
+        "The passage discourages retaliating in kind and calls for peace where possible, moving away from personal vengeance.",
+        "A Pauline epistle framing moral conduct in relation to the Lord and explicitly qualifying the pursuit of peace by what is possible."
+      ],
+      "nl": [
+        "De passage ontmoedigt vergelding en roept op tot vrede waar dat mogelijk is, weg van persoonlijke wraak.",
+        "Een brief van Paulus die moreel handelen met de Heer verbindt en vrede zoeken uitdrukkelijk begrenst door wat mogelijk is."
+      ],
+      "refAr": "رومية 12:17–21",
+      "refNl": "Romeinen 12:17–21"
+    },
+    {
+      "id": "cg-024",
+      "tradition": "muslim",
+      "theme": "peace",
+      "ref": "Qur’an 41:34",
+      "url": "https://corpus.quran.com/translation.jsp?chapter=41&verse=34",
+      "publisher": "Quranic Arabic Corpus",
+      "kind": "scripture",
+      "ar": [
+        "تميّز الآية بين الحسنة والسيئة وتدعو إلى ردّ الإساءة بما هو أحسن، مع أفق تحوّل العداوة.",
+        "صيغة أخلاقية في خطاب قرآني؛ لا نقرأها كضمان أن كل إساءة ستنتهي بالمصالحة أو كدعوة إلى ترك الحماية."
+      ],
+      "en": [
+        "The verse distinguishes good and bad deeds and urges a better response to wrongdoing, envisioning a transformation of hostility.",
+        "An ethical formulation within Qur’anic discourse; not a guarantee of reconciliation in every situation or an instruction to abandon protection."
+      ],
+      "nl": [
+        "Het vers onderscheidt goede en slechte daden en roept op met iets beters op kwaad te reageren, met het vooruitzicht van verandering van vijandigheid.",
+        "Een ethische formulering in koranische context; geen garantie op verzoening in elk geval of opdracht om bescherming op te geven."
+      ],
+      "refAr": "القرآن · فصلت 41:34",
+      "refNl": "Koran 41:34"
+    },
+    {
+      "id": "cg-025",
+      "tradition": "buddhist",
+      "theme": "peace",
+      "ref": "Dhammapada 5",
+      "url": "https://suttacentral.net/dhp1-20/en/buddharakkhita?lang=en",
+      "publisher": "SuttaCentral · Ācāriya Buddharakkhita",
+      "kind": "verse",
+      "ar": [
+        "يربط البيت انتهاء الكراهية بالتخلي عنها، لا بتغذيتها بكراهية أخرى.",
+        "بيت في الدهامابادا عن العداوة والحالة الذهنية، وليس وصفاً لنظام تسوية النزاعات أو ضماناً لنتيجة سياسية."
+      ],
+      "en": [
+        "The verse associates ending hatred with letting go of hatred rather than feeding it with more hatred.",
+        "A Dhammapada verse on enmity and mental states, not a conflict-resolution system or guarantee of a political outcome."
+      ],
+      "nl": [
+        "Het vers verbindt het beëindigen van haat met het loslaten ervan in plaats van haar met nieuwe haat te voeden.",
+        "Een Dhammapada-vers over vijandigheid en mentale toestanden, geen systeem voor geschillenbeslechting of garantie op politieke uitkomsten."
+      ],
+      "refAr": "الدهامابادا 5",
+      "refNl": "Dhammapada 5"
+    },
+    {
+      "id": "cg-026",
+      "tradition": "hindu",
+      "theme": "peace",
+      "ref": "Bhagavad Gītā 16.2",
+      "url": "https://heritage.iitk.ac.in/SBG/16.2/read",
+      "publisher": "Heritage · IIT Kanpur",
+      "kind": "scripture",
+      "ar": [
+        "يعدّ النص عدم الإيذاء (ahiṃsā) وضبط الغضب والسكينة من بين الصفات الروحية المحمودة.",
+        "يَرِد ضمن صفات الطبيعة الإلهية في الغيتا؛ ولهذا النص سياق أوسع في حوار عن الواجب، فلا نستنتج منه وحده موقفاً موحداً لكل الهندوس من النزاعات."
+      ],
+      "en": [
+        "The verse includes non-injury (ahiṃsā), restraint of anger and tranquility among praised spiritual qualities.",
+        "These appear among qualities of divine nature in the Gītā, whose broader dialogue concerns duty; this verse alone cannot establish one Hindu position on all conflicts."
+      ],
+      "nl": [
+        "Het vers noemt niet-schaden (ahiṃsā), beheersing van woede en rust als geprezen spirituele eigenschappen.",
+        "Ze behoren in de Gītā tot eigenschappen van goddelijke aard, in een bredere dialoog over plicht; dit vers alleen bepaalt niet één hindoeïstische visie op alle conflicten."
+      ],
+      "refAr": "بهاغافاد غيتا 16.2",
+      "refNl": "Bhagavad Gītā 16.2"
+    }
+  ]
+}
