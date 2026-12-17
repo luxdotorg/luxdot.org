@@ -157,3 +157,38 @@ body[data-lang="ar"] #luxResearchOrganizer h2,#luxResearchOrganizer h2{font-size
 .rg-canvas{background:transparent!important;min-height:680px!important;position:relative;z-index:1}
 @media(max-width:900px){.rg-canvas-wrap,.rg-canvas{min-height:590px!important}}
 
+
+
+/* LuxDot printed-circuit research lens — isolated from the other graph modes. */
+.view-motherboard .rg-canvas-wrap{background:#050a07!important;isolation:isolate;border-color:#264c39!important;overflow-x:auto!important;overflow-y:hidden!important;min-height:0!important;height:auto!important;scrollbar-color:#426c53 #07110b}
+.view-motherboard .rg-canvas-wrap::before{background:none!important;opacity:0!important}
+.view-motherboard .rg-canvas-wrap .rg-canvas{display:block;width:100%!important;min-width:1100px;height:auto!important;min-height:0!important;aspect-ratio:1800/1020;position:relative;z-index:1}
+.view-motherboard .pcb-substrate{fill:url(#pcb-substrate-gradient)}
+.view-motherboard .pcb-outline{fill:none;stroke:#315741;stroke-width:1}
+.view-motherboard .pcb-mount{fill:#151f18;stroke:#567d61;stroke-width:2}
+.view-motherboard .pcb-hole{fill:#050807;stroke:#2c503b;stroke-width:1}
+.view-motherboard .pcb-etch{fill:none;stroke:#31745a;stroke-opacity:.48;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.view-motherboard .pcb-testpoint{fill:#07140e;stroke:#397a5e;stroke-width:1.2;opacity:.72}
+.view-motherboard .pcb-finger{fill:#466c53;stroke:#7ca384;stroke-width:.35}
+.view-motherboard .pcb-silk{stroke:#538a6c;stroke-width:1;opacity:.65}
+.view-motherboard .pcb-bank-label{fill:#a8e7c7;font:600 16px system-ui,Arial,sans-serif;letter-spacing:.015em}
+.view-motherboard .pcb-legend{fill:#81ab92;font:500 13px system-ui,Arial,sans-serif}
+.view-motherboard .pcb-net{opacity:.83;transition:opacity .15s ease;pointer-events:none}
+.view-motherboard .pcb-trace-shadow{fill:none;stroke:#040a06;stroke-opacity:.85;stroke-linecap:round;stroke-linejoin:round}
+.view-motherboard .pcb-trace{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.view-motherboard .pcb-via{fill:#091b13;stroke:#80e7bc;stroke-width:1.25}
+.view-motherboard .rg-canvas .pcb-component .pcb-pin{fill:#7db69a;stroke:#b8e3c9;stroke-width:.4}
+.view-motherboard .rg-canvas .pcb-component .pcb-chip{fill:#10241b!important;stroke:#62b48a!important;stroke-width:1.2!important;filter:none!important}
+.view-motherboard .rg-canvas .pcb-component.major .pcb-chip{fill:#16382a!important;stroke:#8be3b5!important;stroke-width:1.65!important}
+.view-motherboard .rg-canvas .pcb-component .pcb-mark{fill:#80e1b4!important;stroke:none!important}
+.view-motherboard .rg-canvas .pcb-component .pcb-code{fill:#d7f9e6!important;font:700 15px ui-monospace,Consolas,monospace!important;letter-spacing:.12px!important;text-anchor:middle;dominant-baseline:auto;pointer-events:none}
+.view-motherboard .rg-canvas .pcb-component .sls-graph-ring{stroke-width:.85!important;opacity:.6!important;filter:none!important}
+.view-motherboard .pcb-nets.pcb-inspecting .pcb-net{opacity:.10}
+.view-motherboard .pcb-nets.pcb-inspecting .pcb-net.pcb-live{opacity:1}
+.view-motherboard .pcb-net.pcb-live .pcb-trace{stroke:#a8ffe1;stroke-width:3.2!important;filter:drop-shadow(0 0 3px #42ffb6)}
+.view-motherboard .pcb-components.pcb-inspecting .pcb-component:not(.pcb-selected):not(.pcb-linked){opacity:.25}
+.view-motherboard .rg-canvas .pcb-component.pcb-selected .pcb-chip,
+.view-motherboard .rg-canvas .pcb-component:focus-visible .pcb-chip{stroke:#e2fff0!important;stroke-width:2.5!important;fill:#216848!important;filter:drop-shadow(0 0 5px #5effb4)!important}
+.view-motherboard .rg-canvas .pcb-component.pcb-linked .pcb-chip{stroke:#afffe0!important;stroke-width:2!important}
+.view-motherboard .pcb-component:focus{outline:none}
+@media (prefers-reduced-motion:reduce){.view-motherboard .pcb-component,.view-motherboard .pcb-net{transition:none!important}}
