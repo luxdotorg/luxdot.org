@@ -688,7 +688,8 @@
         "title": "120 km Network · LuxDot"
       }
     ],
-    "lki": "GH08"
+    "lki": "GH08",
+    "lki_alias_of": "sacred-120km-network.html"
   },
   "abraham-maimonides-sufi-bridge.html": {
     "id": "abraham-maimonides-sufi-bridge.html",
@@ -2741,7 +2742,8 @@
         "title": "Savior Atlas · LuxDot"
       }
     ],
-    "lki": "DS00"
+    "lki": "DS00",
+    "lki_alias_of": "savior-atlas.html"
   },
   "research/circle-of-care-25km-original.html": {
     "id": "research/circle-of-care-25km-original.html",

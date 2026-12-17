@@ -49,9 +49,19 @@ window.LuxDotSLS=Object.freeze({
  primaryColor(raw){return domainBy(tagsFor(raw)[0])?.[1]||null},
  guide:href
 });
+// Capture valid LKI searches before older cached global search handlers can run.
+// Normal text search remains with the shared search implementation.
+document.addEventListener("input",event=>{
+ const inp=event.target;if(inp?.id!=="luxSearchInput")return;
+ const query=String(inp.value||"").trim().toUpperCase();if(!/^[A-Z]{2}[0-9]{0,2}$/.test(query))return;
+ const results=document.querySelector("#luxSearchResults");if(!results)return;event.stopImmediatePropagation();
+ const hits=window.LuxDotLKI.search(query);results.replaceChildren();
+ for(const hit of hits.slice(0,14)){const a=document.createElement("a");a.href="/"+hit.path+"?lang="+encodeURIComponent(siteLanguage());const b=document.createElement("b");b.textContent=hit.code+" · "+hit.title;const d=document.createElement("small");d.textContent=lkiPrefixLabel(hit.code.slice(0,2));a.append(b,d);results.append(a)}
+ if(!hits.length){const d=document.createElement("div");d.className="lux-search-empty";d.textContent=loc("لا يوجد معرّف منشور", "No published ID found", "Geen gepubliceerde ID gevonden");results.append(d)}
+},true);
 const pagePath=()=>normalize(location.pathname);
 const guardPage=()=>["index.html","player-shell.html"].includes(pagePath());
-const ensureStyle=()=>{const old=document.querySelector('link[data-sls-global-css],link[href*="luxdot-sls-spectrum.css"]');if(old){if(!old.href.includes("v=20261217lki"))old.href="/luxdot-sls-spectrum.css?v=20261217lki";return;}const l=document.createElement("link");l.rel="stylesheet";l.href="/luxdot-sls-spectrum.css?v=20261217lki";l.dataset.slsGlobalCss="1";document.head.append(l)};
+const ensureStyle=()=>{const old=document.querySelector('link[data-sls-global-css],link[href*="luxdot-sls-spectrum.css"]');if(old){if(!old.href.includes("v=20261217lki2"))old.href="/luxdot-sls-spectrum.css?v=20261217lki2";return;}const l=document.createElement("link");l.rel="stylesheet";l.href="/luxdot-sls-spectrum.css?v=20261217lki2";l.dataset.slsGlobalCss="1";document.head.append(l)};
 function guideLink(){
  const strip=document.querySelector(".lux-header-43108 .lux-signal-strip-41832");
  const main=document.querySelector("main");const old=document.querySelector("[data-sls-global-guide]");
