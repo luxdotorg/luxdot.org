@@ -52,7 +52,22 @@ setLang(initial,false);
    scheduled Web Audio timeline; the animation is only a view of that clock. */
 const MORSE=Object.freeze({A:'.-',B:'-...',C:'-.-.',D:'-..',E:'.',F:'..-.',G:'--.',H:'....',I:'..',J:'.---',K:'-.-',L:'.-..',M:'--',N:'-.',O:'---',P:'.--.',Q:'--.-',R:'.-.',S:'...',T:'-',U:'..-',V:'...-',W:'.--',X:'-..-',Y:'-.--',Z:'--..'});
 const MORSE_TEXTS=Object.freeze(['SEEK TRUTH','LET THERE BE LIGHT','LISTEN FIRST','WE ARE ONE','LIGHT','LESS NOISE MORE SIGNAL']);
-const MORSE_UNIT=.09, MESSAGE_GAP=1.6, CYCLE_GAP=3;
+const MORSE_UNIT=.09, MESSAGE_GAP=1.6, FINALE_PRE_GAP=2, CYCLE_GAP=2;
+// Beethoven, Symphony No. 9, fourth movement: original public-domain theme.
+// A 32-beat piano arrangement in C major with a gentle organ accompaniment.
+const ODE_BEAT=.46;
+const ODE_MELODY=Object.freeze([
+ [76,1],[76,1],[77,1],[79,1],[79,1],[77,1],[76,1],[74,1],
+ [72,1],[72,1],[74,1],[76,1],[76,1.5],[74,.5],[74,2],
+ [76,1],[76,1],[77,1],[79,1],[79,1],[77,1],[76,1],[74,1],
+ [72,1],[72,1],[74,1],[76,1],[74,1.5],[72,.5],[72,2]
+]);
+const ODE_CHORDS=Object.freeze([
+ {beat:16,beats:4,notes:[48,52,55]},{beat:20,beats:4,notes:[43,47,50]},{beat:24,beats:4,notes:[48,52,55]},
+ {beat:28,beats:2,notes:[43,47,50]},{beat:30,beats:2,notes:[48,52,55]}
+]);
+const ODE_DURATION=ODE_MELODY.reduce((sum,n)=>sum+n[1],0)*ODE_BEAT;
+const midiHz=n=>440*Math.pow(2,(n-69)/12);
 function compileMorse(text){
  const words=text.split(' '),marks=[];let t=0;
  words.forEach((word,wi)=>{[...word].forEach((letter,li)=>{const symbols=[...MORSE[letter]];symbols.forEach((kind,si)=>{const duration=kind==='.'?MORSE_UNIT:MORSE_UNIT*3;marks.push({kind,start:t,end:t+duration});t+=duration;if(si<symbols.length-1)t+=MORSE_UNIT});if(li<word.length-1)t+=MORSE_UNIT*3});if(wi<words.length-1)t+=MORSE_UNIT*7});
@@ -60,21 +75,26 @@ function compileMorse(text){
 }
 const MORSE_MESSAGES=MORSE_TEXTS.map(compileMorse);
 function planMorseCycle(start){
- let time=start;const entries=MORSE_MESSAGES.map((message,i)=>{const begin=time,end=begin+message.duration;time=end+(i===MORSE_MESSAGES.length-1?CYCLE_GAP:MESSAGE_GAP);return {message,start:begin,end,until:time}});
- return {start,end:time,entries};
+ let time=start;const entries=MORSE_MESSAGES.map((message,i)=>{const begin=time,end=begin+message.duration;time=end+(i===MORSE_MESSAGES.length-1?FINALE_PRE_GAP:MESSAGE_GAP);return {message,start:begin,end,until:time}});
+ const finale={start:time,end:time+ODE_DURATION,until:time+ODE_DURATION+CYCLE_GAP};return {start,end:finale.until,entries,finale};
 }
 const SIGNAL_VOICES=Object.freeze([{"key":"classic-morse","family":"telegraph","frequency":760},{"key":"concert-grand","family":"piano","frequency":523.251,"harmonics":[0,1,0.46,0.25,0.13,0.09,0.055,0.036,0.021,0.012],"attack":0.0035,"decay":0.042,"release":0.018,"peak":0.11,"hold":0.48,"brightness":13,"damping":5,"q":0.45},{"key":"felt-piano","family":"piano","frequency":392,"harmonics":[0,1,0.2,0.09,0.033,0.014,0.006],"attack":0.008,"decay":0.055,"release":0.021,"peak":0.1,"hold":0.58,"brightness":7,"damping":3,"q":0.38},{"key":"electric-piano","family":"piano","frequency":440,"harmonics":[0,1,0.07,0.29,0.04,0.22,0.022,0.13,0.015,0.05],"attack":0.0045,"decay":0.036,"release":0.018,"peak":0.095,"hold":0.64,"brightness":15,"damping":7,"q":0.48},{"key":"bright-piano","family":"piano","frequency":659.255,"harmonics":[0,1,0.62,0.34,0.25,0.17,0.12,0.08,0.06,0.025],"attack":0.0028,"decay":0.035,"release":0.015,"peak":0.095,"hold":0.4,"brightness":14,"damping":6,"q":0.52},{"key":"upright-piano","family":"piano","frequency":293.665,"harmonics":[0,1,0.58,0.21,0.17,0.07,0.048,0.025,0.014,0.008],"attack":0.005,"decay":0.05,"release":0.02,"peak":0.11,"hold":0.53,"brightness":10,"damping":4,"q":0.4}]);
 const beacon=document.getElementById('morseBeacon'),track=document.getElementById('morseTrack');
 let trackMessage=null,trackMarks=[],lit=-1;
 function renderMorseTrack(message){
- if(trackMessage===message)return;setPulse(-1,'');trackMessage=message;trackMarks=[];
+ if(trackMessage===message)return;setPulse(-1,'');if(beacon&&trackMessage==='ode-finale'){beacon.dataset.pulse='idle';beacon.style.removeProperty('--finale-glow')}trackMessage=message;trackMarks=[];
  if(!track)return;track.replaceChildren();track.setAttribute('aria-label','Morse code: '+message.text);track.dataset.message=message.text;track.dataset.voice=SIGNAL_VOICES[MORSE_MESSAGES.indexOf(message)]?.key||'classic-morse';
  for(const word of message.words){const w=document.createElement('span');w.className='morse-word';for(const letter of word){const l=document.createElement('span');l.className='morse-letter';for(const kind of MORSE[letter]){const mark=document.createElement('i');mark.className='morse-symbol';mark.dataset.kind=kind==='.'?'dot':'dash';l.append(mark);trackMarks.push(mark)}w.append(l)}track.append(w)}
 }
 function setPulse(index,kind){if(index===lit)return;if(lit>=0&&trackMarks[lit])trackMarks[lit].classList.remove('lit');lit=index;if(index>=0&&trackMarks[index])trackMarks[index].classList.add('lit');if(beacon)beacon.dataset.pulse=kind==='.'?'dot':kind==='-'?'dash':'idle'}
+function renderFinale(time,finale){
+ if(trackMessage!=='ode-finale'){setPulse(-1,'');trackMessage='ode-finale';trackMarks=[];if(track){track.replaceChildren();const note=document.createElement('span');note.className='ode-finale-note';note.textContent='♪';track.append(note);track.dataset.message='ODE TO JOY';track.dataset.voice='concert-grand-organ';track.setAttribute('aria-label','Ode to Joy — Beethoven, piano and organ')}}
+ const progress=Math.max(0,Math.min(1,(time-finale.start)/ODE_DURATION)),fade=time>finale.end?Math.max(0,1-(time-finale.end)/CYCLE_GAP):1,glow=(.14+.86*Math.sin(progress*Math.PI/2))*fade;
+ if(beacon){beacon.dataset.pulse='finale';beacon.style.setProperty('--finale-glow',glow.toFixed(3))}
+}
 renderMorseTrack(MORSE_MESSAGES[0]);
 
-let audioCtx=null,master=null,on=false,nodes=[],morseTimer=0,visualRAF=0,cycles=[],mutedByUser=false,leaving=false;
+let audioCtx=null,master=null,on=false,nodes=[],ambientGains=[],morseTimer=0,visualRAF=0,cycles=[],mutedByUser=false,leaving=false;
 /* First message: original telegraph sine. Five remaining messages:
    individually voiced, synthesized instruments from the piano family. */
 const pianoWaves=new WeakMap();
@@ -101,10 +121,25 @@ function pianoNote(ctx,gain,start,dur,voice){
  o.connect(filter).connect(v).connect(gain);o.start(start);o.stop(start+dur+.025);
  o.onended=()=>{try{o.disconnect();filter.disconnect();v.disconnect()}catch(_e){}};
 }
+function organFinaleNote(ctx,gain,start,dur,midi){
+ const o=ctx.createOscillator(),v=ctx.createGain(),voice={key:'ode-soft-organ',harmonics:[0,1,.13,.28,.07,.07,.025]};
+ o.setPeriodicWave(pianoWave(ctx,voice));o.frequency.value=midiHz(midi);
+ const peak=.019,attack=Math.min(.18,dur*.3),release=Math.min(.20,dur*.30);
+ v.gain.setValueAtTime(.0001,start);v.gain.exponentialRampToValueAtTime(peak,start+attack);v.gain.setValueAtTime(peak,start+dur-release);v.gain.exponentialRampToValueAtTime(.0001,start+dur);
+ o.connect(v).connect(gain);o.start(start);o.stop(start+dur+.025);o.onended=()=>{try{o.disconnect();v.disconnect()}catch(_e){}};
+}
+function scheduleFinale(ctx,gain,cycle){
+ const finale=cycle.finale,piano=SIGNAL_VOICES[1];let beat=0;
+ for(const [note,length] of ODE_MELODY){const duration=length*ODE_BEAT;const space=Math.min(.035,duration*.08);pianoNote(ctx,gain,finale.start+beat*ODE_BEAT,duration-space,{...piano,frequency:midiHz(note),peak:.105,hold:.55,release:.055});beat+=length}
+ for(const chord of ODE_CHORDS)for(const note of chord.notes)organFinaleNote(ctx,gain,finale.start+chord.beat*ODE_BEAT,chord.beats*ODE_BEAT-.045,note);
+ // Leave a genuine two-second breathing space before the musical theme and
+ // keep the ambient drones out of the finale until the next broadcast.
+ const last=cycle.entries[cycle.entries.length-1];for(const {param,level} of ambientGains){param.setValueAtTime(level,last.end-.035);param.linearRampToValueAtTime(0,last.end);param.setValueAtTime(0,cycle.end-.08);param.linearRampToValueAtTime(level,cycle.end)}
+}
 function queueCycle(start){
  const cycle=planMorseCycle(start),ctx=audioCtx,gain=master;
  cycle.entries.forEach((entry,index)=>{const voice=SIGNAL_VOICES[index];for(const mark of entry.message.marks){const noteStart=entry.start+mark.start,duration=mark.end-mark.start;if(voice.family==='telegraph')originalMorseNote(ctx,gain,noteStart,duration,voice);else pianoNote(ctx,gain,noteStart,duration,voice)}});
- cycles.push(cycle);return cycle;
+ scheduleFinale(ctx,gain,cycle);cycles.push(cycle);return cycle;
 }
 function pumpMorse(){
  clearTimeout(morseTimer);if(!on||!audioCtx||audioCtx.state!=='running')return;
@@ -119,11 +154,12 @@ function audibleTime(ctx){
 function drawMorse(){
  if(!on||!audioCtx){visualRAF=0;setPulse(-1,'');return}
  if(audioCtx.state==='running'){
-  const time=audibleTime(audioCtx);let entry=null;
-  for(const cycle of cycles){entry=cycle.entries.find(e=>time>=e.start&&time<e.until);if(entry)break}
+  const time=audibleTime(audioCtx);let entry=null,finale=null;
+  for(const cycle of cycles){entry=cycle.entries.find(e=>time>=e.start&&time<e.until);if(entry)break;if(time>=cycle.finale.start&&time<cycle.finale.until){finale=cycle.finale;break}}
   if(entry){renderMorseTrack(entry.message);const elapsed=time-entry.start,index=entry.message.marks.findIndex(m=>elapsed>=m.start&&elapsed<m.end);setPulse(index,index>=0?entry.message.marks[index].kind:'')}
-  else setPulse(-1,'');
- }else setPulse(-1,'');
+  else if(finale)renderFinale(time,finale);
+  else{setPulse(-1,'');if(beacon)beacon.dataset.pulse='idle'}
+ }else{setPulse(-1,'');if(beacon)beacon.dataset.pulse='idle'}
  visualRAF=requestAnimationFrame(drawMorse);
 }
 function syncSoundState(){
@@ -140,14 +176,14 @@ function startAmbient(force=false){
   const low=ctx.createOscillator(),lg=ctx.createGain(),fifth=ctx.createOscillator(),fg=ctx.createGain();
   low.type='sine';low.frequency.value=43;lg.gain.value=.014;fifth.type='sine';fifth.frequency.value=64.5;fg.gain.value=.003;
   low.connect(lg).connect(master);fifth.connect(fg).connect(master);low.start();fifth.start();
-  master.gain.exponentialRampToValueAtTime(.92,ctx.currentTime+.075);nodes=[low,fifth];on=true;cycles=[];renderMorseTrack(MORSE_MESSAGES[0]);
+  master.gain.exponentialRampToValueAtTime(.92,ctx.currentTime+.075);nodes=[low,fifth];ambientGains=[{param:lg.gain,level:.014},{param:fg.gain,level:.003}];on=true;cycles=[];renderMorseTrack(MORSE_MESSAGES[0]);
   ctx.onstatechange=()=>{if(ctx===audioCtx)syncSoundState()};
   syncSoundState();if(ctx.state!=='running')ctx.resume().then(()=>{if(ctx===audioCtx)syncSoundState()}).catch(()=>{});
  }catch(_e){on=false;sound.classList.remove('on');sound.setAttribute('aria-pressed','false')}
 }
 function stopAmbient(){
  clearTimeout(morseTimer);if(visualRAF)cancelAnimationFrame(visualRAF);visualRAF=0;
- const ctx=audioCtx,gain=master,oldNodes=nodes;on=false;audioCtx=null;master=null;nodes=[];cycles=[];
+ const ctx=audioCtx,gain=master,oldNodes=nodes;on=false;audioCtx=null;master=null;nodes=[];ambientGains=[];cycles=[];
  sound.classList.remove('on');sound.setAttribute('aria-pressed','false');setPulse(-1,'');renderMorseTrack(MORSE_MESSAGES[0]);
  if(!ctx)return;ctx.onstatechange=null;
  function closeOld(){oldNodes.forEach(n=>{try{n.stop()}catch(_e){}});try{ctx.close().catch(()=>{})}catch(_e){}}
