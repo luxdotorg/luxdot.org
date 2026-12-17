@@ -283,7 +283,24 @@
   },
   "index.html": {
     "native": [
-      "en"
+      "ar",
+      "en",
+      "nl",
+      "de",
+      "fr",
+      "es",
+      "tr",
+      "uk",
+      "pl",
+      "he",
+      "fa",
+      "hi",
+      "id",
+      "zh",
+      "pt",
+      "sw",
+      "ku",
+      "jv"
     ]
   },
   "indies-memory.html": {

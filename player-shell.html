@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -19,16 +19,19 @@ html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#050706}
 (()=>{
  'use strict';
  const frame=document.getElementById('luxdot-site-frame');
- const supported=['ar','en','nl','he','jv','id','fr','es','de','tr'];
- const DEFAULT='ar';
- const rtl=new Set(['ar','he']);
+ const supported=['ar','en','nl','de','fr','es','tr','uk','pl','he','fa','hi','id','zh','pt','sw','ku','jv'];
+ const DEFAULT='en';
+ function browserLang(){const core=["ar","en","nl","de","fr","es","tr","uk","pl","he"];const list=Array.isArray(navigator.languages)&&navigator.languages.length?navigator.languages:[navigator.language];for(const raw of list){const l=String(raw||'').toLowerCase().split(/[-_]/)[0];if(core.includes(l))return l}return 'en'}
+ const rtl=new Set(['ar','he','fa']);
  const root=new URL('/',location.origin);
  const initialShellUrl=new URL(location.href);
  const initialQs=initialShellUrl.searchParams;
  const directNative=new Set(['home.html','research.html','projects.html','memory.html','library.html','faith.html','humanity.html','media.html','radio.html','audiovisual.html','praxis.html','kids-galaxy.html']);
  const validLang=l=>supported.includes(l)?l:null;
  const langFromRaw=raw=>{try{return validLang(new URL('/'+safePage(raw),root).searchParams.get('lang'))}catch(e){return null}};
- const shellLang=raw=>langFromRaw(raw)||validLang(initialQs.get('lang'))||validLang(localStorage.getItem('luxdot.lang'))||DEFAULT;
+ const savedLang=()=>{try{return validLang(localStorage.getItem('luxdot.lang'))}catch{return null}};
+ const explicitLang=()=>{try{return localStorage.getItem('luxdot.lang.explicit')==='1'?savedLang():null}catch{return null}};
+ const shellLang=raw=>langFromRaw(raw)||validLang(initialQs.get('lang'))||explicitLang()||((pagePath(raw)==='index.html')?browserLang():savedLang()||browserLang());
  const safePage=(raw)=>{
    try{
      const u=new URL(raw||'index.html',root);
