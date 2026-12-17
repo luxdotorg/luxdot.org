@@ -10,6 +10,7 @@ const hash=s=>{let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h
 const safeTitle=t=>String(t||'').replace(/\s*·\s*LuxDot\s*$/i,'').replace(/\s*\|\s*LuxDot\s*$/i,'').trim();
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 let nodes=[],edges=[],degree={},mode=localStorage.getItem('luxdot.research.view.v4')||'sky',query='',slsDomain='';
+const requestedView=new URLSearchParams(location.search).get('view');if(['sky','universe','neural','motherboard'].includes(requestedView))mode=requestedView;
 let activeConf=new Set(['A','B','C','D','E']);
 const skipIds=new Set(['research.html','home.html','index.html','faith.html','projects.html','memory.html','library.html','humanity.html','media.html','audiovisual.html','witness.html']);
 const GALAXIES=[
@@ -43,7 +44,119 @@ function skyPositions(list){const ordered=[...list].sort((a,b)=>(b.major-a.major
 function renderSky(list){clear();const bg=make('g'),eg=make('g'),ng=make('g');svg.append(bg,eg,ng);addDust(bg,125);const pos=skyPositions(list),ids=new Set(list.map(n=>n.id));edges.filter(([a,b])=>ids.has(a)&&ids.has(b)).sort((e1,e2)=>((degree[e2[0]]||0)+(degree[e2[1]]||0))-((degree[e1[0]]||0)+(degree[e1[1]]||0))).slice(0,180).forEach(([a,b])=>{const p=pos[a],q=pos[b];eg.append(make('path',{d:`M${p[0]},${p[1]} Q${(p[0]+q[0])/2},${(p[1]+q[1])/2-18} ${q[0]},${q[1]}`,class:`rg-edge ${(degree[a]||0)+(degree[b]||0)>=10?'major':''}`}))});list.forEach(n=>drawNode(ng,n,pos[n.id],{label:n.major||n.sources>=4,minor:!n.major}))}
 function renderUniverse(list){clear();const bg=make('g'),eg=make('g'),ng=make('g');svg.append(bg,eg,ng);addDust(bg,95);const centers=[[260,220],[610,190],[980,220],[1420,220],[300,585],[680,570],[1060,570],[1460,580],[560,880],[1190,875]];const groups=Object.fromEntries(GALAXIES.map((g,i)=>[g.id,{...g,center:centers[i],nodes:[]}])) ;list.forEach(n=>(groups[n.galaxy]||groups.knowledge).nodes.push(n));const pos={};Object.values(groups).forEach(g=>{const[cx,cy]=g.center;bg.append(make('circle',{cx,cy,r:128,class:'rg-galaxy-halo'}));bg.append(make('text',{x:cx,y:cy-145,'text-anchor':'middle',class:'rg-galaxy-label'},g.label[lang()]||g.label.en));g.nodes.sort((a,b)=>(b.major-a.major)||(b.sources-a.sources));g.nodes.forEach((n,i)=>{const arm=i%3,step=Math.floor(i/3)+1,a=arm*(Math.PI*2/3)+step*.62,r=24+step*22;pos[n.id]=[cx+Math.cos(a)*r,cy+Math.sin(a)*r*.72]})});const ids=new Set(list.map(n=>n.id));edges.filter(([a,b])=>ids.has(a)&&ids.has(b)).slice(0,220).forEach(([a,b])=>{const p=pos[a],q=pos[b];if(!p||!q)return;eg.append(make('path',{d:`M${p[0]},${p[1]} L${q[0]},${q[1]}`,class:'rg-edge'}))});list.forEach(n=>drawNode(ng,n,pos[n.id],{label:n.major}))}
 function renderNeural(list){clear();const bg=make('g'),eg=make('g'),ng=make('g');svg.append(bg,eg,ng);const outline='M900 95 C600 70 315 220 245 470 C190 670 300 875 540 930 C710 970 820 900 900 835 C980 900 1090 970 1260 930 C1500 875 1610 670 1555 470 C1485 220 1200 70 900 95 Z';bg.append(make('path',{d:outline,class:'rg-neural-lobe'}));for(let k=0;k<70;k++){const side=k%2?-1:1,sy=145+(hash('ny'+k)%730),sx=900+side*(60+(hash('nx'+k)%560)),ex=900+side*(120+(hash('ne'+k)%620)),ey=120+(hash('ney'+k)%780);bg.append(make('path',{d:`M900,${sy} C${900+side*130},${sy-50} ${sx},${ey+40} ${ex},${ey}`,class:'rg-neural-path'}))}const pos={};const ordered=[...list].sort((a,b)=>(b.major-a.major)||(b.degree-a.degree));ordered.forEach((n,i)=>{const side=i%2?-1:1,band=Math.floor(i/2),x=900+side*(145+(hash(n.id+'nx')%560)),y=120+(band*47)%770+((hash(n.id+'ny')%70)-35);pos[n.id]=[clamp(x,100,W-100),clamp(y,90,H-90)]});const ids=new Set(list.map(n=>n.id));edges.filter(([a,b])=>ids.has(a)&&ids.has(b)).slice(0,220).forEach(([a,b])=>{const p=pos[a],q=pos[b],mx=(p[0]+q[0])/2;eg.append(make('path',{d:`M${p[0]},${p[1]} Q${mx},${(p[1]+q[1])/2-35} ${q[0]},${q[1]}`,class:'rg-neural-path'}))});list.forEach(n=>drawNode(ng,n,pos[n.id],{label:n.major}))}
-function renderBoard(list){clear();const bg=make('g'),tr=make('g'),ng=make('g');svg.append(bg,tr,ng);for(let x=55;x<W;x+=58)bg.append(make('line',{x1:x,y1:40,x2:x,y2:H-40,class:'rg-board-grid'}));for(let y=45;y<H;y+=58)bg.append(make('line',{x1:40,y1:y,x2:W-40,y2:y,class:'rg-board-grid'}));const centers=[[250,210],[590,210],[930,210],[1270,210],[1550,210],[300,610],[650,610],[1000,610],[1350,610],[1570,610]];const groups=Object.fromEntries(GALAXIES.map((g,i)=>[g.id,{...g,center:centers[i],nodes:[]}])) ;list.forEach(n=>(groups[n.galaxy]||groups.knowledge).nodes.push(n));const pos={};Object.values(groups).forEach(g=>{const[cx,cy]=g.center;bg.append(make('rect',{x:cx-132,y:cy-92,width:264,height:184,rx:12,class:'rg-board-chip'}));bg.append(make('text',{x:cx,y:cy-108,'text-anchor':'middle',class:'rg-galaxy-label'},g.label[lang()]||g.label.en));g.nodes.sort((a,b)=>(b.major-a.major)||(b.sources-a.sources));g.nodes.slice(0,20).forEach((n,i)=>{const c=i%4,r=Math.floor(i/4);pos[n.id]=[cx-90+c*60,cy-48+r*34]})});const visible=list.filter(n=>pos[n.id]),ids=new Set(visible.map(n=>n.id));edges.filter(([a,b])=>ids.has(a)&&ids.has(b)).slice(0,160).forEach(([a,b])=>{const p=pos[a],q=pos[b],mx=(p[0]+q[0])/2;tr.append(make('path',{d:`M${p[0]},${p[1]} H${mx} V${q[1]} H${q[0]}`,class:'rg-board-trace'}))});visible.forEach(n=>drawNode(ng,n,pos[n.id],{label:n.major,shape:'rect'}))}
+// PCB view: the copper nets come exclusively from the research manifest.
+// The darker perimeter artwork is electrically isolated and never represents a relation.
+function pcbLayout(){
+ const banks=[['shaam','journey'],['savior','language'],['knowledge','people'],['memory','jewish'],['science','history']];
+ const positions=new Map(),groups=[];
+ banks.forEach((pair,c)=>{const cx=172+c*364;pair.forEach((id,bank)=>{
+  const g=GALAXIES.find(x=>x.id===id),items=nodes.filter(n=>n.galaxy===id).sort((a,b)=>(b.major-a.major)||(b.degree-a.degree)||(b.sources-a.sources)||a.id.localeCompare(b.id));
+  const top=bank?674+[8,38,0,15,57][c]:143+[10,0,17,14,32][c];
+  const cols=4,step=72,rowStep=49;
+  groups.push({g,cx,top,items});
+  items.forEach((n,i)=>{const row=Math.floor(i/cols),col=i%cols,count=Math.min(cols,items.length-row*cols);
+   const shift=row%2===0?-5:5;
+   positions.set(n.id,{x:cx+(col-(count-1)/2)*step+shift,y:top+row*rowStep,column:c,bank,row,cx});
+  });
+ })});return {positions,groups};
+}
+function pcbChamfer(points,maxCut=12){
+ const clean=points.filter((p,i)=>!i||p[0]!==points[i-1][0]||p[1]!==points[i-1][1]);
+ if(!clean.length)return '';
+ let d='M'+clean[0].join(',');
+ for(let i=1;i<clean.length-1;i++){
+  const a=clean[i-1],b=clean[i],c=clean[i+1],u=[b[0]-a[0],b[1]-a[1]],v=[c[0]-b[0],c[1]-b[1]],ul=Math.hypot(...u),vl=Math.hypot(...v);
+  const cut=Math.min(maxCut,ul/2,vl/2);
+  if(!cut||Math.abs(u[0]*v[1]-u[1]*v[0])<0.001){d+=' L'+b.join(',');continue}
+  d+=' L'+[+(b[0]-u[0]/ul*cut).toFixed(2),+(b[1]-u[1]/ul*cut).toFixed(2)].join(',');
+  d+=' L'+[+(b[0]+v[0]/vl*cut).toFixed(2),+(b[1]+v[1]/vl*cut).toFixed(2)].join(',');
+ }return d+' L'+clean[clean.length-1].join(',');
+}
+function pcbRoute(a,b,p,q){
+ const h=hash([a,b].sort().join('|')),lane=(h%15)-7;
+ const sameBank=p.column===q.column&&p.bank===q.bank;
+ const side=sameBank?(h%2?1:-1):(q.x>=p.x?1:-1);
+ const sideQ=sameBank?side:(p.x>=q.x?1:-1);
+ const xp=p.cx+side*(151+lane*2.15),xq=q.cx+sideQ*(151+lane*2.15);
+ const py=p.y+24+(h%3-1)*3,qy=q.y+24+(h%3-1)*3;
+ const ax=p.x+(h%3-1)*8,bx=q.x+(h%3-1)*8;
+ const bus=p.bank===q.bank?(p.bank?944:88)+lane*3:590+lane*4;
+ const points=[[ax,p.y+13],[ax,py],[xp,py]];
+ if(!sameBank)points.push([xp,bus],[xq,bus]);
+ points.push([xq,qy],[bx,qy],[bx,q.y+13]);
+ return {d:pcbChamfer(points,10),via:[[ax,p.y+17],[bx,q.y+17]],h};
+}
+function pcbArtwork(bg){
+ // Unconnected artwork: edge connector fingers, test points and staggered fan-outs.
+ bg.append(make('rect',{x:0,y:0,width:W,height:H,rx:14,class:'pcb-substrate'}));
+ bg.append(make('rect',{x:16,y:16,width:W-32,height:H-32,rx:12,class:'pcb-outline'}));
+ for(const [x,y] of [[37,37],[W-37,37],[37,H-37],[W-37,H-37]]){
+  bg.append(make('circle',{cx:x,cy:y,r:13,class:'pcb-mount'}),make('circle',{cx:x,cy:y,r:6,class:'pcb-hole'}));
+ }
+ const deco=(points,w=1.5)=>{bg.append(make('path',{d:pcbChamfer(points,12),class:'pcb-etch','stroke-width':w}));const p=points[points.length-1];bg.append(make('circle',{cx:p[0],cy:p[1],r:3.1,class:'pcb-testpoint'}))};
+ for(let side of [-1,1]){
+  const X=x=>side===1?x:W-x;
+  for(let i=0;i<17;i++){
+   const y=105+i*12,x=18+i*5.2,end=110+i*8.3;
+   deco([[X(0),y],[X(x),y],[X(x),y-44],[X(end),y-44]],i%8===0?3.5:1.35);
+  }
+  for(let i=0;i<16;i++){
+   const y=H-62-i*12,x=25+i*5,end=110+i*11;
+   deco([[X(0),y],[X(x),y],[X(x),y-36],[X(end),y-36]],i%7===0?4:1.4);
+  }
+  for(let i=0;i<16;i++){
+   const x=118+i*10,endY=84-(i%5)*8;
+   deco([[X(x),0],[X(x),30+i%4*7],[X(x+70),30+i%4*7],[X(x+70),endY]],i%9===0?3.4:1.3);
+  }
+ }
+ for(let c=0;c<5;c++){
+  const cx=172+c*364;
+  for(let i=0;i<12;i++){
+   const x=cx-94+i*16,dy=14+(i%5)*9,ex=x+(i<6?-1:1)*38;
+   bg.append(make('rect',{x:x-3,y:H-15,width:6,height:15,rx:1,class:'pcb-finger'}));
+   deco([[x,H-15],[x,H-25-dy],[ex,H-25-dy],[ex,H-92-dy]],i%6===0?3:1.25);
+  }
+ }
+}
+function drawPcbNode(layer,n,p,onFocus,onBlur){
+ const code=lkiFor(n),g=make('g',{class:'rg-node pcb-component'+(n.major?' major':''),transform:'translate('+p.x+' '+p.y+')',tabindex:'0',role:'button','aria-label':(code?code+' · ':'')+n.title,'data-id':n.id,'data-lki':code,'data-title':n.title,'data-href':n.href,'data-confidence':n.confidence,'data-sources':n.sources,'data-links':n.degree});
+ for(const x of [-19,-10,0,10,19])for(const y of [-1,1])g.append(make('rect',{x:x-2.1,y:y===-1?-18:12,width:4.2,height:6,rx:.7,class:'pcb-pin'}));
+ g.append(make('rect',{x:-30,y:-12,width:60,height:24,rx:2.5,class:'rg-star-core pcb-chip'}));
+ g.append(make('circle',{cx:-24,cy:-6,r:1.8,class:'pcb-mark'}));
+ g.append(make('text',{x:0,y:5.7,class:'pcb-code'},code||n.title.slice(0,5).toUpperCase()));
+ g.append(make('title',{},(code?code+' · ':'')+n.title));
+ g.addEventListener('pointerenter',e=>{onFocus(n.id);showHover(n,e)});
+ g.addEventListener('pointermove',e=>placeTip(e,tooltip()));
+ g.addEventListener('pointerleave',()=>{onBlur();hideHover()});
+ g.addEventListener('focus',()=>onFocus(n.id));g.addEventListener('blur',onBlur);
+ g.addEventListener('click',()=>showDetail(n));
+ g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();location.href=n.href+'?lang='+encodeURIComponent(lang())}});
+ layer.append(g);
+}
+function renderBoard(list){
+ clear();const defs=make('defs'),gradient=make('radialGradient',{id:'pcb-substrate-gradient',cx:'48%',cy:'46%',r:'80%'});
+ gradient.append(make('stop',{offset:'0%','stop-color':'#112319'}),make('stop',{offset:'62%','stop-color':'#07140e'}),make('stop',{offset:'100%','stop-color':'#050807'}));defs.append(gradient);
+ const bg=make('g',{'aria-hidden':'true'}),tr=make('g',{class:'pcb-nets','aria-hidden':'true'}),ng=make('g',{class:'pcb-components'});svg.append(defs,bg,tr,ng);
+ pcbArtwork(bg);
+ const {positions,groups}=pcbLayout(),ids=new Set(list.map(n=>n.id));
+ groups.forEach(({g,cx,top,items})=>{if(!items.some(n=>ids.has(n.id)))return;
+  bg.append(make('text',{x:cx,y:top-32,'text-anchor':'middle',class:'pcb-bank-label'},g.label[lang()]||g.label.en));
+  bg.append(make('path',{d:'M'+(cx-42)+','+(top-25)+' h84',class:'pcb-silk'}));
+ });
+ const nets=[],adjacent=new Map();
+ edges.forEach(([a,b])=>{if(!ids.has(a)||!ids.has(b))return;const p=positions.get(a),q=positions.get(b);if(!p||!q)return;
+  const r=pcbRoute(a,b,p,q),group=make('g',{class:'pcb-net','data-a':a,'data-b':b});
+  group.append(make('path',{d:r.d,class:'pcb-trace-shadow','stroke-width':r.h%13===0?8:4.2}),make('path',{d:r.d,class:'pcb-trace','stroke-width':r.h%13===0?4:r.h%5===0?2.45:1.45,stroke:['#79f8cb','#45d7a3','#48b78e','#76d6ae'][r.h%4]}));
+  for(const [x,y] of r.via)group.append(make('circle',{cx:x,cy:y,r:2.65,class:'pcb-via'}));
+  tr.append(group);nets.push({a,b,group});
+  if(!adjacent.has(a))adjacent.set(a,new Set());if(!adjacent.has(b))adjacent.set(b,new Set());adjacent.get(a).add(b);adjacent.get(b).add(a);
+ });
+ const elements=new Map();const focus=id=>{const neighbors=adjacent.get(id)||new Set();tr.classList.add('pcb-inspecting');ng.classList.add('pcb-inspecting');for(const e of nets)e.group.classList.toggle('pcb-live',e.a===id||e.b===id);for(const [key,el] of elements){el.classList.toggle('pcb-selected',key===id);el.classList.toggle('pcb-linked',neighbors.has(key))}};
+ const blur=()=>{tr.classList.remove('pcb-inspecting');ng.classList.remove('pcb-inspecting');for(const e of nets)e.group.classList.remove('pcb-live');for(const el of elements.values())el.classList.remove('pcb-selected','pcb-linked')};
+ for(const n of list){const p=positions.get(n.id);if(!p)continue;drawPcbNode(ng,n,p,focus,blur);elements.set(n.id,ng.lastElementChild)}
+ // A fine visual differentiation of live relation traces vs non-data PCB artwork.
+ bg.append(make('text',{x:W/2,y:H-30,'text-anchor':'middle',class:'pcb-legend'},lang()==='ar'?'المسارات المضيئة: روابط الأبحاث · النقوش الخافتة: زخرفة اللوحة':lang()==='nl'?'Heldere sporen: onderzoeksrelaties · Donkere sporen: printplaatdecoratie':'Bright traces: research links · Muted etching: board artwork'));
+}
 function render(){const list=filtered();root.classList.remove('view-sky','view-universe','view-neural','view-motherboard');root.classList.add('view-'+mode);viewBtns.forEach(b=>b.classList.toggle('active',b.dataset.researchView===mode));if(mode==='universe')renderUniverse(list);else if(mode==='neural')renderNeural(list);else if(mode==='motherboard')renderBoard(list);else renderSky(list);const stat=root.querySelector('.rg-stat b');if(stat)stat.textContent=String(nodes.length)+'+'}
 function normalizeViewControls(){const sw=root.querySelector('.rg-view-switch');const wrap=root.querySelector('.rg-canvas-wrap');if(sw&&wrap&&sw.nextElementSibling!==wrap)wrap.parentNode.insertBefore(sw,wrap);const sym=root.querySelector('.rg-symbolism'),cos=root.querySelector('.rg-cosmic-model'),fam=root.querySelector('.rg-family-grid');[sym,cos,fam].forEach(el=>{if(el)el.style.display='none'})}
 function installSlsDomainFilter(){const bar=root.querySelector(".rg-toolbar"),registry=window.LuxDotSLS;if(!bar||!registry||bar.querySelector(".sls-graph-filter"))return;const l=lang(),select=document.createElement("select"),label=l==="ar"?"كل المجالات · SLS":l==="nl"?"Alle domeinen · SLS":"All domains · SLS";select.className="sls-graph-filter";select.setAttribute("aria-label",label);const all=document.createElement("option");all.value="";all.textContent=label;select.append(all);registry.domains.forEach(d=>{const o=document.createElement("option");o.value=d.id;o.textContent=d.labels[l]||d.labels.en;select.append(o)});select.value=slsDomain;select.onchange=()=>{slsDomain=select.value;render()};bar.append(select)}
