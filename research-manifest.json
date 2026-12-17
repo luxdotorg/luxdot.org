@@ -12,12 +12,28 @@
     },
     "internal_connections": 6,
     "related": [
-      {"id": "research.html", "title": "LuxDot · الأبحاث الحيّة · Live Research"},
-      {"id": "shaam-brabant-network.html", "title": "شبكة شام–برابانت"},
-      {"id": "grote-kerk-north-transept.html", "title": "الجناح الشمالي للكنيسة الكبرى"},
-      {"id": "urania-nassau.html", "title": "أورانيا × ناسو"},
-      {"id": "templars-master.html", "title": "فرسان الهيكل"}
-    ]
+      {
+        "id": "research.html",
+        "title": "LuxDot · الأبحاث الحيّة · Live Research"
+      },
+      {
+        "id": "shaam-brabant-network.html",
+        "title": "شبكة شام–برابانت"
+      },
+      {
+        "id": "grote-kerk-north-transept.html",
+        "title": "الجناح الشمالي للكنيسة الكبرى"
+      },
+      {
+        "id": "urania-nassau.html",
+        "title": "أورانيا × ناسو"
+      },
+      {
+        "id": "templars-master.html",
+        "title": "فرسان الهيكل"
+      }
+    ],
+    "lki": "VA01"
   },
   "knowledge-laws-galaxy.html": {
     "id": "knowledge-laws-galaxy.html",
@@ -37,7 +53,8 @@
         "id": "laws-principles-atlas.html",
         "title": "أطلس القوانين والمبادئ · LuxDot"
       }
-    ]
+    ],
+    "lki": "FM00"
   },
   "van-velthoven-family.html": {
     "id": "van-velthoven-family.html",
@@ -55,7 +72,8 @@
         "id": "research.html",
         "title": "LuxDot · الأبحاث الحيّة · Live Research"
       }
-    ]
+    ],
+    "lki": "HF06"
   },
   "brother-roger-memory.html": {
     "id": "brother-roger-memory.html",
@@ -86,7 +104,8 @@
         "id": "humanity.html",
         "title": "Humanity & Meaning · LuxDot"
       }
-    ]
+    ],
+    "lki": "HU02"
   },
   "paulina-withagen-rescue.html": {
     "id": "paulina-withagen-rescue.html",
@@ -104,7 +123,8 @@
         "id": "research.html",
         "title": "LuxDot · الأبحاث الحيّة · Live Research"
       }
-    ]
+    ],
+    "lki": "HF05"
   },
   "talmud-messiah.html": {
     "id": "talmud-messiah.html",
@@ -128,7 +148,8 @@
         "id": "faith.html",
         "title": "Faith · LuxDot"
       }
-    ]
+    ],
+    "lki": "DS29"
   },
   "genetics-memory-hypothesis.html": {
     "id": "genetics-memory-hypothesis.html",
@@ -146,7 +167,8 @@
         "id": "science-galaxy.html",
         "title": "مجرة العلوم · LuxDot"
       }
-    ]
+    ],
+    "lki": "PB02"
   },
   "jansen-de-koning-network.html": {
     "id": "jansen-de-koning-network.html",
@@ -164,7 +186,8 @@
         "id": "research.html",
         "title": "LuxDot · الأبحاث الحيّة · Live Research"
       }
-    ]
+    ],
+    "lki": "HF02"
   },
   "chaam-midwives.html": {
     "id": "chaam-midwives.html",
@@ -202,7 +225,8 @@
         "id": "everyday-good.html",
         "title": "Everyday Good · LuxDot"
       }
-    ]
+    ],
+    "lki": "HP05"
   },
   "abulafia-comparative-lab.html": {
     "id": "abulafia-comparative-lab.html",
@@ -236,7 +260,8 @@
         "id": "messianic-method-comparison.html",
         "title": "مصفوفة المخلّص · مقارنة عابرة للتقاليد"
       }
-    ]
+    ],
+    "lki": "DM02"
   },
   "chaam-sacred-memory.html": {
     "id": "chaam-sacred-memory.html",
@@ -254,7 +279,8 @@
         "id": "shaam-brabant-network.html",
         "title": "Shaam–Brabant Network · LuxDot"
       }
-    ]
+    ],
+    "lki": "GH04"
   },
   "messianic-method-comparison.html": {
     "id": "messianic-method-comparison.html",
@@ -298,7 +324,8 @@
         "id": "sabbatai-nathan-test.html",
         "title": "شبتاي تسفي وناتان الغزّي · اختبار المهدوية العددية"
       }
-    ]
+    ],
+    "lki": "DS08"
   },
   "tongerlo-fourteen-churches.html": {
     "id": "tongerlo-fourteen-churches.html",
@@ -324,7 +351,8 @@
         "id": "brabant-research-architecture.html",
         "title": "Historic Brabant Research Architecture · LuxDot"
       }
-    ]
+    ],
+    "lki": "GH10"
   },
   "alawi-nusayri-research.html": {
     "id": "alawi-nusayri-research.html",
@@ -347,7 +375,8 @@
         "id": "ismaili-qaim-mahdi.html",
         "title": "الإسماعيلية والقائم/المهدي — ملف للمراجعة والمقارنة"
       }
-    ]
+    ],
+    "lki": "DF01"
   },
   "history-galaxy.html": {
     "id": "history-galaxy.html",
@@ -375,7 +404,8 @@
         "id": "egyptology.html",
         "title": "المصريات · LuxDot"
       }
-    ]
+    ],
+    "lki": "HA00"
   },
   "chosen-hypothesis.html": {
     "id": "chosen-hypothesis.html",
@@ -406,7 +436,8 @@
         "id": "chosen-balance.html",
         "title": "ميزان فرضية المختار · LuxDot"
       }
-    ]
+    ],
+    "lki": "DS03"
   },
   "messianic-names-numbers-atlas.html": {
     "id": "messianic-names-numbers-atlas.html",
@@ -450,7 +481,8 @@
         "id": "abulafia-comparative-lab.html",
         "title": "أبو العافية: تركيب الحروف والجيماتريا والتجربة النبوية · LuxDot"
       }
-    ]
+    ],
+    "lki": "DS09"
   },
   "burial-settlement-layers.html": {
     "id": "burial-settlement-layers.html",
@@ -468,7 +500,8 @@
         "id": "shaam-brabant-network.html",
         "title": "Shaam–Brabant Network · LuxDot"
       }
-    ]
+    ],
+    "lki": "AM01"
   },
   "withagen-chaam-toponym.html": {
     "id": "withagen-chaam-toponym.html",
@@ -487,7 +520,8 @@
         "id": "research.html",
         "title": "LuxDot · الأبحاث الحيّة · Live Research"
       }
-    ]
+    ],
+    "lki": "HF10"
   },
   "west-brabant-family-memory-network.html": {
     "id": "west-brabant-family-memory-network.html",
@@ -506,7 +540,8 @@
         "id": "research.html",
         "title": "LuxDot · الأبحاث الحيّة · Live Research"
       }
-    ]
+    ],
+    "lki": "HF09"
   },
   "maximilian-kolbe.html": {
     "id": "maximilian-kolbe.html",
@@ -538,7 +573,8 @@
         "id": "witness-stream.html",
         "title": "LuxDot · Witness Stream"
       }
-    ]
+    ],
+    "lki": "HU10"
   },
   "maimonides.html": {
     "id": "maimonides.html",
@@ -566,7 +602,8 @@
         "id": "humanity.html",
         "title": "Humanity & Meaning · LuxDot"
       }
-    ]
+    ],
+    "lki": "DJ04"
   },
   "ghouta-chemical-memory.html": {
     "id": "ghouta-chemical-memory.html",
@@ -604,7 +641,8 @@
         "id": "radio.html",
         "title": "إذاعة نقطة نور · LuxDot من شام · 24/7"
       }
-    ]
+    ],
+    "lki": "HU06"
   },
   "abulafia-letters-names.html": {
     "id": "abulafia-letters-names.html",
@@ -632,7 +670,8 @@
         "id": "humanity.html",
         "title": "Humanity & Meaning · LuxDot"
       }
-    ]
+    ],
+    "lki": "DM03"
   },
   "sacred-25km-atlas.html": {
     "id": "sacred-25km-atlas.html",
@@ -648,7 +687,8 @@
         "id": "sacred-120km-network.html",
         "title": "120 km Network · LuxDot"
       }
-    ]
+    ],
+    "lki": "GH08"
   },
   "abraham-maimonides-sufi-bridge.html": {
     "id": "abraham-maimonides-sufi-bridge.html",
@@ -672,7 +712,8 @@
         "id": "faith.html",
         "title": "Faith · LuxDot"
       }
-    ]
+    ],
+    "lki": "DM01"
   },
   "westerweel-memory.html": {
     "id": "westerweel-memory.html",
@@ -710,7 +751,8 @@
         "id": "witness-stream.html",
         "title": "LuxDot · Witness Stream"
       }
-    ]
+    ],
+    "lki": "HU17"
   },
   "brabant-research-architecture.html": {
     "id": "brabant-research-architecture.html",
@@ -752,7 +794,8 @@
         "id": "oosterhout-1422-people-land.html",
         "title": "Oosterhout 1422 · LuxDot"
       }
-    ]
+    ],
+    "lki": "GH02"
   },
   "templars-master.html": {
     "id": "templars-master.html",
@@ -796,7 +839,8 @@
         "id": "tongerlo-fourteen-churches.html",
         "title": "Tongerlo & Fourteen Towers · LuxDot"
       }
-    ]
+    ],
+    "lki": "HM02"
   },
   "druze-hikma.html": {
     "id": "druze-hikma.html",
@@ -843,7 +887,8 @@
         "id": "mahdi-matrix.html",
         "title": "مصفوفة المهدي · LuxDot"
       }
-    ]
+    ],
+    "lki": "DT05"
   },
   "chaam-genealogy.html": {
     "id": "chaam-genealogy.html",
@@ -861,7 +906,8 @@
         "id": "research.html",
         "title": "LuxDot · الأبحاث الحيّة · Live Research"
       }
-    ]
+    ],
+    "lki": "HF01"
   },
   "belief-violence-memory.html": {
     "id": "belief-violence-memory.html",
@@ -891,7 +937,8 @@
         "id": "radio.html",
         "title": "إذاعة نقطة نور · LuxDot من شام · 24/7"
       }
-    ]
+    ],
+    "lki": "HU01"
   },
   "joseph-karo.html": {
     "id": "joseph-karo.html",
@@ -919,7 +966,8 @@
         "id": "humanity.html",
         "title": "Humanity & Meaning · LuxDot"
       }
-    ]
+    ],
+    "lki": "DJ02"
   },
   "historic-brabant-crossborder.html": {
     "id": "historic-brabant-crossborder.html",
@@ -957,7 +1005,8 @@
         "id": "border-chapels-route.html",
         "title": "Border Chapels & Pilgrimage Routes · LuxDot"
       }
-    ]
+    ],
+    "lki": "GH05"
   },
   "st-bartholomew-memory.html": {
     "id": "st-bartholomew-memory.html",
@@ -992,7 +1041,8 @@
         "id": "witness-stream.html",
         "title": "LuxDot · Witness Stream"
       }
-    ]
+    ],
+    "lki": "HU13"
   },
   "name-truth-memory.html": {
     "id": "name-truth-memory.html",
@@ -1019,7 +1069,8 @@
         "id": "memory.html",
         "title": "Memory · LuxDot"
       }
-    ]
+    ],
+    "lki": "HU11"
   },
   "egyptology.html": {
     "id": "egyptology.html",
@@ -1035,7 +1086,8 @@
         "id": "history-galaxy.html",
         "title": "مجرة التاريخ · LuxDot"
       }
-    ]
+    ],
+    "lki": "AG01"
   },
   "reiderland-live.html": {
     "id": "reiderland-live.html",
@@ -1061,7 +1113,8 @@
         "id": "projects.html",
         "title": "Projects · LuxDot"
       }
-    ]
+    ],
+    "lki": "VM03"
   },
   "gematria-method-lab.html": {
     "id": "gematria-method-lab.html",
@@ -1089,7 +1142,8 @@
         "id": "luria-vital-redemption.html",
         "title": "لوريا وحاييم فيتال · الخلاص وإصلاح العالم"
       }
-    ]
+    ],
+    "lki": "DM05"
   },
   "prewriting-history.html": {
     "id": "prewriting-history.html",
@@ -1105,7 +1159,8 @@
         "id": "history-galaxy.html",
         "title": "مجرة التاريخ · LuxDot"
       }
-    ]
+    ],
+    "lki": "HC04"
   },
   "genealogy-reader.html": {
     "id": "genealogy-reader.html",
@@ -1127,7 +1182,8 @@
         "id": "library.html",
         "title": "Library · LuxDot"
       }
-    ]
+    ],
+    "lki": "FT01"
   },
   "laws-principles-atlas.html": {
     "id": "laws-principles-atlas.html",
@@ -1154,7 +1210,8 @@
         "id": "knowledge-laws-galaxy.html",
         "title": "مجرة المعرفة والقرار · LuxDot"
       }
-    ]
+    ],
+    "lki": "FM04"
   },
   "withagen-family.html": {
     "id": "withagen-family.html",
@@ -1173,7 +1230,8 @@
         "id": "research.html",
         "title": "LuxDot · الأبحاث الحيّة · Live Research"
       }
-    ]
+    ],
+    "lki": "HF11"
   },
   "saint-genis-memory.html": {
     "id": "saint-genis-memory.html",
@@ -1205,7 +1263,8 @@
         "id": "witness-stream.html",
         "title": "LuxDot · Witness Stream"
       }
-    ]
+    ],
+    "lki": "HU12"
   },
   "denhaag-deportation-memory.html": {
     "id": "denhaag-deportation-memory.html",
@@ -1239,7 +1298,8 @@
         "id": "witness-stream.html",
         "title": "LuxDot · Witness Stream"
       }
-    ]
+    ],
+    "lki": "HU03"
   },
   "stazzema-memory.html": {
     "id": "stazzema-memory.html",
@@ -1273,7 +1333,8 @@
         "id": "witness-stream.html",
         "title": "LuxDot · Witness Stream"
       }
-    ]
+    ],
+    "lki": "HU14"
   },
   "totalitarianism-reader.html": {
     "id": "totalitarianism-reader.html",
@@ -1295,7 +1356,8 @@
         "id": "library.html",
         "title": "Library · LuxDot"
       }
-    ]
+    ],
+    "lki": "IT01"
   },
   "sacred-120km-network.html": {
     "id": "sacred-120km-network.html",
@@ -1335,7 +1397,8 @@
         "id": "sacred-25km-atlas.html",
         "title": "LuxDot network moved"
       }
-    ]
+    ],
+    "lki": "GH08"
   },
   "hank-raamsdonk-war-memory.html": {
     "id": "hank-raamsdonk-war-memory.html",
@@ -1361,7 +1424,8 @@
         "id": "witness-stream.html",
         "title": "LuxDot · Witness Stream"
       }
-    ]
+    ],
+    "lki": "HU07"
   },
   "luria-vital-redemption.html": {
     "id": "luria-vital-redemption.html",
@@ -1391,7 +1455,8 @@
         "id": "gematria-method-lab.html",
         "title": "Jewish Research · LuxDot"
       }
-    ]
+    ],
+    "lki": "DS05"
   },
   "quantum-entanglement.html": {
     "id": "quantum-entanglement.html",
@@ -1413,7 +1478,8 @@
         "id": "science-galaxy.html",
         "title": "مجرة العلوم · LuxDot"
       }
-    ]
+    ],
+    "lki": "PH05"
   },
   "withagen-jansen-dekoning.html": {
     "id": "withagen-jansen-dekoning.html",
@@ -1432,7 +1498,8 @@
         "id": "research.html",
         "title": "LuxDot · الأبحاث الحيّة · Live Research"
       }
-    ]
+    ],
+    "lki": "HF12"
   },
   "templar-land-chain.html": {
     "id": "templar-land-chain.html",
@@ -1470,7 +1537,8 @@
         "id": "ter-brake-cadastral-investigation.html",
         "title": "Ter Brake → Chaam · Parcel Evidence Lab · LuxDot"
       }
-    ]
+    ],
+    "lki": "HM01"
   },
   "mahdi-matrix.html": {
     "id": "mahdi-matrix.html",
@@ -1512,7 +1580,8 @@
         "id": "hallaj.html",
         "title": "الحسين بن منصور الحلاج · LuxDot"
       }
-    ]
+    ],
+    "lki": "DS06"
   },
   "withagen-van-den-boom.html": {
     "id": "withagen-van-den-boom.html",
@@ -1531,7 +1600,8 @@
         "id": "research.html",
         "title": "LuxDot · الأبحاث الحيّة · Live Research"
       }
-    ]
+    ],
+    "lki": "HF13"
   },
   "humanitarian-day-memory.html": {
     "id": "humanitarian-day-memory.html",
@@ -1563,7 +1633,8 @@
         "id": "witness-stream.html",
         "title": "LuxDot · Witness Stream"
       }
-    ]
+    ],
+    "lki": "HU08"
   },
   "hallaj.html": {
     "id": "hallaj.html",
@@ -1606,7 +1677,8 @@
         "id": "mahdi-matrix.html",
         "title": "مصفوفة المهدي · LuxDot"
       }
-    ]
+    ],
+    "lki": "DM06"
   },
   "science-galaxy.html": {
     "id": "science-galaxy.html",
@@ -1638,7 +1710,8 @@
         "id": "psychoactive-substances.html",
         "title": "المواد ذات التأثير النفسي · LuxDot"
       }
-    ]
+    ],
+    "lki": "PA00"
   },
   "red-heifer.html": {
     "id": "red-heifer.html",
@@ -1666,7 +1739,8 @@
         "id": "pet-goat-apocalypse-media.html",
         "title": "سينما الرموز والأخرويات · I, Pet Goat · LuxDot"
       }
-    ]
+    ],
+    "lki": "DS10"
   },
   "jan-van-velthoven.html": {
     "id": "jan-van-velthoven.html",
@@ -1679,7 +1753,8 @@
       "E? · research lead / external": 15
     },
     "internal_connections": 0,
-    "related": []
+    "related": [],
+    "lki": "VP01"
   },
   "name-date-matrix.html": {
     "id": "name-date-matrix.html",
@@ -1709,7 +1784,8 @@
         "id": "projects.html",
         "title": "Projects · LuxDot"
       }
-    ]
+    ],
+    "lki": "LS06"
   },
   "van-velthoven-grote-kerk.html": {
     "id": "van-velthoven-grote-kerk.html",
@@ -1722,7 +1798,8 @@
       "E? · research lead / external": 15
     },
     "internal_connections": 0,
-    "related": []
+    "related": [],
+    "lki": "HF07"
   },
   "maimonides-letters-numbers.html": {
     "id": "maimonides-letters-numbers.html",
@@ -1746,7 +1823,8 @@
         "id": "faith.html",
         "title": "Faith · LuxDot"
       }
-    ]
+    ],
+    "lki": "DJ03"
   },
   "number-letter-lab.html": {
     "id": "number-letter-lab.html",
@@ -1790,7 +1868,8 @@
         "id": "guardian-benefactor.html",
         "title": "نموذج الحارس المُحسن عبر التقاليد · LuxDot"
       }
-    ]
+    ],
+    "lki": "LS07"
   },
   "shaam-brabant-network.html": {
     "id": "shaam-brabant-network.html",
@@ -1836,7 +1915,8 @@
         "id": "hoogstraten.html",
         "title": "Hoogstraten · LuxDot"
       }
-    ]
+    ],
+    "lki": "GH09"
   },
   "ismaili-qaim-mahdi.html": {
     "id": "ismaili-qaim-mahdi.html",
@@ -1867,7 +1947,8 @@
         "id": "alawi-nusayri-research.html",
         "title": "العلوية / النُصيرية — ملف تاريخ العقيدة والنصوص للمراجعة"
       }
-    ]
+    ],
+    "lki": "DS04"
   },
   "chaam-deep-history.html": {
     "id": "chaam-deep-history.html",
@@ -1886,7 +1967,8 @@
         "id": "shaam-brabant-network.html",
         "title": "Shaam–Brabant Network · LuxDot"
       }
-    ]
+    ],
+    "lki": "HC01"
   },
   "savior-atlas.html": {
     "id": "savior-atlas.html",
@@ -1930,7 +2012,8 @@
         "id": "number-letter-lab.html",
         "title": "Number & Letter Lab · LuxDot"
       }
-    ]
+    ],
+    "lki": "DS00"
   },
   "prince-claus-bridge.html": {
     "id": "prince-claus-bridge.html",
@@ -1949,7 +2032,8 @@
         "id": "research.html",
         "title": "LuxDot · الأبحاث الحيّة · Live Research"
       }
-    ]
+    ],
+    "lki": "HP10"
   },
   "jewish-research-center.html": {
     "id": "jewish-research-center.html",
@@ -1973,7 +2057,8 @@
         "id": "faith.html",
         "title": "Faith · LuxDot"
       }
-    ]
+    ],
+    "lki": "DJ01"
   },
   "jafr-ilm-huruf.html": {
     "id": "jafr-ilm-huruf.html",
@@ -2003,7 +2088,8 @@
         "id": "messianic-names-numbers-atlas.html",
         "title": "LuxDot · Messianic Names & Numbers Atlas"
       }
-    ]
+    ],
+    "lki": "DM09"
   },
   "verwithagen-erasmus.html": {
     "id": "verwithagen-erasmus.html",
@@ -2021,7 +2107,8 @@
         "id": "research.html",
         "title": "LuxDot · الأبحاث الحيّة · Live Research"
       }
-    ]
+    ],
+    "lki": "HF08"
   },
   "erasmus.html": {
     "id": "erasmus.html",
@@ -2067,7 +2154,8 @@
         "id": "nusantara.html",
         "title": "Nusantara · LuxDot"
       }
-    ]
+    ],
+    "lki": "HP06"
   },
   "indies-memory.html": {
     "id": "indies-memory.html",
@@ -2101,7 +2189,8 @@
         "id": "witness-stream.html",
         "title": "LuxDot · Witness Stream"
       }
-    ]
+    ],
+    "lki": "HU09"
   },
   "willibrord-echternach.html": {
     "id": "willibrord-echternach.html",
@@ -2127,7 +2216,8 @@
         "id": "brabant-research-architecture.html",
         "title": "Historic Brabant Research Architecture · LuxDot"
       }
-    ]
+    ],
+    "lki": "GH11"
   },
   "deportation-memory.html": {
     "id": "deportation-memory.html",
@@ -2162,7 +2252,8 @@
         "id": "witness-stream.html",
         "title": "LuxDot · Witness Stream"
       }
-    ]
+    ],
+    "lki": "HU04"
   },
   "burckhardt.html": {
     "id": "burckhardt.html",
@@ -2194,7 +2285,8 @@
         "id": "african-association.html",
         "title": "African Association · LuxDot"
       }
-    ]
+    ],
+    "lki": "HP03"
   },
   "hoogstraten.html": {
     "id": "hoogstraten.html",
@@ -2236,7 +2328,8 @@
         "id": "historic-brabant-crossborder.html",
         "title": "Historic Brabant Cross-Border Network · LuxDot"
       }
-    ]
+    ],
+    "lki": "HP08"
   },
   "ibn-arabi-abulafia-comparison.html": {
     "id": "ibn-arabi-abulafia-comparison.html",
@@ -2264,7 +2357,8 @@
         "id": "humanity.html",
         "title": "Humanity & Meaning · LuxDot"
       }
-    ]
+    ],
+    "lki": "DM08"
   },
   "chosen-balance.html": {
     "id": "chosen-balance.html",
@@ -2292,7 +2386,8 @@
         "id": "chosen-hypothesis.html",
         "title": "فرضية المختار · LuxDot"
       }
-    ]
+    ],
+    "lki": "DS01"
   },
   "sabbatai-nathan-test.html": {
     "id": "sabbatai-nathan-test.html",
@@ -2320,7 +2415,8 @@
         "id": "maimonides-messiah-test.html",
         "title": "Jewish Research · LuxDot"
       }
-    ]
+    ],
+    "lki": "DS26"
   },
   "maimonides-messiah-test.html": {
     "id": "maimonides-messiah-test.html",
@@ -2352,7 +2448,8 @@
         "id": "sabbatai-nathan-test.html",
         "title": "شبتاي تسفي وناتان الغزّي · اختبار المهدوية العددية"
       }
-    ]
+    ],
+    "lki": "DS07"
   },
   "withagen-wwii.html": {
     "id": "withagen-wwii.html",
@@ -2371,7 +2468,8 @@
         "id": "research.html",
         "title": "LuxDot · الأبحاث الحيّة · Live Research"
       }
-    ]
+    ],
+    "lki": "HF14"
   },
   "psychoactive-substances.html": {
     "id": "psychoactive-substances.html",
@@ -2389,7 +2487,8 @@
         "id": "science-galaxy.html",
         "title": "مجرة العلوم · LuxDot"
       }
-    ]
+    ],
+    "lki": "PM03"
   },
   "edith-stein.html": {
     "id": "edith-stein.html",
@@ -2419,7 +2518,8 @@
         "id": "witness-stream.html",
         "title": "LuxDot · Witness Stream"
       }
-    ]
+    ],
+    "lki": "HU05"
   },
   "chosen-falsification.html": {
     "id": "chosen-falsification.html",
@@ -2450,7 +2550,8 @@
         "id": "chosen-balance.html",
         "title": "ميزان فرضية المختار · LuxDot"
       }
-    ]
+    ],
+    "lki": "DS02"
   },
   "war-reconstruction-memory.html": {
     "id": "war-reconstruction-memory.html",
@@ -2476,7 +2577,8 @@
         "id": "witness-stream.html",
         "title": "LuxDot · Witness Stream"
       }
-    ]
+    ],
+    "lki": "HU16"
   },
   "karo-decision-method.html": {
     "id": "karo-decision-method.html",
@@ -2500,7 +2602,8 @@
         "id": "faith.html",
         "title": "Faith · LuxDot"
       }
-    ]
+    ],
+    "lki": "FM02"
   },
   "jochem-van-velthoven.html": {
     "id": "jochem-van-velthoven.html",
@@ -2513,7 +2616,8 @@
       "E? · research lead / external": 25
     },
     "internal_connections": 0,
-    "related": []
+    "related": [],
+    "lki": "HF04"
   },
   "hurufism-fazlallah-nasimi.html": {
     "id": "hurufism-fazlallah-nasimi.html",
@@ -2548,7 +2652,8 @@
         "id": "messianic-method-comparison.html",
         "title": "مصفوفة المخلّص · مقارنة عابرة للتقاليد"
       }
-    ]
+    ],
+    "lki": "DM07"
   },
   "kevelaer-chaam-timeline.html": {
     "id": "kevelaer-chaam-timeline.html",
@@ -2583,7 +2688,8 @@
         "id": "urania-nassau.html",
         "title": "Urania Nassau · LuxDot"
       }
-    ]
+    ],
+    "lki": "GR02"
   },
   "totalitarian-victims-memory.html": {
     "id": "totalitarian-victims-memory.html",
@@ -2617,7 +2723,8 @@
         "id": "witness-stream.html",
         "title": "LuxDot · Witness Stream"
       }
-    ]
+    ],
+    "lki": "HU15"
   },
   "research/global-savior-atlas.html": {
     "id": "research/global-savior-atlas.html",
@@ -2633,7 +2740,8 @@
         "id": "savior-atlas.html",
         "title": "Savior Atlas · LuxDot"
       }
-    ]
+    ],
+    "lki": "DS00"
   },
   "research/circle-of-care-25km-original.html": {
     "id": "research/circle-of-care-25km-original.html",
@@ -2655,7 +2763,8 @@
         "id": "projects.html",
         "title": "Projects · LuxDot"
       }
-    ]
+    ],
+    "lki": "GH07"
   },
   "research/shaam-breda.html": {
     "id": "research/shaam-breda.html",
@@ -2671,7 +2780,8 @@
         "id": "shaam-breda.html",
         "title": "Shaam Breda · LuxDot"
       }
-    ]
+    ],
+    "lki": "GH01"
   },
   "research/savior/christianity.html": {
     "id": "research/savior/christianity.html",
@@ -2697,7 +2807,8 @@
         "id": "number-letter-lab.html",
         "title": "Number & Letter Lab · LuxDot"
       }
-    ]
+    ],
+    "lki": "DS14"
   },
   "research/savior/zoroastrianism.html": {
     "id": "research/savior/zoroastrianism.html",
@@ -2719,7 +2830,8 @@
         "id": "savior-atlas.html",
         "title": "Savior Atlas · LuxDot"
       }
-    ]
+    ],
+    "lki": "DS25"
   },
   "research/savior/caodai.html": {
     "id": "research/savior/caodai.html",
@@ -2741,7 +2853,8 @@
         "id": "savior-atlas.html",
         "title": "Savior Atlas · LuxDot"
       }
-    ]
+    ],
+    "lki": "DS13"
   },
   "research/savior/sikhism.html": {
     "id": "research/savior/sikhism.html",
@@ -2763,7 +2876,8 @@
         "id": "savior-atlas.html",
         "title": "Savior Atlas · LuxDot"
       }
-    ]
+    ],
+    "lki": "DS24"
   },
   "research/savior/islam-sunni.html": {
     "id": "research/savior/islam-sunni.html",
@@ -2785,7 +2899,8 @@
         "id": "savior-atlas.html",
         "title": "Savior Atlas · LuxDot"
       }
-    ]
+    ],
+    "lki": "DS18"
   },
   "research/savior/hinduism.html": {
     "id": "research/savior/hinduism.html",
@@ -2807,7 +2922,8 @@
         "id": "savior-atlas.html",
         "title": "Savior Atlas · LuxDot"
       }
-    ]
+    ],
+    "lki": "DS17"
   },
   "research/savior/secular-humanism.html": {
     "id": "research/savior/secular-humanism.html",
@@ -2829,7 +2945,8 @@
         "id": "savior-atlas.html",
         "title": "Savior Atlas · LuxDot"
       }
-    ]
+    ],
+    "lki": "DS23"
   },
   "research/savior/confucian-daoist.html": {
     "id": "research/savior/confucian-daoist.html",
@@ -2852,7 +2969,8 @@
         "id": "savior-atlas.html",
         "title": "Savior Atlas · LuxDot"
       }
-    ]
+    ],
+    "lki": "DS15"
   },
   "research/savior/bahai.html": {
     "id": "research/savior/bahai.html",
@@ -2874,7 +2992,8 @@
         "id": "savior-atlas.html",
         "title": "Savior Atlas · LuxDot"
       }
-    ]
+    ],
+    "lki": "DS11"
   },
   "research/savior/daesoon.html": {
     "id": "research/savior/daesoon.html",
@@ -2896,7 +3015,8 @@
         "id": "savior-atlas.html",
         "title": "Savior Atlas · LuxDot"
       }
-    ]
+    ],
+    "lki": "DS16"
   },
   "research/savior/buddhism.html": {
     "id": "research/savior/buddhism.html",
@@ -2918,7 +3038,8 @@
         "id": "savior-atlas.html",
         "title": "Savior Atlas · LuxDot"
       }
-    ]
+    ],
+    "lki": "DS12"
   },
   "research/savior/judaism.html": {
     "id": "research/savior/judaism.html",
@@ -2940,7 +3061,8 @@
         "id": "savior-atlas.html",
         "title": "Savior Atlas · LuxDot"
       }
-    ]
+    ],
+    "lki": "DS22"
   },
   "research/savior/javanese.html": {
     "id": "research/savior/javanese.html",
@@ -2962,7 +3084,8 @@
         "id": "savior-atlas.html",
         "title": "Savior Atlas · LuxDot"
       }
-    ]
+    ],
+    "lki": "DS21"
   },
   "research/savior/islam-twelver.html": {
     "id": "research/savior/islam-twelver.html",
@@ -2984,7 +3107,8 @@
         "id": "savior-atlas.html",
         "title": "Savior Atlas · LuxDot"
       }
-    ]
+    ],
+    "lki": "DS19"
   },
   "research/savior/jainism.html": {
     "id": "research/savior/jainism.html",
@@ -3006,7 +3130,8 @@
         "id": "savior-atlas.html",
         "title": "Savior Atlas · LuxDot"
       }
-    ]
+    ],
+    "lki": "DS20"
   },
   "ancient-megastructures-rockcut-axis.html": {
     "id": "ancient-megastructures-rockcut-axis.html",
@@ -3023,7 +3148,8 @@
         "id": "prewriting-egypt.html",
         "title": "Prewriting Egypt"
       }
-    ]
+    ],
+    "lki": "AU05"
   },
   "biology-animals-galaxy.html": {
     "id": "biology-animals-galaxy.html",
@@ -3036,7 +3162,8 @@
         "id": "science-galaxy.html",
         "title": "مجرة العلوم"
       }
-    ]
+    ],
+    "lki": "PB00"
   },
   "universal-signals-atlas.html": {
     "id": "universal-signals-atlas.html",
@@ -3053,7 +3180,8 @@
         "id": "knowledge-graph.html",
         "title": "شبكة المعرفة"
       }
-    ]
+    ],
+    "lki": "LC00"
   },
   "psychoactive-evidence-lab.html": {
     "id": "psychoactive-evidence-lab.html",
@@ -3070,7 +3198,8 @@
         "id": "science-galaxy.html",
         "title": "مجرة العلوم"
       }
-    ]
+    ],
+    "lki": "PM02"
   },
   "corrections.html": {
     "id": "corrections.html",
@@ -3087,7 +3216,8 @@
         "id": "open-knowledge-covenant.html",
         "title": "Open Knowledge Covenant"
       }
-    ]
+    ],
+    "lki": "JG01"
   },
   "open-knowledge-covenant.html": {
     "id": "open-knowledge-covenant.html",
@@ -3104,7 +3234,8 @@
         "id": "corrections.html",
         "title": "Correction Gateway"
       }
-    ]
+    ],
+    "lki": "FM07"
   },
   "linguistics-galaxy.html": {
     "id": "linguistics-galaxy.html",
@@ -3116,7 +3247,8 @@
         "id": "science-galaxy.html",
         "title": "مجرة العلوم"
       }
-    ]
+    ],
+    "lki": "LL00"
   },
   "human-writing-geometry-atlas.html": {
     "id": "human-writing-geometry-atlas.html",
@@ -3128,7 +3260,8 @@
         "id": "science-galaxy.html",
         "title": "مجرة العلوم"
       }
-    ]
+    ],
+    "lki": "LW00"
   },
   "chomsky-language-mind.html": {
     "id": "chomsky-language-mind.html",
@@ -3140,7 +3273,8 @@
         "id": "science-galaxy.html",
         "title": "مجرة العلوم"
       }
-    ]
+    ],
+    "lki": "LS05"
   },
   "phonetics-phonology.html": {
     "id": "phonetics-phonology.html",
@@ -3152,7 +3286,8 @@
         "id": "science-galaxy.html",
         "title": "مجرة العلوم"
       }
-    ]
+    ],
+    "lki": "LF02"
   },
   "language-structure.html": {
     "id": "language-structure.html",
@@ -3164,7 +3299,8 @@
         "id": "science-galaxy.html",
         "title": "مجرة العلوم"
       }
-    ]
+    ],
+    "lki": "LF01"
   },
   "language-genealogy.html": {
     "id": "language-genealogy.html",
@@ -3176,7 +3312,8 @@
         "id": "science-galaxy.html",
         "title": "مجرة العلوم"
       }
-    ]
+    ],
+    "lki": "LL01"
   },
   "luxdot-harmonic-typography.html": {
     "id": "luxdot-harmonic-typography.html",
@@ -3188,7 +3325,8 @@
         "id": "science-galaxy.html",
         "title": "مجرة العلوم"
       }
-    ]
+    ],
+    "lki": "LW02"
   },
   "brabant-sacred-memory-atlas.html": {
     "id": "brabant-sacred-memory-atlas.html",
@@ -3224,6 +3362,7 @@
         "id": "brabant-research-architecture.html",
         "title": "Historic Brabant Research Architecture · LuxDot"
       }
-    ]
+    ],
+    "lki": "GH03"
   }
 }

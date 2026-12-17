@@ -12,7 +12,8 @@ async function makeReport(){
  const links=[...root.querySelectorAll('a[href]')].map(a=>({t:clean(a.innerText),u:a.href})).filter(x=>/^https?:/.test(x.u)).slice(0,80);
  const imgs=[...root.querySelectorAll('img[src]')].map(i=>({src:i.src,alt:i.alt||''})).slice(0,12);
  const fingerprint=await sha256([FILE,title,text,links.map(x=>x.u).join('|'),iso].join('\n'));
- const short=`LD-${FILE.replace(/\.html$/,'').toUpperCase().replace(/[^A-Z0-9]+/g,'-').slice(0,18)}-${iso.slice(0,10).replaceAll('-','')}-${fingerprint.slice(0,12)}`;
+ const lki=window.LuxDotLKI?.codeFor(location.pathname)||null;
+ const short=`${lki||'LD'}-${FILE.replace(/\.html$/,'').toUpperCase().replace(/[^A-Z0-9]+/g,'-').slice(0,18)}-${iso.slice(0,10).replaceAll('-','')}-${fingerprint.slice(0,12)}`;
  const secs=[...root.querySelectorAll('h2,h3')].map(h=>`<li>${clean(h.innerText)}</li>`).slice(0,35).join('');
  const sourceHtml=links.map((x,i)=>`<li><b>${i+1}.</b> ${x.t||x.u}<br><span>${x.u}</span></li>`).join('');
  const imageHtml=imgs.slice(0,6).map(x=>`<figure><img src="${x.src}" alt=""><figcaption>${clean(x.alt)}</figcaption></figure>`).join('');
