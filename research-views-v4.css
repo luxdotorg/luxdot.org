@@ -240,3 +240,54 @@ body[data-lang="ar"] #luxResearchOrganizer h2,#luxResearchOrganizer h2{font-size
 .view-motherboard .rg-canvas .pcb-component.pcb-linked .pcb-shape{stroke:#afffe0!important;stroke-width:1.8!important}
 .view-motherboard .rg-canvas .pcb-component.pcb-selected .pcb-code,
 .view-motherboard .rg-canvas .pcb-component:focus-visible .pcb-code{fill:white!important}
+
+
+/* Human neural atlas — independent of the electronic-board and cosmic lenses. */
+.nn-zoom-toggle{display:none!important}
+.view-neural .nn-zoom-toggle{display:inline-flex!important;align-items:center;justify-content:center;cursor:pointer;border:1px solid #477b5e!important;color:#c7e9d3!important;background:#10251a!important;border-radius:20px;padding:7px 14px;font-weight:650;font-size:12px}
+.view-neural .nn-zoom-toggle[aria-pressed=true]{border-color:#d6bd73!important;color:#ead69b!important}
+.view-neural .rg-stage::before,.view-neural .rg-canvas-wrap::before{background-image:none!important;opacity:0!important}
+.view-neural .rg-canvas-wrap{background:#040b07!important;isolation:isolate;border-color:#264c39!important;overflow-x:auto!important;overflow-y:hidden!important;min-height:0!important;height:auto!important;scrollbar-color:#426c53 #07110b}
+.view-neural .rg-canvas-wrap .rg-canvas{display:block;width:100%!important;height:clamp(650px,82vh,900px)!important;min-height:0!important;min-width:0!important;position:relative;z-index:1;aspect-ratio:auto}
+.view-neural.nn-detail-mode .rg-canvas-wrap .rg-canvas{height:auto!important;min-width:1050px!important;aspect-ratio:1600/1700}
+.view-neural .nn-background{fill:url(#nn-background)}
+.view-neural .nn-body-fill{fill:url(#nn-body-gradient);stroke:none}
+.view-neural .nn-body-outline{fill:none;stroke:#77b18a;stroke-width:1.75;stroke-opacity:.55;stroke-linecap:round;stroke-linejoin:round}
+.view-neural .nn-brain{fill:#4a5834;fill-opacity:.38;stroke:#b9c68a;stroke-width:2.1;stroke-opacity:.8}
+.view-neural .nn-gyrus{fill:none;stroke:#c3d5a0;stroke-width:1.65;stroke-opacity:.63;stroke-linecap:round}
+.view-neural .nn-midline{fill:none;stroke:#9bca9a;stroke-width:1.3;stroke-opacity:.65}
+.view-neural .nn-cord-fill{fill:#718d4a;fill-opacity:.22;stroke:#a8c484;stroke-width:1.35;stroke-opacity:.75}
+.view-neural .nn-spinal{fill:none;stroke:#d3d9a1;stroke-width:4.7;stroke-opacity:.88;stroke-linecap:round;filter:drop-shadow(0 0 3px #98cc83)}
+.view-neural .nn-vertebra{fill:none;stroke:#85a98b;stroke-width:.8;stroke-opacity:.4}
+.view-neural .nn-trunk{fill:none;stroke:#7edeb0;stroke-width:3.2;stroke-opacity:.64;stroke-linecap:round;stroke-linejoin:round}
+.view-neural .nn-secondary{fill:none;stroke:#80c49b;stroke-width:2;stroke-opacity:.58;stroke-linecap:round}
+.view-neural .nn-root{fill:none;stroke:#78c998;stroke-width:1.8;stroke-opacity:.66;stroke-linecap:round}
+.view-neural .nn-fiber,.view-neural .nn-finger{fill:none;stroke:#7dc3a0;stroke-width:1.1;stroke-opacity:.63;stroke-linecap:round}
+.view-neural .nn-fiber-fine{fill:none;stroke:#5a9e80;stroke-width:.8;stroke-opacity:.63;stroke-linecap:round}
+.view-neural .nn-callout-line{fill:none;stroke:#7ca88f;stroke-width:1.1;stroke-opacity:.65;stroke-dasharray:3 7}
+.view-neural .nn-callout{fill:#b5d5bf;font:600 19px system-ui,Arial,sans-serif;paint-order:stroke fill;stroke:#0a1a12;stroke-width:3px}
+.view-neural .nn-legend{fill:#9eb8a5;font:500 16px system-ui,Arial,sans-serif;paint-order:stroke fill;stroke:#08150f;stroke-width:3px}
+.view-neural .nn-net{pointer-events:none;opacity:.34;transition:opacity .15s ease}
+.view-neural .nn-relation{fill:none;stroke:#559b83;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round}
+.view-neural .nn-signal{fill:none;stroke:#d5ffdf;stroke-width:2;stroke-dasharray:3 16;stroke-linecap:round;opacity:0}
+.view-neural .nn-relations.nn-inspecting .nn-net{opacity:.04}
+.view-neural .nn-relations.nn-inspecting .nn-net.nn-live{opacity:1}
+.view-neural .nn-net.nn-live .nn-relation{stroke:#89ffbe;stroke-width:2.7;filter:drop-shadow(0 0 3px #76e9b7)}
+.view-neural .nn-net.nn-live .nn-signal{opacity:.9;animation:nn-signal-flow 1.5s linear infinite}
+@keyframes nn-signal-flow{to{stroke-dashoffset:-38}}
+.view-neural .rg-canvas .nn-cell .nn-hit{fill:transparent!important;stroke:none!important;pointer-events:all!important}
+.view-neural .rg-canvas .nn-cell > :not(.nn-hit){pointer-events:none!important}
+.view-neural .nn-cell .nn-dendrites{fill:none;stroke:#8be4b7;stroke-width:.9;stroke-linecap:round;stroke-linejoin:round;opacity:.83}
+.view-neural .rg-canvas .nn-cell .nn-soma-halo{fill:#68c995!important;fill-opacity:.08!important;stroke:#57ad89!important;stroke-width:.65!important;stroke-opacity:.65!important}
+.view-neural .rg-canvas .nn-cell .nn-soma{fill:#143a2b!important;stroke:#9be5be!important;stroke-width:1.35!important}
+.view-neural .rg-canvas .nn-cell.nn-major .nn-soma{fill:#38634a!important;stroke:#d5dc9a!important;stroke-width:1.55!important}
+.view-neural .rg-canvas .nn-cell .nn-nucleus{fill:#c4f6da!important;stroke:none!important}
+.view-neural .rg-canvas .nn-cell .sls-graph-ring{pointer-events:none!important;opacity:.57!important;stroke-width:1!important;filter:none!important}
+.view-neural .rg-canvas .nn-cell .nn-code{fill:#ddf7e7!important;font:700 14px ui-monospace,Consolas,monospace!important;letter-spacing:.1px!important;text-anchor:middle;paint-order:stroke fill;stroke:#071710;stroke-width:3px;stroke-linejoin:round}
+.view-neural .rg-canvas .nn-cell.nn-uncoded .nn-soma{stroke-dasharray:2 2}
+.view-neural .nn-cells.nn-inspecting .nn-cell:not(.nn-selected):not(.nn-linked){opacity:.22}
+.view-neural .rg-canvas .nn-cell.nn-selected .nn-soma,.view-neural .rg-canvas .nn-cell:focus-visible .nn-soma{fill:#4aa776!important;stroke:#edfff3!important;stroke-width:2.8!important;filter:drop-shadow(0 0 5px #69e49f)!important}
+.view-neural .rg-canvas .nn-cell.nn-linked .nn-soma{stroke:#baffd4!important;stroke-width:2!important}
+.view-neural .nn-cell:focus{outline:none}
+@media (max-width:650px){.view-neural .rg-canvas-wrap .rg-canvas{height:auto!important;aspect-ratio:1600/1700;min-height:0!important}.view-neural.nn-detail-mode .rg-canvas-wrap .rg-canvas{min-width:920px!important}}
+@media (prefers-reduced-motion:reduce){.view-neural .nn-net,.view-neural .nn-cell{transition:none!important}.view-neural .nn-net.nn-live .nn-signal{animation:none!important}}

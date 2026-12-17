@@ -13,7 +13,7 @@
    document.dispatchEvent(new CustomEvent('luxdot:research-clear'));
   }
   document.addEventListener('keydown',e=>{
-   if(e.key==='Escape'&&(document.getElementById('luxResearchHover')?.classList.contains('is-open')||svg.querySelector('.pcb-selected')||detail.textContent.trim())){
+   if(e.key==='Escape'&&(document.getElementById('luxResearchHover')?.classList.contains('is-open')||svg.querySelector('.pcb-selected,.nn-selected')||detail.textContent.trim())){
     e.preventDefault();clear();
    }
   });
