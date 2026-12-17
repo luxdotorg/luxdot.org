@@ -21,3 +21,7 @@ Activate GI00 and 20 child dossiers: GI01–GI14 and GI16–GI21. GI15 and GI22 
 ## AU00 activated — 2026-12-17
 
 AU00 is an organizational parent for 21 child dossiers (16 archaeological/methodological, two geophysical, three historical/religious claims). Activate the positively identified draft codes AU01, AU02, AS01 and AS02; allocate unused codes for other subjects. AU03, AS03 and other reserved IDs remain reserved. AU05 and AM01 retain their prior assignments and are cross-linked, not duplicated. PG02/PG03 belong to general science; RE04 is a rejected physical claim, while DF09/DF10 document traditions rather than physical sites. The atlas depth control is discrete and non-linear; no unsupported numeric depths or coordinates are assigned.
+
+## SS00 activated — 2026-12-18
+
+SS (Society / Human Systems) identifies the organizational parent SS00 and the family and child protection dossier SS01. The other eight members retain the domain-first convention: YE02 (Education & upbringing), JG03 (Justice & legal systems), MG01 (Physical & mental health), EG01 (Economy & resource distribution), DC02 (Religions & religious institutions), VM05 (Media & public awareness), IG01 (Politics & governance), TG01 (AI & humanity’s future). SLS tags retain cross-domain connections. Links are comparative questions, not established causal relationships. Initial source review, no field outcome data or ranking. Native page content is Arabic and English; other interface languages fall back to English.

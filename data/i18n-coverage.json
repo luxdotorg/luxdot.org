@@ -3098,5 +3098,65 @@
     "native": [
       "ar"
     ]
+  },
+  "human-systems-lab.html": {
+    "native": [
+      "ar",
+      "en"
+    ]
+  },
+  "hsl-education.html": {
+    "native": [
+      "ar",
+      "en"
+    ]
+  },
+  "hsl-justice.html": {
+    "native": [
+      "ar",
+      "en"
+    ]
+  },
+  "hsl-health.html": {
+    "native": [
+      "ar",
+      "en"
+    ]
+  },
+  "hsl-economy.html": {
+    "native": [
+      "ar",
+      "en"
+    ]
+  },
+  "hsl-family.html": {
+    "native": [
+      "ar",
+      "en"
+    ]
+  },
+  "hsl-belief.html": {
+    "native": [
+      "ar",
+      "en"
+    ]
+  },
+  "hsl-media.html": {
+    "native": [
+      "ar",
+      "en"
+    ]
+  },
+  "hsl-governance.html": {
+    "native": [
+      "ar",
+      "en"
+    ]
+  },
+  "hsl-ai.html": {
+    "native": [
+      "ar",
+      "en"
+    ]
   }
 }

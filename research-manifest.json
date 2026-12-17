@@ -6013,5 +6013,405 @@
     "lki": "AU00",
     "cluster": "AU00",
     "epistemic_scope": "Educational depth schematic and annotated index; archaeology, scientific measurements and traditions are separate layers"
+  },
+  "human-systems-lab.html": {
+    "id": "human-systems-lab.html",
+    "title": "مختبر النظم الإنسانية · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 0,
+    "source_class_suggestions": {
+      "institutional reference": 0
+    },
+    "internal_connections": 9,
+    "related": [
+      {
+        "id": "hsl-education.html",
+        "title": "التعليم والتربية",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "hsl-justice.html",
+        "title": "القضاء والعدالة",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "hsl-health.html",
+        "title": "الصحة الجسدية والنفسية",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "hsl-economy.html",
+        "title": "الاقتصاد وتوزيع الموارد",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "hsl-family.html",
+        "title": "الأسرة وحماية الأطفال",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "hsl-belief.html",
+        "title": "الأديان والمؤسسات الدينية",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "hsl-media.html",
+        "title": "الإعلام وتأثيره على الوعي",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "hsl-governance.html",
+        "title": "السياسة والحوكمة",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "hsl-ai.html",
+        "title": "الذكاء الاصطناعي ومستقبل الإنسان",
+        "relationship": "cluster-child"
+      }
+    ],
+    "lki": "SS00",
+    "cluster": "SS00",
+    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings."
+  },
+  "hsl-education.html": {
+    "id": "hsl-education.html",
+    "title": "التعليم والتربية · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 1,
+    "source_class_suggestions": {
+      "institutional reference": 1
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "human-systems-lab.html",
+        "title": "مختبر النظم الإنسانية",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "hsl-family.html",
+        "title": "الأسرة وحماية الأطفال",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hsl-health.html",
+        "title": "الصحة الجسدية والنفسية",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hsl-media.html",
+        "title": "الإعلام وتأثيره على الوعي",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hsl-ai.html",
+        "title": "الذكاء الاصطناعي ومستقبل الإنسان",
+        "relationship": "thematic-comparison"
+      }
+    ],
+    "lki": "YE02",
+    "cluster": "SS00",
+    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings."
+  },
+  "hsl-justice.html": {
+    "id": "hsl-justice.html",
+    "title": "القضاء والعدالة · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 1,
+    "source_class_suggestions": {
+      "institutional reference": 1
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "human-systems-lab.html",
+        "title": "مختبر النظم الإنسانية",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "hsl-governance.html",
+        "title": "السياسة والحوكمة",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hsl-family.html",
+        "title": "الأسرة وحماية الأطفال",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hsl-economy.html",
+        "title": "الاقتصاد وتوزيع الموارد",
+        "relationship": "thematic-comparison"
+      }
+    ],
+    "lki": "JG03",
+    "cluster": "SS00",
+    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings."
+  },
+  "hsl-health.html": {
+    "id": "hsl-health.html",
+    "title": "الصحة الجسدية والنفسية · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 1,
+    "source_class_suggestions": {
+      "institutional reference": 1
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "human-systems-lab.html",
+        "title": "مختبر النظم الإنسانية",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "hsl-family.html",
+        "title": "الأسرة وحماية الأطفال",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hsl-economy.html",
+        "title": "الاقتصاد وتوزيع الموارد",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hsl-education.html",
+        "title": "التعليم والتربية",
+        "relationship": "thematic-comparison"
+      }
+    ],
+    "lki": "MG01",
+    "cluster": "SS00",
+    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings."
+  },
+  "hsl-economy.html": {
+    "id": "hsl-economy.html",
+    "title": "الاقتصاد وتوزيع الموارد · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 1,
+    "source_class_suggestions": {
+      "institutional reference": 1
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "human-systems-lab.html",
+        "title": "مختبر النظم الإنسانية",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "hsl-health.html",
+        "title": "الصحة الجسدية والنفسية",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hsl-governance.html",
+        "title": "السياسة والحوكمة",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hsl-education.html",
+        "title": "التعليم والتربية",
+        "relationship": "thematic-comparison"
+      }
+    ],
+    "lki": "EG01",
+    "cluster": "SS00",
+    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings."
+  },
+  "hsl-family.html": {
+    "id": "hsl-family.html",
+    "title": "الأسرة وحماية الأطفال · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 1,
+    "source_class_suggestions": {
+      "institutional reference": 1
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "human-systems-lab.html",
+        "title": "مختبر النظم الإنسانية",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "hsl-justice.html",
+        "title": "القضاء والعدالة",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hsl-health.html",
+        "title": "الصحة الجسدية والنفسية",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hsl-education.html",
+        "title": "التعليم والتربية",
+        "relationship": "thematic-comparison"
+      }
+    ],
+    "lki": "SS01",
+    "cluster": "SS00",
+    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings."
+  },
+  "hsl-belief.html": {
+    "id": "hsl-belief.html",
+    "title": "الأديان والمؤسسات الدينية · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 1,
+    "source_class_suggestions": {
+      "institutional reference": 1
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "human-systems-lab.html",
+        "title": "مختبر النظم الإنسانية",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "hsl-media.html",
+        "title": "الإعلام وتأثيره على الوعي",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hsl-education.html",
+        "title": "التعليم والتربية",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hsl-governance.html",
+        "title": "السياسة والحوكمة",
+        "relationship": "thematic-comparison"
+      }
+    ],
+    "lki": "DC02",
+    "cluster": "SS00",
+    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings."
+  },
+  "hsl-media.html": {
+    "id": "hsl-media.html",
+    "title": "الإعلام وتأثيره على الوعي · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 1,
+    "source_class_suggestions": {
+      "institutional reference": 1
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "human-systems-lab.html",
+        "title": "مختبر النظم الإنسانية",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "hsl-education.html",
+        "title": "التعليم والتربية",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hsl-belief.html",
+        "title": "الأديان والمؤسسات الدينية",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hsl-ai.html",
+        "title": "الذكاء الاصطناعي ومستقبل الإنسان",
+        "relationship": "thematic-comparison"
+      }
+    ],
+    "lki": "VM05",
+    "cluster": "SS00",
+    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings."
+  },
+  "hsl-governance.html": {
+    "id": "hsl-governance.html",
+    "title": "السياسة والحوكمة · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 1,
+    "source_class_suggestions": {
+      "institutional reference": 1
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "human-systems-lab.html",
+        "title": "مختبر النظم الإنسانية",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "hsl-justice.html",
+        "title": "القضاء والعدالة",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hsl-economy.html",
+        "title": "الاقتصاد وتوزيع الموارد",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hsl-ai.html",
+        "title": "الذكاء الاصطناعي ومستقبل الإنسان",
+        "relationship": "thematic-comparison"
+      }
+    ],
+    "lki": "IG01",
+    "cluster": "SS00",
+    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings."
+  },
+  "hsl-ai.html": {
+    "id": "hsl-ai.html",
+    "title": "الذكاء الاصطناعي ومستقبل الإنسان · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 1,
+    "source_class_suggestions": {
+      "institutional reference": 1
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "human-systems-lab.html",
+        "title": "مختبر النظم الإنسانية",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "hsl-education.html",
+        "title": "التعليم والتربية",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hsl-media.html",
+        "title": "الإعلام وتأثيره على الوعي",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hsl-governance.html",
+        "title": "السياسة والحوكمة",
+        "relationship": "thematic-comparison"
+      }
+    ],
+    "lki": "TG01",
+    "cluster": "SS00",
+    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings."
   }
 }
