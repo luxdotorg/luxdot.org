@@ -9,7 +9,7 @@ const canonical=new Set();const allPaths=new Set(catalog.map(r=>r[0]));
 for(const [p,c] of Object.entries(data.assignments)){assert(allPaths.has(p),p);assert(/^[A-Z]{2}\d{2}$/.test(c),c);assert(data.subcategories[c.slice(0,2)],c);assert(!data.reserved.includes(c),c);if(data.aliases[p]){assert.equal(c,data.assignments[data.aliases[p]]);assert(!data.aliases[data.aliases[p]])}else{assert(!canonical.has(c),c);canonical.add(c)}}
 for(const [p,r] of Object.entries(manifest))assert.equal(r.lki,data.assignments[p],p);
 const ctx={window:{},document:{readyState:'loading',addEventListener(){},documentElement:{lang:'en'}},location:{origin:'https://luxdot.org',search:'',pathname:'/research.html'},localStorage:{getItem(){return 'en'}},URL,URLSearchParams,Map,Set,console};vm.runInNewContext(src,ctx);
-const api=ctx.window.LuxDotLKI;assert.equal(api.count,canonical.size);assert.equal(api.resolve('ls01').path,'sls-system.html');assert.equal(api.codeFor('/research/global-savior-atlas.html?lang=ar'),'DS00');assert.equal(api.codeFor('https://example.com/sls-system.html'),null);assert(api.search('DP').every(r=>r.code.startsWith('DP')));assert.equal(api.search('LS01').length,1);assert.equal(api.resolve('GI01'),null);
+const api=ctx.window.LuxDotLKI;assert.equal(api.count,canonical.size);assert.equal(api.resolve('ls01').path,'sls-system.html');assert.equal(api.codeFor('/research/global-savior-atlas.html?lang=ar'),'DS00');assert.equal(api.codeFor('https://example.com/sls-system.html'),null);assert(api.search('DP').every(r=>r.code.startsWith('DP')));assert.equal(api.search('LS01').length,1);assert.equal(api.resolve('GI01').path,'island-socotra.html');
 console.log('LKI: '+canonical.size+' unique codes; '+Object.keys(data.aliases).length+' aliases; '+Object.keys(manifest).length+' manifest records validated.');
 
 // RE00 is an explicit organizational cluster, not a renumbering or redesign of LKI.
@@ -19,3 +19,13 @@ assert.equal(api.resolve('RE00').path,'science-unknown-frontier.html');assert.eq
 for(const r of frontier){assert(fs.existsSync(r.id),r.id);assert(/^[A-E]$/.test(r.confidence));if(r.lki!=='RE00')assert(r.related.some(q=>q.id==='science-unknown-frontier.html'));}
 assert.equal(frontier.filter(r=>r.confidence==='E').length,7);
 console.log('RE00: parent + 14 child dossiers; stable identifiers and parent links validated.');
+
+// GI00: only positively identified records have been activated.
+const islands=Object.values(manifest).filter(r=>r.cluster==='GI00');
+assert.equal(islands.length,21);assert.deepEqual(islands.map(r=>r.lki).sort(),Array.from({length:22},(_,i)=>'GI'+String(i).padStart(2,'0')).filter(c=>c!=='GI15'));
+assert.equal(api.resolve('GI00').path,'mysterious-islands-atlas.html');
+for(const c of ['GI15','GI22']){assert(data.reserved.includes(c));assert.equal(api.resolve(c),null);}
+assert.equal(manifest['island-hy-brasil.html'].confidence,'C');
+for(const r of islands){assert(fs.existsSync(r.id),r.id);if(r.lki!=='GI00')assert(r.related.some(q=>q.id==='mysterious-islands-atlas.html'));}
+const atlas=fs.readFileSync('mysterious-islands-atlas.html','utf8');assert.equal((atlas.match(/data-pin="GI\d{2}"/g)||[]).length,19);assert(!atlas.includes('data-pin="GI14"'));assert(!atlas.includes('data-pin="GI15"'));assert(!atlas.includes('data-pin="GI22"'));
+console.log('GI00: 20 child dossiers, 19 geographic markers, 1 cartographic myth, 2 reserved IDs.');

@@ -4046,5 +4046,937 @@
     "lki": "RC01",
     "cluster": "RE00",
     "epistemic_scope": "Documented subject or review, not blanket claim validation"
+  },
+  "mysterious-islands-atlas.html": {
+    "id": "mysterious-islands-atlas.html",
+    "title": "أطلس الجزر الغامضة · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 1,
+    "source_class_suggestions": {
+      "reference leads": 1
+    },
+    "internal_connections": 23,
+    "related": [
+      {
+        "id": "island-socotra.html",
+        "title": "سقطرى",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "island-rapa-nui.html",
+        "title": "رابا نوي",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "island-hashima.html",
+        "title": "هاشيما",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "island-sable.html",
+        "title": "جزيرة سابل",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "island-island-of-dolls.html",
+        "title": "جزيرة الدمى",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "island-java.html",
+        "title": "جاوا",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "island-bikini-atoll.html",
+        "title": "بيكيني",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "island-tarawa.html",
+        "title": "تاراوا",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "island-iwo-to.html",
+        "title": "إيو جيما (إيو تو)",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "island-okinawa.html",
+        "title": "أوكيناوا",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "island-bla-jungfrun.html",
+        "title": "بلو يونغفرون",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "island-hormuz.html",
+        "title": "هرمز",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "island-isle-of-wight.html",
+        "title": "جزيرة وايت",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "island-hy-brasil.html",
+        "title": "هاي براسيل",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "island-daksa.html",
+        "title": "داكسا",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "island-mannar.html",
+        "title": "مانار",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "island-pitcairn.html",
+        "title": "بيتكيرن",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "island-mangareva.html",
+        "title": "مانغاريفا",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "island-borneo.html",
+        "title": "بورنيو",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "island-euboea.html",
+        "title": "إيوبويا",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "history-galaxy.html",
+        "title": "مجرة التاريخ",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "science-unknown-frontier.html",
+        "title": "حدود العلم والمجهول",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "GI00",
+    "cluster": "GI00",
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+  },
+  "island-socotra.html": {
+    "id": "island-socotra.html",
+    "title": "سقطرى · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "mysterious-islands-atlas.html",
+        "title": "أطلس الجزر الغامضة",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "island-hormuz.html",
+        "title": "هرمز",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-borneo.html",
+        "title": "بورنيو",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "GI01",
+    "cluster": "GI00",
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+  },
+  "island-rapa-nui.html": {
+    "id": "island-rapa-nui.html",
+    "title": "رابا نوي · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "mysterious-islands-atlas.html",
+        "title": "أطلس الجزر الغامضة",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "island-pitcairn.html",
+        "title": "بيتكيرن",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-mangareva.html",
+        "title": "مانغاريفا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "GI02",
+    "cluster": "GI00",
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+  },
+  "island-hashima.html": {
+    "id": "island-hashima.html",
+    "title": "هاشيما · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "mysterious-islands-atlas.html",
+        "title": "أطلس الجزر الغامضة",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "island-iwo-to.html",
+        "title": "إيو جيما (إيو تو)",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-okinawa.html",
+        "title": "أوكيناوا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-daksa.html",
+        "title": "داكسا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "GI03",
+    "cluster": "GI00",
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+  },
+  "island-sable.html": {
+    "id": "island-sable.html",
+    "title": "جزيرة سابل · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "mysterious-islands-atlas.html",
+        "title": "أطلس الجزر الغامضة",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "island-isle-of-wight.html",
+        "title": "جزيرة وايت",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-hy-brasil.html",
+        "title": "هاي براسيل",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "GI04",
+    "cluster": "GI00",
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+  },
+  "island-island-of-dolls.html": {
+    "id": "island-island-of-dolls.html",
+    "title": "جزيرة الدمى · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "mysterious-islands-atlas.html",
+        "title": "أطلس الجزر الغامضة",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "island-bla-jungfrun.html",
+        "title": "بلو يونغفرون",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-hy-brasil.html",
+        "title": "هاي براسيل",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "GI05",
+    "cluster": "GI00",
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+  },
+  "island-java.html": {
+    "id": "island-java.html",
+    "title": "جاوا · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "mysterious-islands-atlas.html",
+        "title": "أطلس الجزر الغامضة",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "island-borneo.html",
+        "title": "بورنيو",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-mannar.html",
+        "title": "مانار",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-rapa-nui.html",
+        "title": "رابا نوي",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "GI06",
+    "cluster": "GI00",
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+  },
+  "island-bikini-atoll.html": {
+    "id": "island-bikini-atoll.html",
+    "title": "بيكيني · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "mysterious-islands-atlas.html",
+        "title": "أطلس الجزر الغامضة",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "island-tarawa.html",
+        "title": "تاراوا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-okinawa.html",
+        "title": "أوكيناوا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-daksa.html",
+        "title": "داكسا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "GI07",
+    "cluster": "GI00",
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+  },
+  "island-tarawa.html": {
+    "id": "island-tarawa.html",
+    "title": "تاراوا · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "mysterious-islands-atlas.html",
+        "title": "أطلس الجزر الغامضة",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "island-bikini-atoll.html",
+        "title": "بيكيني",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-iwo-to.html",
+        "title": "إيو جيما (إيو تو)",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-okinawa.html",
+        "title": "أوكيناوا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "GI08",
+    "cluster": "GI00",
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+  },
+  "island-iwo-to.html": {
+    "id": "island-iwo-to.html",
+    "title": "إيو جيما (إيو تو) · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 1,
+    "source_class_suggestions": {
+      "reference leads": 1
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "mysterious-islands-atlas.html",
+        "title": "أطلس الجزر الغامضة",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "island-hashima.html",
+        "title": "هاشيما",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-tarawa.html",
+        "title": "تاراوا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-okinawa.html",
+        "title": "أوكيناوا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "GI09",
+    "cluster": "GI00",
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+  },
+  "island-okinawa.html": {
+    "id": "island-okinawa.html",
+    "title": "أوكيناوا · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "mysterious-islands-atlas.html",
+        "title": "أطلس الجزر الغامضة",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "island-hashima.html",
+        "title": "هاشيما",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-iwo-to.html",
+        "title": "إيو جيما (إيو تو)",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-java.html",
+        "title": "جاوا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "GI10",
+    "cluster": "GI00",
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+  },
+  "island-bla-jungfrun.html": {
+    "id": "island-bla-jungfrun.html",
+    "title": "بلو يونغفرون · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "mysterious-islands-atlas.html",
+        "title": "أطلس الجزر الغامضة",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "island-island-of-dolls.html",
+        "title": "جزيرة الدمى",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-hy-brasil.html",
+        "title": "هاي براسيل",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-isle-of-wight.html",
+        "title": "جزيرة وايت",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "GI11",
+    "cluster": "GI00",
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+  },
+  "island-hormuz.html": {
+    "id": "island-hormuz.html",
+    "title": "هرمز · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "mysterious-islands-atlas.html",
+        "title": "أطلس الجزر الغامضة",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "island-socotra.html",
+        "title": "سقطرى",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-mannar.html",
+        "title": "مانار",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "GI12",
+    "cluster": "GI00",
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+  },
+  "island-isle-of-wight.html": {
+    "id": "island-isle-of-wight.html",
+    "title": "جزيرة وايت · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "mysterious-islands-atlas.html",
+        "title": "أطلس الجزر الغامضة",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "island-sable.html",
+        "title": "جزيرة سابل",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-bla-jungfrun.html",
+        "title": "بلو يونغفرون",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-euboea.html",
+        "title": "إيوبويا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "GI13",
+    "cluster": "GI00",
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+  },
+  "island-hy-brasil.html": {
+    "id": "island-hy-brasil.html",
+    "title": "هاي براسيل · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "C",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "mysterious-islands-atlas.html",
+        "title": "أطلس الجزر الغامضة",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "island-sable.html",
+        "title": "جزيرة سابل",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-bla-jungfrun.html",
+        "title": "بلو يونغفرون",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-island-of-dolls.html",
+        "title": "جزيرة الدمى",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "GI14",
+    "cluster": "GI00",
+    "epistemic_scope": "Documented cartographic folklore only; no verified geographic site"
+  },
+  "island-daksa.html": {
+    "id": "island-daksa.html",
+    "title": "داكسا · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "mysterious-islands-atlas.html",
+        "title": "أطلس الجزر الغامضة",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "island-hashima.html",
+        "title": "هاشيما",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-bikini-atoll.html",
+        "title": "بيكيني",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-iwo-to.html",
+        "title": "إيو جيما (إيو تو)",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "GI16",
+    "cluster": "GI00",
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+  },
+  "island-mannar.html": {
+    "id": "island-mannar.html",
+    "title": "مانار · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "mysterious-islands-atlas.html",
+        "title": "أطلس الجزر الغامضة",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "island-java.html",
+        "title": "جاوا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-hormuz.html",
+        "title": "هرمز",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-socotra.html",
+        "title": "سقطرى",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "GI17",
+    "cluster": "GI00",
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+  },
+  "island-pitcairn.html": {
+    "id": "island-pitcairn.html",
+    "title": "بيتكيرن · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "mysterious-islands-atlas.html",
+        "title": "أطلس الجزر الغامضة",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "island-mangareva.html",
+        "title": "مانغاريفا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-rapa-nui.html",
+        "title": "رابا نوي",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "GI18",
+    "cluster": "GI00",
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+  },
+  "island-mangareva.html": {
+    "id": "island-mangareva.html",
+    "title": "مانغاريفا · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "mysterious-islands-atlas.html",
+        "title": "أطلس الجزر الغامضة",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "island-pitcairn.html",
+        "title": "بيتكيرن",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-rapa-nui.html",
+        "title": "رابا نوي",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "GI19",
+    "cluster": "GI00",
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+  },
+  "island-borneo.html": {
+    "id": "island-borneo.html",
+    "title": "بورنيو · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "mysterious-islands-atlas.html",
+        "title": "أطلس الجزر الغامضة",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "island-java.html",
+        "title": "جاوا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-socotra.html",
+        "title": "سقطرى",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "GI20",
+    "cluster": "GI00",
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+  },
+  "island-euboea.html": {
+    "id": "island-euboea.html",
+    "title": "إيوبويا · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "mysterious-islands-atlas.html",
+        "title": "أطلس الجزر الغامضة",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "island-isle-of-wight.html",
+        "title": "جزيرة وايت",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-okinawa.html",
+        "title": "أوكيناوا",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "island-mannar.html",
+        "title": "مانار",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "methodological"
+      }
+    ],
+    "lki": "GI21",
+    "cluster": "GI00",
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
   }
 }
