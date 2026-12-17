@@ -11,3 +11,11 @@ for(const [p,r] of Object.entries(manifest))assert.equal(r.lki,data.assignments[
 const ctx={window:{},document:{readyState:'loading',addEventListener(){},documentElement:{lang:'en'}},location:{origin:'https://luxdot.org',search:'',pathname:'/research.html'},localStorage:{getItem(){return 'en'}},URL,URLSearchParams,Map,Set,console};vm.runInNewContext(src,ctx);
 const api=ctx.window.LuxDotLKI;assert.equal(api.count,canonical.size);assert.equal(api.resolve('ls01').path,'sls-system.html');assert.equal(api.codeFor('/research/global-savior-atlas.html?lang=ar'),'DS00');assert.equal(api.codeFor('https://example.com/sls-system.html'),null);assert(api.search('DP').every(r=>r.code.startsWith('DP')));assert.equal(api.search('LS01').length,1);assert.equal(api.resolve('GI01'),null);
 console.log('LKI: '+canonical.size+' unique codes; '+Object.keys(data.aliases).length+' aliases; '+Object.keys(manifest).length+' manifest records validated.');
+
+// RE00 is an explicit organizational cluster, not a renumbering or redesign of LKI.
+const frontier=Object.values(manifest).filter(r=>r.cluster==='RE00');
+assert.equal(frontier.length,15);assert.deepEqual(frontier.map(r=>r.lki).sort(),['RE00','RE01','RE02','RE03','RM01','RM02','PH01','PH02','PH03','RP01','RP02','RP03','RP04','DF08','RC01'].sort());
+assert.equal(api.resolve('RE00').path,'science-unknown-frontier.html');assert.equal(api.resolve('RE01').path,'luxdot-hypothesis-philadelphia.html');assert.equal(api.resolve('PH01').path,'nikola-tesla.html');
+for(const r of frontier){assert(fs.existsSync(r.id),r.id);assert(/^[A-E]$/.test(r.confidence));if(r.lki!=='RE00')assert(r.related.some(q=>q.id==='science-unknown-frontier.html'));}
+assert.equal(frontier.filter(r=>r.confidence==='E').length,7);
+console.log('RE00: parent + 14 child dossiers; stable identifiers and parent links validated.');

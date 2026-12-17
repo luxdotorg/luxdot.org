@@ -1469,7 +1469,7 @@
     "source_class_suggestions": {
       "E? · research lead / external": 2
     },
-    "internal_connections": 2,
+    "internal_connections": 3,
     "related": [
       {
         "id": "research.html",
@@ -1478,6 +1478,11 @@
       {
         "id": "science-galaxy.html",
         "title": "مجرة العلوم · LuxDot"
+      },
+      {
+        "id": "science-unknown-frontier.html",
+        "title": "حدود العلم والمجهول",
+        "relationship": "thematic-or-methodological"
       }
     ],
     "lki": "PH05"
@@ -1689,7 +1694,7 @@
     "confidence": "not-assigned",
     "external_sources": 0,
     "source_class_suggestions": {},
-    "internal_connections": 5,
+    "internal_connections": 6,
     "related": [
       {
         "id": "research.html",
@@ -1710,6 +1715,11 @@
       {
         "id": "psychoactive-substances.html",
         "title": "المواد ذات التأثير النفسي · LuxDot"
+      },
+      {
+        "id": "science-unknown-frontier.html",
+        "title": "حدود العلم والمجهول",
+        "relationship": "thematic-or-methodological"
       }
     ],
     "lki": "PA00"
@@ -3366,5 +3376,675 @@
       }
     ],
     "lki": "GH03"
+  },
+  "science-unknown-frontier.html": {
+    "id": "science-unknown-frontier.html",
+    "title": "حدود العلم والمجهول · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 16,
+    "related": [
+      {
+        "id": "luxdot-hypothesis-philadelphia.html",
+        "title": "تجربة فيلادلفيا المزعومة",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "nikola-tesla.html",
+        "title": "نيكولا تسلا",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "chronovisor.html",
+        "title": "الكرونوفايزر: آلة مشاهدة الماضي المزعومة",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "project-pegasus-claim.html",
+        "title": "مشروع بيغاسوس المزعوم",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "majorana-disappearance.html",
+        "title": "اختفاء إيتوري ماجورانا",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "ettore-majorana.html",
+        "title": "إيتوري ماجورانا: الفيزياء والسيرة",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "neutrino-frontier.html",
+        "title": "النيوترينو: الجسيم الخفي وحدود القياس",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "john-dee-research.html",
+        "title": "جون دي: الرياضيات والمرآة والرواية",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "edgar-cayce-research.html",
+        "title": "إدغار كايسي: أرشيف القراءات",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "wolf-messing-research.html",
+        "title": "وولف ميسينغ: العرض المسرحي والتخاطر المزعوم",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "telepathy-evidence.html",
+        "title": "التخاطر: اختبار نقل المعلومة",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "clairvoyance-evidence.html",
+        "title": "الاستبصار والمشاهدة عن بعد",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "ningyo-folklore.html",
+        "title": "النينغيو اليابانية: الإنسان السمكة",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "quantum-entanglement.html",
+        "title": "التشابك الكمومي",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "science-galaxy.html",
+        "title": "مجرة العلوم",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "RE00",
+    "cluster": "RE00",
+    "epistemic_scope": "Documented subject or review, not blanket claim validation"
+  },
+  "luxdot-hypothesis-philadelphia.html": {
+    "id": "luxdot-hypothesis-philadelphia.html",
+    "title": "تجربة فيلادلفيا المزعومة · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "E",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 6,
+    "related": [
+      {
+        "id": "science-unknown-frontier.html",
+        "title": "حدود العلم والمجهول",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "nikola-tesla.html",
+        "title": "نيكولا تسلا",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "chronovisor.html",
+        "title": "الكرونوفايزر: آلة مشاهدة الماضي المزعومة",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "project-pegasus-claim.html",
+        "title": "مشروع بيغاسوس المزعوم",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "quantum-entanglement.html",
+        "title": "التشابك الكمومي",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "RE01",
+    "cluster": "RE00",
+    "epistemic_scope": "Unverified extraordinary claim"
+  },
+  "nikola-tesla.html": {
+    "id": "nikola-tesla.html",
+    "title": "نيكولا تسلا · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "science-unknown-frontier.html",
+        "title": "حدود العلم والمجهول",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "luxdot-hypothesis-philadelphia.html",
+        "title": "تجربة فيلادلفيا المزعومة",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "ettore-majorana.html",
+        "title": "إيتوري ماجورانا: الفيزياء والسيرة",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "PH01",
+    "cluster": "RE00",
+    "epistemic_scope": "Documented subject or review, not blanket claim validation"
+  },
+  "chronovisor.html": {
+    "id": "chronovisor.html",
+    "title": "الكرونوفايزر: آلة مشاهدة الماضي المزعومة · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "E",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "science-unknown-frontier.html",
+        "title": "حدود العلم والمجهول",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "project-pegasus-claim.html",
+        "title": "مشروع بيغاسوس المزعوم",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "luxdot-hypothesis-philadelphia.html",
+        "title": "تجربة فيلادلفيا المزعومة",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "RE02",
+    "cluster": "RE00",
+    "epistemic_scope": "Unverified extraordinary claim"
+  },
+  "project-pegasus-claim.html": {
+    "id": "project-pegasus-claim.html",
+    "title": "مشروع بيغاسوس المزعوم · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "E",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "science-unknown-frontier.html",
+        "title": "حدود العلم والمجهول",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "chronovisor.html",
+        "title": "الكرونوفايزر: آلة مشاهدة الماضي المزعومة",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "luxdot-hypothesis-philadelphia.html",
+        "title": "تجربة فيلادلفيا المزعومة",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "RE03",
+    "cluster": "RE00",
+    "epistemic_scope": "Unverified extraordinary claim"
+  },
+  "majorana-disappearance.html": {
+    "id": "majorana-disappearance.html",
+    "title": "اختفاء إيتوري ماجورانا · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "science-unknown-frontier.html",
+        "title": "حدود العلم والمجهول",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "ettore-majorana.html",
+        "title": "إيتوري ماجورانا: الفيزياء والسيرة",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "neutrino-frontier.html",
+        "title": "النيوترينو: الجسيم الخفي وحدود القياس",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "RM01",
+    "cluster": "RE00",
+    "epistemic_scope": "Documented disappearance; final fate open"
+  },
+  "ettore-majorana.html": {
+    "id": "ettore-majorana.html",
+    "title": "إيتوري ماجورانا: الفيزياء والسيرة · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "science-unknown-frontier.html",
+        "title": "حدود العلم والمجهول",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "majorana-disappearance.html",
+        "title": "اختفاء إيتوري ماجورانا",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "neutrino-frontier.html",
+        "title": "النيوترينو: الجسيم الخفي وحدود القياس",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "nikola-tesla.html",
+        "title": "نيكولا تسلا",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "PH02",
+    "cluster": "RE00",
+    "epistemic_scope": "Documented subject or review, not blanket claim validation"
+  },
+  "neutrino-frontier.html": {
+    "id": "neutrino-frontier.html",
+    "title": "النيوترينو: الجسيم الخفي وحدود القياس · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "A",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "science-unknown-frontier.html",
+        "title": "حدود العلم والمجهول",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "ettore-majorana.html",
+        "title": "إيتوري ماجورانا: الفيزياء والسيرة",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "quantum-entanglement.html",
+        "title": "التشابك الكمومي",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "PH03",
+    "cluster": "RE00",
+    "epistemic_scope": "Documented subject or review, not blanket claim validation"
+  },
+  "john-dee-research.html": {
+    "id": "john-dee-research.html",
+    "title": "جون دي: الرياضيات والمرآة والرواية · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 3,
+    "related": [
+      {
+        "id": "science-unknown-frontier.html",
+        "title": "حدود العلم والمجهول",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "clairvoyance-evidence.html",
+        "title": "الاستبصار والمشاهدة عن بعد",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "RM02",
+    "cluster": "RE00",
+    "epistemic_scope": "Documented subject or review, not blanket claim validation"
+  },
+  "edgar-cayce-research.html": {
+    "id": "edgar-cayce-research.html",
+    "title": "إدغار كايسي: أرشيف القراءات · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "E",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "science-unknown-frontier.html",
+        "title": "حدود العلم والمجهول",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "clairvoyance-evidence.html",
+        "title": "الاستبصار والمشاهدة عن بعد",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "telepathy-evidence.html",
+        "title": "التخاطر: اختبار نقل المعلومة",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "RP01",
+    "cluster": "RE00",
+    "epistemic_scope": "Unverified extraordinary claim"
+  },
+  "wolf-messing-research.html": {
+    "id": "wolf-messing-research.html",
+    "title": "وولف ميسينغ: العرض المسرحي والتخاطر المزعوم · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "E",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "science-unknown-frontier.html",
+        "title": "حدود العلم والمجهول",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "telepathy-evidence.html",
+        "title": "التخاطر: اختبار نقل المعلومة",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "edgar-cayce-research.html",
+        "title": "إدغار كايسي: أرشيف القراءات",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "RP02",
+    "cluster": "RE00",
+    "epistemic_scope": "Unverified extraordinary claim"
+  },
+  "telepathy-evidence.html": {
+    "id": "telepathy-evidence.html",
+    "title": "التخاطر: اختبار نقل المعلومة · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "E",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "science-unknown-frontier.html",
+        "title": "حدود العلم والمجهول",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "clairvoyance-evidence.html",
+        "title": "الاستبصار والمشاهدة عن بعد",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "quantum-entanglement.html",
+        "title": "التشابك الكمومي",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "wolf-messing-research.html",
+        "title": "وولف ميسينغ: العرض المسرحي والتخاطر المزعوم",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "RP03",
+    "cluster": "RE00",
+    "epistemic_scope": "Unverified extraordinary claim"
+  },
+  "clairvoyance-evidence.html": {
+    "id": "clairvoyance-evidence.html",
+    "title": "الاستبصار والمشاهدة عن بعد · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "E",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "science-unknown-frontier.html",
+        "title": "حدود العلم والمجهول",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "telepathy-evidence.html",
+        "title": "التخاطر: اختبار نقل المعلومة",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "edgar-cayce-research.html",
+        "title": "إدغار كايسي: أرشيف القراءات",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "john-dee-research.html",
+        "title": "جون دي: الرياضيات والمرآة والرواية",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "RP04",
+    "cluster": "RE00",
+    "epistemic_scope": "Unverified extraordinary claim"
+  },
+  "ningyo-folklore.html": {
+    "id": "ningyo-folklore.html",
+    "title": "النينغيو اليابانية: الإنسان السمكة · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "C",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 3,
+    "related": [
+      {
+        "id": "science-unknown-frontier.html",
+        "title": "حدود العلم والمجهول",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "john-dee-research.html",
+        "title": "جون دي: الرياضيات والمرآة والرواية",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "DF08",
+    "cluster": "RE00",
+    "epistemic_scope": "Documented subject or review, not blanket claim validation"
+  },
+  "extraordinary-claims-lab.html": {
+    "id": "extraordinary-claims-lab.html",
+    "title": "مختبر الادعاءات الاستثنائية · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 13,
+    "related": [
+      {
+        "id": "science-unknown-frontier.html",
+        "title": "حدود العلم والمجهول",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "luxdot-hypothesis-philadelphia.html",
+        "title": "تجربة فيلادلفيا المزعومة",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "chronovisor.html",
+        "title": "الكرونوفايزر: آلة مشاهدة الماضي المزعومة",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "project-pegasus-claim.html",
+        "title": "مشروع بيغاسوس المزعوم",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "majorana-disappearance.html",
+        "title": "اختفاء إيتوري ماجورانا",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "john-dee-research.html",
+        "title": "جون دي: الرياضيات والمرآة والرواية",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "neutrino-frontier.html",
+        "title": "النيوترينو: الجسيم الخفي وحدود القياس",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "edgar-cayce-research.html",
+        "title": "إدغار كايسي: أرشيف القراءات",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "wolf-messing-research.html",
+        "title": "وولف ميسينغ: العرض المسرحي والتخاطر المزعوم",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "telepathy-evidence.html",
+        "title": "التخاطر: اختبار نقل المعلومة",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "clairvoyance-evidence.html",
+        "title": "الاستبصار والمشاهدة عن بعد",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "ningyo-folklore.html",
+        "title": "النينغيو اليابانية: الإنسان السمكة",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "quantum-entanglement.html",
+        "title": "التشابك الكمومي",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "RC01",
+    "cluster": "RE00",
+    "epistemic_scope": "Documented subject or review, not blanket claim validation"
   }
 }
