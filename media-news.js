@@ -13,45 +13,84 @@ const I={
  de:{radar:"LIVE-RADAR",radarTitle:"Erlösertraditionen jetzt",radarNote:"Tradition auswählen. Die Balken zeigen die Dichte aktueller Inhalte, nicht den Wahrheitsgehalt.",home:'Start',research:'Forschung',media:'Medien / Nachrichten',title:'Medien & Nachrichten',lead:'Eine quellenbasierte Beobachtungsebene für aktuelle Videos, Posts und Berichte mit Bezug zur LuxDot-Forschung.',kicker:'KATEGORIE',cat:'Der Erlöser · aktueller Diskurs',catlead:'Was derzeit über Messias, Mahdi, Wiederkunft, Kalki und andere Erlösertraditionen gesagt wird. Aufnahme dokumentiert Verbreitung und beweist keine erfüllte Prophezeiung.',atlas:'Erlöser-Atlas öffnen ↗',allBeliefs:'Alle Traditionen',allTypes:'Alle Medien',allStatus:'Alle Status',search:'Suchen…',source:'Quelle ↗',researchBtn:'Forschung',results:'Einträge',updated:'Aktualisiert'},
  tr:{radar:"CANLI RADAR",radarTitle:"Güncel kurtarıcı gelenekleri",radarNote:"Filtrelemek için bir gelenek seçin. Çubuklar güncel içerik yoğunluğunu gösterir, iddianın doğruluğunu değil.",home:'Ana sayfa',research:'Araştırma',media:'Medya / Haberler',title:'Medya & Haberler',lead:'LuxDot araştırmalarıyla bağlantılı güncel video, gönderi ve haberler için kaynaklı izleme katmanı.',kicker:'KATEGORİ',cat:'Kurtarıcı · güncel söylem',catlead:'Mesih, Mehdi, İkinci Geliş, Kalki ve diğer kurtarıcı gelenekleri hakkında bugün söylenenler. Buraya dahil edilmek bir kehanetin gerçekleştiğini kanıtlamaz.',atlas:'Kurtarıcı Atlasını aç ↗',allBeliefs:'Tüm gelenekler',allTypes:'Tüm medya',allStatus:'Tüm durumlar',search:'Ara…',source:'Kaynak ↗',researchBtn:'Araştırma',results:'öğe',updated:'Güncellendi'}
 };
-const fallback=I.en;
-let data=[], beliefs={}, editorialNote={}, lang='en';
-function L(o){return typeof o==='string'?o:(o?.[lang]||o?.en||o?.ar||'')}
-function queryLang(){const q=new URLSearchParams(location.search).get('lang');const s=localStorage.getItem('luxdot.lang');return SUP.includes(q)?q:SUP.includes(s)?s:'en'}
-function setLang(l){lang=SUP.includes(l)?l:'en';localStorage.setItem('luxdot.lang',lang);document.documentElement.lang=lang;document.documentElement.dir=['ar','he'].includes(lang)?'rtl':'ltr';const t=I[lang]||fallback;
- const nh=$('[data-label="home"]'),nr=$('[data-label="research"]'),nm=$('[data-label="media"]');if(nh)nh.textContent=t.home;if(nr)nr.textContent=t.research;if(nm)nm.textContent=t.media;
- $('#pageTitle').textContent=t.title;$('#radarKicker').textContent=t.radar;$('#radarTitle').textContent=t.radarTitle;$('#radarNote').textContent=t.radarNote;$('#editorialNote').textContent=L(editorialNote);$('#pageLead').textContent=t.lead;$('#categoryKicker').textContent=t.kicker;$('#categoryTitle').textContent=t.cat;$('#categoryLead').textContent=t.catlead;$('#atlasLink').textContent=t.atlas;$('#mediaSearch').placeholder=t.search;
- $('#beliefFilter').options[0].textContent=t.allBeliefs;$('#typeFilter').options[0].textContent=t.allTypes;$('#stanceFilter').options[0].textContent=t.allStatus;
- ['home.html','research.html','savior-atlas.html'].forEach((f,i)=>{const a=i===0?$('[data-label="home"]'):i===1?$('[data-label="research"]'):$('#atlasLink');if(a)a.href=f+'?lang='+lang});
- const ml=$('#mediaLang');if(ml)ml.value=lang;renderOptions();render();
-}
 
-function renderRadar(){
- const rail=$('#beliefRail');if(!rail)return;rail.innerHTML='';const bf=$('#beliefFilter');
- Object.entries(beliefs).forEach(([key,b])=>{
-   const count=data.filter(x=>x.belief===key).length,btn=document.createElement('button');btn.className='belief-node'+(bf.value===key?' active':'');btn.type='button';
-   btn.innerHTML=`<div class="belief-node-top"><span class="belief-icon">${b.icon||'✦'}</span><span class="belief-count">${count}</span></div><b>${L(b.label)}</b><span class="heat">${[1,2,3,4,5].map(i=>`<i class="${i<=Number(b.heat||1)?'on':''}"></i>`).join('')}</span>`;
-   btn.onclick=()=>{bf.value=bf.value===key?'all':key;render();};rail.append(btn);
+const fallback=I.en;
+const more={
+ ar:{heading:'فترة الرصد',period:'الفترة',recent:'التحديث الأخير',all:'كل المواد',archive:'الأرشيف السابق (بما فيه غير المؤرخ)',newest:'الأحدث أولاً',oldest:'الأقدم أولاً',items:'مواد في الفترة',videos:'فيديو يوتيوب',traditions:'تقاليد ممثلة',radarNote:'الأعداد والشرائط تعكس المواد المفهرسة في الفترة المحددة فقط، وليست قياساً لانتشار الخطاب على الإنترنت أو صحته. اضغط للتصفية.',radarTitle:'خريطة مواد الرصد',watch:'شاهد هنا',youtube:'يوتيوب ↗',publisher:'صفحة الناشر ↗',metadata:'تاريخ النشر أو الرفع · العنوان ووصف الناشر، لا مراجعة كاملة للمقطع',review:'تاريخ النشر · استناداً إلى صفحة الناشر',empty:'لا توجد مواد تطابق هذه الفلاتر.',failure:'تعذّر تحميل المرصد. يرجى تحديث الصفحة.',search:'ابحث بالاسم أو المصدر أو الادعاء…',allRange:'جميع الفترات',archiveRange:'قبل فترة التحديث، أو غير مؤرخة'},
+ en:{heading:'Monitoring period',period:'Period',recent:'Latest update',all:'All items',archive:'Previous archive (including undated)',newest:'Newest first',oldest:'Oldest first',items:'Items in period',videos:'YouTube videos',traditions:'Traditions represented',radarNote:'Counts and bars reflect indexed items in the selected period only, not internet-wide prevalence or truth. Select a tradition to filter.',radarTitle:'Monitoring coverage',watch:'Watch here',youtube:'YouTube ↗',publisher:'Publisher page ↗',metadata:'Publication/upload date · publisher title and description, not a full recording review',review:'Publication date · based on publisher page',empty:'No items match these filters.',failure:'Could not load the monitor. Please refresh.',search:'Search name, source or claim…',allRange:'All periods',archiveRange:'Before the latest update, or undated'},
+ nl:{heading:'Monitorperiode',period:'Periode',recent:'Laatste update',all:'Alle items',archive:'Eerder archief (ook ongedateerd)',newest:'Nieuwste eerst',oldest:'Oudste eerst',items:'Items in periode',videos:'YouTube-video’s',traditions:'Vertegenwoordigde tradities',radarNote:'Aantallen en balken tonen alleen geïndexeerde items binnen de gekozen periode, niet de verspreiding online of de waarheid. Kies een traditie om te filteren.',radarTitle:'Dekking van de monitor',watch:'Bekijk hier',youtube:'YouTube ↗',publisher:'Pagina van uitgever ↗',metadata:'Publicatie-/uploaddatum · titel en beschrijving van uitgever, geen volledige beoordeling',review:'Publicatiedatum · gebaseerd op uitgeverspagina',empty:'Geen items gevonden.',failure:'Monitor kon niet worden geladen. Vernieuw de pagina.',search:'Zoek op naam, bron of bewering…',allRange:'Alle perioden',archiveRange:'Vóór de laatste update, of ongedateerd'}
+};
+let data=[],beliefs={},editorialNote={},windowRange={from:'2026-08-21',to:'2026-12-17'},updated='',lang='en',loaded=false;
+const L=o=>typeof o==='string'?o:(o?.[lang]||o?.en||o?.ar||'');
+const T=()=>({...fallback,...I[lang],...more.en,...(more[lang]||{})});
+function queryLang(){const q=new URLSearchParams(location.search).get('lang');let s;try{s=localStorage.getItem('luxdot.lang')}catch{}return SUP.includes(q)?q:SUP.includes(s)?s:'en'}
+function iso(s){return /^\d{4}-\d{2}-\d{2}$/.test(s||'')?s:''}
+function youtubeId(url){
+ try{const u=new URL(url),host=u.hostname.toLowerCase();if(u.protocol!=='https:')return '';let id='';if(['www.youtube.com','youtube.com','m.youtube.com'].includes(host))id=u.pathname==='/watch'?u.searchParams.get('v'):u.pathname.match(/^\/(?:shorts|embed)\/([^/]+)$/)?.[1];else if(host==='youtu.be')id=u.pathname.slice(1);return /^[A-Za-z0-9_-]{11}$/.test(id||'')?id:''}catch{return ''}
+}
+function monthKeys(){const keys=[];let y=Number(windowRange.from.slice(0,4)),m=Number(windowRange.from.slice(5,7));for(let i=0;i<36;i++){const key=y+'-'+String(m).padStart(2,'0');if(key>windowRange.to.slice(0,7))break;keys.push(key);if(++m===13){m=1;y++}}return keys}
+function renderPeriods(){
+ const t=T(),p=$('#periodFilter'),old=p.value||'recent';p.replaceChildren();
+ [['recent',t.recent],['all',t.all],['archive',t.archive],...monthKeys().map(key=>[key,new Intl.DateTimeFormat(lang==='jv'?'id':lang,{month:'long',year:'numeric',calendar:'gregory',timeZone:'UTC'}).format(new Date(key+'-01T12:00:00Z'))])].forEach(([v,label])=>p.add(new Option(label,v)));
+ p.value=[...p.options].some(o=>o.value===old)?old:'recent';
+}
+function isRecent(x){const day=iso(x.published);return Boolean(day&&day>=windowRange.from&&day<=windowRange.to)}
+function periodRows(){const p=$('#periodFilter').value;return data.filter(x=>p==='all'||(p==='archive'?!isRecent(x):isRecent(x)&&(p==='recent'||x.published.startsWith(p))))}
+function setLang(l){lang=SUP.includes(l)?l:'en';try{localStorage.setItem('luxdot.lang',lang)}catch{}document.documentElement.lang=lang;document.documentElement.dir=['ar','he'].includes(lang)?'rtl':'ltr';const t=T();
+ const labels={pageTitle:t.title,radarKicker:t.radar,radarTitle:t.radarTitle,radarNote:t.radarNote,editorialNote:L(editorialNote),pageLead:t.lead,categoryKicker:t.kicker,categoryTitle:t.cat,categoryLead:t.catlead,atlasLink:t.atlas,periodHeading:t.heading,periodLabel:t.period,statItemsLabel:t.items,statVideosLabel:t.videos,statTraditionsLabel:t.traditions};
+ Object.entries(labels).forEach(([id,value])=>$('#'+id).textContent=value);
+ [['home','home.html'],['research','research.html'],['media','media.html']].forEach(([key,href])=>{const a=$('[data-label="'+key+'"]');if(a){a.textContent=t[key];a.href=href+'?lang='+lang}});
+ $('#atlasLink').href='savior-atlas.html?lang='+lang;
+ $('#mediaSearch').placeholder=t.search;$('#mediaSearch').setAttribute('aria-label',t.search);
+ [['beliefFilter',t.allBeliefs],['typeFilter',t.allTypes],['stanceFilter',t.allStatus]].forEach(([id,label])=>{const e=$('#'+id);e.options[0].textContent=label;e.setAttribute('aria-label',label)});
+ $('#sortFilter').options[0].textContent=t.newest;$('#sortFilter').options[1].textContent=t.oldest;$('#sortFilter').setAttribute('aria-label',t.newest+' / '+t.oldest);
+ $('#mediaLang').value=lang;renderPeriods();renderOptions();render();
+}
+function renderRadar(rows){const rail=$('#beliefRail'),bf=$('#beliefFilter');rail.replaceChildren();const counts=Object.entries(beliefs).map(([key,b])=>[key,b,rows.filter(x=>x.belief===key).length]);const max=Math.max(1,...counts.map(x=>x[2]));
+ counts.forEach(([key,b,count])=>{
+ const btn=document.createElement('button');btn.className='belief-node'+(bf.value===key?' active':'');btn.type='button';btn.setAttribute('aria-pressed',String(bf.value===key));
+ const top=document.createElement('div');top.className='belief-node-top';const icon=document.createElement('span');icon.className='belief-icon';icon.textContent=b.icon||'✦';const n=document.createElement('span');n.className='belief-count';n.textContent=count;top.append(icon,n);
+ const title=document.createElement('b');title.textContent=L(b.label);const bar=document.createElement('span');bar.className='heat';bar.setAttribute('aria-hidden','true');for(let i=1;i<=5;i++){const seg=document.createElement('i');if(i<=Math.ceil(count/max*5))seg.className='on';bar.append(seg)}
+ btn.append(top,title,bar);btn.onclick=()=>{bf.value=bf.value===key?'all':key;render();};rail.append(btn)
  });
 }
-
-function unique(k){return [...new Set(data.map(x=>x[k]))].sort()}
-function renderOptions(){
- const bf=$('#beliefFilter'),tf=$('#typeFilter'),sf=$('#stanceFilter');
- const old=[bf.value,tf.value,sf.value];
- bf.length=tf.length=sf.length=1;
- unique('belief').forEach(v=>bf.add(new Option(L(data.find(x=>x.belief===v).belief_label),v)));
- unique('type').forEach(v=>tf.add(new Option(L(data.find(x=>x.type===v).type_label),v)));
- unique('status').forEach(v=>sf.add(new Option(L(data.find(x=>x.status===v).status_label),v)));
- [bf,tf,sf].forEach((e,i)=>{if([...e.options].some(o=>o.value===old[i]))e.value=old[i]});
+function renderOptions(){const bf=$('#beliefFilter'),tf=$('#typeFilter'),sf=$('#stanceFilter'),old=[bf.value,tf.value,sf.value];bf.length=tf.length=sf.length=1;
+ Object.entries(beliefs).forEach(([v,b])=>bf.add(new Option(L(b.label),v)));
+ for(const [el,k] of [[tf,'type'],[sf,'status']]){[...new Set(data.map(x=>x[k]))].sort().forEach(v=>{const item=data.find(x=>x[k]===v);el.add(new Option(L(item[k+'_label']),v))})}
+ [bf,tf,sf].forEach((el,i)=>{if([...el.options].some(o=>o.value===old[i]))el.value=old[i]})
+}
+function videoPreview(node,id,title,t){
+ node.hidden=false;const btn=document.createElement('button');btn.className='media-watch';btn.type='button';btn.setAttribute('aria-label',t.watch+': '+title);
+ const img=document.createElement('img');img.src='https://i.ytimg.com/vi/'+id+'/hqdefault.jpg';img.alt='';img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';img.onerror=()=>img.hidden=true;
+ const play=document.createElement('span');play.className='play-icon';play.setAttribute('aria-hidden','true');play.textContent='▶';const label=document.createElement('span');label.className='play-overlay';label.textContent=t.watch;
+ btn.append(img,play,label);node.append(btn);
+ btn.onclick=()=>{const iframe=document.createElement('iframe');iframe.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=0&rel=0';iframe.title=title;iframe.allow='encrypted-media; picture-in-picture; fullscreen';iframe.allowFullscreen=true;iframe.referrerPolicy='strict-origin-when-cross-origin';node.replaceChildren(iframe);iframe.focus()};
 }
 function render(){
- const q=$('#mediaSearch').value.trim().toLowerCase(), b=$('#beliefFilter').value, ty=$('#typeFilter').value, st=$('#stanceFilter').value;
- const rows=data.filter(x=>(b==='all'||x.belief===b)&&(ty==='all'||x.type===ty)&&(st==='all'||x.status===st)&&(!q||[L(x.title),L(x.claim),L(x.source),L(x.belief_label)].join(' ').toLowerCase().includes(q)));
- const g=$('#mediaGrid');g.innerHTML='';const t=I[lang]||fallback;renderRadar();
- rows.forEach(x=>{const n=$('#mediaCardTemplate').content.cloneNode(true);const card=n.querySelector('.media-card');card.dataset.belief=x.belief;n.querySelector('.belief-pill').textContent=L(x.belief_label);n.querySelector('.type-pill').textContent=L(x.type_label);n.querySelector('h3').textContent=L(x.title);n.querySelector('.claim').textContent=L(x.claim);n.querySelector('.source-line').textContent=`${L(x.source)} · ${x.published||''}`;const sp=n.querySelector('.status-pill');sp.textContent=L(x.status_label);sp.dataset.status=x.status;const r=n.querySelector('.research-link');r.textContent=t.researchBtn;r.href=x.research+'?lang='+lang;const s=n.querySelector('.source-link');s.textContent=t.source;s.href=x.url;g.append(n)});
- $('#resultCount').textContent=`${rows.length} ${t.results}`;$('#updatedAt').textContent=`${t.updated}: ${data.meta_updated||'2026-08-20'}`;
+ if(!loaded)return;
+ const t=T(),q=$('#mediaSearch').value.trim().toLowerCase(),b=$('#beliefFilter').value,ty=$('#typeFilter').value,st=$('#stanceFilter').value,period=$('#periodFilter').value,base=periodRows();
+ $('#periodRange').textContent=period==='all'?t.allRange:period==='archive'?t.archiveRange:period==='recent'?windowRange.from+' — '+windowRange.to:period;
+ $('#statItems').textContent=base.length;$('#statVideos').textContent=base.filter(x=>youtubeId(x.url)).length;$('#statTraditions').textContent=new Set(base.map(x=>x.belief)).size;
+ renderRadar(base);
+ const rows=base.filter(x=>(b==='all'||x.belief===b)&&(ty==='all'||x.type===ty)&&(st==='all'||x.status===st)&&(!q||[x.title,x.claim,x.source,x.belief_label,x.status_label,x.type_label,x.published].flatMap(z=>typeof z==='object'?Object.values(z||{}):[z]).join(' ').toLowerCase().includes(q)));
+ const dir=$('#sortFilter').value==='oldest'?1:-1;rows.sort((a,b)=>{const aDay=iso(a.published),bDay=iso(b.published);return !aDay?(bDay?1:0):!bDay?-1:dir*aDay.localeCompare(bDay)});
+ const g=$('#mediaGrid');g.replaceChildren();
+ rows.forEach(x=>{
+ const n=$('#mediaCardTemplate').content.cloneNode(true),card=n.querySelector('.media-card'),id=youtubeId(x.url);card.dataset.belief=x.belief;
+ n.querySelector('.belief-pill').textContent=L(x.belief_label);n.querySelector('.type-pill').textContent=L(x.type_label);n.querySelector('h3').textContent=L(x.title);n.querySelector('.claim').textContent=L(x.claim);n.querySelector('.source-line').textContent=L(x.source)+' · '+(x.published||'');
+ const basis=n.querySelector('.review-basis');if(x.review_basis){basis.hidden=false;basis.textContent=x.review_basis==='metadata'?t.metadata:t.review}
+ const sp=n.querySelector('.status-pill');sp.textContent=L(x.status_label);sp.dataset.status=x.status;
+ const r=n.querySelector('.research-link');r.textContent=t.researchBtn;r.href=x.research+'?lang='+lang;
+ const s=n.querySelector('.source-link');s.textContent=id?t.youtube:t.source;s.href=x.url;
+ if(x.publisher_url){const p=n.querySelector('.publisher-link');p.hidden=false;p.textContent=t.publisher;p.href=x.publisher_url}
+ if(id)videoPreview(n.querySelector('.media-preview'),id,L(x.title),t);
+ g.append(n);
+ });
+ if(!rows.length){const p=document.createElement('p');p.className='media-empty';p.textContent=t.empty;g.append(p)}
+ $('#resultCount').textContent=rows.length+' '+t.results;$('#updatedAt').textContent=t.updated+': '+updated;
 }
-fetch('data/media-news.json').then(r=>r.json()).then(j=>{data=j.items||[];data.meta_updated=j.updated;beliefs=j.beliefs||{};editorialNote=j.editorial_note||{};lang=queryLang();setLang(lang)}).catch(console.error);
+lang=queryLang();
+fetch('data/media-news.json?v=20261217savior1',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(j=>{data=j.items||[];updated=j.updated;beliefs=j.beliefs||{};editorialNote=j.editorial_note||{};windowRange=j.window||windowRange;loaded=true;setLang(queryLang())}).catch(e=>{console.error(e);$('#mediaGrid').textContent=T().failure});
 $('#mediaLang')?.addEventListener('change',e=>{const u=new URL(location.href);u.searchParams.set('lang',e.target.value);history.replaceState(null,'',u);setLang(e.target.value)});
-['mediaSearch','beliefFilter','typeFilter','stanceFilter'].forEach(id=>$('#'+id).addEventListener(id==='mediaSearch'?'input':'change',render));
+['mediaSearch','beliefFilter','typeFilter','stanceFilter','periodFilter','sortFilter'].forEach(id=>$('#'+id).addEventListener(id==='mediaSearch'?'input':'change',render));
 })();

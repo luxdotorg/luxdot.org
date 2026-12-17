@@ -1,5 +1,5 @@
 {
-  "updated": "2026-08-20",
+  "updated": "2026-12-17",
   "category": "savior",
   "beliefs": {
     "judaism": {
@@ -140,10 +140,851 @@
     }
   },
   "editorial_note": {
-    "ar": "المرصد يوثق التداول ولا يثبت تحقق أي نبوءة. قوة التداول تقيس كثافة المواد الحديثة التي وجدناها، لا صحة العقيدة أو الادعاء.",
-    "en": "The monitor documents circulation; it does not prove any prophecy fulfilled. Heat measures the density of recent material found, not the truth of a belief or claim."
+    "ar": "هذا المرصد عينة مختارة من الخطاب العام، وليس مسحاً شاملاً أو إثباتاً للنبوءات. التحديث الجديد يعتمد تاريخ النشر أو الرفع ومعلومات الناشر؛ لم تُراجع المقاطع كلمةً بكلمة. التصنيفات تميّز التعاليم الدينية والتحليل والنقد والادعاءات غير المثبتة.",
+    "en": "This is a selected sample of public discourse, not exhaustive coverage or evidence of prophecy. New entries use publication/upload dates and publisher information; recordings were not reviewed word for word. Categories distinguish religious teaching, analysis, critique and unverified claims."
   },
   "items": [
+    {
+      "id": "mahdi-suleiman-2026-12-15",
+      "belief": "islam-sunni",
+      "belief_label": {
+        "ar": "الإسلام السني · المهدي",
+        "en": "Sunni Islam · Mahdi",
+        "nl": "Soennitische islam · Mahdi",
+        "he": "אסלאם סוני · מהדי",
+        "jv": "Islam Sunni · Mahdi",
+        "id": "Islam Sunni · Mahdi",
+        "fr": "Islam sunnite · Mahdi",
+        "es": "Islam suní · Mahdi",
+        "de": "Sunnitischer Islam · Mahdi",
+        "tr": "Sünni İslam · Mehdi"
+      },
+      "type": "video",
+      "type_label": {
+        "ar": "فيديو",
+        "en": "Video"
+      },
+      "status": "critique",
+      "status_label": {
+        "ar": "نقد وتحقق",
+        "en": "Critique & verification"
+      },
+      "title": {
+        "ar": "عمر سليمان: كيف نميّز المهدي؟",
+        "en": "Omar Suleiman: distinguishing claims about the Mahdi"
+      },
+      "claim": {
+        "ar": "حلقة في سلسلة علامات الساعة؛ تناقش الروايات ومعايير التعامل مع ادعاءات الهوية، وتوجه الاهتمام إلى الاستعداد الأخلاقي.",
+        "en": "An episode on signs of the Hour discussing narrations, distinguishing identity claims and ethical preparation."
+      },
+      "source": {
+        "ar": "Yaqeen Institute · Omar Suleiman",
+        "en": "Yaqeen Institute · Omar Suleiman"
+      },
+      "published": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=p83S2b-7TkI",
+      "research": "research/savior/islam-sunni.html",
+      "review_basis": "metadata",
+      "publisher_url": "https://yaqeeninstitute.org/watch/series/signs-of-the-hour/how-will-you-know-who-the-mahdi-is-signs-of-the-hour-ep-30-dr-omar-suleiman"
+    },
+    {
+      "id": "mahdi-hosein-2026-09-24",
+      "belief": "islam-sunni",
+      "belief_label": {
+        "ar": "الإسلام السني · المهدي",
+        "en": "Sunni Islam · Mahdi",
+        "nl": "Soennitische islam · Mahdi",
+        "he": "אסלאם סוני · מהדי",
+        "jv": "Islam Sunni · Mahdi",
+        "id": "Islam Sunni · Mahdi",
+        "fr": "Islam sunnite · Mahdi",
+        "es": "Islam suní · Mahdi",
+        "de": "Sunnitischer Islam · Mahdi",
+        "tr": "Sünni İslam · Mehdi"
+      },
+      "type": "video",
+      "type_label": {
+        "ar": "فيديو",
+        "en": "Video"
+      },
+      "status": "analysis",
+      "status_label": {
+        "ar": "تحليل / رأي",
+        "en": "Analysis / opinion"
+      },
+      "title": {
+        "ar": "عمران حسين: قراءة في موضوع المهدي",
+        "en": "Imran Hosein on the Mahdi"
+      },
+      "claim": {
+        "ar": "محاضرة في تفسير آخر الزمان تتناول موضوع المهدي والحذر من دعاوى الأشخاص؛ تمثل قراءة المتحدث لا إثباتاً لهوية أو موعد.",
+        "en": "An eschatological lecture exploring the Mahdi and caution around personal claims; the speaker's interpretation, not proof of an identity or date."
+      },
+      "source": {
+        "ar": "Sheikh Imran N. Hosein",
+        "en": "Sheikh Imran N. Hosein"
+      },
+      "published": "2026-09-24",
+      "url": "https://www.youtube.com/watch?v=J1Yw6MdHiYA",
+      "research": "research/savior/islam-sunni.html",
+      "review_basis": "metadata"
+    },
+    {
+      "id": "mahdi-visual-deen-2026-09-05",
+      "belief": "islam-sunni",
+      "belief_label": {
+        "ar": "الإسلام السني · المهدي",
+        "en": "Sunni Islam · Mahdi",
+        "nl": "Soennitische islam · Mahdi",
+        "he": "אסלאם סוני · מהדי",
+        "jv": "Islam Sunni · Mahdi",
+        "id": "Islam Sunni · Mahdi",
+        "fr": "Islam sunnite · Mahdi",
+        "es": "Islam suní · Mahdi",
+        "de": "Sunnitischer Islam · Mahdi",
+        "tr": "Sünni İslam · Mehdi"
+      },
+      "type": "video",
+      "type_label": {
+        "ar": "فيديو",
+        "en": "Video"
+      },
+      "status": "source",
+      "status_label": {
+        "ar": "طرح ديني",
+        "en": "Religious teaching"
+      },
+      "title": {
+        "ar": "روايات المهدي وعلامات الساعة",
+        "en": "Mahdi narrations and signs of the Hour"
+      },
+      "claim": {
+        "ar": "عرض تعليمي لروايات آخر الزمان المتداولة في الخطاب الإسلامي الشعبي؛ يلزم الرجوع إلى النصوص وتخريجها للتحقق من كل رواية.",
+        "en": "A popular educational presentation of eschatological traditions; each narration warrants checking against its textual sources."
+      },
+      "source": {
+        "ar": "Visual Deen",
+        "en": "Visual Deen"
+      },
+      "published": "2026-09-05",
+      "url": "https://www.youtube.com/watch?v=wN3p5pLfHK0",
+      "research": "research/savior/islam-sunni.html",
+      "review_basis": "metadata"
+    },
+    {
+      "id": "mahdi-awadi-2026-10-17",
+      "belief": "islam-sunni",
+      "belief_label": {
+        "ar": "الإسلام السني · المهدي",
+        "en": "Sunni Islam · Mahdi",
+        "nl": "Soennitische islam · Mahdi",
+        "he": "אסלאם סוני · מהדי",
+        "jv": "Islam Sunni · Mahdi",
+        "id": "Islam Sunni · Mahdi",
+        "fr": "Islam sunnite · Mahdi",
+        "es": "Islam suní · Mahdi",
+        "de": "Sunnitischer Islam · Mahdi",
+        "tr": "Sünni İslam · Mehdi"
+      },
+      "type": "video",
+      "type_label": {
+        "ar": "فيديو",
+        "en": "Video"
+      },
+      "status": "source",
+      "status_label": {
+        "ar": "طرح ديني",
+        "en": "Religious teaching"
+      },
+      "title": {
+        "ar": "المهدي في محاضرة منسوبة إلى نبيل العوضي",
+        "en": "Lecture attributed to Nabil al-Awadi on the Mahdi"
+      },
+      "claim": {
+        "ar": "إعادة رفع لمادة دينية بعنوان ينسبها الناشر إلى نبيل العوضي. تاريخ الرفع موثق في وصف المنصة؛ تاريخ تسجيل المحاضرة غير مؤكد.",
+        "en": "A repost attributed by its uploader to Nabil al-Awadi. The platform upload date is available; the original recording date is not confirmed."
+      },
+      "source": {
+        "ar": "كنوز القصص · Nabil al-Awadi (عنوان الناشر / publisher attribution)",
+        "en": "كنوز القصص · Nabil al-Awadi (عنوان الناشر / publisher attribution)"
+      },
+      "published": "2026-10-17",
+      "url": "https://www.youtube.com/watch?v=3PxZrc81fSA",
+      "research": "research/savior/islam-sunni.html",
+      "review_basis": "metadata"
+    },
+    {
+      "id": "mahdi-viral-2026-09-26",
+      "belief": "islam-sunni",
+      "belief_label": {
+        "ar": "الإسلام السني · المهدي",
+        "en": "Sunni Islam · Mahdi",
+        "nl": "Soennitische islam · Mahdi",
+        "he": "אסלאם סוני · מהדי",
+        "jv": "Islam Sunni · Mahdi",
+        "id": "Islam Sunni · Mahdi",
+        "fr": "Islam sunnite · Mahdi",
+        "es": "Islam suní · Mahdi",
+        "de": "Sunnitischer Islam · Mahdi",
+        "tr": "Sünni İslam · Mehdi"
+      },
+      "type": "article",
+      "type_label": {
+        "ar": "مقال",
+        "en": "Article"
+      },
+      "status": "critique",
+      "status_label": {
+        "ar": "نقد وتحقق",
+        "en": "Critique & verification"
+      },
+      "title": {
+        "ar": "حين تنتشر النبوءات رقمياً",
+        "en": "When prophecy goes viral"
+      },
+      "claim": {
+        "ar": "مقال رأي عن انتشار خطاب النبوءات عبر المنصات الرقمية، وكيف تساهم الرسائل المنسوبة خطأً والخوارزميات في تضخيم الادعاءات. يتناول خطاب المهدي عموماً ولا يقتصر على مذهب واحد.",
+        "en": "An opinion article on digital circulation of prophecy discourse, misattribution and algorithmic amplification. It concerns Mahdi discourse across traditions."
+      },
+      "source": {
+        "ar": "International Policy Digest · Sohail Mahmood",
+        "en": "International Policy Digest · Sohail Mahmood"
+      },
+      "published": "2026-09-26",
+      "url": "https://intpolicydigest.org/the-platform/when-prophecy-goes-viral/",
+      "research": "research/savior/islam-sunni.html",
+      "review_basis": "publisher"
+    },
+    {
+      "id": "mahdi-amili-2026-08-23",
+      "belief": "islam-twelver",
+      "belief_label": {
+        "ar": "الإسلام الاثنا عشري · الإمام المهدي",
+        "en": "Twelver Shi'a · Imam Mahdi",
+        "nl": "Twaalver-sjiisme · Imam Mahdi",
+        "he": "שיעה תריסרית · האימאם מהדי",
+        "jv": "Syiah Ithna Asyari · Imam Mahdi",
+        "id": "Syiah Dua Belas · Imam Mahdi",
+        "fr": "Chiisme duodécimain · Imam Mahdi",
+        "es": "Chiismo duodecimano · Imam Mahdi",
+        "de": "Zwölfer-Schia · Imam Mahdi",
+        "tr": "On İki İmam Şiiliği · İmam Mehdi"
+      },
+      "type": "video",
+      "type_label": {
+        "ar": "فيديو",
+        "en": "Video"
+      },
+      "status": "critique",
+      "status_label": {
+        "ar": "نقد وتحقق",
+        "en": "Critique & verification"
+      },
+      "title": {
+        "ar": "نقد تحديد موعد ظهور المهدي",
+        "en": "Critiquing dated predictions of the Mahdi"
+      },
+      "claim": {
+        "ar": "يناقش المتحدث كتاباً قديماً طرح موعداً محدداً للظهور، ويناقش إخفاق التوقيت؛ مادة مفيدة لفصل الإيمان عن التنبؤات القابلة للاختبار.",
+        "en": "The speaker revisits an earlier book's specific appearance-date prediction and its failure, distinguishing faith from testable forecasts."
+      },
+      "source": {
+        "ar": "Sheikh Muhammad Masri al-Amili",
+        "en": "Sheikh Muhammad Masri al-Amili"
+      },
+      "published": "2026-08-23",
+      "url": "https://www.youtube.com/watch?v=aojUnP_NkcY",
+      "research": "research/savior/islam-twelver.html",
+      "review_basis": "metadata"
+    },
+    {
+      "id": "mahdi-aboudi-2026-10-19",
+      "belief": "islam-twelver",
+      "belief_label": {
+        "ar": "الإسلام الاثنا عشري · الإمام المهدي",
+        "en": "Twelver Shi'a · Imam Mahdi",
+        "nl": "Twaalver-sjiisme · Imam Mahdi",
+        "he": "שיעה תריסרית · האימאם מהדי",
+        "jv": "Syiah Ithna Asyari · Imam Mahdi",
+        "id": "Syiah Dua Belas · Imam Mahdi",
+        "fr": "Chiisme duodécimain · Imam Mahdi",
+        "es": "Chiismo duodecimano · Imam Mahdi",
+        "de": "Zwölfer-Schia · Imam Mahdi",
+        "tr": "On İki İmam Şiiliği · İmam Mehdi"
+      },
+      "type": "video",
+      "type_label": {
+        "ar": "فيديو",
+        "en": "Video"
+      },
+      "status": "source",
+      "status_label": {
+        "ar": "طرح ديني",
+        "en": "Religious teaching"
+      },
+      "title": {
+        "ar": "رعاية الإمام المهدي للأمة في عصر الغيبة",
+        "en": "The Imam's care for the community during occultation"
+      },
+      "claim": {
+        "ar": "درس عقدي اثنا عشري حول مفهوم الغيبة ورعاية الأمة؛ وصف الناشر يؤرخ المحاضرة في 7 أكتوبر والرفع في 19 أكتوبر.",
+        "en": "Twelver doctrinal teaching on occultation and care for the community. The publisher dates the lecture to October 7 and upload to October 19."
+      },
+      "source": {
+        "ar": "Specialized Studies Foundation of Imam Al-Mahdi · Muhammad Al-Aboudi",
+        "en": "Specialized Studies Foundation of Imam Al-Mahdi · Muhammad Al-Aboudi"
+      },
+      "published": "2026-10-19",
+      "url": "https://www.youtube.com/watch?v=3t5QDAmhopo",
+      "research": "research/savior/islam-twelver.html",
+      "review_basis": "metadata"
+    },
+    {
+      "id": "moshiach-bar-haim-2026-10-08",
+      "belief": "judaism",
+      "belief_label": {
+        "ar": "اليهودية · المشيح",
+        "en": "Judaism · Moshiach",
+        "nl": "Jodendom · Moshiach",
+        "he": "יהדות · משיח",
+        "jv": "Yudaisme · Moshiach",
+        "id": "Yudaisme · Moshiach",
+        "fr": "Judaïsme · Machia'h",
+        "es": "Judaísmo · Mashíaj",
+        "de": "Judentum · Maschiach",
+        "tr": "Yahudilik · Maşiah"
+      },
+      "type": "video",
+      "type_label": {
+        "ar": "فيديو",
+        "en": "Video"
+      },
+      "status": "analysis",
+      "status_label": {
+        "ar": "تحليل / رأي",
+        "en": "Analysis / opinion"
+      },
+      "title": {
+        "ar": "داود بار حاييم: نقاش معايير المشيح",
+        "en": "David Bar-Haim: discussing Messianic criteria"
+      },
+      "claim": {
+        "ar": "حوار حول معايير المشيح في الفكر اليهودي وتفسير موسى بن ميمون ودروس محاولات الخلاص التاريخية. عنوان السؤال ليس إعلاناً مثبتاً عن شخص.",
+        "en": "A conversation on Jewish Messianic criteria, Maimonides and lessons from historical redemption movements. Its question-form title is not a verified identification."
+      },
+      "source": {
+        "ar": "In the Valley of Giants · David Bar-Haim",
+        "en": "In the Valley of Giants · David Bar-Haim"
+      },
+      "published": "2026-10-08",
+      "url": "https://www.youtube.com/watch?v=W_GxAcTQuPY",
+      "research": "research/savior/judaism.html",
+      "review_basis": "metadata"
+    },
+    {
+      "id": "moshiach-gottlieb-2026-09-16",
+      "belief": "judaism",
+      "belief_label": {
+        "ar": "اليهودية · المشيح",
+        "en": "Judaism · Moshiach",
+        "nl": "Jodendom · Moshiach",
+        "he": "יהדות · משיח",
+        "jv": "Yudaisme · Moshiach",
+        "id": "Yudaisme · Moshiach",
+        "fr": "Judaïsme · Machia'h",
+        "es": "Judaísmo · Mashíaj",
+        "de": "Judentum · Maschiach",
+        "tr": "Yahudilik · Maşiah"
+      },
+      "type": "video",
+      "type_label": {
+        "ar": "فيديو",
+        "en": "Video"
+      },
+      "status": "source",
+      "status_label": {
+        "ar": "طرح ديني",
+        "en": "Religious teaching"
+      },
+      "title": {
+        "ar": "عصر المشيح عند موسى بن ميمون",
+        "en": "The Messianic era in Maimonides"
+      },
+      "claim": {
+        "ar": "درس يشرح تصور موسى بن ميمون لما سيحدث في عصر المشيح ضمن الفكر اليهودي.",
+        "en": "A teaching session on Maimonides' understanding of the Messianic era in Jewish thought."
+      },
+      "source": {
+        "ar": "Rabbi Dovid Gottlieb",
+        "en": "Rabbi Dovid Gottlieb"
+      },
+      "published": "2026-09-16",
+      "url": "https://www.youtube.com/watch?v=JMQAmrD4A7c",
+      "research": "research/savior/judaism.html",
+      "review_basis": "metadata"
+    },
+    {
+      "id": "second-hamrick-2026-10-12",
+      "belief": "christianity",
+      "belief_label": {
+        "ar": "المسيحية · المجيء الثاني",
+        "en": "Christianity · Second Coming",
+        "nl": "Christendom · Wederkomst",
+        "he": "נצרות · הביאה השנייה",
+        "jv": "Kristen · Rawuh Kapindho",
+        "id": "Kristen · Kedatangan Kedua",
+        "fr": "Christianisme · Second Avènement",
+        "es": "Cristianismo · Segunda Venida",
+        "de": "Christentum · Wiederkunft",
+        "tr": "Hristiyanlık · İkinci Geliş"
+      },
+      "type": "video",
+      "type_label": {
+        "ar": "فيديو",
+        "en": "Video"
+      },
+      "status": "source",
+      "status_label": {
+        "ar": "طرح ديني",
+        "en": "Religious teaching"
+      },
+      "title": {
+        "ar": "غاري هامريك: قراءة في الاختطاف والمجيء الثاني",
+        "en": "Gary Hamrick on the Rapture and Second Coming"
+      },
+      "claim": {
+        "ar": "عظة تتناول تفسير رسالة تسالونيكي الأولى 4 في سياق انتظار المسيح؛ وهي قراءة إنجيلية لا تمثل جميع التقاليد المسيحية.",
+        "en": "A sermon interpreting 1 Thessalonians 4 in the context of awaiting Christ, reflecting one evangelical perspective rather than all Christian traditions."
+      },
+      "source": {
+        "ar": "Cornerstone Chapel · Gary Hamrick",
+        "en": "Cornerstone Chapel · Gary Hamrick"
+      },
+      "published": "2026-10-12",
+      "url": "https://www.youtube.com/watch?v=YlkaIOua10s",
+      "research": "research/savior/christianity.html",
+      "review_basis": "metadata"
+    },
+    {
+      "id": "second-cahn-2026-09-12",
+      "belief": "christianity",
+      "belief_label": {
+        "ar": "المسيحية · المجيء الثاني",
+        "en": "Christianity · Second Coming",
+        "nl": "Christendom · Wederkomst",
+        "he": "נצרות · הביאה השנייה",
+        "jv": "Kristen · Rawuh Kapindho",
+        "id": "Kristen · Kedatangan Kedua",
+        "fr": "Christianisme · Second Avènement",
+        "es": "Cristianismo · Segunda Venida",
+        "de": "Christentum · Wiederkunft",
+        "tr": "Hristiyanlık · İkinci Geliş"
+      },
+      "type": "video",
+      "type_label": {
+        "ar": "فيديو",
+        "en": "Video"
+      },
+      "status": "analysis",
+      "status_label": {
+        "ar": "تحليل / رأي",
+        "en": "Analysis / opinion"
+      },
+      "title": {
+        "ar": "جوناثان كان: الاختطاف وعيد الأبواق",
+        "en": "Jonathan Cahn on the Rapture and Feast of Trumpets"
+      },
+      "claim": {
+        "ar": "قراءة رمزية تربط عيد الأبواق بفهم المتحدث للاختطاف؛ لا تقدم إثباتاً لموعد أو تحقق نبوءة.",
+        "en": "A symbolic reading linking the Feast of Trumpets to the speaker's understanding of the Rapture; not evidence of a date or fulfilled prophecy."
+      },
+      "source": {
+        "ar": "Jonathan Cahn Official",
+        "en": "Jonathan Cahn Official"
+      },
+      "published": "2026-09-12",
+      "url": "https://www.youtube.com/watch?v=QDmo3GOMmlU",
+      "research": "research/savior/christianity.html",
+      "review_basis": "metadata"
+    },
+    {
+      "id": "second-philip-2026-09-06",
+      "belief": "christianity",
+      "belief_label": {
+        "ar": "المسيحية · المجيء الثاني",
+        "en": "Christianity · Second Coming",
+        "nl": "Christendom · Wederkomst",
+        "he": "נצרות · הביאה השנייה",
+        "jv": "Kristen · Rawuh Kapindho",
+        "id": "Kristen · Kedatangan Kedua",
+        "fr": "Christianisme · Second Avènement",
+        "es": "Cristianismo · Segunda Venida",
+        "de": "Christentum · Wiederkunft",
+        "tr": "Hristiyanlık · İkinci Geliş"
+      },
+      "type": "video",
+      "type_label": {
+        "ar": "فيديو",
+        "en": "Video"
+      },
+      "status": "source",
+      "status_label": {
+        "ar": "طرح ديني",
+        "en": "Religious teaching"
+      },
+      "title": {
+        "ar": "الإيمان وعلامات المجيء الثاني",
+        "en": "Faith and signs of the Second Coming"
+      },
+      "claim": {
+        "ar": "محاضرة عربية تعالج انتظار المجيء الثاني من زاوية الإيمان والعلامات وفق عنوان الناشر.",
+        "en": "An Arabic lecture on faith and signs of the Second Coming, based on the publisher's title."
+      },
+      "source": {
+        "ar": "Pastor Arsanius Philip",
+        "en": "Pastor Arsanius Philip"
+      },
+      "published": "2026-09-06",
+      "url": "https://www.youtube.com/watch?v=V4bUmqXfoks",
+      "research": "research/savior/christianity.html",
+      "review_basis": "metadata"
+    },
+    {
+      "id": "second-alkarma-2026-12-11",
+      "belief": "christianity",
+      "belief_label": {
+        "ar": "المسيحية · المجيء الثاني",
+        "en": "Christianity · Second Coming",
+        "nl": "Christendom · Wederkomst",
+        "he": "נצרות · הביאה השנייה",
+        "jv": "Kristen · Rawuh Kapindho",
+        "id": "Kristen · Kedatangan Kedua",
+        "fr": "Christianisme · Second Avènement",
+        "es": "Cristianismo · Segunda Venida",
+        "de": "Christentum · Wiederkunft",
+        "tr": "Hristiyanlık · İkinci Geliş"
+      },
+      "type": "video",
+      "type_label": {
+        "ar": "فيديو",
+        "en": "Video"
+      },
+      "status": "source",
+      "status_label": {
+        "ar": "طرح ديني",
+        "en": "Religious teaching"
+      },
+      "title": {
+        "ar": "كيف يستعد المؤمن للمجيء الثاني؟",
+        "en": "Preparing for the Second Coming"
+      },
+      "claim": {
+        "ar": "حوار عربي على قناة الكرمة حول الاستعداد الروحي للمجيء الثاني، بحسب صفحة الناشر.",
+        "en": "An Arabic-language Alkarma TV discussion about spiritual preparation for the Second Coming, as described by its publisher."
+      },
+      "source": {
+        "ar": "Alkarma TV · Ashraf Sarah & Samuel Fawzy",
+        "en": "Alkarma TV · Ashraf Sarah & Samuel Fawzy"
+      },
+      "published": "2026-12-11",
+      "url": "https://alkarmatv.com/how-can-i-prepare-for-the-second-coming-pastor-ashraf-sarah-elder-samuel-fawzy/",
+      "research": "research/savior/christianity.html",
+      "review_basis": "metadata"
+    },
+    {
+      "id": "kalki-pramod-2026-11-23",
+      "belief": "hinduism",
+      "belief_label": {
+        "ar": "الهندوسية · كالكي",
+        "en": "Hinduism · Kalki",
+        "nl": "Hindoeïsme · Kalki",
+        "he": "הינדואיזם · קלקי",
+        "jv": "Hindhu · Kalki",
+        "id": "Hindu · Kalki",
+        "fr": "Hindouisme · Kalki",
+        "es": "Hinduismo · Kalki",
+        "de": "Hinduismus · Kalki",
+        "tr": "Hinduizm · Kalki"
+      },
+      "type": "video",
+      "type_label": {
+        "ar": "فيديو",
+        "en": "Video"
+      },
+      "status": "analysis",
+      "status_label": {
+        "ar": "تحليل / رأي",
+        "en": "Analysis / opinion"
+      },
+      "title": {
+        "ar": "برامود كريشنام: حديث عن كالكي",
+        "en": "Pramod Krishnam discussing Kalki"
+      },
+      "claim": {
+        "ar": "نقاش إعلامي عن فكرة ظهور التجسد العاشر واستعادة الدارما؛ يعكس الخطاب الديني للمتحدث وليس تحققاً مستقلاً لحدث.",
+        "en": "A media discussion about the tenth avatar and restoration of dharma; it documents religious discourse, not independent confirmation of an event."
+      },
+      "source": {
+        "ar": "India News · Pramod Krishnam",
+        "en": "India News · Pramod Krishnam"
+      },
+      "published": "2026-11-23",
+      "url": "https://www.youtube.com/watch?v=J8FgnqfMJT4",
+      "research": "research/savior/hinduism.html",
+      "review_basis": "metadata"
+    },
+    {
+      "id": "kalki-hindu-saga-2026-11-21",
+      "belief": "hinduism",
+      "belief_label": {
+        "ar": "الهندوسية · كالكي",
+        "en": "Hinduism · Kalki",
+        "nl": "Hindoeïsme · Kalki",
+        "he": "הינדואיזם · קלקי",
+        "jv": "Hindhu · Kalki",
+        "id": "Hindu · Kalki",
+        "fr": "Hindouisme · Kalki",
+        "es": "Hinduismo · Kalki",
+        "de": "Hinduismus · Kalki",
+        "tr": "Hinduizm · Kalki"
+      },
+      "type": "video",
+      "type_label": {
+        "ar": "فيديو",
+        "en": "Video"
+      },
+      "status": "source",
+      "status_label": {
+        "ar": "طرح ديني",
+        "en": "Religious teaching"
+      },
+      "title": {
+        "ar": "كالي يوغا وكالكي في الروايات الهندوسية",
+        "en": "Kali Yuga and Kalki in Hindu narratives"
+      },
+      "claim": {
+        "ar": "عرض للروايات الهندوسية عن كالي يوغا، وكالكي والانتقال إلى عصر جديد كما ترد في البورانات.",
+        "en": "A presentation of Hindu narratives on Kali Yuga, Kalki and transition to another age in the Puranas."
+      },
+      "source": {
+        "ar": "THE HINDU SAGA",
+        "en": "THE HINDU SAGA"
+      },
+      "published": "2026-11-21",
+      "url": "https://www.youtube.com/watch?v=SCUf2OcVBek",
+      "research": "research/savior/hinduism.html",
+      "review_basis": "metadata"
+    },
+    {
+      "id": "maitreya-dharma-2026-09-18",
+      "belief": "buddhism",
+      "belief_label": {
+        "ar": "البوذية · مايتريا",
+        "en": "Buddhism · Maitreya",
+        "nl": "Boeddhisme · Maitreya",
+        "he": "בודהיזם · מאיטריה",
+        "jv": "Buddha · Maitreya",
+        "id": "Buddhisme · Maitreya",
+        "fr": "Bouddhisme · Maitreya",
+        "es": "Budismo · Maitreya",
+        "de": "Buddhismus · Maitreya",
+        "tr": "Budizm · Maitreya"
+      },
+      "type": "video",
+      "type_label": {
+        "ar": "فيديو",
+        "en": "Video"
+      },
+      "status": "critique",
+      "status_label": {
+        "ar": "نقد وتحقق",
+        "en": "Critique & verification"
+      },
+      "title": {
+        "ar": "مايتريا: الفرق بين التعاليم والادعاءات الشخصية",
+        "en": "Maitreya: teachings versus personal claims"
+      },
+      "claim": {
+        "ar": "يناقش الفيديو الفارق بين النصوص البوذية عن بوذا المستقبل وبين ادعاء أشخاص معاصرين أنهم مايتريا، مع التركيز على السلوك الأخلاقي.",
+        "en": "The video distinguishes Buddhist teachings about the future Buddha from contemporary personal claims and emphasizes ethical conduct."
+      },
+      "source": {
+        "ar": "Dharma Story",
+        "en": "Dharma Story"
+      },
+      "published": "2026-09-18",
+      "url": "https://www.youtube.com/watch?v=4i-nOPqYkkA",
+      "research": "research/savior/buddhism.html",
+      "review_basis": "metadata"
+    },
+    {
+      "id": "maitreya-lopez-2026-10-06",
+      "belief": "buddhism",
+      "belief_label": {
+        "ar": "البوذية · مايتريا",
+        "en": "Buddhism · Maitreya",
+        "nl": "Boeddhisme · Maitreya",
+        "he": "בודהיזם · מאיטריה",
+        "jv": "Buddha · Maitreya",
+        "id": "Buddhisme · Maitreya",
+        "fr": "Bouddhisme · Maitreya",
+        "es": "Budismo · Maitreya",
+        "de": "Buddhismus · Maitreya",
+        "tr": "Budizm · Maitreya"
+      },
+      "type": "article",
+      "type_label": {
+        "ar": "مقال",
+        "en": "Article"
+      },
+      "status": "context",
+      "status_label": {
+        "ar": "سياق",
+        "en": "Context"
+      },
+      "title": {
+        "ar": "دونالد لوبيز: بوذا المستقبل",
+        "en": "Donald Lopez: the future Buddha"
+      },
+      "claim": {
+        "ar": "مقال للباحث دونالد لوبيز عن مايتريا ومكانته في النصوص والفن والفكر البوذي، ضمن سياق تاريخي وديني.",
+        "en": "An article by scholar Donald Lopez on Maitreya in Buddhist texts, art and thought, providing historical and religious context."
+      },
+      "source": {
+        "ar": "Tricycle · Donald S. Lopez Jr.",
+        "en": "Tricycle · Donald S. Lopez Jr."
+      },
+      "published": "2026-10-06",
+      "url": "https://tricycle.org/article/maitreya-future-buddha/",
+      "research": "research/savior/buddhism.html",
+      "review_basis": "publisher"
+    },
+    {
+      "id": "maitreya-kimmel-2026-11-08",
+      "belief": "buddhism",
+      "belief_label": {
+        "ar": "البوذية · مايتريا",
+        "en": "Buddhism · Maitreya",
+        "nl": "Boeddhisme · Maitreya",
+        "he": "בודהיזם · מאיטריה",
+        "jv": "Buddha · Maitreya",
+        "id": "Buddhisme · Maitreya",
+        "fr": "Bouddhisme · Maitreya",
+        "es": "Budismo · Maitreya",
+        "de": "Buddhismus · Maitreya",
+        "tr": "Budizm · Maitreya"
+      },
+      "type": "podcast",
+      "type_label": {
+        "ar": "بودكاست",
+        "en": "Podcast"
+      },
+      "status": "source",
+      "status_label": {
+        "ar": "طرح ديني",
+        "en": "Religious teaching"
+      },
+      "title": {
+        "ar": "مايتريا في الممارسة البوذية اليومية",
+        "en": "Maitreya in contemporary Buddhist practice"
+      },
+      "claim": {
+        "ar": "درس صوتي يقرأ فكرة بوذا المستقبل في ضوء الحضور والممارسة والعناية بالمجتمع، لا باعتبارها إثباتاً لهوية شخص معاصر.",
+        "en": "An audio teaching interpreting the future Buddha through presence, practice and community care, not as evidence of a contemporary identity."
+      },
+      "source": {
+        "ar": "Zen Mountain Monastery · Jody Hojin Kimmel",
+        "en": "Zen Mountain Monastery · Jody Hojin Kimmel"
+      },
+      "published": "2026-11-08",
+      "url": "https://podcasts.apple.com/nz/podcast/maitreya-the-future-buddha-existing-right-here-now/id1105451767?i=1000803291471",
+      "research": "research/savior/buddhism.html",
+      "review_basis": "metadata"
+    },
+    {
+      "id": "ratu-adil-warisan-2026-09-05",
+      "belief": "javanese",
+      "belief_label": {
+        "ar": "الجاوية · راتو عادل",
+        "en": "Javanese · Ratu Adil",
+        "nl": "Javaans · Ratu Adil",
+        "he": "ג'אווה · רטו אדיל",
+        "jv": "Jawa · Ratu Adil",
+        "id": "Jawa · Ratu Adil",
+        "fr": "Tradition javanaise · Ratu Adil",
+        "es": "Tradición javanesa · Ratu Adil",
+        "de": "Javanische Tradition · Ratu Adil",
+        "tr": "Cava geleneği · Ratu Adil"
+      },
+      "type": "video",
+      "type_label": {
+        "ar": "فيديو",
+        "en": "Video"
+      },
+      "status": "analysis",
+      "status_label": {
+        "ar": "تحليل / رأي",
+        "en": "Analysis / opinion"
+      },
+      "title": {
+        "ar": "ساتريو بينينغيت وراتو عادل في التراث الجاوي",
+        "en": "Satrio Piningit and Ratu Adil in Javanese tradition"
+      },
+      "claim": {
+        "ar": "مادة عن الشخصيات الرمزية المنتظرة في الموروث الجاوي، تقارن بين تفسيرات الحكايات الشعبية.",
+        "en": "A piece about awaited symbolic figures in Javanese tradition, comparing interpretations of folklore."
+      },
+      "source": {
+        "ar": "Warisan Cakrawala TV",
+        "en": "Warisan Cakrawala TV"
+      },
+      "published": "2026-09-05",
+      "url": "https://www.youtube.com/watch?v=qioc26Lf1ck",
+      "research": "research/savior/javanese.html",
+      "review_basis": "metadata"
+    },
+    {
+      "id": "ratu-adil-ganjil-2026-12-14",
+      "belief": "javanese",
+      "belief_label": {
+        "ar": "الجاوية · راتو عادل",
+        "en": "Javanese · Ratu Adil",
+        "nl": "Javaans · Ratu Adil",
+        "he": "ג'אווה · רטו אדיל",
+        "jv": "Jawa · Ratu Adil",
+        "id": "Jawa · Ratu Adil",
+        "fr": "Tradition javanaise · Ratu Adil",
+        "es": "Tradición javanesa · Ratu Adil",
+        "de": "Javanische Tradition · Ratu Adil",
+        "tr": "Cava geleneği · Ratu Adil"
+      },
+      "type": "video",
+      "type_label": {
+        "ar": "فيديو",
+        "en": "Video"
+      },
+      "status": "claim",
+      "status_label": {
+        "ar": "ادعاء معاصر غير مثبت",
+        "en": "Unverified contemporary claim"
+      },
+      "title": {
+        "ar": "راتو عادل في خطاب إعلامي معاصر",
+        "en": "Ratu Adil in contemporary media discourse"
+      },
+      "claim": {
+        "ar": "مقطع من قناة ترفيهية تطرح عنواناً عن راتو عادل وتربطه بتفسيرات سياسية معاصرة. يسجل المرصد وجود هذا الخطاب دون إقرار ادعاءاته.",
+        "en": "An entertainment channel's video title links Ratu Adil to contemporary political interpretations. Monitored as discourse, not corroborated prediction."
+      },
+      "source": {
+        "ar": "Ganjil Misteri",
+        "en": "Ganjil Misteri"
+      },
+      "published": "2026-12-14",
+      "url": "https://www.youtube.com/watch?v=yzITxgQHyWQ",
+      "research": "research/savior/javanese.html",
+      "review_basis": "metadata"
+    },
     {
       "id": "judaism-hajioff-2026-07-11",
       "belief": "judaism",
@@ -1415,5 +2256,9 @@
       "url": "https://jcp.fib.unand.ac.id/index.php/jcepe/article/view/50",
       "research": "research/savior/javanese.html"
     }
-  ]
+  ],
+  "window": {
+    "from": "2026-08-21",
+    "to": "2026-12-17"
+  }
 }
