@@ -40,3 +40,6 @@ for(const r of underground){assert(fs.existsSync(r.id),r.id);if(r.lki!=='AU00')a
 const au=fs.readFileSync('underground-world-atlas.html','utf8');
 assert.equal((au.match(/data-code="[A-Z]{2}\d{2}"/g)||[]).length,21);
 console.log('AU00: 21 child dossiers; stable identifiers, parent links, statuses and reserved slots validated.');
+
+const systems=Object.values(manifest).filter(r=>r.cluster==='SS00');
+assert.equal(systems.length,10);assert.deepEqual(systems.map(r=>r.lki).sort(),["DC02","EG01","IG01","JG03","MG01","SS00","SS01","TG01","VM05","YE02"]);assert.equal(api.resolve('SS00').path,'human-systems-lab.html');for(const r of systems){assert(fs.existsSync(r.id),r.id);assert.equal(r.review_status,'foundational-source-review');if(r.lki!=='SS00'){assert(r.related.some(q=>q.id==='human-systems-lab.html'));assert.equal(r.external_sources,1)}}const hsl=fs.readFileSync('human-systems-lab.html','utf8');assert.equal((hsl.match(/data-select="/g)||[]).length,9);console.log('SS00: 9 systems; stable IDs and parent links validated.');
