@@ -63,43 +63,47 @@ function planMorseCycle(start){
  let time=start;const entries=MORSE_MESSAGES.map((message,i)=>{const begin=time,end=begin+message.duration;time=end+(i===MORSE_MESSAGES.length-1?CYCLE_GAP:MESSAGE_GAP);return {message,start:begin,end,until:time}});
  return {start,end:time,entries};
 }
+const SIGNAL_VOICES=Object.freeze([{"key":"classic-morse","family":"telegraph","frequency":760},{"key":"concert-grand","family":"piano","frequency":523.251,"harmonics":[0,1,0.46,0.25,0.13,0.09,0.055,0.036,0.021,0.012],"attack":0.0035,"decay":0.042,"release":0.018,"peak":0.11,"hold":0.48,"brightness":13,"damping":5,"q":0.45},{"key":"felt-piano","family":"piano","frequency":392,"harmonics":[0,1,0.2,0.09,0.033,0.014,0.006],"attack":0.008,"decay":0.055,"release":0.021,"peak":0.1,"hold":0.58,"brightness":7,"damping":3,"q":0.38},{"key":"electric-piano","family":"piano","frequency":440,"harmonics":[0,1,0.07,0.29,0.04,0.22,0.022,0.13,0.015,0.05],"attack":0.0045,"decay":0.036,"release":0.018,"peak":0.095,"hold":0.64,"brightness":15,"damping":7,"q":0.48},{"key":"bright-piano","family":"piano","frequency":659.255,"harmonics":[0,1,0.62,0.34,0.25,0.17,0.12,0.08,0.06,0.025],"attack":0.0028,"decay":0.035,"release":0.015,"peak":0.095,"hold":0.4,"brightness":14,"damping":6,"q":0.52},{"key":"upright-piano","family":"piano","frequency":293.665,"harmonics":[0,1,0.58,0.21,0.17,0.07,0.048,0.025,0.014,0.008],"attack":0.005,"decay":0.05,"release":0.02,"peak":0.11,"hold":0.53,"brightness":10,"damping":4,"q":0.4}]);
 const beacon=document.getElementById('morseBeacon'),track=document.getElementById('morseTrack');
 let trackMessage=null,trackMarks=[],lit=-1;
 function renderMorseTrack(message){
  if(trackMessage===message)return;setPulse(-1,'');trackMessage=message;trackMarks=[];
- if(!track)return;track.replaceChildren();track.setAttribute('aria-label','Morse code: '+message.text);track.dataset.message=message.text;
+ if(!track)return;track.replaceChildren();track.setAttribute('aria-label','Morse code: '+message.text);track.dataset.message=message.text;track.dataset.voice=SIGNAL_VOICES[MORSE_MESSAGES.indexOf(message)]?.key||'classic-morse';
  for(const word of message.words){const w=document.createElement('span');w.className='morse-word';for(const letter of word){const l=document.createElement('span');l.className='morse-letter';for(const kind of MORSE[letter]){const mark=document.createElement('i');mark.className='morse-symbol';mark.dataset.kind=kind==='.'?'dot':'dash';l.append(mark);trackMarks.push(mark)}w.append(l)}track.append(w)}
 }
 function setPulse(index,kind){if(index===lit)return;if(lit>=0&&trackMarks[lit])trackMarks[lit].classList.remove('lit');lit=index;if(index>=0&&trackMarks[index])trackMarks[index].classList.add('lit');if(beacon)beacon.dataset.pulse=kind==='.'?'dot':kind==='-'?'dash':'idle'}
 renderMorseTrack(MORSE_MESSAGES[0]);
 
 let audioCtx=null,master=null,on=false,nodes=[],morseTimer=0,visualRAF=0,cycles=[],mutedByUser=false,leaving=false;
-/* Soft, original piano-like voice: one pitch per sentence, harmonic attack
-   and damped decay, with the original Morse duration and gaps unchanged. */
-const PIANO_PITCHES=Object.freeze([392,440,523.251,587.330,523.251,440]);
+/* First message: original telegraph sine. Five remaining messages:
+   individually voiced, synthesized instruments from the piano family. */
 const pianoWaves=new WeakMap();
-function pianoWave(ctx){
- let wave=pianoWaves.get(ctx);if(wave)return wave;
- const real=new Float32Array(10),imag=new Float32Array([0,1,.46,.25,.13,.09,.055,.036,.021,.012]);
- wave=ctx.createPeriodicWave(real,imag);pianoWaves.set(ctx,wave);return wave;
+function pianoWave(ctx,voice){
+ let waves=pianoWaves.get(ctx);if(!waves){waves=new Map();pianoWaves.set(ctx,waves)}
+ if(waves.has(voice.key))return waves.get(voice.key);
+ const imag=new Float32Array(voice.harmonics),real=new Float32Array(imag.length),wave=ctx.createPeriodicWave(real,imag);
+ waves.set(voice.key,wave);return wave;
 }
-function pianoNote(ctx,gain,start,dur,f){
- const o=ctx.createOscillator(),v=ctx.createGain(),filter=ctx.createBiquadFilter();o.setPeriodicWave(pianoWave(ctx));o.frequency.value=f;
- const attack=.004,decay=Math.min(.042,dur*.45),release=Math.min(.018,dur*.23),peak=.11,hold=peak*.48;
- filter.type='lowpass';filter.Q.value=.45;filter.frequency.setValueAtTime(Math.min(8500,f*13),start);
- filter.frequency.exponentialRampToValueAtTime(Math.min(4200,f*5),start+decay);
- // Hammer-like attack, natural decay, then a clearly audible held dash.
- v.gain.setValueAtTime(.0001,start);
- v.gain.exponentialRampToValueAtTime(peak,start+attack);
- v.gain.exponentialRampToValueAtTime(hold,start+decay);
- v.gain.exponentialRampToValueAtTime(hold*.8,start+dur-release);
- v.gain.exponentialRampToValueAtTime(.0001,start+dur);
+function originalMorseNote(ctx,gain,start,dur,voice){
+ const o=ctx.createOscillator(),v=ctx.createGain();o.type='sine';o.frequency.value=voice.frequency;
+ v.gain.setValueAtTime(.0001,start);v.gain.exponentialRampToValueAtTime(.082,start+.008);v.gain.setValueAtTime(.082,start+Math.max(.01,dur-.012));v.gain.exponentialRampToValueAtTime(.0001,start+dur);
+ o.connect(v).connect(gain);o.start(start);o.stop(start+dur+.025);
+ o.onended=()=>{try{o.disconnect();v.disconnect()}catch(_e){}};
+}
+function pianoNote(ctx,gain,start,dur,voice){
+ const o=ctx.createOscillator(),v=ctx.createGain(),filter=ctx.createBiquadFilter(),f=voice.frequency;
+ o.setPeriodicWave(pianoWave(ctx,voice));o.frequency.value=f;
+ const attack=voice.attack,decay=Math.min(voice.decay,dur*.45),release=Math.min(voice.release,dur*.23),peak=voice.peak,hold=peak*voice.hold;
+ filter.type='lowpass';filter.Q.value=voice.q;filter.frequency.setValueAtTime(Math.min(8500,f*voice.brightness),start);
+ filter.frequency.exponentialRampToValueAtTime(Math.min(4200,f*voice.damping),start+decay);
+ v.gain.setValueAtTime(.0001,start);v.gain.exponentialRampToValueAtTime(peak,start+attack);
+ v.gain.exponentialRampToValueAtTime(hold,start+decay);v.gain.exponentialRampToValueAtTime(hold*.8,start+dur-release);v.gain.exponentialRampToValueAtTime(.0001,start+dur);
  o.connect(filter).connect(v).connect(gain);o.start(start);o.stop(start+dur+.025);
  o.onended=()=>{try{o.disconnect();filter.disconnect();v.disconnect()}catch(_e){}};
 }
 function queueCycle(start){
  const cycle=planMorseCycle(start),ctx=audioCtx,gain=master;
- cycle.entries.forEach((entry,index)=>{for(const mark of entry.message.marks)pianoNote(ctx,gain,entry.start+mark.start,mark.end-mark.start,PIANO_PITCHES[index%PIANO_PITCHES.length])});
+ cycle.entries.forEach((entry,index)=>{const voice=SIGNAL_VOICES[index];for(const mark of entry.message.marks){const noteStart=entry.start+mark.start,duration=mark.end-mark.start;if(voice.family==='telegraph')originalMorseNote(ctx,gain,noteStart,duration,voice);else pianoNote(ctx,gain,noteStart,duration,voice)}});
  cycles.push(cycle);return cycle;
 }
 function pumpMorse(){
