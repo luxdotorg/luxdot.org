@@ -23,7 +23,8 @@
  function headings(){return [...document.querySelectorAll("main h2")].map(x=>x.textContent.trim()).filter(Boolean).slice(0,18)}
  function esc(s){return String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
  async function generateReport(meta){
-   const build=await json((location.pathname.includes("/research/")?"../":"")+"build-meta.json");
+   const build=await json("/build-meta.json");
+   const lki=meta?.lki||window.LuxDotLKI?.codeFor(location.pathname)||null;
    const now=new Date();
    const stamp=new Intl.DateTimeFormat(lang()==="ar"?"ar":"en",{dateStyle:"full",timeStyle:"long",timeZone:"Europe/Amsterdam"}).format(now);
    const seed=[textTitle(),location.href,build?.version||"unknown",now.toISOString()].join("|");
@@ -42,7 +43,7 @@
    @page{size:A4;margin:16mm 16mm 20mm}*{box-sizing:border-box}body{font:14px/1.7 Arial,sans-serif;color:#101410;margin:0}h1{font-size:28px;line-height:1.25}h2{font-size:18px;margin-top:24px;border-bottom:1px solid #bbb;padding-bottom:5px}.meta{border:1px solid #bbb;padding:10px 12px;border-radius:10px;font-size:11px}.fp{font-family:monospace;overflow-wrap:anywhere}.note{background:#f4f5f2;padding:10px;border-inline-start:3px solid #777}.footer{position:fixed;bottom:4mm;left:16mm;right:16mm;font-size:9px;border-top:1px solid #aaa;padding-top:3px;display:flex;justify-content:space-between}.footer .fp{max-width:72%}small{font-size:10px;overflow-wrap:anywhere}li{margin-bottom:5px}
    </style></head><body>
    <h1>${esc(textTitle())}</h1>
-   <div class="meta"><b>LuxDot Executive Research Snapshot</b><br>Version: ${esc(build?.version||"unknown")} · Generated: ${esc(stamp)}<br>Source URL: ${esc(location.href)}<br>Research status: ${esc(meta?.review_status||"not-reviewed")} · Confidence: ${esc(meta?.confidence||"not-assigned")}<br><span class="fp">Fingerprint: SHA-256 ${fp}</span></div>
+   <div class="meta"><b>LuxDot Executive Research Snapshot</b><br>Version: ${esc(build?.version||"unknown")} · Generated: ${esc(stamp)}<br>Source URL: ${esc(location.href)}<br>${lki?'Research ID: '+esc(lki)+'<br>':''}Research status: ${esc(meta?.review_status||"not-reviewed")} · Confidence: ${esc(meta?.confidence||"not-assigned")}<br><span class="fp">Fingerprint: SHA-256 ${fp}</span></div>
    <h2>Executive summary</h2><p>${esc(intro())}</p>
    <div class="note">This report is a timestamped snapshot generated from a living LuxDot research node. The live node may change after this report is printed.</div>
    <h2>Research structure</h2><ul>${hHtml||"<li>No structured sections detected.</li>"}</ul>
@@ -57,9 +58,9 @@
  function download(obj,name){const b=new Blob([JSON.stringify(obj,null,2)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
  function copy(obj){navigator.clipboard?.writeText(JSON.stringify(obj,null,2))}
  async function init(){
-   const prefix=location.pathname.includes("/research/")?"../":"";
+   const prefix="/";
    const [manifest,inventory]=await Promise.all([json(prefix+"research-manifest.json"),json(prefix+"source-inventory.json")]);
-   const key=location.pathname.includes("/research/")?"research/"+path():path();
+   const key=decodeURIComponent(location.pathname).replace(/^\//,'')||path();
    const meta=manifest?.[key]||{review_status:"not-reviewed",confidence:"not-assigned",external_sources:externalLinks().length,internal_connections:0,related:[]};
    const inv=inventory?.[key]||externalLinks().map(x=>({url:x.url,class_suggestion:"E? · research lead / external"}));
    if(document.getElementById("luxResearchStandardDock"))return;
