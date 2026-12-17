@@ -1,0 +1,76 @@
+/* LuxDot compact entry + unified navigation — 2026-12-17.
+   Header stays shared; all page-card rules are scoped to the arrival/home page. */
+body.lux-shell-page{padding-top:62px!important}
+header.top.lux-header-43108 .lux-header-inner{width:min(1480px,calc(100% - 24px))!important;max-width:none!important;min-height:54px!important;gap:8px!important;margin:0 auto!important;padding:4px 0!important;align-items:center!important}
+header.top.lux-header-43108 .lux-header-brand{font-size:14px!important;padding:6px 9px!important;line-height:1.15!important;flex:0 0 auto!important;white-space:nowrap!important}
+header.top.lux-header-43108 .lux-main-nav{gap:4px!important;min-width:0!important;align-items:center!important}
+header.top.lux-header-43108 .lux-main-nav>a[data-bi-key]{display:flex!important;flex:0 0 auto!important;flex-direction:column!important;gap:2px!important;align-items:center!important;justify-content:center!important;min-height:34px!important;max-height:none!important;height:auto!important;min-width:0!important;width:auto!important;max-width:none!important;padding:5px 8px!important;font-size:11px!important;line-height:1.25!important;letter-spacing:0!important;text-align:center!important;white-space:nowrap!important;overflow:visible!important;border-radius:12px!important}
+header.top.lux-header-43108 .lux-main-nav>a[data-bi-key]>.lux-bi-primary{display:block!important;line-height:1.3!important;font-size:11px!important;font-weight:650!important;white-space:nowrap!important;max-width:none!important;letter-spacing:0!important;text-align:center!important}
+header.top.lux-header-43108 .lux-main-nav>a[data-bi-key]>.lux-bi-secondary{display:block!important;position:static!important;font:500 8px/1.2 Arial,sans-serif!important;white-space:nowrap!important;margin:0!important;letter-spacing:0!important;text-align:center!important;opacity:.78!important}
+html[data-lux-bilingual="off"] header.top.lux-header-43108 .lux-main-nav>a[data-bi-key]>.lux-bi-secondary{display:none!important}
+header.top.lux-header-43108 .lux-main-nav>a[data-bi-key]>.lux-symbol-tooltip,
+header.top.lux-header-43108 .lux-main-nav>a[data-bi-key]>.lux-sig32-tip{display:none!important}
+header.top.lux-header-43108 .lux-lang-btn{height:32px!important;min-width:52px!important;max-width:60px!important;font-size:11px!important;padding:4px 8px!important}
+header.top.lux-header-43108 .lux-lang-menu{min-width:155px!important;max-width:min(240px,90vw)!important;max-height:min(65vh,460px)!important;overflow-y:auto!important;top:38px!important;padding:5px!important;border-radius:12px!important}
+header.top.lux-header-43108 .lux-lang-menu button{font-size:12px!important;line-height:1.35!important;min-height:35px!important;padding:7px 10px!important;text-align:start!important;white-space:nowrap!important;border-radius:8px!important}
+header.top.lux-header-43108 .lux-lang-menu button:focus-visible,
+header.top.lux-header-43108 .lux-main-nav>a:focus-visible{outline:2px solid #9df4ba!important;outline-offset:2px!important}
+@media(min-width:1101px) and (max-width:1360px){header.top.lux-header-43108 .lux-header-inner{gap:4px!important}header.top.lux-header-43108 .lux-main-nav>a[data-bi-key]{padding:5px 6px!important}header.top.lux-header-43108 .lux-main-nav{gap:3px!important}}
+/* Collapse navigation before fitting seven links would crowd the utility strip. */
+@media(max-width:1220px){header.top.lux-header-43108 .lux-menu-toggle{display:block!important;width:36px!important;height:36px!important;min-width:36px!important;font-size:18px!important;flex:0 0 36px!important;padding:0!important}
+header.top.lux-header-43108 .lux-main-nav{display:none!important;position:absolute!important;top:55px!important;left:8px!important;right:8px!important;padding:8px!important;border-radius:12px!important;gap:4px!important;max-height:70vh!important;overflow:auto!important;align-items:stretch!important;flex-direction:column!important;background:#07110a!important;border:1px solid #375540!important;box-shadow:0 16px 40px #0008!important}
+header.top.lux-header-43108 .lux-main-nav.open{display:flex!important}
+header.top.lux-header-43108 .lux-main-nav>a[data-bi-key]{width:100%!important;min-height:42px!important;align-items:flex-start!important;justify-content:center!important;padding:8px 11px!important;text-align:start!important;border-radius:8px!important}
+header.top.lux-header-43108 .lux-main-nav>a[data-bi-key]>.lux-bi-primary{font-size:13px!important;text-align:start!important}
+header.top.lux-header-43108 .lux-main-nav>a[data-bi-key]>.lux-bi-secondary{font-size:10px!important;text-align:start!important}}
+@media(max-width:640px){body.lux-shell-page{padding-top:60px!important}
+header.top.lux-header-43108 .lux-header-inner{width:calc(100% - 12px)!important;gap:5px!important;min-height:52px!important}
+header.top.lux-header-43108 .lux-header-brand{font-size:12px!important;padding:6px 7px!important}
+header.top.lux-header-43108 .lux-signal-strip-41832{flex:1 1 0!important;min-width:0!important;width:auto!important;overflow-x:auto!important;overflow-y:hidden!important;scrollbar-width:none;justify-content:flex-start!important;align-items:center!important;max-width:none!important}
+header.top.lux-header-43108 .lux-signal-strip-41832::-webkit-scrollbar{display:none}
+header.top.lux-header-43108 .lux-signal-strip-41832 .lux-sig32:nth-child(5),header.top.lux-header-43108 .lux-signal-strip-41832 .lux-sig32:nth-child(6){display:inline-flex!important}
+header.top.lux-header-43108 .lux-bi-toggle{flex:0 0 30px!important;min-width:30px!important;padding:0 4px!important}}
+/* Main landing / home cards. Keep links, source badges and correction affordances. */
+body[data-lux-home-compact] main.wrap{max-width:1160px!important;width:calc(100% - 28px)!important;padding:0 0 24px!important;margin-inline:auto!important}
+body[data-lux-home-compact] main.wrap .hero{margin:0 auto!important;padding:28px 8px 19px!important;min-height:0!important;height:auto!important;max-width:900px!important;text-align:center!important}
+body[data-lux-home-compact] main.wrap .hero h1{font-size:clamp(25px,3.2vw,40px)!important;line-height:1.33!important;margin:0 0 9px!important;letter-spacing:0!important}
+body[data-lux-home-compact] main.wrap .hero p{font-size:14px!important;line-height:1.65!important;max-width:720px!important;margin:0 auto!important}
+body[data-lux-home-compact] #luxStartPaths{max-width:none!important;width:100%!important;padding:8px 0 12px!important;margin:0!important}
+body[data-lux-home-compact] #luxStartPaths>div{justify-content:center!important;gap:6px!important}
+body[data-lux-home-compact] #luxStartPaths .lux-start-path{padding:5px 9px!important;font-size:11px!important;min-height:34px!important;display:inline-flex!important;align-items:center!important;gap:4px!important;border-radius:9px!important;line-height:1.4!important}
+body[data-lux-home-compact] #luxStartPaths .lux-start-path .lux-bi-secondary{font-size:9px!important;text-align:start!important;line-height:1.2!important}
+body[data-lux-home-compact] .humanity-first{width:100%!important;max-width:none!important;margin:0 auto!important;padding:0 0 10px!important}
+body[data-lux-home-compact] .humanity-first>a{padding:12px 16px!important;border-radius:13px!important;min-height:0!important;margin:0!important}
+body[data-lux-home-compact] .humanity-first h2{font-size:clamp(17px,2vw,21px)!important;line-height:1.35!important;margin:0 0 5px!important;text-align:start!important}
+body[data-lux-home-compact] .humanity-first p{font-size:12px!important;margin:0 0 4px!important;line-height:1.5!important}
+body[data-lux-home-compact] .lux-home-principles{width:100%!important;max-width:none!important;margin:0 auto!important;padding:0 0 12px!important}
+body[data-lux-home-compact] .lux-home-principles>div{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px!important}
+body[data-lux-home-compact] .lux-home-principles>div>a{padding:9px 10px!important;border-radius:12px!important;font-size:13px!important;min-width:0!important;line-height:1.35!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:3px!important}
+body[data-lux-home-compact] .lux-home-principles>div>a>br{display:none!important}
+body[data-lux-home-compact] .lux-home-principles>div>a small{font-size:10px!important}
+body[data-lux-home-compact] main.wrap>.cards{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:10px!important;max-width:none!important;margin:0!important;padding:0!important;align-items:stretch!important}
+body[data-lux-home-compact] main.wrap>.cards>a.card{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:6px!important;min-width:0!important;min-height:104px!important;height:auto!important;padding:13px!important;margin:0!important;border-radius:13px!important;box-shadow:0 5px 17px #0003!important}
+body[data-lux-home-compact] main.wrap>.cards>a.card::before,body[data-lux-home-compact] main.wrap>.cards>a.card::after{display:none!important}
+body[data-lux-home-compact] main.wrap>.cards>a.card h2{font-size:15px!important;line-height:1.4!important;margin:0!important;font-weight:650!important;text-align:start!important;overflow-wrap:anywhere!important}
+body[data-lux-home-compact] main.wrap>.cards>a.card p{font-size:11px!important;line-height:1.55!important;margin:0!important;text-align:start!important;overflow-wrap:anywhere!important}
+body[data-lux-home-compact] main.wrap>.cards>a.card>small{font-size:9px!important;line-height:1.25!important;letter-spacing:.03em!important;margin:0!important}
+body[data-lux-home-compact] main.wrap>.cards>a.card .lux-bi-secondary{font-size:10px!important;line-height:1.3!important;letter-spacing:0!important}
+body[data-lux-home-compact] .lux-bi-primary{white-space:normal!important;overflow-wrap:anywhere}
+body[data-lux-home-compact] .humanity-first .lux-bi-secondary,body[data-lux-home-compact] .lux-home-principles .lux-bi-secondary{margin-top:2px!important;font-size:10px!important;text-align:start!important}
+@media(max-width:980px){body[data-lux-home-compact] main.wrap>.cards{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(max-width:700px){body[data-lux-home-compact] main.wrap{width:calc(100% - 20px)!important}body[data-lux-home-compact] main.wrap .hero{padding:22px 4px 14px!important}body[data-lux-home-compact] main.wrap .hero h1{font-size:clamp(23px,5.1vw,32px)!important}body[data-lux-home-compact] .lux-home-principles>div,body[data-lux-home-compact] main.wrap>.cards{grid-template-columns:repeat(2,minmax(0,1fr))!important}body[data-lux-home-compact] .humanity-first>a{padding:11px!important}}
+@media(max-width:420px){body[data-lux-home-compact] main.wrap>.cards{grid-template-columns:1fr!important}body[data-lux-home-compact] main.wrap>.cards>a.card{min-height:0!important}body[data-lux-home-compact] #luxStartPaths .lux-start-path{min-height:36px!important}}
+/* Optional signal entry screen density; no change to age, language or sound behavior. */
+#gate .langpick,#gate .agepick{width:min(300px,88vw)!important;max-width:300px!important}
+#gate .langpick{margin:13px auto 8px!important}
+#gate .lang-select{min-height:41px!important;height:41px!important;font-size:13px!important;padding-block:0!important;border-radius:11px!important}
+#gate .langpick::after{bottom:11px!important;font-size:16px!important}
+#gate .agepick{padding:9px 11px 7px!important;margin:0 auto 6px!important;border-radius:12px!important}
+#gate .age-choice{min-height:25px!important;margin-top:3px!important}
+#gate #ageValue{font-size:19px!important}
+#gate .age-slider{padding-inline:7px!important}
+#gate .enter{width:min(300px,88vw)!important;min-width:0!important;min-height:43px!important;padding:11px 15px!important;margin:8px auto 0!important;font-size:13px!important;letter-spacing:.1em!important}
+#gate h1{font-size:clamp(55px,9vw,95px)!important}
+#gate p{margin:13px auto 0!important;font-size:clamp(13px,1.3vw,16px)!important}
+#gate .micro{margin-top:8px!important}#gate .pilot-note{margin-top:9px!important;font-size:11px!important;padding:5px 11px!important}
+@media(max-height:650px){#gate h1{font-size:clamp(47px,9vw,70px)!important}#gate .langpick{margin-top:8px!important}}
