@@ -47,23 +47,100 @@ function setLang(l,selected=false){if(!L[l])return;lang=l;if(selected)persistLan
 if(languageSelect)languageSelect.addEventListener('change',e=>{rememberPoint(e);startAmbient();setLang(e.target.value,true)});
 let initial='en';try{const q=new URLSearchParams(location.search).get('lang'),resolved=window.LuxLang?.get();if(L[q])initial=q;else if(L[resolved])initial=resolved;else{function browserLang(){const core=["ar","en","nl","de","fr","es","tr","uk","pl","he"];const list=Array.isArray(navigator.languages)&&navigator.languages.length?navigator.languages:[navigator.language];for(const raw of list){const l=String(raw||'').toLowerCase().split(/[-_]/)[0];if(core.includes(l))return l}return 'en'}initial=browserLang()}}catch(_){}
 setLang(initial,false);
-let audioCtx,master,on=false,nodes=[],morseTimer;
-function beep(start,dur,f=760,g=.11){const o=audioCtx.createOscillator(),v=audioCtx.createGain();o.type='sine';o.frequency.value=f;v.gain.setValueAtTime(.0001,start);v.gain.exponentialRampToValueAtTime(g,start+.008);v.gain.setValueAtTime(g,start+Math.max(.01,dur-.012));v.gain.exponentialRampToValueAtTime(.0001,start+dur);o.connect(v).connect(master);o.start(start);o.stop(start+dur+.025)}
-function playMorseMessage(){if(!on||!audioCtx)return 0;const unit=.09,letters={'S':'...','O':'---','G':'--.','D':'-..'},words=['SOS','GOD'];let t=audioCtx.currentTime+.08;const start=t;words.forEach((word,wi)=>{[...word].forEach((ch,ci)=>{[...letters[ch]].forEach((mark,mi)=>{const dur=mark==='.'?unit:unit*3;beep(t,dur);t+=dur;if(mi<letters[ch].length-1)t+=unit});if(ci<word.length-1)t+=unit*3});if(wi<words.length-1)t+=unit*7});return Math.max(0,(t-start)*1000)}
-function scheduleSOS(){clearTimeout(morseTimer);const duration=playMorseMessage();morseTimer=setTimeout(scheduleSOS,duration+1000)}
-function startAmbient(){if(on)return;const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;audioCtx=new AC();master=audioCtx.createGain();master.gain.value=.0001;master.connect(audioCtx.destination);const low=audioCtx.createOscillator(),lg=audioCtx.createGain(),fifth=audioCtx.createOscillator(),fg=audioCtx.createGain();low.type='sine';low.frequency.value=43;lg.gain.value=.014;fifth.type='sine';fifth.frequency.value=64.5;fg.gain.value=.003;low.connect(lg).connect(master);fifth.connect(fg).connect(master);low.start();fifth.start();master.gain.exponentialRampToValueAtTime(.92,audioCtx.currentTime+.45);nodes=[low,fifth];on=true;sound.classList.add('on');scheduleSOS()}
-function stopAmbient(){if(!on)return;clearTimeout(morseTimer);master.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.16);setTimeout(()=>{nodes.forEach(n=>{try{n.stop()}catch{}});try{audioCtx.close()}catch{};on=false;nodes=[];sound.classList.remove('on')},190)}
-sound.addEventListener('click',e=>{e.stopPropagation();rememberPoint(e);on?stopAmbient():startAmbient()});function rememberPoint(e){if(e&&Number.isFinite(e.clientX))lastPoint={x:e.clientX,y:e.clientY}}
-let activationArmed=true;
-function activateSignal(e){if(e)rememberPoint(e);try{if(!on)startAmbient();if(audioCtx&&audioCtx.state==='suspended'){audioCtx.resume().then(()=>{activationArmed=false}).catch(()=>{activationArmed=true})}else activationArmed=false}catch(_){activationArmed=true}}
-// Try immediately. Browsers that allow autoplay will begin before any language choice.
-setTimeout(()=>{try{startAmbient();if(audioCtx&&audioCtx.state==='suspended')audioCtx.resume().catch(()=>{activationArmed=true})}catch(_){activationArmed=true}},80);
-// If autoplay is blocked, arm every genuine user-activation route. Pointer movement is
-// attempted as requested; pointerdown/touch/key are the standards-compliant fallback.
+
+/* LuxDot's six-message Morse loop. Both the audio and visual marks use the
+   scheduled Web Audio timeline; the animation is only a view of that clock. */
+const MORSE=Object.freeze({A:'.-',B:'-...',C:'-.-.',D:'-..',E:'.',F:'..-.',G:'--.',H:'....',I:'..',J:'.---',K:'-.-',L:'.-..',M:'--',N:'-.',O:'---',P:'.--.',Q:'--.-',R:'.-.',S:'...',T:'-',U:'..-',V:'...-',W:'.--',X:'-..-',Y:'-.--',Z:'--..'});
+const MORSE_TEXTS=Object.freeze(['SEEK TRUTH','LET THERE BE LIGHT','LISTEN FIRST','WE ARE ONE','LIGHT','LESS NOISE MORE SIGNAL']);
+const MORSE_UNIT=.09, MESSAGE_GAP=1.6, CYCLE_GAP=3;
+function compileMorse(text){
+ const words=text.split(' '),marks=[];let t=0;
+ words.forEach((word,wi)=>{[...word].forEach((letter,li)=>{const symbols=[...MORSE[letter]];symbols.forEach((kind,si)=>{const duration=kind==='.'?MORSE_UNIT:MORSE_UNIT*3;marks.push({kind,start:t,end:t+duration});t+=duration;if(si<symbols.length-1)t+=MORSE_UNIT});if(li<word.length-1)t+=MORSE_UNIT*3});if(wi<words.length-1)t+=MORSE_UNIT*7});
+ return {text,words,marks,duration:t};
+}
+const MORSE_MESSAGES=MORSE_TEXTS.map(compileMorse);
+function planMorseCycle(start){
+ let time=start;const entries=MORSE_MESSAGES.map((message,i)=>{const begin=time,end=begin+message.duration;time=end+(i===MORSE_MESSAGES.length-1?CYCLE_GAP:MESSAGE_GAP);return {message,start:begin,end,until:time}});
+ return {start,end:time,entries};
+}
+const beacon=document.getElementById('morseBeacon'),track=document.getElementById('morseTrack');
+let trackMessage=null,trackMarks=[],lit=-1;
+function renderMorseTrack(message){
+ if(trackMessage===message)return;setPulse(-1,'');trackMessage=message;trackMarks=[];
+ if(!track)return;track.replaceChildren();track.setAttribute('aria-label','Morse code: '+message.text);track.dataset.message=message.text;
+ for(const word of message.words){const w=document.createElement('span');w.className='morse-word';for(const letter of word){const l=document.createElement('span');l.className='morse-letter';for(const kind of MORSE[letter]){const mark=document.createElement('i');mark.className='morse-symbol';mark.dataset.kind=kind==='.'?'dot':'dash';l.append(mark);trackMarks.push(mark)}w.append(l)}track.append(w)}
+}
+function setPulse(index,kind){if(index===lit)return;if(lit>=0&&trackMarks[lit])trackMarks[lit].classList.remove('lit');lit=index;if(index>=0&&trackMarks[index])trackMarks[index].classList.add('lit');if(beacon)beacon.dataset.pulse=kind==='.'?'dot':kind==='-'?'dash':'idle'}
+renderMorseTrack(MORSE_MESSAGES[0]);
+
+let audioCtx=null,master=null,on=false,nodes=[],morseTimer=0,visualRAF=0,cycles=[],mutedByUser=false,leaving=false;
+function beep(ctx,gain,start,dur,f=760,g=.082){
+ const o=ctx.createOscillator(),v=ctx.createGain();o.type='sine';o.frequency.value=f;
+ v.gain.setValueAtTime(.0001,start);v.gain.exponentialRampToValueAtTime(g,start+.008);v.gain.setValueAtTime(g,start+Math.max(.01,dur-.012));v.gain.exponentialRampToValueAtTime(.0001,start+dur);
+ o.connect(v).connect(gain);o.start(start);o.stop(start+dur+.025);o.onended=()=>{try{o.disconnect();v.disconnect()}catch(_e){}};
+}
+function queueCycle(start){
+ const cycle=planMorseCycle(start),ctx=audioCtx,gain=master;
+ for(const entry of cycle.entries)for(const mark of entry.message.marks)beep(ctx,gain,entry.start+mark.start,mark.end-mark.start);
+ cycles.push(cycle);return cycle;
+}
+function pumpMorse(){
+ clearTimeout(morseTimer);if(!on||!audioCtx||audioCtx.state!=='running')return;
+ const now=audioCtx.currentTime;let last=cycles[cycles.length-1];
+ if(!last||now>=last.end-.24){cycles=cycles.filter(c=>c.end>now-.1);last=queueCycle(last?Math.max(last.end,now+.14):now+.14)}
+ morseTimer=setTimeout(pumpMorse,Math.max(60,(last.end-audioCtx.currentTime-.24)*1000));
+}
+function audibleTime(ctx){
+ try{const stamp=ctx.getOutputTimestamp?.();if(stamp&&stamp.contextTime>0&&Number.isFinite(stamp.performanceTime)){return Math.max(0,Math.min(ctx.currentTime,stamp.contextTime+(performance.now()-stamp.performanceTime)/1000))}}catch(_e){}
+ return ctx.currentTime;
+}
+function drawMorse(){
+ if(!on||!audioCtx){visualRAF=0;setPulse(-1,'');return}
+ if(audioCtx.state==='running'){
+  const time=audibleTime(audioCtx);let entry=null;
+  for(const cycle of cycles){entry=cycle.entries.find(e=>time>=e.start&&time<e.until);if(entry)break}
+  if(entry){renderMorseTrack(entry.message);const elapsed=time-entry.start,index=entry.message.marks.findIndex(m=>elapsed>=m.start&&elapsed<m.end);setPulse(index,index>=0?entry.message.marks[index].kind:'')}
+  else setPulse(-1,'');
+ }else setPulse(-1,'');
+ visualRAF=requestAnimationFrame(drawMorse);
+}
+function syncSoundState(){
+ const running=Boolean(on&&audioCtx&&audioCtx.state==='running');sound.classList.toggle('on',running);sound.setAttribute('aria-pressed',String(running));
+ if(!running){clearTimeout(morseTimer);setPulse(-1,'');return}
+ pumpMorse();if(!visualRAF)visualRAF=requestAnimationFrame(drawMorse);
+}
+function startAmbient(force=false){
+ if(force)mutedByUser=false;if(mutedByUser||leaving)return;
+ if(on&&audioCtx){if(audioCtx.state!=='running')audioCtx.resume().then(syncSoundState).catch(()=>{});return}
+ const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
+ try{
+  const ctx=new AC();audioCtx=ctx;master=ctx.createGain();master.gain.value=.0001;master.connect(ctx.destination);
+  const low=ctx.createOscillator(),lg=ctx.createGain(),fifth=ctx.createOscillator(),fg=ctx.createGain();
+  low.type='sine';low.frequency.value=43;lg.gain.value=.014;fifth.type='sine';fifth.frequency.value=64.5;fg.gain.value=.003;
+  low.connect(lg).connect(master);fifth.connect(fg).connect(master);low.start();fifth.start();
+  master.gain.exponentialRampToValueAtTime(.92,ctx.currentTime+.075);nodes=[low,fifth];on=true;cycles=[];renderMorseTrack(MORSE_MESSAGES[0]);
+  ctx.onstatechange=()=>{if(ctx===audioCtx)syncSoundState()};
+  syncSoundState();if(ctx.state!=='running')ctx.resume().then(()=>{if(ctx===audioCtx)syncSoundState()}).catch(()=>{});
+ }catch(_e){on=false;sound.classList.remove('on');sound.setAttribute('aria-pressed','false')}
+}
+function stopAmbient(){
+ clearTimeout(morseTimer);if(visualRAF)cancelAnimationFrame(visualRAF);visualRAF=0;
+ const ctx=audioCtx,gain=master,oldNodes=nodes;on=false;audioCtx=null;master=null;nodes=[];cycles=[];
+ sound.classList.remove('on');sound.setAttribute('aria-pressed','false');setPulse(-1,'');renderMorseTrack(MORSE_MESSAGES[0]);
+ if(!ctx)return;ctx.onstatechange=null;
+ function closeOld(){oldNodes.forEach(n=>{try{n.stop()}catch(_e){}});try{ctx.close().catch(()=>{})}catch(_e){}}
+ if(ctx.state==='running'&&gain){try{gain.gain.cancelScheduledValues(ctx.currentTime);gain.gain.setValueAtTime(Math.max(.0001,gain.gain.value),ctx.currentTime);gain.gain.exponentialRampToValueAtTime(.0001,ctx.currentTime+.12);setTimeout(closeOld,150)}catch(_e){closeOld()}}else closeOld();
+}
+sound.addEventListener('click',e=>{e.stopPropagation();rememberPoint(e);if(on&&audioCtx?.state==='running'){mutedByUser=true;stopAmbient()}else startAmbient(true)});
+function rememberPoint(e){if(e&&Number.isFinite(e.clientX))lastPoint={x:e.clientX,y:e.clientY}}
+function activateSignal(e){if(e)rememberPoint(e);if(!mutedByUser&&!leaving)startAmbient()}
+// Preserve the browser's autoplay policy; if blocked, interaction starts audio.
+setTimeout(()=>startAmbient(),80);
 document.addEventListener('pointermove',activateSignal,{once:true,passive:true});
 document.addEventListener('mousemove',activateSignal,{once:true,passive:true});
 document.addEventListener('pointerdown',e=>{if(e.target!==sound)activateSignal(e)},{once:true,passive:true});
-document.addEventListener('touchstart',activateSignal,{once:true,passive:true});
-document.addEventListener('keydown',activateSignal,{once:true});
-function cross(e){rememberPoint(e);persistLang(lang,false);if(!on)startAmbient();setTimeout(stopAmbient,40);clarity=1;statusA.textContent=L[lang].acq;statusB.textContent=L[lang].mem;const px=(lastPoint.x/innerWidth*100).toFixed(2),py=(lastPoint.y/innerHeight*100).toFixed(2);try{sessionStorage.setItem('luxdot.entry.point',JSON.stringify({x:px,y:py}))}catch{}burst.style.setProperty('--bx',lastPoint.x+'px');burst.style.setProperty('--by',lastPoint.y+'px');burst.classList.remove('go');void burst.offsetWidth;burst.classList.add('go');document.documentElement.style.setProperty('--crt-x',lastPoint.x+'px');document.documentElement.style.setProperty('--crt-y',lastPoint.y+'px');document.body.classList.add('crt-out');const path=window.LuxDotAgeGate?.getPath()==='kids'?'kids-galaxy.html':'home.html';setTimeout(()=>location.href=path+'?lang='+encodeURIComponent(lang),760)}enter.addEventListener('click',cross);
+document.addEventListener('touchstart',e=>{if(e.target!==sound)activateSignal(e)},{once:true,passive:true});
+document.addEventListener('keydown',e=>{if(e.target!==sound)activateSignal(e)},{once:true});
+addEventListener('pagehide',()=>{leaving=true;stopAmbient()});
+function cross(e){rememberPoint(e);persistLang(lang,false);leaving=true;stopAmbient();clarity=1;statusA.textContent=L[lang].acq;statusB.textContent=L[lang].mem;const px=(lastPoint.x/innerWidth*100).toFixed(2),py=(lastPoint.y/innerHeight*100).toFixed(2);try{sessionStorage.setItem('luxdot.entry.point',JSON.stringify({x:px,y:py}))}catch{}burst.style.setProperty('--bx',lastPoint.x+'px');burst.style.setProperty('--by',lastPoint.y+'px');burst.classList.remove('go');void burst.offsetWidth;burst.classList.add('go');document.documentElement.style.setProperty('--crt-x',lastPoint.x+'px');document.documentElement.style.setProperty('--crt-y',lastPoint.y+'px');document.body.classList.add('crt-out');const path=window.LuxDotAgeGate?.getPath()==='kids'?'kids-galaxy.html':'home.html';setTimeout(()=>location.href=path+'?lang='+encodeURIComponent(lang),760)}enter.addEventListener('click',cross);
 })();
