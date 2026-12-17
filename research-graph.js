@@ -119,7 +119,7 @@ function pcbArtwork(bg){
  }
 }
 function drawPcbNode(layer,n,p,onFocus,onBlur){
- const code=lkiFor(n),g=make('g',{class:'rg-node pcb-component'+(n.major?' major':''),transform:'translate('+p.x+' '+p.y+')',tabindex:'0',role:'button','aria-label':(code?code+' · ':'')+n.title,'data-id':n.id,'data-lki':code,'data-title':n.title,'data-href':n.href,'data-confidence':n.confidence,'data-sources':n.sources,'data-links':n.degree});
+ const code=lkiFor(n),g=make('g',{class:'rg-node pcb-component'+(n.major?' major':'')+(code?'':' pcb-uncoded'),transform:'translate('+p.x+' '+p.y+')',tabindex:'0',role:'button','aria-label':(code?code+' · ':'')+n.title,'data-id':n.id,'data-lki':code,'data-title':n.title,'data-href':n.href,'data-confidence':n.confidence,'data-sources':n.sources,'data-links':n.degree});
  for(const x of [-19,-10,0,10,19])for(const y of [-1,1])g.append(make('rect',{x:x-2.1,y:y===-1?-18:12,width:4.2,height:6,rx:.7,class:'pcb-pin'}));
  g.append(make('rect',{x:-30,y:-12,width:60,height:24,rx:2.5,class:'rg-star-core pcb-chip'}));
  g.append(make('circle',{cx:-24,cy:-6,r:1.8,class:'pcb-mark'}));
@@ -136,12 +136,12 @@ function drawPcbNode(layer,n,p,onFocus,onBlur){
 function renderBoard(list){
  clear();const defs=make('defs'),gradient=make('radialGradient',{id:'pcb-substrate-gradient',cx:'48%',cy:'46%',r:'80%'});
  gradient.append(make('stop',{offset:'0%','stop-color':'#112319'}),make('stop',{offset:'62%','stop-color':'#07140e'}),make('stop',{offset:'100%','stop-color':'#050807'}));defs.append(gradient);
- const bg=make('g',{'aria-hidden':'true'}),tr=make('g',{class:'pcb-nets','aria-hidden':'true'}),ng=make('g',{class:'pcb-components'});svg.append(defs,bg,tr,ng);
+ const bg=make('g',{'aria-hidden':'true'}),tr=make('g',{class:'pcb-nets','aria-hidden':'true'}),labels=make('g',{class:'pcb-labels','aria-hidden':'true'}),ng=make('g',{class:'pcb-components'});svg.append(defs,bg,tr,labels,ng);
  pcbArtwork(bg);
  const {positions,groups}=pcbLayout(),ids=new Set(list.map(n=>n.id));
  groups.forEach(({g,cx,top,items})=>{if(!items.some(n=>ids.has(n.id)))return;
-  bg.append(make('text',{x:cx,y:top-32,'text-anchor':'middle',class:'pcb-bank-label'},g.label[lang()]||g.label.en));
-  bg.append(make('path',{d:'M'+(cx-42)+','+(top-25)+' h84',class:'pcb-silk'}));
+  labels.append(make('text',{x:cx,y:top-32,'text-anchor':'middle',class:'pcb-bank-label'},g.label[lang()]||g.label.en));
+  labels.append(make('path',{d:'M'+(cx-42)+','+(top-25)+' h84',class:'pcb-silk'}));
  });
  const nets=[],adjacent=new Map();
  edges.forEach(([a,b])=>{if(!ids.has(a)||!ids.has(b))return;const p=positions.get(a),q=positions.get(b);if(!p||!q)return;
@@ -155,7 +155,7 @@ function renderBoard(list){
  const blur=()=>{tr.classList.remove('pcb-inspecting');ng.classList.remove('pcb-inspecting');for(const e of nets)e.group.classList.remove('pcb-live');for(const el of elements.values())el.classList.remove('pcb-selected','pcb-linked')};
  for(const n of list){const p=positions.get(n.id);if(!p)continue;drawPcbNode(ng,n,p,focus,blur);elements.set(n.id,ng.lastElementChild)}
  // A fine visual differentiation of live relation traces vs non-data PCB artwork.
- bg.append(make('text',{x:W/2,y:H-30,'text-anchor':'middle',class:'pcb-legend'},lang()==='ar'?'المسارات المضيئة: روابط الأبحاث · النقوش الخافتة: زخرفة اللوحة':lang()==='nl'?'Heldere sporen: onderzoeksrelaties · Donkere sporen: printplaatdecoratie':'Bright traces: research links · Muted etching: board artwork'));
+ labels.append(make('text',{x:W/2,y:H-30,'text-anchor':'middle',class:'pcb-legend'},lang()==='ar'?'المسارات المضيئة: روابط الأبحاث · النقوش الخافتة: زخرفة اللوحة':lang()==='nl'?'Heldere sporen: onderzoeksrelaties · Donkere sporen: printplaatdecoratie':'Bright traces: research links · Muted etching: board artwork'));
 }
 function render(){const list=filtered();root.classList.remove('view-sky','view-universe','view-neural','view-motherboard');root.classList.add('view-'+mode);viewBtns.forEach(b=>b.classList.toggle('active',b.dataset.researchView===mode));if(mode==='universe')renderUniverse(list);else if(mode==='neural')renderNeural(list);else if(mode==='motherboard')renderBoard(list);else renderSky(list);const stat=root.querySelector('.rg-stat b');if(stat)stat.textContent=String(nodes.length)+'+'}
 function normalizeViewControls(){const sw=root.querySelector('.rg-view-switch');const wrap=root.querySelector('.rg-canvas-wrap');if(sw&&wrap&&sw.nextElementSibling!==wrap)wrap.parentNode.insertBefore(sw,wrap);const sym=root.querySelector('.rg-symbolism'),cos=root.querySelector('.rg-cosmic-model'),fam=root.querySelector('.rg-family-grid');[sym,cos,fam].forEach(el=>{if(el)el.style.display='none'})}
