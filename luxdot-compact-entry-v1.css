@@ -74,3 +74,25 @@ body[data-lux-home-compact] .humanity-first .lux-bi-secondary,body[data-lux-home
 #gate p{margin:13px auto 0!important;font-size:clamp(13px,1.3vw,16px)!important}
 #gate .micro{margin-top:8px!important}#gate .pilot-note{margin-top:9px!important;font-size:11px!important;padding:5px 11px!important}
 @media(max-height:650px){#gate h1{font-size:clamp(47px,9vw,70px)!important}#gate .langpick{margin-top:8px!important}}
+
+/* Follow-up after live visual QA: give legacy semantic marks their own space
+   and use separate bilingual lines rather than adjacent, touching words. */
+body[data-lux-home-compact] main.wrap [data-home-key]>.lux-bi-primary,
+body[data-lux-home-compact] main.wrap [data-home-key]>.lux-bi-secondary{display:block!important;position:static!important;white-space:normal!important;text-align:inherit!important;line-height:1.35!important}
+body[data-lux-home-compact] main.wrap [data-home-key]>.lux-bi-secondary{margin-top:3px!important;font-size:10px!important;opacity:.82!important;letter-spacing:0!important}
+html[data-lux-bilingual="off"] body[data-lux-home-compact] main.wrap [data-home-key]>.lux-bi-secondary{display:none!important}
+body[data-lux-home-compact] #luxStartPaths [data-home-key]{display:block!important;text-align:center!important}
+body[data-lux-home-compact] #luxStartPaths [data-home-key]>.lux-bi-secondary{font-size:9px!important;margin-top:2px!important}
+body[data-lux-home-compact] main.wrap>.cards>a.card:has(>.lux-semantic-icon){padding-inline-start:44px!important}
+body[data-lux-home-compact] main.wrap>.cards>a.card>.lux-semantic-icon{position:absolute!important;inset:auto!important;inset-block-start:13px!important;inset-inline-start:10px!important;width:26px!important;height:26px!important;min-width:26px!important;min-height:26px!important;max-width:26px!important;max-height:26px!important;border-radius:8px!important;display:grid!important;place-items:center!important;padding:2px!important;margin:0!important;transform:none!important;opacity:.9!important;pointer-events:none!important}
+body[data-lux-home-compact] main.wrap>.cards>a.card>.lux-semantic-icon svg{position:static!important;width:19px!important;height:19px!important;max-width:19px!important;max-height:19px!important;margin:0!important;transform:none!important}
+body[data-lux-home-compact] .humanity-first>a{display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:12px!important;padding:12px 15px!important}
+body[data-lux-home-compact] .humanity-first>a h2{flex:0 1 auto!important;margin:0!important}
+body[data-lux-home-compact] .humanity-first>a p{flex:1 1 270px!important;margin:0!important;text-align:start!important}
+body[data-lux-home-compact] .humanity-first>a>.sls-inline{flex:0 1 auto!important;margin:0!important}
+body[data-lux-home-compact] main.wrap>.cards>#luxdotKidsGalaxyCard{background:linear-gradient(145deg,#17211e,#091511)!important;border-color:#9784bc!important;color:#ece3ff!important}
+body[data-lux-home-compact] main.wrap>.cards>#luxdotKidsGalaxyCard h2{color:#eadfff!important}
+body[data-lux-home-compact] main.wrap>.cards>#luxdotKidsGalaxyCard p{color:#d5d9dc!important}
+body[data-lux-home-compact] main.wrap>.cards>#luxdotKidsGalaxyCard small{color:#cdb4f0!important}
+body[data-lux-home-compact] main.wrap>.cards>#luxdotKidsGalaxyCard>span[aria-hidden="true"]{opacity:.15!important;width:75px!important;height:75px!important;pointer-events:none!important}
+@media(max-width:700px){body[data-lux-home-compact] .humanity-first>a{gap:7px!important;align-items:flex-start!important}body[data-lux-home-compact] .humanity-first>a p{flex:1 1 100%!important}}
