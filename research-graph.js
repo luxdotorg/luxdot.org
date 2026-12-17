@@ -36,7 +36,7 @@ function dismissHover(){clearTimeout(hoverTimer);document.getElementById('luxRes
 function clear(){dismissHover();svg.innerHTML=''}
 function tooltip(){let t=document.getElementById('luxResearchHover');if(!t){t=document.createElement('div');t.id='luxResearchHover';document.body.append(t)}return t}
 function placeTip(e,t){const pad=14,w=t.offsetWidth||300,h=t.offsetHeight||130;let x=e.clientX+16,y=e.clientY+16;if(x+w>innerWidth-pad)x=e.clientX-w-16;if(y+h>innerHeight-pad)y=e.clientY-h-16;t.style.left=Math.max(pad,x)+'px';t.style.top=Math.max(pad,y)+'px'}
-function showHover(n,e){clearTimeout(hoverTimer);const t=tooltip(),L=lang();t.innerHTML=`<b>${lkiFor(n)?esc(lkiFor(n))+' · ':''}${esc(n.title)}</b><div class="meta">${L==='ar'?'الثقة':'Confidence'} ${esc(n.confidence)} · ${L==='ar'?'المصادر':'Sources'} ${n.sources} · ${L==='ar'?'الروابط':'Links'} ${n.degree}</div><div>${esc((GALAXIES.find(g=>g.id===n.galaxy)?.label[L])||(GALAXIES.find(g=>g.id===n.galaxy)?.label.en)||'')}</div>${mode==='motherboard'?'<div class="meta">'+esc(pcbTypeLabel(n))+'</div>':''}<div style="margin-top:7px"><a href="${encodeURI(n.href)}?lang=${encodeURIComponent(L)}">${L==='ar'?'فتح البحث':'Open research'} ↗</a></div>`;t.classList.add('is-open');placeTip(e,t)}
+function showHover(n,e){clearTimeout(hoverTimer);const t=tooltip(),L=lang();t.innerHTML=`<b>${lkiFor(n)?esc(lkiFor(n))+' · ':''}${esc(n.title)}</b><div class="meta">${L==='ar'?'الثقة':'Confidence'} ${esc(n.confidence)} · ${L==='ar'?'المصادر':'Sources'} ${n.sources} · ${L==='ar'?'الروابط':'Links'} ${n.degree}</div><div>${esc((GALAXIES.find(g=>g.id===n.galaxy)?.label[L])||(GALAXIES.find(g=>g.id===n.galaxy)?.label.en)||'')}</div>${mode==='universe'?'<div class="meta">'+esc(cosWords('الموضع الرمزي: ','Symbolic placement: ','Symbolische locatie: '))+esc(cosName(cosById[cosmicAssignments.get(n.id)]))+'</div>':''}${mode==='motherboard'?'<div class="meta">'+esc(pcbTypeLabel(n))+'</div>':''}<div style="margin-top:7px"><a href="${encodeURI(n.href)}?lang=${encodeURIComponent(L)}">${L==='ar'?'فتح البحث':'Open research'} ↗</a></div>`;t.classList.add('is-open');placeTip(e,t)}
 function hideHover(){const t=tooltip();clearTimeout(hoverTimer);hoverTimer=setTimeout(()=>{if(!t.matches(':hover'))t.classList.remove('is-open')},100)}
 function bindResearchOpen(g,n){const open=e=>{if(!e.isTrusted)return;e.preventDefault();e.stopPropagation();dismissHover();location.href=n.href+'?lang='+encodeURIComponent(lang())};g.addEventListener('click',open);g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' ')open(e)})}
 function showDetail(n){if(!detail)return;detail.innerHTML=`<div class="rg-detail-card"><b>${lkiFor(n)?esc(lkiFor(n))+' · ':''}${esc(n.title)}</b><p>${esc(n.id)}</p><p>Confidence ${esc(n.confidence)} · Sources ${n.sources} · Links ${n.degree}</p><a href="${encodeURI(n.href)}?lang=${encodeURIComponent(lang())}">${lang()==='ar'?'فتح البحث':'Open research'} ↗</a></div>`}
@@ -45,7 +45,195 @@ function drawNode(layer,n,p,{label=true,minor=false,shape='circle'}={}){const g=
 function addDust(bg,count=120){for(let i=0;i<count;i++){const x=30+(hash('dx'+i)%(W-60)),y=30+(hash('dy'+i)%(H-60));bg.append(make('circle',{cx:x,cy:y,r:i%11===0?1.4:.55,class:'rg-dust'}))}}
 function skyPositions(list){const ordered=[...list].sort((a,b)=>(b.major-a.major)||(b.sources-a.sources)||(b.degree-a.degree)||a.title.localeCompare(b.title));const pos={};ordered.forEach((n,i)=>{const x=90+(hash(n.id+'sx')%(W-180));const diagonal=H*.54+(x-W/2)*.18;const spread=n.major?105:170;const y=clamp(diagonal+(((hash(n.id+'sy')%1000)/1000)-.5)*spread*2,70,H-70);pos[n.id]=[x,y]});return pos}
 function renderSky(list){clear();const bg=make('g'),eg=make('g'),ng=make('g');svg.append(bg,eg,ng);addDust(bg,125);const pos=skyPositions(list),ids=new Set(list.map(n=>n.id));edges.filter(([a,b])=>ids.has(a)&&ids.has(b)).sort((e1,e2)=>((degree[e2[0]]||0)+(degree[e2[1]]||0))-((degree[e1[0]]||0)+(degree[e1[1]]||0))).slice(0,180).forEach(([a,b])=>{const p=pos[a],q=pos[b];eg.append(make('path',{d:`M${p[0]},${p[1]} Q${(p[0]+q[0])/2},${(p[1]+q[1])/2-18} ${q[0]},${q[1]}`,class:`rg-edge ${(degree[a]||0)+(degree[b]||0)>=10?'major':''}`}))});list.forEach(n=>drawNode(ng,n,pos[n.id],{label:n.major||n.sources>=4,minor:!n.major}))}
-function renderUniverse(list){clear();const bg=make('g'),eg=make('g'),ng=make('g');svg.append(bg,eg,ng);addDust(bg,95);const centers=[[260,220],[610,190],[980,220],[1420,220],[300,585],[680,570],[1060,570],[1460,580],[560,880],[1190,875]];const groups=Object.fromEntries(GALAXIES.map((g,i)=>[g.id,{...g,center:centers[i],nodes:[]}])) ;list.forEach(n=>(groups[n.galaxy]||groups.knowledge).nodes.push(n));const pos={};Object.values(groups).forEach(g=>{const[cx,cy]=g.center;bg.append(make('circle',{cx,cy,r:128,class:'rg-galaxy-halo'}));bg.append(make('text',{x:cx,y:cy-145,'text-anchor':'middle',class:'rg-galaxy-label'},g.label[lang()]||g.label.en));g.nodes.sort((a,b)=>(b.major-a.major)||(b.sources-a.sources));g.nodes.forEach((n,i)=>{const arm=i%3,step=Math.floor(i/3)+1,a=arm*(Math.PI*2/3)+step*.62,r=24+step*22;pos[n.id]=[cx+Math.cos(a)*r,cy+Math.sin(a)*r*.72]})});const ids=new Set(list.map(n=>n.id));edges.filter(([a,b])=>ids.has(a)&&ids.has(b)).slice(0,220).forEach(([a,b])=>{const p=pos[a],q=pos[b];if(!p||!q)return;eg.append(make('path',{d:`M${p[0]},${p[1]} L${q[0]},${q[1]}`,class:'rg-edge'}))});list.forEach(n=>drawNode(ng,n,pos[n.id],{label:n.major}))}
+// Cosmic research panorama: a symbolic montage of astronomical scales, not a coordinate map.
+const COS_W=1900,COS_H=1150;
+const cosWords=(ar,en,nl)=>lang()==='ar'?ar:lang()==='nl'?nl:en;
+const COS_ASSETS={
+ milky:{url:'https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia10/pia10748/PIA10748.jpg?fit=clip&h=1280&w=1280',page:'https://science.nasa.gov/photojournal/our-milky-way-gets-a-makeover-artist-concept/',credit:'NASA/JPL-Caltech · artist’s concept'},
+ orion:{url:'https://science.nasa.gov/wp-content/uploads/2023/04/orion-nebula-xlarge_web-jpg.webp',page:'https://science.nasa.gov/image-detail/orion-nebula-xlarge_web/',credit:'NASA, ESA, M. Robberto (STScI/ESA), Hubble Orion Treasury Project Team'},
+ pillars:{url:'https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2022/10/STScI-01GGF8H15VZ09MET9HFBRQX4S3.png?fit=clip&h=1280&w=739',page:'https://science.nasa.gov/asset/webb/pillars-of-creation-nircam-image/',credit:'NASA, ESA, CSA, STScI · J. DePasquale, A. Koekemoer, A. Pagan'},
+ andromeda:{url:'https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia04/pia04921/PIA04921.jpg?fit=clip&h=1280&w=1280',page:'https://science.nasa.gov/photojournal/andromeda-galaxy/',credit:'NASA/JPL-Caltech · GALEX'},
+ triangulum:{url:'https://science.nasa.gov/wp-content/uploads/2023/04/heic1901a-jpg.webp',page:'https://science.nasa.gov/image-detail/the-sharpest-view-ever-of-the-triangulum-galaxy/',credit:'NASA, ESA, M. Durbin, J. Dalcanton, B. F. Williams (UW)'},
+ whirlpool:{url:'https://science.nasa.gov/wp-content/uploads/2023/04/hubble_m51-jpg-e1688472875538.webp',page:'https://science.nasa.gov/image-detail/hubble_m51/',credit:'NASA, ESA, S. Beckwith (STScI), Hubble Heritage Team (STScI/AURA)'}
+};
+const COS_PLANETS=[
+ ['mercury','عطارد','Mercury','Mercurius',55,-.77,7,'#a69b83','#4b4a42'],
+ ['venus','الزهرة','Venus','Venus',84,-1.7,10,'#f1cb83','#86633d'],
+ ['earth','الأرض','Earth','Aarde',118,2.2,12,'#72c6e4','#275192'],
+ ['mars','المريخ','Mars','Mars',151,.65,9,'#dc9c67','#783c2b'],
+ ['jupiter','المشتري','Jupiter','Jupiter',186,-2.16,22,'#ecd3a2','#9d6f4a'],
+ ['saturn','زحل','Saturn','Saturnus',221,1.08,17,'#e3ce9c','#8c7557'],
+ ['uranus','أورانوس','Uranus','Uranus',255,-.55,13,'#9bdbd8','#4b7f91'],
+ ['neptune','نبتون','Neptune','Neptunus',286,2.84,13,'#7fa9ee','#2a427e']
+].map(([id,ar,en,nl,orbit,theta,r,light,dark])=>({id,ar,en,nl,orbit,theta,r,light,dark,x:305+orbit*Math.cos(theta),y:520+orbit*.79*Math.sin(theta),zone:'solar'}));
+const COS_ANCHORS=[
+ {id:'milky',ar:'درب التبانة',en:'Milky Way',nl:'Melkweg',x:990,y:520,zone:'milky'},
+ {id:'orion',ar:'كوكبة الجبّار',en:'Orion',nl:'Orion',x:823,y:262,zone:'milky'},
+ {id:'sirius',ar:'الشِّعرى اليمانية',en:'Sirius',nl:'Sirius',x:1033,y:352,zone:'milky'},
+ {id:'taurus',ar:'الثور',en:'Taurus',nl:'Stier',x:660,y:140,zone:'milky'},
+ {id:'gemini',ar:'التوأمان',en:'Gemini',nl:'Tweelingen',x:1170,y:168,zone:'milky'},
+ {id:'leo',ar:'الأسد',en:'Leo',nl:'Leeuw',x:1330,y:373,zone:'milky'},
+ {id:'virgo',ar:'العذراء · السِّماك الأعزل',en:'Virgo · Spica',nl:'Maagd · Spica',x:1340,y:505,zone:'milky'},
+ {id:'scorpius',ar:'العقرب',en:'Scorpius',nl:'Schorpioen',x:997,y:923,zone:'milky'},
+ {id:'summer',ar:'مثلث الصيف',en:'Summer Triangle',nl:'Zomerdriehoek',x:1252,y:635,zone:'milky'},
+ {id:'polaris',ar:'النجم القطبي',en:'Polaris',nl:'Poolster',x:965,y:115,zone:'milky'},
+ {id:'orionnebula',ar:'سديم الجبّار · M42',en:'Orion Nebula · M42',nl:'Orionnevel · M42',x:750,y:865,zone:'milky'},
+ {id:'pillars',ar:'أعمدة الخلق · سديم النسر M16',en:'Pillars of Creation · Eagle Nebula M16',nl:'Zuilen der Schepping · Adelaarsnevel M16',x:1235,y:900,zone:'milky'},
+ {id:'andromeda',ar:'المرأة المسلسلة · M31',en:'Andromeda · M31',nl:'Andromeda · M31',x:1662,y:230,zone:'outer'},
+ {id:'triangulum',ar:'مجرة المثلث · M33',en:'Triangulum · M33',nl:'Driehoekstelsel · M33',x:1662,y:570,zone:'outer'},
+ {id:'whirlpool',ar:'مجرة الدوامة · M51',en:'Whirlpool · M51',nl:'Draaikolkstelsel · M51',x:1662,y:920,zone:'outer'},
+ ...COS_PLANETS
+];
+const cosById=Object.fromEntries(COS_ANCHORS.map(a=>[a.id,a]));
+const cosName=a=>a?cosWords(a.ar,a.en,a.nl):'';
+const COS_BOUNDS={solar:[28,552,94,1088],milky:[571,1408,94,1095],outer:[1435,1870,95,1090]};
+const COS_CONSTELLATIONS=[
+ {id:'taurus',label:[645,70],stars:[[606,102,''],[646,138,''],[692,151,'الدبران','Aldebaran','#efb27b'],[716,112,''],[654,96,'']],lines:[[0,1],[1,2],[2,3],[1,4]]},
+ {id:'orion',label:[825,139],stars:[[773,187,'منكب الجبّار','Betelgeuse','#f2a270'],[873,181,'الناجذ','Bellatrix','#d4e6ff'],[802,251,''],[823,243,''],[845,235,''],[780,314,''],[890,302,'رِجل الجبّار','Rigel','#b7dbff']],lines:[[0,1],[0,2],[1,4],[2,3],[3,4],[2,5],[4,6],[5,6]]},
+ {id:'gemini',label:[1172,69],stars:[[1136,122,'رأس التوأم المقدّم','Castor','#daeaff'],[1196,112,'رأس التوأم المؤخّر','Pollux','#f6d69d'],[1140,173,''],[1190,164,''],[1120,220,''],[1214,220,'']],lines:[[0,2],[2,4],[1,3],[3,5],[2,3]]},
+ {id:'leo',label:[1340,289],stars:[[1285,329,''],[1320,313,''],[1350,344,''],[1342,384,'قلب الأسد','Regulus','#c6dfff'],[1380,402,''],[1400,364,'']],lines:[[0,1],[1,2],[2,3],[3,4],[4,5],[5,2]]},
+ {id:'scorpius',label:[1000,1032],stars:[[927,868,''],[946,888,''],[977,913,'قلب العقرب','Antares','#f39a70'],[1002,935,''],[1025,971,''],[1062,981,''],[1090,960,''],[1083,938,'']],lines:[[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,7]]},
+ {id:'summer',label:[1240,556],stars:[[1180,597,'النسر الواقع','Vega','#dbeaff'],[1337,587,'ذنب الدجاجة','Deneb','#dce9ff'],[1256,698,'النسر الطائر','Altair','#d4e9ff']],lines:[[0,1],[1,2],[2,0]]}
+];
+const COS_MAJOR_STARS=[
+ {x:1033,y:352,ar:'الشِّعرى اليمانية',en:'Sirius',color:'#b8e4ff',size:13},
+ {x:965,y:115,ar:'النجم القطبي',en:'Polaris',color:'#ffefc4',size:8},
+ {x:1048,y:218,ar:'الشِّعرى الشامية',en:'Procyon',color:'#fff1d2',size:7},
+ {x:1340,y:505,ar:'السِّماك الأعزل',en:'Spica',color:'#c7dcff',size:9}
+];
+let cosmicAssignments=new Map(),cosmicRegion='';
+function cosmicExact(n){
+ const z=(n.id+' '+n.title).toLowerCase();
+ const tests=[['andromeda',/andromeda|\bm31\b|المرأة المسلسلة/],['triangulum',/triangulum|\bm33\b|مجرة المثلث/],['whirlpool',/whirlpool|\bm51\b|مجرة الدوامة/],['pillars',/pillars.of.creation|eagle.nebula|\bm16\b|أعمدة الخلق|سديم النسر/],['orionnebula',/orion.nebula|\bm42\b|سديم الجبّار|سديم الجبار/],['sirius',/\bsirius\b|الشعرى اليمانية/],['polaris',/\bpolaris\b|النجم القطبي/],['orion',/\borion\b|كوكبة الجبار|كوكبة الجبّار/],['milky',/milky.way|درب التبانة/],['earth',/solar.system|النظام الشمسي|المجموعة الشمسية/]];
+ return tests.find(([,r])=>r.test(z))?.[0]||'';
+}
+function cosmicAllocate(){
+ const result=new Map(),local=new Set(['shaam','people','journey']),byId=new Map(nodes.map(n=>[n.id,n])),cross={};
+ for(const [a,b] of edges){if(byId.get(a)?.galaxy!==byId.get(b)?.galaxy){cross[a]=(cross[a]||0)+1;cross[b]=(cross[b]||0)+1}}
+ for(const n of nodes){const exact=cosmicExact(n);if(exact)result.set(n.id,exact)}
+ // Extragalactic positions represent broad/cross-domain scope, never a claim of literal location.
+ const broad=nodes.filter(n=>!result.has(n.id)&&!local.has(n.galaxy)).sort((a,b)=>{const score=n=>(cross[n.id]||0)*5+(/atlas|galaxy|global|matrix|master|network/i.test(n.id)?6:0)+n.degree;return score(b)-score(a)||b.sources-a.sources||a.id.localeCompare(b.id)});
+ const external=['andromeda','triangulum','whirlpool'];broad.slice(0,Math.max(3,Math.round(nodes.length*.12))).forEach((n,i)=>result.set(n.id,external[i%3]));
+ const solar=nodes.filter(n=>!result.has(n.id)&&local.has(n.galaxy)).sort((a,b)=>(b.degree-a.degree)||(b.sources-a.sources)||a.id.localeCompare(b.id)),planetIds=COS_PLANETS.map(a=>a.id).filter(k=>k!=='earth');
+ solar.forEach((n,i)=>result.set(n.id,i<Math.min(10,Math.ceil(solar.length*.25))?'earth':planetIds[(i-10+planetIds.length*10)%planetIds.length]));
+ const groups={savior:['orion','sirius','leo','gemini'],jewish:['taurus','orion','virgo'],history:['scorpius','taurus','leo'],science:['orionnebula','pillars','polaris','summer'],memory:['sirius','polaris','orionnebula'],language:['gemini','summer'],knowledge:['milky','pillars','summer','virgo']},counts={};
+ for(const n of [...nodes].sort((a,b)=>(b.degree-a.degree)||(b.sources-a.sources)||a.id.localeCompare(b.id))){if(result.has(n.id))continue;const options=groups[n.galaxy]||['milky'];const i=counts[n.galaxy]||0;result.set(n.id,options[i%options.length]);counts[n.galaxy]=i+1}
+ return result;
+}
+function cosmicLayout(){
+ cosmicAssignments=cosmicAllocate();const pos=new Map(),used=[];
+ // Reserve astronomical markers and labels; LKI nodes are visually separate from named real stars.
+ const reserve=(x,y,w,h)=>used.push({x,y,w,h});
+ reserve(305,520,82,86);for(const p of COS_PLANETS)reserve(p.x,p.y+9,Math.max(66,p.r*2+10),p.r*2+31);
+ for(const c of COS_CONSTELLATIONS){reserve(c.label[0],c.label[1],116,20);for(const [x,y,ar,en] of c.stars)reserve(x,y+(ar?9:0),ar?100:23,ar?33:23)}
+ for(const a of COS_MAJOR_STARS)reserve(a.x,a.y+12,122,42);
+ for(const a of COS_ANCHORS.filter(a=>['orionnebula','pillars'].includes(a.id)))reserve(a.x,a.y+145,190,24);
+ for(const a of COS_ANCHORS.filter(a=>a.zone==='outer'))reserve(a.x,a.y-132,210,25);
+ reserve(290,48,350,29);reserve(995,48,420,29);reserve(1650,48,350,29);
+ const labelW=48,labelH=32;
+ const fits=(x,y,b)=>x>=b[0]+labelW/2&&x<=b[1]-labelW/2&&y>=b[2]+labelH/2&&y<=b[3]-labelH/2&&!used.some(u=>Math.abs(u.x-x)<(u.w+labelW)/2+3&&Math.abs(u.y-y)<(u.h+labelH)/2+3);
+ const ordered=[...nodes].sort((a,b)=>(b.major-a.major)||(b.degree-a.degree)||(b.sources-a.sources)||a.id.localeCompare(b.id));
+ for(const n of ordered){
+  const a=cosById[cosmicAssignments.get(n.id)]||cosById.milky,b=COS_BOUNDS[a.zone];let p=null;const offset=(hash(n.id)%628)/100;
+  for(let i=0;i<650;i++){const radius=30+Math.sqrt(i)*17,theta=i*2.39996323+offset,x=a.x+Math.cos(theta)*radius,y=a.y+Math.sin(theta)*radius*.84;if(fits(x,y,b)){p={x,y};break}}
+  if(!p)for(let y=b[2]+20;y<b[3]-20&&!p;y+=36){for(let x=b[0]+27;x<b[1]-25;x+=53)if(fits(x,y,b)){p={x,y};break}}
+  if(!p){const i=pos.size;p={x:b[0]+26+(i%Math.max(1,Math.floor((b[1]-b[0]-52)/52)))*52,y:b[2]+20+Math.floor(i/10)*36}}
+  const point={...p,object:a.id,zone:a.zone};pos.set(n.id,point);reserve(p.x,p.y,labelW,labelH);
+ }
+ return pos;
+}
+function cosmicPhoto(defs,bg,key,cx,cy,w,h,opacity=.8,fit='slice'){
+ const id='cos-mask-'+key,gradient=make('radialGradient',{id:id+'-fade'});
+ gradient.append(make('stop',{offset:'0%','stop-color':'white'}),make('stop',{offset:'60%','stop-color':'white'}),make('stop',{offset:'100%','stop-color':'black'}));defs.append(gradient);
+ const mask=make('mask',{id,x:cx-w/2,y:cy-h/2,width:w,height:h,maskUnits:'userSpaceOnUse'});mask.append(make('rect',{x:cx-w/2,y:cy-h/2,width:w,height:h,fill:'url(#'+id+'-fade)'}));defs.append(mask);
+ bg.append(make('image',{x:cx-w/2,y:cy-h/2,width:w,height:h,href:COS_ASSETS[key].url,preserveAspectRatio:'xMidYMid '+fit,mask:'url(#'+id+')',opacity,class:'cos-photo','data-cos-image':key}));
+}
+function cosmicGlow(defs,id,stops){const g=make('radialGradient',{id});for(const [offset,color,opacity] of stops)g.append(make('stop',{offset,'stop-color':color,'stop-opacity':opacity}));defs.append(g)}
+function drawCosmos(defs,bg){
+ const path=(d,cls,attrs={})=>bg.append(make('path',{d,class:cls,...attrs}));
+ const label=(x,y,txt,cls='cos-label')=>bg.append(make('text',{x,y,class:cls,'text-anchor':'middle'},txt));
+ cosmicGlow(defs,'cos-space', [['0%','#142922',1],['56%','#0c1820',1],['100%','#020509',1]]);
+ cosmicGlow(defs,'cos-star-halo',[['0%','#e0faff',.9],['20%','#99d4ff',.4],['100%','#75baff',0]]);
+ cosmicGlow(defs,'cos-mw-fallback',[['0%','#f4e3b2',.55],['14%','#b5bbd8',.22],['55%','#5067a1',.12],['100%','#5067a1',0]]);
+ cosmicGlow(defs,'cos-nebula-fallback',[['0%','#d19b78',.32],['40%','#88609d',.25],['100%','#344454',0]]);
+ cosmicGlow(defs,'cos-sun',[['0%','#fffbce',1],['40%','#ffd57e',1],['75%','#e89d45',1],['100%','#d46e32',1]]);
+ cosmicGlow(defs,'cos-sun-halo',[['0%','#f2be6d',.75],['50%','#e59b3c',.16],['100%','#e59b3c',0]]);
+ bg.append(make('rect',{width:COS_W,height:COS_H,fill:'url(#cos-space)'}));
+ // Subtle full-scene stellar field and vector fallbacks if image hosts are unavailable.
+ for(let i=0;i<860;i++){const x=hash('cx'+i)%COS_W,y=hash('cy'+i)%COS_H,r=i%43===0?2:i%9===0?1.1:.48;bg.append(make('circle',{cx:x,cy:y,r,fill:i%4===0?'#d9bba1':'#c6dced',opacity:.1+(hash('co'+i)%42)/100,class:'cos-dust'}))}
+ bg.append(make('ellipse',{cx:995,cy:555,rx:560,ry:468,fill:'url(#cos-mw-fallback)'}));
+ for(let arm=0;arm<2;arm++)for(let i=0;i<330;i++){const t=i/330*7.8,r=38+t*61,angle=t+arm*Math.PI,spread=(hash('cs'+arm+i)%75)-37,x=995+(r+spread)*Math.cos(angle),y=555+(r+spread)*Math.sin(angle)*.76;bg.append(make('circle',{cx:x,cy:y,r:i%7===0?1.7:.8,fill:i%3===0?'#dfd0a6':'#b0c9eb',opacity:.16+(hash('cp'+i)%42)/100,class:'cos-dust'}))}
+ cosmicPhoto(defs,bg,'milky',985,545,1030,1040,.68,'meet');
+ for(const [key,cx,cy,w,h,opacity,fit] of [['orion',745,858,365,345,.82,'slice'],['pillars',1240,878,300,390,.92,'slice'],['andromeda',1662,230,470,260,.92,'meet'],['triangulum',1662,570,410,330,.87,'slice'],['whirlpool',1662,915,345,345,.9,'slice']]){
+  bg.append(make('ellipse',{cx,cy,rx:w*.55,ry:h*.52,fill:'url(#'+(key==='orion'||key==='pillars'?'cos-nebula-fallback':'cos-mw-fallback')+')'}));cosmicPhoto(defs,bg,key,cx,cy,w,h,opacity,fit);
+ }
+ // Scale regions are deliberately juxtaposed, separated by soft guides rather than hard panels.
+ path('M565 102 V1095','cos-scale-guide');path('M1422 102 V1095','cos-scale-guide');
+ label(300,48,cosWords('المجموعة الشمسية','Solar system','Zonnestelsel'),'cos-region-title');
+ label(990,48,cosWords('درب التبانة','Milky Way','Melkweg'),'cos-region-title');
+ label(1655,48,cosWords('خارج درب التبانة','Beyond the Milky Way','Buiten de Melkweg'),'cos-region-title');
+ // Recognizable eight-planet orbital diagram, with illustrative sizes/distances.
+ for(const p of COS_PLANETS)bg.append(make('ellipse',{cx:305,cy:520,rx:p.orbit,ry:p.orbit*.79,class:'cos-orbit'}));
+ bg.append(make('circle',{cx:305,cy:520,r:64,fill:'url(#cos-sun-halo)'}),make('circle',{cx:305,cy:520,r:30,fill:'url(#cos-sun)',class:'cos-sun-disc'}));
+ for(let k=0;k<16;k++){const a=k*Math.PI/8;path('M'+(305+34*Math.cos(a))+','+(520+34*Math.sin(a))+' L'+(305+40*Math.cos(a))+','+(520+40*Math.sin(a)),'cos-sun-ray')}
+ label(305,565,cosWords('الشمس','Sun','Zon'),'cos-object-name');
+ for(const p of COS_PLANETS){
+  const grad='cos-planet-'+p.id,rg=make('radialGradient',{id:grad,cx:'34%',cy:'26%',r:'80%'});rg.append(make('stop',{offset:'0%','stop-color':p.light}),make('stop',{offset:'100%','stop-color':p.dark}));defs.append(rg);
+  if(p.id==='saturn')bg.append(make('ellipse',{cx:p.x,cy:p.y,rx:30,ry:9,transform:'rotate(-23 '+p.x+' '+p.y+')',class:'cos-saturn-ring'}));
+  bg.append(make('circle',{cx:p.x,cy:p.y,r:p.r,fill:'url(#'+grad+')',class:'cos-planet-disc','data-planet':p.id}));
+  if(p.id==='earth'){path('M'+(p.x-8)+' '+(p.y-5)+' q4 -4 9 0 l-2 4 -5 1 -2 5 -4 -3 Z','cos-earth-land');path('M'+(p.x+4)+' '+(p.y-7)+' l5 2 0 6 -4 -2 -2 -4 Z','cos-earth-land')}
+  if(p.id==='jupiter'){for(const off of [-11,-4,4,10])path('M'+(p.x-17)+' '+(p.y+off)+' Q'+p.x+' '+(p.y+off+3)+' '+(p.x+17)+' '+(p.y+off),'cos-jupiter-band');bg.append(make('ellipse',{cx:p.x+9,cy:p.y+6,rx:5,ry:2.5,fill:'#b66b4d',opacity:.85}))}
+  if(p.id==='saturn')path('M'+(p.x-29)+' '+(p.y+10)+' Q'+p.x+' '+(p.y+4)+' '+(p.x+26)+' '+(p.y-12),'cos-saturn-front');
+  label(p.x,p.y+p.r+16,cosName(p),'cos-object-name');
+ }
+ // Named stars and traditional constellation line art, kept separate from research-relation edges.
+ const star=(x,y,color,size,ar='',en='')=>{
+  bg.append(make('circle',{cx:x,cy:y,r:size*2.9,fill:'url(#cos-star-halo)',opacity:.78}),make('circle',{cx:x,cy:y,r:Math.max(2.4,size*.35),fill:color,class:'cos-real-star'}));
+  path('M'+(x-size)+' '+y+' H'+(x+size)+' M'+x+' '+(y-size)+' V'+(y+size),'cos-star-ray',{stroke:color});
+  if(ar)label(x,y+size+12,cosWords(ar,en,en),'cos-star-name');
+ };
+ for(const c of COS_CONSTELLATIONS){
+  for(const [a,b] of c.lines){const p=c.stars[a],q=c.stars[b];path('M'+p[0]+' '+p[1]+' L'+q[0]+' '+q[1],'cos-constellation-line')}
+  for(const [x,y,ar,en,color] of c.stars)star(x,y,color||'#dceaff',ar?7:4,ar,en);
+  label(c.label[0],c.label[1],cosName(cosById[c.id]),'cos-constellation-name');
+ }
+ for(const a of COS_MAJOR_STARS)star(a.x,a.y,a.color,a.size,a.ar,a.en);
+ path('M773 187 L1048 218 L1033 352 Z','cos-winter-triangle');
+ label(750,1005,cosName(cosById.orionnebula),'cos-nebula-label');
+ label(1235,1060,cosName(cosById.pillars),'cos-nebula-label');
+ for(const a of COS_ANCHORS.filter(a=>a.zone==='outer'))label(a.x,a.y-132,cosName(a),'cos-galaxy-name');
+ label(950,1120,cosWords('مشهد رمزي متعدد المقاييس · الأجسام الفلكية حقيقية، ومواضع الأبحاث استعارة معرفية · الخطوط المضيئة روابط الأبحاث','Symbolic multi-scale panorama · real celestial objects, metaphorical research placements · illuminated lines are research links','Symbolisch panorama op meerdere schalen · echte hemelobjecten, metaforische onderzoekslocaties · lichtlijnen zijn onderzoeksrelaties'),'cos-legend');
+}
+function drawCosmicNode(layer,n,p,onFocus,onBlur){
+ const code=lkiFor(n),r=n.degree>=8||n.sources>=20?7.2:n.major?5.8:4.7,g=make('g',{class:'rg-node cos-node'+(n.major?' cos-major':'')+(code?'':' cos-uncoded'),transform:'translate('+p.x+' '+p.y+')',tabindex:'0',role:'link','aria-label':(code?code+' · ':'')+n.title,'data-id':n.id,'data-lki':code,'data-title':n.title,'data-href':n.href,'data-confidence':n.confidence,'data-sources':n.sources,'data-links':n.degree,'data-cosmic-object':p.object,'data-cosmic-zone':p.zone});
+ g.append(make('rect',{x:-23,y:-17,width:46,height:34,rx:7,class:'cos-hit'}));
+ g.append(make('circle',{r:r+6,class:'cos-node-halo'}),make('circle',{r,class:'rg-star-core cos-node-core'}),make('circle',{r:Math.max(1.7,r*.35),class:'cos-node-center'}));
+ if(n.major)g.append(make('path',{d:'M'+(-r-3)+' 0 H'+(r+3)+' M0 '+(-r-3)+' V'+(r+3),class:'cos-node-ray'}));
+ g.append(make('text',{x:0,y:r+12.5,class:'cos-node-code'},code||n.title.slice(0,5).toUpperCase()),make('title',{},(code?code+' · ':'')+n.title+' · '+cosName(cosById[p.object])));
+ g.addEventListener('pointerenter',e=>{onFocus(n.id);showHover(n,e)});g.addEventListener('pointermove',e=>placeTip(e,tooltip()));g.addEventListener('pointerleave',()=>{onBlur();hideHover()});g.addEventListener('focus',()=>onFocus(n.id));g.addEventListener('blur',onBlur);bindResearchOpen(g,n);layer.append(g);
+}
+function renderUniverse(list){
+ clear();svg.setAttribute('viewBox','0 0 '+COS_W+' '+COS_H);
+ const defs=make('defs'),bg=make('g',{class:'cos-art','aria-hidden':'true'}),eg=make('g',{class:'cos-links','aria-hidden':'true'}),ng=make('g',{class:'cos-nodes'});svg.append(defs,bg,eg,ng);
+ drawCosmos(defs,bg);const pos=cosmicLayout();const visible=list.filter(n=>!cosmicRegion||pos.get(n.id)?.zone===cosmicRegion),ids=new Set(visible.map(n=>n.id)),nets=[],adjacent=new Map();
+ for(const [a,b] of edges){if(!ids.has(a)||!ids.has(b))continue;const p=pos.get(a),q=pos.get(b);if(!p||!q)continue;const bend=clamp(Math.abs(p.x-q.x)*.16+24,24,120),sign=hash(a+b)%2?1:-1;const d='M'+p.x+','+p.y+' Q'+((p.x+q.x)/2)+','+((p.y+q.y)/2+sign*bend)+' '+q.x+','+q.y;
+  const g=make('g',{class:'cos-net','data-a':a,'data-b':b});g.append(make('path',{d,class:'cos-edge'}));eg.append(g);nets.push({a,b,g});
+  if(!adjacent.has(a))adjacent.set(a,new Set());if(!adjacent.has(b))adjacent.set(b,new Set());adjacent.get(a).add(b);adjacent.get(b).add(a);
+ }
+ const elements=new Map(),focus=id=>{const neighbors=adjacent.get(id)||new Set();eg.classList.add('cos-inspecting');ng.classList.add('cos-inspecting');for(const e of nets)e.g.classList.toggle('cos-live',e.a===id||e.b===id);for(const [key,el] of elements){el.classList.toggle('cos-selected',key===id);el.classList.toggle('cos-linked',neighbors.has(key))}};
+ const blur=()=>{eg.classList.remove('cos-inspecting');ng.classList.remove('cos-inspecting');for(const e of nets)e.g.classList.remove('cos-live');for(const e of elements.values())e.classList.remove('cos-selected','cos-linked')};
+ for(const n of visible){const p=pos.get(n.id);if(!p)continue;drawCosmicNode(ng,n,p,focus,blur);elements.set(n.id,ng.lastElementChild)}
+}
+function installCosmicControls(){
+ const host=root.querySelector('.rg-toolbar');if(!host||host.querySelector('.cos-region-filter'))return;
+ const select=document.createElement('select');select.className='cos-region-filter';select.setAttribute('aria-label',cosWords('المنطقة الكونية','Cosmic region','Kosmische regio'));
+ for(const [value,title] of [['',cosWords('كل الكون','Whole cosmos','Hele kosmos')],['solar',cosWords('المجموعة الشمسية','Solar system','Zonnestelsel')],['milky',cosWords('درب التبانة','Milky Way','Melkweg')],['outer',cosWords('المجرات الخارجية','Other galaxies','Andere sterrenstelsels')]]){const option=document.createElement('option');option.value=value;option.textContent=title;select.append(option)}
+ select.value=cosmicRegion;select.addEventListener('change',()=>{cosmicRegion=select.value;render()});host.append(select);
+ const wrap=root.querySelector('.rg-canvas-wrap');if(!wrap)return;
+ const credits=document.createElement('details');credits.className='cos-image-credits';const summary=document.createElement('summary');summary.textContent=cosWords('مصادر الصور الفلكية · ناسا','Astronomical image credits · NASA','Astronomische beeldbronnen · NASA');credits.append(summary);
+ const list=document.createElement('ul');for(const [k,a] of Object.entries(COS_ASSETS)){const li=document.createElement('li'),link=document.createElement('a');link.href=a.page;link.target='_blank';link.rel='noopener noreferrer';link.textContent=cosName(cosById[k==='orion'?'orionnebula':k]);li.append(link,document.createTextNode(' — '+a.credit));list.append(li)}credits.append(list);wrap.after(credits);
+}
+
 // Human nervous system research lens. Anatomy is illustrative; only manifest edges are research relations.
 const NEURAL_W=1600,NEURAL_H=1700;
 let neuralDetail=false;
@@ -407,7 +595,7 @@ function render(){svg.setAttribute('viewBox','0 0 '+W+' '+H);const list=filtered
 function normalizeViewControls(){const sw=root.querySelector('.rg-view-switch');const wrap=root.querySelector('.rg-canvas-wrap');if(sw&&wrap&&sw.nextElementSibling!==wrap)wrap.parentNode.insertBefore(sw,wrap);const sym=root.querySelector('.rg-symbolism'),cos=root.querySelector('.rg-cosmic-model'),fam=root.querySelector('.rg-family-grid');[sym,cos,fam].forEach(el=>{if(el)el.style.display='none'})}
 function installSlsDomainFilter(){const bar=root.querySelector(".rg-toolbar"),registry=window.LuxDotSLS;if(!bar||!registry||bar.querySelector(".sls-graph-filter"))return;const l=lang(),select=document.createElement("select"),label=l==="ar"?"كل المجالات · SLS":l==="nl"?"Alle domeinen · SLS":"All domains · SLS";select.className="sls-graph-filter";select.setAttribute("aria-label",label);const all=document.createElement("option");all.value="";all.textContent=label;select.append(all);registry.domains.forEach(d=>{const o=document.createElement("option");o.value=d.id;o.textContent=d.labels[l]||d.labels.en;select.append(o)});select.value=slsDomain;select.onchange=()=>{slsDomain=select.value;render()};bar.append(select)}
 document.addEventListener("luxdot:sls-ready",()=>{installSlsDomainFilter();if(nodes.length)render()});
-function bind(){installNeuralZoom();installSlsDomainFilter();if(search){search.placeholder=lang()==='ar'?'ابحث عن بحث أو شخص أو مكان أو LKI…':'Search research, person, place or LKI…';search.addEventListener('input',()=>{query=search.value.trim().toLowerCase();render()})}confBtns.forEach(b=>b.addEventListener('click',()=>{const c=b.dataset.conf;b.classList.toggle('active');b.classList.contains('active')?activeConf.add(c):activeConf.delete(c);render()}));viewBtns.forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.researchView;localStorage.setItem('luxdot.research.view.v4',mode);render()}));const t=tooltip();t.addEventListener('pointerenter',()=>clearTimeout(hoverTimer));t.addEventListener('pointerleave',dismissHover);document.addEventListener('luxdot:research-clear',()=>{dismissHover();const active=svg.querySelector('.pcb-selected,.nn-selected');if(active)active.blur?.();svg.querySelector('.pcb-nets')?.classList.remove('pcb-inspecting');svg.querySelector('.pcb-components')?.classList.remove('pcb-inspecting');svg.querySelectorAll('.pcb-selected,.pcb-linked,.pcb-live,.nn-selected,.nn-linked,.nn-live').forEach(el=>el.classList.remove('pcb-selected','pcb-linked','pcb-live','nn-selected','nn-linked','nn-live'));svg.querySelectorAll('.nn-inspecting').forEach(el=>el.classList.remove('nn-inspecting'))})}
+function bind(){installCosmicControls();installNeuralZoom();installSlsDomainFilter();if(search){search.placeholder=lang()==='ar'?'ابحث عن بحث أو شخص أو مكان أو LKI…':'Search research, person, place or LKI…';search.addEventListener('input',()=>{query=search.value.trim().toLowerCase();render()})}confBtns.forEach(b=>b.addEventListener('click',()=>{const c=b.dataset.conf;b.classList.toggle('active');b.classList.contains('active')?activeConf.add(c):activeConf.delete(c);render()}));viewBtns.forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.researchView;localStorage.setItem('luxdot.research.view.v4',mode);render()}));const t=tooltip();t.addEventListener('pointerenter',()=>clearTimeout(hoverTimer));t.addEventListener('pointerleave',dismissHover);document.addEventListener('luxdot:research-clear',()=>{dismissHover();const active=svg.querySelector('.pcb-selected,.nn-selected,.cos-selected');if(active)active.blur?.();svg.querySelector('.pcb-nets')?.classList.remove('pcb-inspecting');svg.querySelector('.pcb-components')?.classList.remove('pcb-inspecting');svg.querySelectorAll('.pcb-selected,.pcb-linked,.pcb-live,.nn-selected,.nn-linked,.nn-live,.cos-selected,.cos-linked,.cos-live').forEach(el=>el.classList.remove('pcb-selected','pcb-linked','pcb-live','nn-selected','nn-linked','nn-live','cos-selected','cos-linked','cos-live'));svg.querySelectorAll('.nn-inspecting,.cos-inspecting').forEach(el=>el.classList.remove('nn-inspecting','cos-inspecting'))})}
 async function boot(){try{normalizeViewControls();const res=await fetch('research-manifest.json?v=20261217lki2',{cache:'no-store'});if(!res.ok)throw new Error(`research-manifest ${res.status}`);build(await res.json());bind();render()}catch(err){console.error('[LuxDot Research Engine v4.16.7]',err);if(detail)detail.innerHTML=`<div class="rg-detail-card"><b>Research graph could not load.</b><p>${esc(err.message)}</p></div>`}}
 boot();
 })();
