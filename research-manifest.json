@@ -17302,5 +17302,281 @@
       ],
       "full": "shaam-breda-comparative-study.html"
     }
+  },
+  "numerical-atlas.html": {
+    "id": "numerical-atlas.html",
+    "title": "أطلس لوكسدوت للأعداد · LuxDot Numerical Atlas · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 0,
+    "source_class_suggestions": {
+      "reference leads": 0
+    },
+    "internal_connections": 7,
+    "related": [
+      {
+        "id": "num-19.html",
+        "title": "الرقم 19: النص المقدس والنظام الكوني · 19: Sacred text and cosmic order · LuxDot",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "num-606.html",
+        "title": "الرقم 606: راعوث والحرف والعدد · 606: Ruth, letters and number · LuxDot",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "gematria-method-lab.html",
+        "title": "Jewish Research · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "messianic-names-numbers-atlas.html",
+        "title": "LuxDot · Messianic Names & Numbers Atlas",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "grote-kerk-breda-97.html",
+        "title": "الرقم 97 ووحدات القياس · 97 & historical measurements · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "sacred-verticality-atlas.html",
+        "title": "أطلس العمارة الرأسية المقدسة · Sacred Verticality Atlas · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "savior-atlas.html",
+        "title": "Savior Atlas · LuxDot",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "NA00",
+    "cluster": "NA00",
+    "epistemic_scope": "Individual claims are labelled in the study; foundational overview does not establish a universal numerical code, identity, ancestry, or prophecy.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "أطلس لوكسدوت للأعداد",
+        "LuxDot Numerical Atlas"
+      ],
+      "sections": [
+        {
+          "title": [
+            "الهدف",
+            "Purpose"
+          ],
+          "text": [
+            "دراستان مفتوحتان: 19 و606، وفهرس توسعة للأعداد القادمة، مع فصل النص والقياس والتقليد والفرضية.",
+            "Two open studies: 19 and 606, plus a roadmap; distinguish text, measurement, tradition and hypothesis."
+          ]
+        }
+      ],
+      "full": "numerical-atlas.html"
+    }
+  },
+  "num-19.html": {
+    "id": "num-19.html",
+    "title": "الرقم 19: النص المقدس والنظام الكوني · 19: Sacred text and cosmic order · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 21,
+    "source_class_suggestions": {
+      "reference leads": 21
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "numerical-atlas.html",
+        "title": "أطلس لوكسدوت للأعداد · LuxDot Numerical Atlas · LuxDot",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "num-606.html",
+        "title": "الرقم 606: راعوث والحرف والعدد · 606: Ruth, letters and number · LuxDot",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "savior-atlas.html",
+        "title": "Savior Atlas · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "gematria-method-lab.html",
+        "title": "Jewish Research · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "sacred-verticality-atlas.html",
+        "title": "أطلس العمارة الرأسية المقدسة · Sacred Verticality Atlas · LuxDot",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "NG01",
+    "cluster": "NA00",
+    "epistemic_scope": "Individual claims are labelled in the study; foundational overview does not establish a universal numerical code, identity, ancestry, or prophecy.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "الرقم 19",
+        "The number 19"
+      ],
+      "sections": [
+        {
+          "title": [
+            "القرآن: النص الصريح والسياق",
+            "Qur’an: explicit text and context"
+          ],
+          "text": [
+            "في المدثر 74:30 «عَلَيْهَا تِسْعَةَ عَشَرَ»؛ تبيّن 74:31 أن الحديث عن ملائكة النار وأن عددهم اختبار وموضع يقين وسؤال لأهل الكتاب. هذا حضور صريح للعدد، وليس تصريحاً بأن الكون أو كامل المصحف مشفّر به. ينبغي قراءة 74:26–37 كوحدة سياقية ومقارنة التفاسير قبل تحويل العدد إلى قانون.",
+            "Qur’an 74:30 explicitly gives nineteen; 74:31 identifies the guardians as angels and discusses the number as a test, certainty and question. Read the surrounding passage (74:26–37). The text does not state that the universe or entire Qur’an is encoded by nineteen."
+          ]
+        },
+        {
+          "title": [
+            "البسملة وبنية المصحف",
+            "Basmala and textual structure"
+          ],
+          "text": [
+            "بسم (3) + الله (4) + الرحمن (6) + الرحيم (6) = 19 حرفاً وفق الرسم الشائع وإهمال الحركات والألف الصغيرة كعلامة. 114 سورة = 6×19؛ البسملة في أول 113 سورة وداخل 27:30 مرة، فيكون المجموع 114 وفق هذا العد. سورة مريم ترتيبها 19؛ العلق والانفطار والأعلى لكل منها 19 آية في العد الكوفي الشائع. ترتيب السور ومجموع الآيات نتائج قابلة للتحقق لا تتساوى مع إثبات قصد عددي شامل. يجب تحديد نسخة النص والرسم وقاعدة عد البسملة قبل المقارنة.",
+            "Under conventional unvocalized spelling the four Basmala words have 3 + 4 + 6 + 6 letters. The Qur’an has 114 suras (6×19); 113 opening formulas plus 27:30 yield 114, under that convention. Maryam is sura 19; al-ʿAlaq, al-Infiṭār and al-Aʿlā each have 19 verses in common Kufan numbering. Set edition, orthography and counting rules in advance."
+          ]
+        },
+        {
+          "title": [
+            "الإعجاز العددي: تجربة قابلة للتفنيد",
+            "Numerical-code claims: falsifiability"
+          ],
+          "text": [
+            "تُدرس فرضية رشاد خليفة حول الرقم 19 في سياق تاريخ القراءات العددية الحديثة. الاختبار المقبول لا يحذف آيات، ولا يبدّل الرسم عند فشل المطابقة. ننشر النص المرجعي وقواعد التطبيع ونقارن تكرار مضاعفات 19 مع 17 و23 ومع متون ضابطة، مع تسجيل كل الاختبارات غير المطابقة. عد الحروف المقطعة يحتاج قواعد خاصة موحدة. وجود بعض المضاعفات وحده لا يثبت الشفرة.",
+            "Study Rashad Khalifa’s modern 19-code proposal as a hypothesis. Do not remove verses or change orthography to rescue a failed match. Publish the reference corpus and normalization; compare 19 with 17 and 23 and control texts, record failures and adjust for multiple tests. Initial letters require consistent rules. Multiples alone do not prove a code."
+          ]
+        },
+        {
+          "title": [
+            "التوراة والتناخ: العدد أم رقم الإصحاح؟",
+            "Torah and Tanakh: quantity or chapter?"
+          ],
+          "text": [
+            "أسفار موسى الخمسة تحمل إصحاحات 19: التكوين (لوط وسدوم)، الخروج (سيناء)، اللاويين (القداسة ومحبة القريب)، العدد (البقرة الحمراء)، التثنية (مدن الملجأ والشهادة). هذه عناوين متداولة أضيف ترقيمها لاحقاً، فلا يُفترض قصد المؤلفين. أما يشوع 19:38 فيحصي تسع عشرة مدينة وقرى؛ وصموئيل الثاني 2:30 يذكر 19 رجلاً مفقوداً بالإضافة إلى عسائيل. الملوك الثاني 25:8–9 وإرميا 52:12–13 يربطان إحراق الهيكل بالسنة 19 لنبوخذ نصر (نحو 587/586 ق.م؛ مع اختلاف اليوم بين الروايتين).",
+            "The five Pentateuch chapter 19s concern Sodom, Sinai, holiness and neighbour-love, the red heifer, and justice/refuge. Later chapter numbering is not evidence of authorial design. Explicit quantities: Joshua 19:38 gives nineteen towns; 2 Samuel 2:30 reports nineteen men apart from Asahel. 2 Kings 25:8–9 and Jeremiah 52:12–13 tie the temple’s burning to Nebuchadnezzar’s nineteenth regnal year (c. 587/586 BCE; the passages give different days)."
+          ]
+        },
+        {
+          "title": [
+            "المزمور 19 والمزمور 119",
+            "Psalms 19 and 119"
+          ],
+          "text": [
+            "يبدأ المزمور 19 بالسماء والشمس ثم ينتقل إلى الشريعة. اقترح آلان لينزي (2010) أن محرراً نهائياً لسفر المزامير ربما استثمر رمزية الدورة الميتونية في ترتيب المزمورين 19 و119، رابطاً نظام الخليقة والتوراة. المقال فرضية أكاديمية محددة لا إجماعاً؛ يلزم فحص تاريخ الترتيب ومخطوطات المزامير البديلة وإمكان تفسير النص دون دلالة عددية.",
+            "Psalm 19 moves from heavens and sun to divine law. Alan Lenzi (2010) suggests that a final editor of the Hebrew Psalter may have used Metonic symbolism in positioning Psalms 19 and 119, connecting cosmic and Torah order. It is a scholarly proposal, not consensus; examine alternative manuscript orders and non-numerical explanations."
+          ]
+        }
+      ],
+      "full": "num-19.html"
+    }
+  },
+  "num-606.html": {
+    "id": "num-606.html",
+    "title": "الرقم 606: راعوث والحرف والعدد · 606: Ruth, letters and number · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 8,
+    "source_class_suggestions": {
+      "reference leads": 8
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "numerical-atlas.html",
+        "title": "أطلس لوكسدوت للأعداد · LuxDot Numerical Atlas · LuxDot",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "num-19.html",
+        "title": "الرقم 19: النص المقدس والنظام الكوني · 19: Sacred text and cosmic order · LuxDot",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "messianic-names-numbers-atlas.html",
+        "title": "LuxDot · Messianic Names & Numbers Atlas",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "gematria-method-lab.html",
+        "title": "Jewish Research · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "savior-atlas.html",
+        "title": "Savior Atlas · LuxDot",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "NG02",
+    "cluster": "NA00",
+    "epistemic_scope": "Individual claims are labelled in the study; foundational overview does not establish a universal numerical code, identity, ancestry, or prophecy.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "الرقم 606",
+        "The number 606"
+      ],
+      "sections": [
+        {
+          "title": [
+            "راعوث: 606 في الجيماتريا العبرية",
+            "Ruth: 606 in Hebrew gematria"
+          ],
+          "text": [
+            "الاسم العبري רות يتألف من ר (200) + ו (6) + ת (400) = 606 في نظام الجيماتريا القياسي. تُهمل الحركات ويُحفظ الهجاء العبري الأصلي. لا يرد اسم راعوث في أسفار موسى الخمسة، بل في سفر مستقل ضمن قسم الكتابات في التناخ. تتناول القصة الوفاء لنعمي والهجرة من موآب وبيت لحم والزواج من بوعز؛ ويذكر راعوث 4:13–22 سلسلة عوبيد ثم يسى ثم داود. القيمة العددية ليست لفظاً صريحاً للعدد في السفر.",
+            "רות (Ruth) has the standard Hebrew gematria values ר=200, ו=6, ת=400, totaling 606. Preserve the Hebrew spelling and ignore vocalization. Ruth is a book in the Writings of the Tanakh, not the five books of Torah. Ruth 4:13–22 describes the family line Obed–Jesse–David. The number is a computed value, not an explicit numeral in the narrative."
+          ]
+        },
+        {
+          "title": [
+            "شفوعوت: 613 − 7 = 606",
+            "Shavuot: 613 − 7 = 606"
+          ],
+          "text": [
+            "في تقليد حاخامي: 613 وصية للتوراة (مكوت 23ب–24أ)، وسبع وصايا لبني نوح (سنهدرين 56أ). يفسر بعض الحاخامات قراءة راعوث في عيد شفوعوت بأنها قبلت 606 وصايا إضافية (613−7)، وهو يطابق قيمة اسمها العبري. تعرض مصادر حباد وبراندايس هذا التفسير بوصفه معنى دينياً. لا تعني العملية أن التقسيم الفقهي نفسه بسيط حسابياً أو أن كل مدرسة تمنح الرقم الدلالة نفسها.",
+            "Rabbinic tradition enumerates 613 Torah commandments (Makkot 23b–24a) and seven Noahide laws (Sanhedrin 56a). A traditional explanation for reading Ruth at Shavuot relates 606 additional commandments (613−7) to the gematria of her name. Chabad and Brandeis document this interpretation. This is religious exegesis, not a universal mathematical or legal classification."
+          ]
+        },
+        {
+          "title": [
+            "الإنجيل: راعوث في سلسلة النسب",
+            "Gospel: Ruth in the genealogy"
+          ],
+          "text": [
+            "متى 1:5–6 يذكر راعوث ضمن الأسماء التي تصل بين بوعز وعوبيد ويسى وداود في سلسلة نسب المسيح بحسب متى. الرابط النصي مع سفر راعوث واضح؛ لكن متى لا يذكر الرقم 606 ولا يجعل القيمة العددية شرطاً للخلاص. يُبحث تاريخ تلقي النص في اليهودية والمسيحية على نحو مستقل عن أي مطالبات نسب معاصرة.",
+            "Matthew 1:5–6 names Ruth in the genealogy leading through Boaz, Obed, Jesse and David in Matthew’s account of Jesus. The textual connection with Ruth is clear; Matthew does not give 606 or make gematria a condition of salvation. Reception history is independent of claims about present-day ancestry."
+          ]
+        },
+        {
+          "title": [
+            "القرآن والإسلام: لا نخلط بين المرجع والعدد",
+            "Qur’an and Islam: index versus number"
+          ],
+          "text": [
+            "لم نثبت في هذا الإصدار ورود 606 كعدد صريح في القرآن. الإحالة إلى 6:6 تعني رقم السورة والآية، لا العدد 606؛ وصل الأرقام أو إدخال الصفر قاعدة حسابية حديثة تحتاج تبريراً مستقلاً. لا يوجد هنا سند نصي لإسناد رسالة غيبية إلى 606. عند فحص حساب الجمل العربي نحدد الهجاء ونظام القيم قبل النظر في النتائج.",
+            "This edition has not established an explicit occurrence of 606 in the Qur’an. A citation such as 6:6 denotes sura and verse, not the integer 606; concatenation or inserting a zero is a modern operation needing independent justification. No supernatural message is established here. For Arabic abjad fix spelling and method before evaluating results."
+          ]
+        },
+        {
+          "title": [
+            "606 في الرياضيات",
+            "606 in mathematics"
+          ],
+          "text": [
+            "606 = 2×3×101. عدد مركب زوجي متناظر عشرياً، وله 8 قواسم موجبة: 1،2،3،6،101،202،303،606. مجموع قواسمه 1224، ومجموع القواسم الأصغر منه 618؛ فهو عدد زائد. 606 = 6×101، و606 = 19×31 + 17؛ لا يقبل القسمة على 19. تمثيله الروماني DCVI. التناظر خاص بقاعدة التمثيل العشري، لا خاصية كونية للحروف.",
+            "606 = 2×3×101. It is an even composite decimal palindrome with eight positive divisors: 1, 2, 3, 6, 101, 202, 303, 606. Their sum is 1224; proper divisors sum to 618, making it abundant. 606 = 19×31 +17, so it is not divisible by 19. Roman numeral DCVI. Palindromy depends on the numeral base."
+          ]
+        }
+      ],
+      "full": "num-606.html"
+    }
   }
 }
