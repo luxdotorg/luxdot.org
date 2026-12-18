@@ -68,13 +68,13 @@ function showDetail(n,trigger){
 }
 function bindResearchOpen(g,n){
  g.setAttribute('role','button');g.setAttribute('aria-haspopup','dialog');
- const open=e=>{if(!e.isTrusted)return;e.preventDefault();e.stopPropagation();showDetail(n,g)};
+ const open=e=>{if(!e.isTrusted)return;e.preventDefault();e.stopImmediatePropagation();showDetail(n,g)};
  g.addEventListener('click',open);g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' ')open(e)});
 }
 function dismissHover(){document.getElementById('luxResearchHover')?.classList.remove('is-open')}
 function clear(){dismissHover();svg.innerHTML=''}
 function nodeRadius(n){return n.major?12:n.sources>=3?8:6}
-function drawNode(layer,n,p,{label=true,minor=false,shape='circle'}={}){const g=make('g',{class:`rg-node ${n.major?'major':''}`,transform:`translate(${p[0]} ${p[1]})`,tabindex:'0',role:'link','aria-label':(lkiFor(n)?lkiFor(n)+' · ':'')+n.title,'data-id':n.id,'data-lki':lkiFor(n),'data-title':n.title,'data-href':n.href,'data-confidence':n.confidence,'data-sources':n.sources,'data-links':n.degree});const core=shape==='rect'?make('rect',{x:-30,y:-15,width:60,height:30,rx:6,class:'rg-star-core'}):make('circle',{r:nodeRadius(n),class:'rg-star-core'});g.append(core);if(label)g.append(make('text',{x:0,y:shape==='rect'?27:22,'text-anchor':'middle',class:`rg-node-label ${minor?'minor':''}`},(lkiFor(n)?lkiFor(n)+' · ':'')+(n.title.length>27?n.title.slice(0,25)+'…':n.title)));bindResearchOpen(g,n);layer.append(g)}
+function drawNode(layer,n,p,{label=true,minor=false,shape='circle'}={}){const g=make('g',{class:`rg-node ${n.major?'major':''}`,transform:`translate(${p[0]} ${p[1]})`,tabindex:'0',role:'link','aria-label':(lkiFor(n)?lkiFor(n)+' · ':'')+n.title,'data-id':n.id,'data-lki':lkiFor(n),'data-title':n.title,'data-research-href':n.href,'data-confidence':n.confidence,'data-sources':n.sources,'data-links':n.degree});const core=shape==='rect'?make('rect',{x:-30,y:-15,width:60,height:30,rx:6,class:'rg-star-core'}):make('circle',{r:nodeRadius(n),class:'rg-star-core'});g.append(core);if(label)g.append(make('text',{x:0,y:shape==='rect'?27:22,'text-anchor':'middle',class:`rg-node-label ${minor?'minor':''}`},(lkiFor(n)?lkiFor(n)+' · ':'')+(n.title.length>27?n.title.slice(0,25)+'…':n.title)));bindResearchOpen(g,n);layer.append(g)}
 function addDust(bg,count=120){for(let i=0;i<count;i++){const x=30+(hash('dx'+i)%(W-60)),y=30+(hash('dy'+i)%(H-60));bg.append(make('circle',{cx:x,cy:y,r:i%11===0?1.4:.55,class:'rg-dust'}))}}
 function skyPositions(list){const ordered=[...list].sort((a,b)=>(b.major-a.major)||(b.sources-a.sources)||(b.degree-a.degree)||a.title.localeCompare(b.title));const pos={};ordered.forEach((n,i)=>{const x=90+(hash(n.id+'sx')%(W-180));const diagonal=H*.54+(x-W/2)*.18;const spread=n.major?105:170;const y=clamp(diagonal+(((hash(n.id+'sy')%1000)/1000)-.5)*spread*2,70,H-70);pos[n.id]=[x,y]});return pos}
 function renderSky(list){clear();const bg=make('g'),eg=make('g'),ng=make('g');svg.append(bg,eg,ng);addDust(bg,125);const pos=skyPositions(list),ids=new Set(list.map(n=>n.id));edges.filter(([a,b])=>ids.has(a)&&ids.has(b)).sort((e1,e2)=>((degree[e2[0]]||0)+(degree[e2[1]]||0))-((degree[e1[0]]||0)+(degree[e1[1]]||0))).slice(0,180).forEach(([a,b])=>{const p=pos[a],q=pos[b];eg.append(make('path',{d:`M${p[0]},${p[1]} Q${(p[0]+q[0])/2},${(p[1]+q[1])/2-18} ${q[0]},${q[1]}`,class:`rg-edge ${(degree[a]||0)+(degree[b]||0)>=10?'major':''}`}))});list.forEach(n=>drawNode(ng,n,pos[n.id],{label:n.major||n.sources>=4,minor:!n.major}))}
@@ -239,7 +239,7 @@ function drawCosmos(defs,bg){
  label(950,1120,cosWords('مشهد رمزي متعدد المقاييس · الأجسام الفلكية حقيقية، ومواضع الأبحاث استعارة معرفية · الخطوط المضيئة روابط الأبحاث','Symbolic multi-scale panorama · real celestial objects, metaphorical research placements · illuminated lines are research links','Symbolisch panorama op meerdere schalen · echte hemelobjecten, metaforische onderzoekslocaties · lichtlijnen zijn onderzoeksrelaties'),'cos-legend');
 }
 function drawCosmicNode(layer,n,p,onFocus,onBlur){
- const code=lkiFor(n),r=n.degree>=8||n.sources>=20?7.2:n.major?5.8:4.7,g=make('g',{class:'rg-node cos-node'+(n.major?' cos-major':'')+(code?'':' cos-uncoded'),transform:'translate('+p.x+' '+p.y+')',tabindex:'0',role:'link','aria-label':(code?code+' · ':'')+n.title,'data-id':n.id,'data-lki':code,'data-title':n.title,'data-href':n.href,'data-confidence':n.confidence,'data-sources':n.sources,'data-links':n.degree,'data-cosmic-object':p.object,'data-cosmic-zone':p.zone});
+ const code=lkiFor(n),r=n.degree>=8||n.sources>=20?7.2:n.major?5.8:4.7,g=make('g',{class:'rg-node cos-node'+(n.major?' cos-major':'')+(code?'':' cos-uncoded'),transform:'translate('+p.x+' '+p.y+')',tabindex:'0',role:'link','aria-label':(code?code+' · ':'')+n.title,'data-id':n.id,'data-lki':code,'data-title':n.title,'data-research-href':n.href,'data-confidence':n.confidence,'data-sources':n.sources,'data-links':n.degree,'data-cosmic-object':p.object,'data-cosmic-zone':p.zone});
  g.append(make('rect',{x:-23,y:-17,width:46,height:34,rx:7,class:'cos-hit'}));
  g.append(make('circle',{r:r+6,class:'cos-node-halo'}),make('circle',{r,class:'rg-star-core cos-node-core'}),make('circle',{r:Math.max(1.7,r*.35),class:'cos-node-center'}));
  if(n.major)g.append(make('path',{d:'M'+(-r-3)+' 0 H'+(r+3)+' M0 '+(-r-3)+' V'+(r+3),class:'cos-node-ray'}));
@@ -379,7 +379,7 @@ function neuralRoute(a,b){
 }
 function drawNeuralCell(layer,n,p,onFocus,onBlur){
  const code=lkiFor(n),r=n.degree>=8||n.sources>=20?8.6:n.major?7.1:5.7,rot=hash(n.id)%57;
- const g=make('g',{class:'rg-node nn-cell'+(n.major?' nn-major':'')+(code?'':' nn-uncoded'),transform:'translate('+p.x+' '+p.y+') scale('+p.scale+')',tabindex:'0',role:'link','aria-label':(code?code+' · ':'')+n.title,'data-id':n.id,'data-lki':code,'data-title':n.title,'data-href':n.href,'data-confidence':n.confidence,'data-sources':n.sources,'data-links':n.degree,'data-neural-region':p.region});
+ const g=make('g',{class:'rg-node nn-cell'+(n.major?' nn-major':'')+(code?'':' nn-uncoded'),transform:'translate('+p.x+' '+p.y+') scale('+p.scale+')',tabindex:'0',role:'link','aria-label':(code?code+' · ':'')+n.title,'data-id':n.id,'data-lki':code,'data-title':n.title,'data-research-href':n.href,'data-confidence':n.confidence,'data-sources':n.sources,'data-links':n.degree,'data-neural-region':p.region});
  g.append(make('rect',{x:-21,y:-18,width:42,height:40,rx:9,class:'nn-hit'}));
  const branches=make('g',{class:'nn-dendrites',transform:'rotate('+rot+')'});
  for(let i=0;i<6;i++){
@@ -523,7 +523,7 @@ function pcbArtwork(bg){
  }
 }
 function drawPcbNode(layer,n,p,onFocus,onBlur){
- const code=lkiFor(n),type=pcbType(n),g=make('g',{class:'rg-node pcb-component pcb-part-'+type+(n.major?' major':'')+(code?'':' pcb-uncoded'),transform:'translate('+p.x+' '+p.y+')',tabindex:'0',role:'link','aria-label':(code?code+' · ':'')+n.title+' · '+pcbTypeLabel(n),'data-component':type,'data-id':n.id,'data-lki':code,'data-title':n.title,'data-href':n.href,'data-confidence':n.confidence,'data-sources':n.sources,'data-links':n.degree});
+ const code=lkiFor(n),type=pcbType(n),g=make('g',{class:'rg-node pcb-component pcb-part-'+type+(n.major?' major':'')+(code?'':' pcb-uncoded'),transform:'translate('+p.x+' '+p.y+')',tabindex:'0',role:'link','aria-label':(code?code+' · ':'')+n.title+' · '+pcbTypeLabel(n),'data-component':type,'data-id':n.id,'data-lki':code,'data-title':n.title,'data-research-href':n.href,'data-confidence':n.confidence,'data-sources':n.sources,'data-links':n.degree});
  const add=(tag,attrs,txt)=>g.append(make(tag,attrs,txt));
  const rect=(x,y,w,h,rx,cls)=>add('rect',{x,y,width:w,height:h,rx,class:cls});
  const circle=(cx,cy,r,cls)=>add('circle',{cx,cy,r,class:cls});
