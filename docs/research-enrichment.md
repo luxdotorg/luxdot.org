@@ -25,3 +25,6 @@ SM04 PDCA and SM05 Kanban join SM01–03 as expanded source-reviewed methods; 26
 
 ## FM09 Living Values expansion — 2026-12-18
 FV01–FV06 (Dignity, Truth, Compassion, Justice, Freedom, Responsibility) now have five-section bilingual reading briefs and ten-chapter comparative dossiers. Each distinguishes selected philosophical/religious/historical sources and normative commitments from proposed applications and unmeasured outcomes. Contextual images identify source and licence; educational video links are optional and do not autoplay. Stable identifiers, original paths, source inventory, graph preview and queue remain aligned. Both 5S and Kaizen are cross-linked as proposed operational methods. FV07–FV24 retain their first conceptual reviews and are explicitly pending deeper research. Next batch: Courage, Wisdom, Integrity, Humility, Solidarity, Hospitality.
+
+## FM09 second expansion — 2026-12-18
+FV07–FV12 (Courage, Wisdom, Integrity, Humility, Solidarity, Hospitality) are now expanded-v1, with five-section bilingual briefs, ten chapters per study, source inventory, contextual licensed media and method links. Twelve of 24 values are expanded; FV13–FV24 remain first reviews. Next batch: Beneficence, Loyalty, Tolerance, Peace, Repair, Curiosity. No field results asserted; human dignity is not scored.

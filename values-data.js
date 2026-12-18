@@ -1917,7 +1917,7 @@ window.LUX_VALUES = [
     "path": "value-courage.html",
     "slug": "courage",
     "preview": {
-      "status": "concept-reading",
+      "status": "expanded-reading",
       "updated": "2026-12-18",
       "titles": [
         "الشجاعة",
@@ -1926,109 +1926,239 @@ window.LUX_VALUES = [
       "sections": [
         {
           "title": [
-            "التعريف",
-            "Definition"
+            "الشجاعة ليست التهور",
+            "Courage is not recklessness"
           ],
           "text": [
-            "الشجاعة هي الفعل عند وجود خوف أو كلفة محتملة من أجل غاية مبررة، لا حب الخطر أو الانتصار على الآخرين.",
-            "Courage is action despite fear or cost for a defensible goal, not love of danger or domination."
+            "الشجاعة قدرة على مواجهة خوف أو كلفة محتملة في سبيل غاية مبررة. لا تعني غياب الخوف أو الاستعراض أو الدخول في أخطار لا داعي لها. قد يكون الاعتراف بخطأ أمام زملاء، أو رفض ظلم عبر قناة مأمونة، أو طلب العون، شجاعة أكثر من المواجهة المباشرة. وتختلف المخاطر بحسب قدرة الشخص وظروفه، فلا يجوز تحويل التضحية إلى واجب على الجميع.",
+            "Courage is the capacity to face fear or possible cost for a defensible purpose. It does not mean fearlessness, spectacle or needless danger. Admitting an error to colleagues, resisting injustice through a safe channel or seeking help may require more courage than direct confrontation. Risks differ with capacities and circumstances; sacrifice cannot be demanded of everyone."
           ]
         },
         {
           "title": [
-            "الجذور المرجعية",
-            "Reference context"
+            "بين الخوف والإقدام",
+            "Between fear and action"
           ],
           "text": [
-            "تدرس أخلاق الفضيلة الشجاعة ضمن صفات تتطلب حكمة عملية. وإبستمولوجيا الفضائل تميّز مهارات الكلام والنقد بحسب الظروف.",
-            "Virtue ethics considers courage alongside practical judgment; virtue epistemology considers when speaking up advances inquiry."
+            "في الأخلاق الأرسطية تظهر الشجاعة ضمن فضائل الخلق، مع ارتباطها بالحكم العملي في تقدير ما ينبغي الخوف منه. لا يعني الوسط الحسابي اختيار نصف الخطر؛ بل الاستجابة الملائمة للسياق والغاية. وتناقش أخلاق الفضيلة لماذا لا تكفي الجرأة وحدها، فمن يملكها قد يستخدمها لإلحاق الضرر. وتربط الرواقية الفضائل بحسن الحكم لا بالقوة الجسدية. [1–3]",
+            "In Aristotelian ethics courage is a character virtue connected to practical judgment about what merits fear. The mean is not an arithmetic halfway point, but an appropriate response to purpose and circumstances. Virtue ethics asks why boldness alone is insufficient: it can be used to cause harm. Stoicism connects virtues to sound judgment rather than physical strength. [1–3]"
           ]
         },
         {
           "title": [
-            "السلوك القابل للملاحظة",
-            "Observable practice"
+            "شجاعة المعرفة والضمير",
+            "Intellectual and moral courage"
           ],
           "text": [
-            "اطلب المساعدة عند الخطر، واستخدم وسائل آمنة لعرض النقد؛ ابدأ بأقل إجراء كافٍ.",
-            "Seek assistance when risk is present; choose safe ways to communicate criticism and the least sufficient action."
+            "تتجسد الشجاعة المعرفية في عرض دلیل مخالف لرأي الجماعة، أو قول إن الدليل لا يكفي، مع قبول مراجعة الموقف. وتتناول فضائل المعرفة الجرأة الفكرية في وجه ضغط الامتثال. وفي النساء 135 يظهر التزام العدل في الشهادة ولو على النفس أو الأقربين. هذا تقاطع أخلاقي مع الاستقلال في الحكم، وليس دعوة لتجاوز حقوق الآخرين أو تجاهل الإجراءات. [4،5]",
+            "Intellectual courage involves presenting evidence contrary to group opinion or saying that evidence is insufficient, while remaining open to revision. Virtue epistemology discusses courage under pressure to conform. Qur’an 4:135 frames just testimony even against oneself or relatives. This parallels independent judgment ethically without licensing disregard for others’ rights or procedures. [4,5]"
+          ]
+        },
+        {
+          "title": [
+            "شاهد تاريخي: روزا باركس",
+            "Historical witness: Rosa Parks"
+          ],
+          "text": [
+            "توثق مكتبة الكونغرس والأرشيف الوطني الأمريكي مسار روزا باركس (1913–2005)، الناشطة التي رفضت عام 1955 التخلي عن مقعدها في حافلة بمونتغمري ضمن نظام الفصل العنصري. أصبحت الواقعة نقطة مهمة في المقاطعة الجماعية للحافلات. وتبين سيرتها أن الفعل لم يكن مجرد لحظة عابرة؛ سبقته نشاطات وتعاون مدني. لا تُختزل حركة الحقوق المدنية في فرد واحد ولا يعمم هذا المثال على كل مخالفة. [6،7]",
+            "The Library of Congress and US National Archives document Rosa Parks (1913–2005), an activist who refused in 1955 to surrender her bus seat in Montgomery under segregation. The event became a significant turning point in the collective bus boycott. Her biography shows earlier organising and civic collaboration, not a single isolated moment. The civil rights movement cannot be reduced to one person or the example generalised to every rule violation. [6,7]"
+          ]
+        },
+        {
+          "title": [
+            "خلاصة القراءة",
+            "Reading conclusion"
+          ],
+          "text": [
+            "يقترح LuxDot اختبار الشجاعة بأربعة أسئلة: هل الغاية عادلة؟ هل الدليل كافٍ؟ هل يمكن تقليل الضرر؟ وهل توجد وسيلة أقل خطراً تحقق الغرض؟ في تحرير بحث، الامتناع عن نشر ادعاء غير موثق رغم جاذبيته مثال على شجاعة معرفية. ولا نطلب من الباحث إثبات الشجاعة بتحمل مخاطر شخصية أو خرق التزام قانوني.",
+            "LuxDot proposes four questions: Is the purpose just? Is the evidence adequate? Can harm be reduced? Is there a less risky way to achieve the purpose? In editorial work, declining to publish an attractive but unsupported claim is intellectual courage. Researchers are not asked to prove courage by taking personal risks or breaking legal obligations."
           ]
         }
       ],
       "sources": [
         {
-          "label": "Stanford Encyclopedia of Philosophy — Virtue Ethics",
+          "label": "Stanford Encyclopedia of Philosophy — Aristotle’s ethics",
+          "url": "https://plato.stanford.edu/entries/aristotle-ethics/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Virtue ethics",
           "url": "https://plato.stanford.edu/entries/ethics-virtue/"
         },
         {
-          "label": "Stanford Encyclopedia of Philosophy — Virtue Epistemology",
+          "label": "Stanford Encyclopedia of Philosophy — Stoicism",
+          "url": "https://plato.stanford.edu/entries/stoicism/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Virtue epistemology",
           "url": "https://plato.stanford.edu/entries/epistemology-virtue/"
+        },
+        {
+          "label": "Qur’an 4:135",
+          "url": "https://quran.com/an-nisa/135"
+        },
+        {
+          "label": "Library of Congress — Rosa Parks: In Her Own Words",
+          "url": "https://www.loc.gov/exhibitions/rosa-parks-in-her-own-words/"
+        },
+        {
+          "label": "US National Archives — An Act of Courage: Arrest Records of Rosa Parks",
+          "url": "https://www.archives.gov/education/lessons/rosa-parks"
         }
       ],
-      "full": "value-courage.html"
+      "full": "value-courage.html",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Aristotle_Altemps_Inv8575.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg",
+        "title": [
+          "تمثال أرسطو في قصر ألتيمبس — نسخة رومانية عن أصل يوناني، سياق تاريخي للفلسفة لا صورة من حياة الفيلسوف",
+          "Bust of Aristotle, Palazzo Altemps — Roman copy after a Greek original; philosophical context, not a portrait from his lifetime"
+        ],
+        "credit": "Jastrow (2006) / Wikimedia Commons",
+        "license": "Public domain (released by author)",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg"
+      },
+      "media_count": {
+        "images": 1,
+        "videos": 1
+      }
     },
     "sections": [
       {
         "title": [
-          "التعريف",
-          "Definition"
+          "الشجاعة ليست التهور",
+          "Courage is not recklessness"
         ],
         "text": [
-          "الشجاعة هي الفعل عند وجود خوف أو كلفة محتملة من أجل غاية مبررة، لا حب الخطر أو الانتصار على الآخرين.",
-          "Courage is action despite fear or cost for a defensible goal, not love of danger or domination."
+          "الشجاعة قدرة على مواجهة خوف أو كلفة محتملة في سبيل غاية مبررة. لا تعني غياب الخوف أو الاستعراض أو الدخول في أخطار لا داعي لها. قد يكون الاعتراف بخطأ أمام زملاء، أو رفض ظلم عبر قناة مأمونة، أو طلب العون، شجاعة أكثر من المواجهة المباشرة. وتختلف المخاطر بحسب قدرة الشخص وظروفه، فلا يجوز تحويل التضحية إلى واجب على الجميع.",
+          "Courage is the capacity to face fear or possible cost for a defensible purpose. It does not mean fearlessness, spectacle or needless danger. Admitting an error to colleagues, resisting injustice through a safe channel or seeking help may require more courage than direct confrontation. Risks differ with capacities and circumstances; sacrifice cannot be demanded of everyone."
         ]
       },
       {
         "title": [
-          "الجذور المرجعية",
-          "Reference context"
+          "بين الخوف والإقدام",
+          "Between fear and action"
         ],
         "text": [
-          "تدرس أخلاق الفضيلة الشجاعة ضمن صفات تتطلب حكمة عملية. وإبستمولوجيا الفضائل تميّز مهارات الكلام والنقد بحسب الظروف.",
-          "Virtue ethics considers courage alongside practical judgment; virtue epistemology considers when speaking up advances inquiry."
+          "في الأخلاق الأرسطية تظهر الشجاعة ضمن فضائل الخلق، مع ارتباطها بالحكم العملي في تقدير ما ينبغي الخوف منه. لا يعني الوسط الحسابي اختيار نصف الخطر؛ بل الاستجابة الملائمة للسياق والغاية. وتناقش أخلاق الفضيلة لماذا لا تكفي الجرأة وحدها، فمن يملكها قد يستخدمها لإلحاق الضرر. وتربط الرواقية الفضائل بحسن الحكم لا بالقوة الجسدية. [1–3]",
+          "In Aristotelian ethics courage is a character virtue connected to practical judgment about what merits fear. The mean is not an arithmetic halfway point, but an appropriate response to purpose and circumstances. Virtue ethics asks why boldness alone is insufficient: it can be used to cause harm. Stoicism connects virtues to sound judgment rather than physical strength. [1–3]"
         ]
       },
       {
         "title": [
-          "السلوك القابل للملاحظة",
-          "Observable practice"
+          "شجاعة المعرفة والضمير",
+          "Intellectual and moral courage"
         ],
         "text": [
-          "اطلب المساعدة عند الخطر، واستخدم وسائل آمنة لعرض النقد؛ ابدأ بأقل إجراء كافٍ.",
-          "Seek assistance when risk is present; choose safe ways to communicate criticism and the least sufficient action."
+          "تتجسد الشجاعة المعرفية في عرض دلیل مخالف لرأي الجماعة، أو قول إن الدليل لا يكفي، مع قبول مراجعة الموقف. وتتناول فضائل المعرفة الجرأة الفكرية في وجه ضغط الامتثال. وفي النساء 135 يظهر التزام العدل في الشهادة ولو على النفس أو الأقربين. هذا تقاطع أخلاقي مع الاستقلال في الحكم، وليس دعوة لتجاوز حقوق الآخرين أو تجاهل الإجراءات. [4،5]",
+          "Intellectual courage involves presenting evidence contrary to group opinion or saying that evidence is insufficient, while remaining open to revision. Virtue epistemology discusses courage under pressure to conform. Qur’an 4:135 frames just testimony even against oneself or relatives. This parallels independent judgment ethically without licensing disregard for others’ rights or procedures. [4,5]"
         ]
       },
       {
         "title": [
-          "الحدود والتوترات",
-          "Boundaries and tensions"
+          "شاهد تاريخي: روزا باركس",
+          "Historical witness: Rosa Parks"
         ],
         "text": [
-          "بين الخوف المانع والتهور مساحة تقدير؛ لا يُشترط أن يخاطر شخص بسلامته ليثبت شجاعته.",
-          "Between paralysis and recklessness lies judgment; no one must risk safety to prove courage."
+          "توثق مكتبة الكونغرس والأرشيف الوطني الأمريكي مسار روزا باركس (1913–2005)، الناشطة التي رفضت عام 1955 التخلي عن مقعدها في حافلة بمونتغمري ضمن نظام الفصل العنصري. أصبحت الواقعة نقطة مهمة في المقاطعة الجماعية للحافلات. وتبين سيرتها أن الفعل لم يكن مجرد لحظة عابرة؛ سبقته نشاطات وتعاون مدني. لا تُختزل حركة الحقوق المدنية في فرد واحد ولا يعمم هذا المثال على كل مخالفة. [6،7]",
+          "The Library of Congress and US National Archives document Rosa Parks (1913–2005), an activist who refused in 1955 to surrender her bus seat in Montgomery under segregation. The event became a significant turning point in the collective bus boycott. Her biography shows earlier organising and civic collaboration, not a single isolated moment. The civil rights movement cannot be reduced to one person or the example generalised to every rule violation. [6,7]"
         ]
       },
       {
         "title": [
-          "مثال واختبار عملي",
-          "Example and practical check"
+          "خلاصة القراءة",
+          "Reading conclusion"
         ],
         "text": [
-          "إن لاحظت خطأً مؤسسياً، وثّق الادعاء وحدوده واختر قناة مناسبة بدلاً من مواجهة مفاجئة.",
-          "When noticing an institutional error, document the claim and its limits and choose an appropriate channel rather than an impulsive confrontation."
+          "يقترح LuxDot اختبار الشجاعة بأربعة أسئلة: هل الغاية عادلة؟ هل الدليل كافٍ؟ هل يمكن تقليل الضرر؟ وهل توجد وسيلة أقل خطراً تحقق الغرض؟ في تحرير بحث، الامتناع عن نشر ادعاء غير موثق رغم جاذبيته مثال على شجاعة معرفية. ولا نطلب من الباحث إثبات الشجاعة بتحمل مخاطر شخصية أو خرق التزام قانوني.",
+          "LuxDot proposes four questions: Is the purpose just? Is the evidence adequate? Can harm be reduced? Is there a less risky way to achieve the purpose? In editorial work, declining to publish an attractive but unsupported claim is intellectual courage. Researchers are not asked to prove courage by taking personal risks or breaking legal obligations."
+        ]
+      },
+      {
+        "title": [
+          "أنواع الشجاعة",
+          "Types of courage"
+        ],
+        "text": [
+          "يمكن التمييز بين مواجهة الخطر المادي، والشجاعة المدنية في الاعتراض، والشجاعة الأخلاقية في مقاومة ضغط الجماعة، والشجاعة الفكرية في مراجعة الاعتقاد. هذه تصنيفات تفسيرية متداخلة وليست شخصيات ثابتة أو مقاييس نفسية. قد يجمع موقف واحد عدة أشكال منها، وقد لا يحتاج موقف آخر إلى أي مخاطرة.",
+          "Physical, civic, moral and intellectual courage can be distinguished: danger, dissent, resistance to peer pressure and revision of belief. These are overlapping analytical categories, not fixed personality types or psychological scores. One situation may involve several forms; another may not require risk at all."
+        ]
+      },
+      {
+        "title": [
+          "الاعتراض: الإقدام قد يضر",
+          "Counterargument: action can cause harm"
+        ],
+        "text": [
+          "الاندفاع استجابة للخوف أو الغضب قد يضاعف الضرر، والصمت المؤقت قد يكون اختياراً يحمي طرفاً ضعيفاً. لذلك نفرق بين تحدي فكرة أو قرار وبين مهاجمة إنسان. لا يحسم الشعور بصحة الهدف اختيار الوسيلة؛ يمكن التريث، طلب استشارة مستقلة، أو استخدام قناة اعتراض متاحة قبل اتخاذ خطوة لا يمكن تداركها.",
+          "An impulsive response to fear or anger may multiply harm; deliberate delay may protect a vulnerable person. Challenge a claim or decision rather than attacking a person. Confidence in a goal does not settle the choice of means; pausing, consulting an independent reviewer or using an available appeal channel can precede irreversible action."
+        ]
+      },
+      {
+        "title": [
+          "الشجاعة والتواضع",
+          "Courage and humility"
+        ],
+        "text": [
+          "الجرأة على القول لا تساوي الحق في امتلاك الحقيقة. التواضع المعرفي يمنع الشجاعة من التحول إلى تصلب؛ والعدل يفرض حماية حقوق من ننتقدهم. في بحث افتراضي يشير إلى احتمال أثري جديد، يمكن عرض الشواهد والبدائل بوضوح دون ادعاء يقين أو اتهام أحد بإخفاء الحقيقة.",
+          "Bold speech does not confer ownership of truth. Intellectual humility prevents courage becoming rigidity, and justice protects the rights of those criticised. A hypothetical archaeological study can present evidence and alternatives clearly without claiming certainty or accusing anyone of hiding the truth."
+        ]
+      },
+      {
+        "title": [
+          "كايزن و5S في الاعتراض البنّاء",
+          "Kaizen and 5S in constructive dissent"
+        ],
+        "text": [
+          "افرز المشكلة عن الأشخاص، نظّم الوثائق ذات الصلة وحافظ على الخصوصية، وحّد قالب الملاحظة مع دليل ومقترح تحسين، ثم تابع الإجابة. استخدم دورة PDCA لتجربة تعديل محدود قابل للتراجع. لا تُستخدم هذه الأدوات لفرض رأي أو لمراقبة ولاء الأفراد؛ بل لتقليل العقبات أمام التصحيح.",
+          "Separate the problem from people, organise relevant documents while respecting privacy, standardise a feedback format with evidence and a proposed improvement, and track responses. Trial a limited reversible change with PDCA. The tools should reduce barriers to correction, not enforce opinions or monitor loyalty."
+        ]
+      },
+      {
+        "title": [
+          "مؤشرات وحدود البحث",
+          "Measures and limits"
+        ],
+        "text": [
+          "يمكن اختبار وجود قناة آمنة للرد، وزمن معالجة الملاحظات، وعدد التصحيحات المدعومة بدليل، وتجربة المستخدم في الاعتراض دون ضغط. ارتفاع البلاغات قد يشير إلى سهولة الإبلاغ أو زيادة المشاكل؛ لا يحسم التفسير وحده. هذه مقارنة معيارية ولم نختبر البروتوكول ميدانياً.",
+          "Proposed checks include availability of safe feedback channels, processing time, evidence-based corrections and the experience of raising concerns without pressure. More reports may reflect easier reporting or more problems; counts alone cannot settle interpretation. This normative comparison has not field-tested the protocol."
         ]
       }
     ],
     "sources": [
       {
-        "label": "Stanford Encyclopedia of Philosophy — Virtue Ethics",
-        "url": "https://plato.stanford.edu/entries/ethics-virtue/",
-        "kind": "Scholarly overview"
+        "label": "Stanford Encyclopedia of Philosophy — Aristotle’s ethics",
+        "url": "https://plato.stanford.edu/entries/aristotle-ethics/",
+        "kind": "Scholarly reference"
       },
       {
-        "label": "Stanford Encyclopedia of Philosophy — Virtue Epistemology",
+        "label": "Stanford Encyclopedia of Philosophy — Virtue ethics",
+        "url": "https://plato.stanford.edu/entries/ethics-virtue/",
+        "kind": "Scholarly reference"
+      },
+      {
+        "label": "Stanford Encyclopedia of Philosophy — Stoicism",
+        "url": "https://plato.stanford.edu/entries/stoicism/",
+        "kind": "Scholarly reference"
+      },
+      {
+        "label": "Stanford Encyclopedia of Philosophy — Virtue epistemology",
         "url": "https://plato.stanford.edu/entries/epistemology-virtue/",
-        "kind": "Scholarly overview"
+        "kind": "Scholarly reference"
+      },
+      {
+        "label": "Qur’an 4:135",
+        "url": "https://quran.com/an-nisa/135",
+        "kind": "Primary religious text (translation)"
+      },
+      {
+        "label": "Library of Congress — Rosa Parks: In Her Own Words",
+        "url": "https://www.loc.gov/exhibitions/rosa-parks-in-her-own-words/",
+        "kind": "Institutional historical archive"
+      },
+      {
+        "label": "US National Archives — An Act of Courage: Arrest Records of Rosa Parks",
+        "url": "https://www.archives.gov/education/lessons/rosa-parks",
+        "kind": "Archive record"
       }
     ],
     "methods": [
@@ -2047,9 +2177,48 @@ window.LUX_VALUES = [
           "الممارسة الرواقية",
           "Stoic Practice"
         ]
+      },
+      {
+        "code": "SM01",
+        "path": "praxis-kaizen.html",
+        "title": [
+          "كايزن",
+          "Kaizen"
+        ]
+      },
+      {
+        "code": "SM02",
+        "path": "praxis-five-s.html",
+        "title": [
+          "فايف إس",
+          "5S"
+        ]
       }
     ],
-    "status": "concept-reviewed-v1"
+    "status": "expanded-v1",
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Aristotle_Altemps_Inv8575.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg",
+        "title": [
+          "تمثال أرسطو في قصر ألتيمبس — نسخة رومانية عن أصل يوناني، سياق تاريخي للفلسفة لا صورة من حياة الفيلسوف",
+          "Bust of Aristotle, Palazzo Altemps — Roman copy after a Greek original; philosophical context, not a portrait from his lifetime"
+        ],
+        "credit": "Jastrow (2006) / Wikimedia Commons",
+        "license": "Public domain (released by author)",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg"
+      }
+    ],
+    "videos": [
+      {
+        "title": [
+          "مكتبة الكونغرس — روزا باركس بكلماتها الخاصة",
+          "Library of Congress — Rosa Parks: In Her Own Words"
+        ],
+        "url": "https://www.loc.gov/item/2024696665/",
+        "provider": "Library of Congress"
+      }
+    ]
   },
   {
     "ar": "الحكمة",
@@ -2066,7 +2235,7 @@ window.LUX_VALUES = [
     "path": "value-wisdom.html",
     "slug": "wisdom",
     "preview": {
-      "status": "concept-reading",
+      "status": "expanded-reading",
       "updated": "2026-12-18",
       "titles": [
         "الحكمة",
@@ -2075,109 +2244,230 @@ window.LUX_VALUES = [
       "sections": [
         {
           "title": [
-            "التعريف",
-            "Definition"
+            "الحكمة أبعد من المعلومات",
+            "Wisdom beyond information"
           ],
           "text": [
-            "الحكمة ليست كثرة المعلومات؛ هي استخدام المعرفة والحكم المتزن لفهم السياق ومآلات القرارات.",
-            "Wisdom is not knowing many facts; it is using knowledge and judgment to understand context and consequences."
+            "الحكمة توظيف المعرفة والخبرة والحكم الأخلاقي لفهم السياق واتخاذ قرار مناسب تحت عدم اليقين. قد يعرف المرء معلومات كثيرة لكنه لا يحسن اختيار ما يصلح الآن، أو يخطئ بسبب الثقة الزائدة. وهي تختلف عن الذكاء وسرعة الإجابة، ولا ترتبط بسن أو لقب أو انتماء محدد.",
+            "Wisdom applies knowledge, experience and ethical judgment to understand context and make appropriate decisions under uncertainty. A knowledgeable person may fail to choose what fits the situation or err through overconfidence. Wisdom differs from intelligence and speed, and is not guaranteed by age, title or affiliation."
           ]
         },
         {
           "title": [
-            "الجذور المرجعية",
-            "Reference context"
+            "الحكمة العملية والنظرية",
+            "Practical and theoretical wisdom"
           ],
           "text": [
-            "في أخلاق الفضيلة تؤدي الحكمة العملية دوراً في تطبيق الفضائل على المواقف التي لا تكفي فيها قاعدة آلية.",
-            "In virtue ethics, practical wisdom guides the application of virtues where mechanical rules are insufficient."
+            "يميز أرسطو بين الفضائل الفكرية والخلقية، ويبحث في الحكمة العملية (phronēsis) والحكمة النظرية (sophia). الأولى تتعلق بحسن النظر في أفعال الإنسان وسياقها، والثانية بمعرفة أرفع في سياق فلسفته. وتناقش الفلسفة المعاصرة هل تقوم الحكمة على المعرفة، أو التواضع المعرفي، أو الحكم العملي المتزن، ولا توجد صياغة واحدة متفق عليها. [1–3]",
+            "Aristotle distinguishes intellectual and character virtues and discusses practical wisdom (phronēsis) and theoretical wisdom (sophia). The former concerns sound deliberation about human action and context, the latter higher understanding within his philosophy. Contemporary philosophy considers knowledge, epistemic humility and balanced judgment as possible components; no single account is settled. [1–3]"
           ]
         },
         {
           "title": [
-            "السلوك القابل للملاحظة",
-            "Observable practice"
+            "لقمان وبن زوما",
+            "Luqman and Ben Zoma"
           ],
           "text": [
-            "قارن خياراتك وأثرها القصير والطويل، واستشر الخبرات المناسبة قبل قرار يصعب الرجوع عنه.",
-            "Compare options and their near- and long-term effects; consult expertise before irreversible decisions."
+            "تربط سورة لقمان، الآية 12، منح الحكمة بالشكر. وفي أقوال الآباء، 4:1، ينسب التقليد اليهودي لبن زوما سؤال الحكيم الذي يتعلم من الجميع. لا يعني هذا أن جميع المقولات صحيحة أو أن التقاليد متطابقة؛ بل يقدم كل نص منظوراً لتربية الحكم والعلاقة بالآخر. يقترن تقدير الخبرة بالانفتاح على التصحيح. [4،5]",
+            "Qur’an 31:12 links wisdom granted to Luqman with gratitude. Pirkei Avot 4:1 attributes to Ben Zoma an account of wisdom as learning from everyone. Neither entails that all claims are correct or that traditions are identical; each presents a perspective on cultivating judgment and relationships. Respect for experience can coexist with openness to correction. [4,5]"
+          ]
+        },
+        {
+          "title": [
+            "من التصنيف إلى القرار",
+            "From classification to decisions"
+          ],
+          "text": [
+            "إذا امتلك الباحث عشرات المصادر، تبدأ الحكمة بتحديد السؤال ونوع الدليل الذي يلائمه. سؤال عن تاريخ مبنى يختلف عن سؤال أخلاقي حول أثره الاجتماعي، وهما يختلفان عن دلالة روحية يتبناها المؤمن. لا يفرز التصنيف الحقيقة آلياً؛ لكنه يقلل خلط المعايير ويساعد على بيان مدى ما يمكن استنتاجه. [6]",
+            "When a researcher has dozens of sources, wisdom begins by identifying the question and relevant type of evidence. A building’s date differs from an ethical question about its social impact and from a spiritual interpretation held by a believer. Classification cannot determine truth automatically, but can reduce category errors and clarify warranted conclusions. [6]"
+          ]
+        },
+        {
+          "title": [
+            "خلاصة القراءة",
+            "Reading conclusion"
+          ],
+          "text": [
+            "في LuxDot نقترح سجل قرار يجمع السؤال، وما نعرفه، وما لا نعرفه، والبدائل، وما قد يغير رأينا. لا نستبدل البحث بحكمة مأثورة ولا نختار المصدر الموافق لنا فقط. نستخدم الفلسفة لتوجيه السؤال، والأدلة المناسبة لفحص الوقائع، والقيم لتقييم النتائج الممكنة.",
+            "LuxDot proposes a decision log collecting the question, what is known and unknown, options and what could change our view. A maxim cannot substitute for research, and agreeable sources alone are insufficient. Philosophy guides inquiry; appropriate evidence tests facts; values assess possible consequences."
           ]
         }
       ],
       "sources": [
         {
-          "label": "Stanford Encyclopedia of Philosophy — Virtue Ethics",
+          "label": "Stanford Encyclopedia of Philosophy — Aristotle’s ethics",
+          "url": "https://plato.stanford.edu/entries/aristotle-ethics/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Virtue ethics",
           "url": "https://plato.stanford.edu/entries/ethics-virtue/"
         },
         {
-          "label": "Stanford Encyclopedia of Philosophy — Epistemology",
-          "url": "https://plato.stanford.edu/entries/epistemology/"
+          "label": "Stanford Encyclopedia of Philosophy — Wisdom in contemporary analytic philosophy",
+          "url": "https://plato.stanford.edu/entries/wisdom-analytic/"
+        },
+        {
+          "label": "Qur’an 31:12",
+          "url": "https://quran.com/luqman/12"
+        },
+        {
+          "label": "Pirkei Avot 4:1 — Ben Zoma",
+          "url": "https://www.sefaria.org/Pirkei_Avot.4.1?lang=en&ven=english%7CMishnah_Yomit_by_Dr._Joshua_Kulp&with=About"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Virtue epistemology",
+          "url": "https://plato.stanford.edu/entries/epistemology-virtue/"
         }
       ],
-      "full": "value-wisdom.html"
+      "full": "value-wisdom.html",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Aristotle_Altemps_Inv8575.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg",
+        "title": [
+          "تمثال أرسطو في قصر ألتيمبس — نسخة رومانية عن أصل يوناني، سياق تاريخي للفلسفة لا صورة من حياة الفيلسوف",
+          "Bust of Aristotle, Palazzo Altemps — Roman copy after a Greek original; philosophical context, not a portrait from his lifetime"
+        ],
+        "credit": "Jastrow (2006) / Wikimedia Commons",
+        "license": "Public domain (released by author)",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg"
+      },
+      "media_count": {
+        "images": 2,
+        "videos": 1
+      }
     },
     "sections": [
       {
         "title": [
-          "التعريف",
-          "Definition"
+          "الحكمة أبعد من المعلومات",
+          "Wisdom beyond information"
         ],
         "text": [
-          "الحكمة ليست كثرة المعلومات؛ هي استخدام المعرفة والحكم المتزن لفهم السياق ومآلات القرارات.",
-          "Wisdom is not knowing many facts; it is using knowledge and judgment to understand context and consequences."
+          "الحكمة توظيف المعرفة والخبرة والحكم الأخلاقي لفهم السياق واتخاذ قرار مناسب تحت عدم اليقين. قد يعرف المرء معلومات كثيرة لكنه لا يحسن اختيار ما يصلح الآن، أو يخطئ بسبب الثقة الزائدة. وهي تختلف عن الذكاء وسرعة الإجابة، ولا ترتبط بسن أو لقب أو انتماء محدد.",
+          "Wisdom applies knowledge, experience and ethical judgment to understand context and make appropriate decisions under uncertainty. A knowledgeable person may fail to choose what fits the situation or err through overconfidence. Wisdom differs from intelligence and speed, and is not guaranteed by age, title or affiliation."
         ]
       },
       {
         "title": [
-          "الجذور المرجعية",
-          "Reference context"
+          "الحكمة العملية والنظرية",
+          "Practical and theoretical wisdom"
         ],
         "text": [
-          "في أخلاق الفضيلة تؤدي الحكمة العملية دوراً في تطبيق الفضائل على المواقف التي لا تكفي فيها قاعدة آلية.",
-          "In virtue ethics, practical wisdom guides the application of virtues where mechanical rules are insufficient."
+          "يميز أرسطو بين الفضائل الفكرية والخلقية، ويبحث في الحكمة العملية (phronēsis) والحكمة النظرية (sophia). الأولى تتعلق بحسن النظر في أفعال الإنسان وسياقها، والثانية بمعرفة أرفع في سياق فلسفته. وتناقش الفلسفة المعاصرة هل تقوم الحكمة على المعرفة، أو التواضع المعرفي، أو الحكم العملي المتزن، ولا توجد صياغة واحدة متفق عليها. [1–3]",
+          "Aristotle distinguishes intellectual and character virtues and discusses practical wisdom (phronēsis) and theoretical wisdom (sophia). The former concerns sound deliberation about human action and context, the latter higher understanding within his philosophy. Contemporary philosophy considers knowledge, epistemic humility and balanced judgment as possible components; no single account is settled. [1–3]"
         ]
       },
       {
         "title": [
-          "السلوك القابل للملاحظة",
-          "Observable practice"
+          "لقمان وبن زوما",
+          "Luqman and Ben Zoma"
         ],
         "text": [
-          "قارن خياراتك وأثرها القصير والطويل، واستشر الخبرات المناسبة قبل قرار يصعب الرجوع عنه.",
-          "Compare options and their near- and long-term effects; consult expertise before irreversible decisions."
+          "تربط سورة لقمان، الآية 12، منح الحكمة بالشكر. وفي أقوال الآباء، 4:1، ينسب التقليد اليهودي لبن زوما سؤال الحكيم الذي يتعلم من الجميع. لا يعني هذا أن جميع المقولات صحيحة أو أن التقاليد متطابقة؛ بل يقدم كل نص منظوراً لتربية الحكم والعلاقة بالآخر. يقترن تقدير الخبرة بالانفتاح على التصحيح. [4،5]",
+          "Qur’an 31:12 links wisdom granted to Luqman with gratitude. Pirkei Avot 4:1 attributes to Ben Zoma an account of wisdom as learning from everyone. Neither entails that all claims are correct or that traditions are identical; each presents a perspective on cultivating judgment and relationships. Respect for experience can coexist with openness to correction. [4,5]"
         ]
       },
       {
         "title": [
-          "الحدود والتوترات",
-          "Boundaries and tensions"
+          "من التصنيف إلى القرار",
+          "From classification to decisions"
         ],
         "text": [
-          "الحذر المفرط قد يعطل الفعل، والثقة الزائدة تُغفل ما نجهله. ميز القرار القابل للتراجع عن غيره.",
-          "Excessive caution can block action, overconfidence can conceal ignorance. Distinguish reversible and irreversible decisions."
+          "إذا امتلك الباحث عشرات المصادر، تبدأ الحكمة بتحديد السؤال ونوع الدليل الذي يلائمه. سؤال عن تاريخ مبنى يختلف عن سؤال أخلاقي حول أثره الاجتماعي، وهما يختلفان عن دلالة روحية يتبناها المؤمن. لا يفرز التصنيف الحقيقة آلياً؛ لكنه يقلل خلط المعايير ويساعد على بيان مدى ما يمكن استنتاجه. [6]",
+          "When a researcher has dozens of sources, wisdom begins by identifying the question and relevant type of evidence. A building’s date differs from an ethical question about its social impact and from a spiritual interpretation held by a believer. Classification cannot determine truth automatically, but can reduce category errors and clarify warranted conclusions. [6]"
         ]
       },
       {
         "title": [
-          "مثال واختبار عملي",
-          "Example and practical check"
+          "خلاصة القراءة",
+          "Reading conclusion"
         ],
         "text": [
-          "قبل إطلاق ميزة جديدة، جرّبها على عينة آمنة، وراجع آثارها على الإتاحة والخصوصية لا الأداء فقط.",
-          "Before releasing a feature, test it on a safe sample and consider accessibility and privacy as well as performance."
+          "في LuxDot نقترح سجل قرار يجمع السؤال، وما نعرفه، وما لا نعرفه، والبدائل، وما قد يغير رأينا. لا نستبدل البحث بحكمة مأثورة ولا نختار المصدر الموافق لنا فقط. نستخدم الفلسفة لتوجيه السؤال، والأدلة المناسبة لفحص الوقائع، والقيم لتقييم النتائج الممكنة.",
+          "LuxDot proposes a decision log collecting the question, what is known and unknown, options and what could change our view. A maxim cannot substitute for research, and agreeable sources alone are insufficient. Philosophy guides inquiry; appropriate evidence tests facts; values assess possible consequences."
+        ]
+      },
+      {
+        "title": [
+          "المعرفة والخبرة والتواضع",
+          "Knowledge, experience and humility"
+        ],
+        "text": [
+          "الخبرة نافعة لكنها قد تُكتسب في بيئة مختلفة فلا تناسب الحاضر. كما أن الجهل ببعض الظروف لا يعني أن الحكم مستحيل دائماً. يمكن الاعتراف بالحدود مع تحديد الخيار الراجح مؤقتاً وسبب ترجيحه. هذه طريقة لإدارة عدم اليقين وليست تقييماً لحكمة الشخص في حياته كلها.",
+          "Experience is valuable but may come from circumstances unlike the present. Incomplete information does not always make judgment impossible. Recognise limitations while identifying a provisional preference and its reasons. This manages uncertainty rather than scoring a person’s wisdom across life."
+        ]
+      },
+      {
+        "title": [
+          "اعتراض: هل الحكمة نسبية؟",
+          "Objection: is wisdom relative?"
+        ],
+        "text": [
+          "قد تختلف الثقافات في ما تعتبره حياة طيبة، ومع ذلك يمكن فحص تناسق الأسباب، وفهم السياق، وتجنب الضرر غير المبرر. اختلاف القيم لا يثبت تساوي التفسيرات الواقعية. نميز بين إطار معياري معلن وبين الدليل التجريبي، ونتيح حجة مضادة دون تصوير الاختلاف على أنه عداوة.",
+          "Cultures may differ in their ideals of a good life, yet reasons, context and avoidable harm can still be examined. Value disagreement does not establish equal factual credibility. Distinguish an explicit normative framework from empirical evidence and permit counterarguments without treating disagreement as hostility."
+        ]
+      },
+      {
+        "title": [
+          "حالة افتراضية: بحث متنازع عليه",
+          "Hypothetical contested research"
+        ],
+        "text": [
+          "لنفترض فرضية تربط موقعين أثريين بتشابه رمز. نسجل أوجه الشبه والاختلاف، نقارن التاريخ والجغرافيا، ونبحث احتمال الانتقال الثقافي أو التشابه المستقل أو القراءة الحديثة. نختار عنواناً يعكس درجة الإثبات، لا أكثر النتائج إثارة، ونحتفظ بمسار لمراجعة الفرضية عند ظهور دليل جديد.",
+          "Suppose a hypothesis links two archaeological sites through a similar symbol. Record similarities and differences; compare date and geography; examine transmission, independent resemblance and modern interpretation. Choose a title reflecting evidentiary strength, not the most exciting conclusion, and preserve a route for revision."
+        ]
+      },
+      {
+        "title": [
+          "الكايزن وPDCA و5S",
+          "Kaizen, PDCA and 5S"
+        ],
+        "text": [
+          "افرز السؤال والادعاءات والأدلة في حقول مختلفة؛ رتّب البدائل؛ نظّف الاستشهادات غير المرتبطة؛ وحّد تسجيل القرار ثم راجعه. في دورة PDCA اختبر تغييراً صغيراً في عرض درجة اليقين واعرف هل يساعد القارئ على تمييز المعلومة عن الفرضية.",
+          "Separate question, claims and evidence; organise alternatives; clean irrelevant citations; standardise decision records, then review. In PDCA, test a small change in uncertainty labels and examine whether it helps readers distinguish information from hypothesis."
+        ]
+      },
+      {
+        "title": [
+          "مقاييس وحدود",
+          "Measures and limits"
+        ],
+        "text": [
+          "مؤشرات مقترحة: قدرة مراجع مستقل على إعادة بناء القرار، وجود بديل مدروس، إيضاح عدم اليقين، وسجل تعديلات يمكن الرجوع إليه. لا تقيس تلك المؤشرات جوهر الحكمة ولا تتحول إلى ترتيب للأشخاص. البحث استكشاف مقارن لمصادر مختارة ولم يجرِ قياساً تجريبياً.",
+          "Proposed measures include an independent reviewer’s ability to reconstruct a decision, consideration of alternatives, explicit uncertainty and a retrievable revision record. They do not measure the essence of wisdom or rank people. This comparison selects sources and does not provide experimental measurement."
         ]
       }
     ],
     "sources": [
       {
-        "label": "Stanford Encyclopedia of Philosophy — Virtue Ethics",
-        "url": "https://plato.stanford.edu/entries/ethics-virtue/",
-        "kind": "Scholarly overview"
+        "label": "Stanford Encyclopedia of Philosophy — Aristotle’s ethics",
+        "url": "https://plato.stanford.edu/entries/aristotle-ethics/",
+        "kind": "Scholarly reference"
       },
       {
-        "label": "Stanford Encyclopedia of Philosophy — Epistemology",
-        "url": "https://plato.stanford.edu/entries/epistemology/",
-        "kind": "Scholarly overview"
+        "label": "Stanford Encyclopedia of Philosophy — Virtue ethics",
+        "url": "https://plato.stanford.edu/entries/ethics-virtue/",
+        "kind": "Scholarly reference"
+      },
+      {
+        "label": "Stanford Encyclopedia of Philosophy — Wisdom in contemporary analytic philosophy",
+        "url": "https://plato.stanford.edu/entries/wisdom-analytic/",
+        "kind": "Scholarly reference"
+      },
+      {
+        "label": "Qur’an 31:12",
+        "url": "https://quran.com/luqman/12",
+        "kind": "Primary religious text (translation)"
+      },
+      {
+        "label": "Pirkei Avot 4:1 — Ben Zoma",
+        "url": "https://www.sefaria.org/Pirkei_Avot.4.1?lang=en&ven=english%7CMishnah_Yomit_by_Dr._Joshua_Kulp&with=About",
+        "kind": "Primary religious text (translation)"
+      },
+      {
+        "label": "Stanford Encyclopedia of Philosophy — Virtue epistemology",
+        "url": "https://plato.stanford.edu/entries/epistemology-virtue/",
+        "kind": "Scholarly reference"
       }
     ],
     "methods": [
@@ -2196,9 +2486,51 @@ window.LUX_VALUES = [
           "كايزن",
           "Kaizen"
         ]
+      },
+      {
+        "code": "SM02",
+        "path": "praxis-five-s.html",
+        "title": [
+          "فايف إس",
+          "5S"
+        ]
       }
     ],
-    "status": "concept-reviewed-v1"
+    "status": "expanded-v1",
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Aristotle_Altemps_Inv8575.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg",
+        "title": [
+          "تمثال أرسطو في قصر ألتيمبس — نسخة رومانية عن أصل يوناني، سياق تاريخي للفلسفة لا صورة من حياة الفيلسوف",
+          "Bust of Aristotle, Palazzo Altemps — Roman copy after a Greek original; philosophical context, not a portrait from his lifetime"
+        ],
+        "credit": "Jastrow (2006) / Wikimedia Commons",
+        "license": "Public domain (released by author)",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Socrate_du_Louvre.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Socrate_du_Louvre.jpg",
+        "title": [
+          "تمثال رخامي لسقراط (الفن الروماني) — رمز تاريخي للحوار الفلسفي",
+          "Roman marble portrait of Socrates — historical context for philosophical dialogue"
+        ],
+        "credit": "Eric Gaba (Sting), 2005 / Wikimedia Commons",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/"
+      }
+    ],
+    "videos": [
+      {
+        "title": [
+          "اليونسكو — إدغار موران في اليوم العالمي للفلسفة 2020",
+          "UNESCO — Edgar Morin, World Philosophy Day 2020"
+        ],
+        "url": "https://www.youtube.com/watch?v=7VdyinM7juA",
+        "provider": "UNESCO"
+      }
+    ]
   },
   {
     "ar": "الأمانة",
@@ -2215,7 +2547,7 @@ window.LUX_VALUES = [
     "path": "value-integrity.html",
     "slug": "integrity",
     "preview": {
-      "status": "concept-reading",
+      "status": "expanded-reading",
       "updated": "2026-12-18",
       "titles": [
         "الأمانة",
@@ -2224,108 +2556,229 @@ window.LUX_VALUES = [
       "sections": [
         {
           "title": [
-            "التعريف",
-            "Definition"
+            "الأمانة والنزاهة",
+            "Trustworthiness and integrity"
           ],
           "text": [
-            "الأمانة اتساق بين التعهدات والفعل والإفصاح الصادق؛ لا تعني الجمود على موقف خاطئ.",
-            "Integrity is consistency between commitments, action and honest disclosure, not stubborn adherence to error."
+            "الأمانة حفظ ما عهد به الآخرون إلينا، والوفاء بالالتزامات، والتعامل بصدق مع الخطأ. وترتبط النزاهة بالاتساق بين المبادئ المعلنة والفعل، لكنهما ليستا مترادفتين تماماً. قد يلتزم المرء بمبدأ خاطئ باستمرار؛ لذلك يحتاج الاتساق إلى الحقيقة والعدل وإمكانية التصحيح.",
+            "Trustworthiness includes safeguarding what others entrust to us, honouring commitments and dealing honestly with error. Integrity concerns consistency between stated principles and conduct, though the concepts are not identical. A person may consistently follow a bad principle; consistency needs truth, justice and the possibility of correction."
           ]
         },
         {
           "title": [
-            "الجذور المرجعية",
-            "Reference context"
+            "الجذور الأخلاقية",
+            "Ethical roots"
           ],
           "text": [
-            "تفرق المناقشة الفلسفية بين الاتساق الشخصي والصواب الأخلاقي؛ قد يكون المرء ثابتاً على التزام خاطئ. معيارنا يتطلب أيضاً قابلية النقد.",
-            "Philosophical accounts distinguish integrity and moral correctness; one may be consistent in mistaken commitments. Our standard also demands criticism."
+            "تأمر النساء 58 برد الأمانات إلى أهلها والحكم بالعدل، فتصل بين حفظ حق الآخر وقرار المؤسسة. وتناقش الفلسفة النزاهة بوصفها تكاملاً للذات، أو التزاماً، أو وقوفاً مع قيمة أخلاقية؛ اختلاف هذه التصورات يبيّن أن تماسك الموقف لا يكفي لتبريره. وترتبط الفضائل المعرفية بأمانة الباحث في نقل الدليل والأساليب. [1–3]",
+            "Qur’an 4:58 connects returning trusts to their owners with fair judgment. Philosophy considers integrity through self-integration, commitments and moral purpose; their differences show why consistency alone cannot justify a position. Intellectual virtues also concern researchers’ honesty in conveying evidence and methods. [1–3]"
           ]
         },
         {
           "title": [
-            "السلوك القابل للملاحظة",
-            "Observable practice"
+            "النزاهة العامة",
+            "Public integrity"
           ],
           "text": [
-            "أفصح عن تضارب المصالح ومصدر الاقتباس والتغيير، ولا تدّع أن مادة راجعتها إن لم تفعل.",
-            "Disclose conflicts, attribution and changes; never claim to have reviewed material that was not reviewed."
+            "يقدم دليل منظمة التعاون والتنمية الاقتصادية للنزاهة العامة (2020) إرشادات لتحويل المبادئ إلى نظم عمل، ومنها ثقافة مؤسسية منفتحة وإدارة المخاطر والمساءلة. لا يعني وجود دليل أن مؤسسة معينة تطبقه بالفعل؛ يجب النظر إلى الإجراءات والضوابط وممارسة المراجعة. ويوضح ذلك أن النزاهة ليست مطالبة الموظفين بحسن النية وحده. [4]",
+            "The OECD Public Integrity Handbook (2020) offers guidance on turning principles into organisational processes, including open cultures, risk management and accountability. A handbook’s existence does not establish compliance by a particular organisation; procedures, safeguards and review practice matter. Integrity cannot depend solely on demanding good intentions from staff. [4]"
+          ]
+        },
+        {
+          "title": [
+            "الأمانة في عصر الذكاء الاصطناعي",
+            "Integrity in the AI era"
+          ],
+          "text": [
+            "عند استخدام أدوات رقمية لتلخيص أو ترجمة أو صياغة بحث، يبقى اعتماد المحتوى ومراجعة المصدر مسؤولية بشرية. تراعي توصية اليونسكو لأخلاقيات الذكاء الاصطناعي الشفافية والمساءلة. لا يعد الناتج الآلي مصدراً أصلياً، ولا يجوز إخفاء تعديل جوهري في وثيقة أو نسبة نص إلى صاحبه دون التثبت. [5]",
+            "Digital tools can draft, translate and summarise, but humans remain responsible for approving material and checking sources. UNESCO’s AI ethics recommendation addresses transparency and accountability. Machine output is not a primary source, and significant changes to a document or uncertain attribution should not be concealed. [5]"
+          ]
+        },
+        {
+          "title": [
+            "خلاصة القراءة",
+            "Reading conclusion"
+          ],
+          "text": [
+            "يقترح LuxDot أن يكون لكل بحث سجل مصدر وتعديل وسبب تغيير، وأن تحمى المعلومات الشخصية والأمانات المادية والمعرفية. الإفصاح عن تضارب المصالح، وتمييز الرأي من الدليل، وإصلاح الخطأ علناً عندما يكون منشوراً، أمثلة على أمانة مؤسسية قابلة للفحص. [6]",
+            "LuxDot proposes source, revision and change-rationale records while safeguarding private information and material or intellectual trusts. Declaring conflicts, separating opinions from evidence and openly correcting public errors are inspectable examples of institutional integrity. [6]"
           ]
         }
       ],
       "sources": [
         {
+          "label": "Qur’an 4:58",
+          "url": "https://quran.com/an-nisa/58"
+        },
+        {
           "label": "Stanford Encyclopedia of Philosophy — Integrity",
           "url": "https://plato.stanford.edu/entries/integrity/"
         },
         {
+          "label": "Stanford Encyclopedia of Philosophy — Virtue epistemology",
+          "url": "https://plato.stanford.edu/entries/epistemology-virtue/"
+        },
+        {
+          "label": "OECD — Public Integrity Handbook (2020)",
+          "url": "https://www.oecd.org/en/publications/oecd-public-integrity-handbook_ac8ed8e8-en.html"
+        },
+        {
           "label": "UNESCO — Recommendation on the Ethics of AI (2021)",
           "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence"
+        },
+        {
+          "label": "OECD — Recommendation of the Council on Public Integrity (2017)",
+          "url": "https://legalinstruments.oecd.org/en/instruments/oecd-legal-0435"
         }
       ],
-      "full": "value-integrity.html"
+      "full": "value-integrity.html",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Lady_Justice_(36495562115).jpg/960px-Lady_Justice_(36495562115).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Lady_Justice_%2836495562115%29.jpg",
+        "title": [
+          "تمثال العدالة في هونولولو، 2017 — صورة رمزية للنزاهة والمساءلة وليست شاهداً على أداء مؤسسة",
+          "Lady Justice in Honolulu, 2017 — a symbolic illustration of integrity and accountability, not evidence of institutional performance"
+        ],
+        "credit": "Jason Jacobs / Wikimedia Commons (resized preview)",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      "media_count": {
+        "images": 1,
+        "videos": 1
+      }
     },
     "sections": [
       {
         "title": [
-          "التعريف",
-          "Definition"
+          "الأمانة والنزاهة",
+          "Trustworthiness and integrity"
         ],
         "text": [
-          "الأمانة اتساق بين التعهدات والفعل والإفصاح الصادق؛ لا تعني الجمود على موقف خاطئ.",
-          "Integrity is consistency between commitments, action and honest disclosure, not stubborn adherence to error."
+          "الأمانة حفظ ما عهد به الآخرون إلينا، والوفاء بالالتزامات، والتعامل بصدق مع الخطأ. وترتبط النزاهة بالاتساق بين المبادئ المعلنة والفعل، لكنهما ليستا مترادفتين تماماً. قد يلتزم المرء بمبدأ خاطئ باستمرار؛ لذلك يحتاج الاتساق إلى الحقيقة والعدل وإمكانية التصحيح.",
+          "Trustworthiness includes safeguarding what others entrust to us, honouring commitments and dealing honestly with error. Integrity concerns consistency between stated principles and conduct, though the concepts are not identical. A person may consistently follow a bad principle; consistency needs truth, justice and the possibility of correction."
         ]
       },
       {
         "title": [
-          "الجذور المرجعية",
-          "Reference context"
+          "الجذور الأخلاقية",
+          "Ethical roots"
         ],
         "text": [
-          "تفرق المناقشة الفلسفية بين الاتساق الشخصي والصواب الأخلاقي؛ قد يكون المرء ثابتاً على التزام خاطئ. معيارنا يتطلب أيضاً قابلية النقد.",
-          "Philosophical accounts distinguish integrity and moral correctness; one may be consistent in mistaken commitments. Our standard also demands criticism."
+          "تأمر النساء 58 برد الأمانات إلى أهلها والحكم بالعدل، فتصل بين حفظ حق الآخر وقرار المؤسسة. وتناقش الفلسفة النزاهة بوصفها تكاملاً للذات، أو التزاماً، أو وقوفاً مع قيمة أخلاقية؛ اختلاف هذه التصورات يبيّن أن تماسك الموقف لا يكفي لتبريره. وترتبط الفضائل المعرفية بأمانة الباحث في نقل الدليل والأساليب. [1–3]",
+          "Qur’an 4:58 connects returning trusts to their owners with fair judgment. Philosophy considers integrity through self-integration, commitments and moral purpose; their differences show why consistency alone cannot justify a position. Intellectual virtues also concern researchers’ honesty in conveying evidence and methods. [1–3]"
         ]
       },
       {
         "title": [
-          "السلوك القابل للملاحظة",
-          "Observable practice"
+          "النزاهة العامة",
+          "Public integrity"
         ],
         "text": [
-          "أفصح عن تضارب المصالح ومصدر الاقتباس والتغيير، ولا تدّع أن مادة راجعتها إن لم تفعل.",
-          "Disclose conflicts, attribution and changes; never claim to have reviewed material that was not reviewed."
+          "يقدم دليل منظمة التعاون والتنمية الاقتصادية للنزاهة العامة (2020) إرشادات لتحويل المبادئ إلى نظم عمل، ومنها ثقافة مؤسسية منفتحة وإدارة المخاطر والمساءلة. لا يعني وجود دليل أن مؤسسة معينة تطبقه بالفعل؛ يجب النظر إلى الإجراءات والضوابط وممارسة المراجعة. ويوضح ذلك أن النزاهة ليست مطالبة الموظفين بحسن النية وحده. [4]",
+          "The OECD Public Integrity Handbook (2020) offers guidance on turning principles into organisational processes, including open cultures, risk management and accountability. A handbook’s existence does not establish compliance by a particular organisation; procedures, safeguards and review practice matter. Integrity cannot depend solely on demanding good intentions from staff. [4]"
         ]
       },
       {
         "title": [
-          "الحدود والتوترات",
-          "Boundaries and tensions"
+          "الأمانة في عصر الذكاء الاصطناعي",
+          "Integrity in the AI era"
         ],
         "text": [
-          "الالتزام بالعهد قد يتعارض مع الحق في الاعتراض. الأمانة تشمل رفض الإخفاء حين يؤدي إلى ضرر.",
-          "Keeping promises can conflict with the need to object. Integrity includes resisting concealment that would cause harm."
+          "عند استخدام أدوات رقمية لتلخيص أو ترجمة أو صياغة بحث، يبقى اعتماد المحتوى ومراجعة المصدر مسؤولية بشرية. تراعي توصية اليونسكو لأخلاقيات الذكاء الاصطناعي الشفافية والمساءلة. لا يعد الناتج الآلي مصدراً أصلياً، ولا يجوز إخفاء تعديل جوهري في وثيقة أو نسبة نص إلى صاحبه دون التثبت. [5]",
+          "Digital tools can draft, translate and summarise, but humans remain responsible for approving material and checking sources. UNESCO’s AI ethics recommendation addresses transparency and accountability. Machine output is not a primary source, and significant changes to a document or uncertain attribution should not be concealed. [5]"
         ]
       },
       {
         "title": [
-          "مثال واختبار عملي",
-          "Example and practical check"
+          "خلاصة القراءة",
+          "Reading conclusion"
         ],
         "text": [
-          "قارن النص المنشور بمراجعة المصادر وتاريخها. أضف تصحيحاً واضحاً إذا تعارض الادعاء مع المصدر.",
-          "Compare publications with the review record and dates. Add a visible correction if a claim misrepresents evidence."
+          "يقترح LuxDot أن يكون لكل بحث سجل مصدر وتعديل وسبب تغيير، وأن تحمى المعلومات الشخصية والأمانات المادية والمعرفية. الإفصاح عن تضارب المصالح، وتمييز الرأي من الدليل، وإصلاح الخطأ علناً عندما يكون منشوراً، أمثلة على أمانة مؤسسية قابلة للفحص. [6]",
+          "LuxDot proposes source, revision and change-rationale records while safeguarding private information and material or intellectual trusts. Declaring conflicts, separating opinions from evidence and openly correcting public errors are inspectable examples of institutional integrity. [6]"
+        ]
+      },
+      {
+        "title": [
+          "الوعد وحدود الوفاء",
+          "Promises and limits of fidelity"
+        ],
+        "text": [
+          "الوفاء بوعد مفيد حين يكون الالتزام مشروعاً وقابلاً للتنفيذ. إذا اتضح أن الوعد يضر بحقوق شخص أو تعذر تنفيذه، تصبح المراجعة الصادقة أنسب من التنفيذ الأعمى أو الإخفاء. يُشرح التغيير لمن يتأثر به دون كشف أسرار لا علاقة لها بالأمر.",
+          "Honouring a promise is valuable when the commitment is legitimate and feasible. If it threatens rights or cannot be fulfilled, honest renegotiation is preferable to blind performance or concealment. Explain the change to affected people without disclosing unrelated confidences."
+        ]
+      },
+      {
+        "title": [
+          "الشفافية والسرية",
+          "Transparency and confidentiality"
+        ],
+        "text": [
+          "قد تعزز الشفافية الثقة، لكنها ليست نشر كل ما نملكه من معلومات. نحمي الأسرار والبيانات الخاصة مع بيان معايير القرار ومصادر الادعاءات العامة. اعتراض محتمل أن الحجب قد يخفي تضارباً؛ يمكن استخدام مراجعة مستقلة مقيّدة الصلاحيات وتبرير الحجب دون تعريض الأشخاص للضرر.",
+          "Transparency can support trust but does not mean publishing everything. Protect confidences and personal data while explaining decision criteria and sources of public claims. Concealment may hide conflicts; appropriately restricted independent review and reasoned redaction can address that risk without exposing people to harm."
+        ]
+      },
+      {
+        "title": [
+          "مثال: سجل تعديلات بحث",
+          "Example: dossier revision log"
+        ],
+        "text": [
+          "إذا اكتشف فريق البحث صورة غير مرخصة أو تاريخاً غير صحيح، يوقف نشر العنصر المتأثر ويحدد المصدر البديل، ثم يسجل ما تغير وتاريخ التصحيح. لا يُحذف أثر الخطأ من السجل الداخلي لمجرد تحسين صورة العمل، ولا يعاد نشر نسخة خاصة أو ضارة لإثبات أننا أخطأنا.",
+          "When a team discovers an unlicensed image or wrong date, it removes the affected element from publication, checks alternatives and records what changed and when. Do not erase the internal audit trail for reputation, nor republish private or harmful material merely to demonstrate an error."
+        ]
+      },
+      {
+        "title": [
+          "الأمانة في 5S والكايزن",
+          "Integrity in 5S and Kaizen"
+        ],
+        "text": [
+          "افرز المواد وفق الإذن ونوع المصدر، رتّب النسخ المعتمدة، راجع الروابط والتراخيص، وحّد تسجيل الاعتماد، ثم حافظ على المراجعة. الكايزن يبدأ بخلل متكرر مثل غياب تاريخ الصورة لا بحملة لوم؛ اختبر تحسناً صغيراً وجمع نتائج واقعية قبل التعميم.",
+          "Sort materials by permission and source type, organise approved versions, review links and licences, standardise approvals and maintain checks. Kaizen begins with a recurring defect such as missing image dates, not a blame campaign; test a small improvement and gather outcomes before scaling."
+        ]
+      },
+      {
+        "title": [
+          "الاختبار وحدود البحث",
+          "Evaluation and limits"
+        ],
+        "text": [
+          "اختبر عينة من المواد لمعرفة وجود مصدر وترخيص صحيحين، وسهولة معرفة النسخة المعتمدة، وزمن إصلاح الأخطاء. لا تعني قلة الأخطاء المبلغ عنها بالضرورة نجاح النظام؛ قد تكون قنوات الإبلاغ ضعيفة. هذه دراسة معيارية وإرشادية لا تدقيقاً في مؤسسة بعينها.",
+          "Sample material for correct source and licence fields, ease of finding the approved version, and repair time. Few reported errors need not mean success; feedback channels may be weak. This normative and guidance-based study is not an audit of any specific institution."
         ]
       }
     ],
     "sources": [
       {
+        "label": "Qur’an 4:58",
+        "url": "https://quran.com/an-nisa/58",
+        "kind": "Primary religious text (translation)"
+      },
+      {
         "label": "Stanford Encyclopedia of Philosophy — Integrity",
         "url": "https://plato.stanford.edu/entries/integrity/",
-        "kind": "Scholarly overview"
+        "kind": "Scholarly reference"
+      },
+      {
+        "label": "Stanford Encyclopedia of Philosophy — Virtue epistemology",
+        "url": "https://plato.stanford.edu/entries/epistemology-virtue/",
+        "kind": "Scholarly reference"
+      },
+      {
+        "label": "OECD — Public Integrity Handbook (2020)",
+        "url": "https://www.oecd.org/en/publications/oecd-public-integrity-handbook_ac8ed8e8-en.html",
+        "kind": "Institutional guidance"
       },
       {
         "label": "UNESCO — Recommendation on the Ethics of AI (2021)",
         "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
+        "kind": "Normative primary document"
+      },
+      {
+        "label": "OECD — Recommendation of the Council on Public Integrity (2017)",
+        "url": "https://legalinstruments.oecd.org/en/instruments/oecd-legal-0435",
         "kind": "Normative primary document"
       }
     ],
@@ -2345,9 +2798,40 @@ window.LUX_VALUES = [
           "بي دي سي إيه — خطط، نفّذ، تحقق، صحح",
           "PDCA"
         ]
+      },
+      {
+        "code": "SM01",
+        "path": "praxis-kaizen.html",
+        "title": [
+          "كايزن",
+          "Kaizen"
+        ]
       }
     ],
-    "status": "concept-reviewed-v1"
+    "status": "expanded-v1",
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Lady_Justice_(36495562115).jpg/960px-Lady_Justice_(36495562115).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Lady_Justice_%2836495562115%29.jpg",
+        "title": [
+          "تمثال العدالة في هونولولو، 2017 — صورة رمزية للنزاهة والمساءلة وليست شاهداً على أداء مؤسسة",
+          "Lady Justice in Honolulu, 2017 — a symbolic illustration of integrity and accountability, not evidence of institutional performance"
+        ],
+        "credit": "Jason Jacobs / Wikimedia Commons (resized preview)",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    ],
+    "videos": [
+      {
+        "title": [
+          "منظمة التعاون والتنمية الاقتصادية — كيف تصبح النزاهة العامة واقعاً مستداماً",
+          "OECD — How to make public integrity a lasting reality"
+        ],
+        "url": "https://www.youtube.com/watch?v=dSaz2Bz0Brs",
+        "provider": "OECD"
+      }
+    ]
   },
   {
     "ar": "التواضع",
@@ -2364,7 +2848,7 @@ window.LUX_VALUES = [
     "path": "value-humility.html",
     "slug": "humility",
     "preview": {
-      "status": "concept-reading",
+      "status": "expanded-reading",
       "updated": "2026-12-18",
       "titles": [
         "التواضع",
@@ -2373,109 +2857,230 @@ window.LUX_VALUES = [
       "sections": [
         {
           "title": [
-            "التعريف",
-            "Definition"
+            "التواضع دون انتقاص الذات",
+            "Humility without self-denigration"
           ],
           "text": [
-            "التواضع المعرفي هو الاعتراف بأن معرفة الفرد محدودة، وأن الأدلة قد تستدعي تعديل رأيه؛ وليس إنكاراً للكفاءة أو الكرامة.",
-            "Intellectual humility recognizes limits to one's knowledge and openness to revision, not denial of competence or dignity."
+            "التواضع عدم جعل مكانتنا أو معرفتنا سبباً للانتقاص من الآخرين، والقدرة على الاعتراف بحدود فهمنا. لا يعني إنكار الكفاءة أو التنازل عن الكرامة أو قبول الإهانة. يمكن لإنسان أن يدافع عن حقه بثبات ويتواضع في تقدير معلوماته في الوقت نفسه. كذلك لا يُطلب من الطرف الأضعف أن يتظاهر بالرضا بدعوى التواضع.",
+            "Humility means not using status or knowledge to diminish others and acknowledging the limits of understanding. It does not mean denying competence, surrendering dignity or accepting humiliation. One can firmly defend rights while remaining modest about knowledge. A less powerful person should not be required to pretend satisfaction in the name of humility."
           ]
         },
         {
           "title": [
-            "الجذور المرجعية",
-            "Reference context"
+            "التواضع والتواضع المعرفي",
+            "Humility and intellectual humility"
           ],
           "text": [
-            "تتناول إبستمولوجيا الفضائل التواضع والانفتاح على التصحيح بوصفهما جزءاً من السلوك المعرفي؛ لا يتطلبان تساوي جميع الآراء.",
-            "Virtue epistemology examines humility and openness to correction; they do not imply that all opinions are equally justified."
+            "تبحث الفلسفة في الفرق بين التواضع الذي يتصل بتقدير الذات والمنزلة، والتواضع المعرفي المتعلق بالمعتقدات والأحكام. وقد تتطلب الفضيلة تقديراً دقيقاً للقدرات، لا مبالغة في التقليل منها. وتتناول نظرية المعرفة فضيلة الانفتاح على التصحيح ومراجعة الثقة عند ظهور دليل، لا الشك الدائم في كل ما نعرفه. [1–3]",
+            "Philosophy distinguishes humility concerning self-assessment and status from intellectual humility concerning beliefs and judgments. Virtue may require accurate appraisal of ability rather than deliberate understatement. Epistemology examines openness to correction and calibrated confidence when evidence changes, not permanent doubt about everything we know. [1–3]"
           ]
         },
         {
           "title": [
-            "السلوك القابل للملاحظة",
-            "Observable practice"
+            "جذور دينية وفلسفية",
+            "Religious and philosophical roots"
           ],
           "text": [
-            "اكتب حدود معرفتك وأقوى اعتراض، واطلب مراجعة متخصصة لما يتجاوز خبرتك.",
-            "Write your uncertainty and strongest objection; seek specialist review outside your expertise."
+            "في سورة لقمان، الآية 18، يأتي النهي عن التعالي على الناس والاختيال. وفي أقوال الآباء 4:1، يرتبط العلم بالاستعداد للتعلم من الآخرين. وتمنح هذه النصوص مدخلاً للمقارنة حول العلاقة بين المعرفة والمنزلة، لا دليلاً على تماثل العقائد أو على وجوب خفض التقدير الذاتي. وتساعد أخلاق الفضيلة على وضع التواضع ضمن منظومة من القيم. [4–6]",
+            "Qur’an 31:18 warns against arrogance toward others. Pirkei Avot 4:1 connects learning with receptiveness to others. These texts invite comparison of knowledge and standing, not claims that doctrines coincide or that people must diminish self-worth. Virtue ethics helps situate humility within a wider set of virtues. [4–6]"
+          ]
+        },
+        {
+          "title": [
+            "تواضع الباحث",
+            "The humble researcher"
+          ],
+          "text": [
+            "التواضع في البحث يظهر في صياغة عنوان لا يتجاوز الدليل، وتحديد حدود العينة والترجمة، وإسناد أفكار الآخرين، والبحث عن ما يخالف الفرضية. ولا يكفي قول «أنا متواضع»؛ الأهم أن يستطيع القارئ تتبع الاستنتاج والاعتراض عليه. مثال ذلك تصحيح حكمة منسوبة لفيلسوف إذا لم نجد أصلها.",
+            "Research humility appears in titles proportionate to evidence, clear sample and translation limits, attribution of other people’s ideas, and seeking counterevidence. Claiming humility is insufficient; readers should be able to trace and challenge a conclusion. A maxim attributed to a philosopher can be corrected when no original is found."
+          ]
+        },
+        {
+          "title": [
+            "خلاصة القراءة",
+            "Reading conclusion"
+          ],
+          "text": [
+            "يقترح LuxDot قاعدة مزدوجة: لا نرفع قيمة الإنسان على حساب سواه، ولا نحتقر الذات باسم الزهد. نحترم المعرفة المثبتة، نعلن عدم اليقين حيث يلزم، ونقبل تغيير موقفنا دون أن نعتبر التصحيح هزيمة. يمكن أن تكون العبارة الواضحة «لم أجد دليلاً كافياً» خطوة بحثية مهمة.",
+            "LuxDot proposes a dual rule: do not elevate one human at another’s expense and do not disparage oneself in the name of simplicity. Respect established knowledge, disclose appropriate uncertainty and revise positions without treating correction as defeat. A clear statement that evidence was insufficient can be meaningful research progress."
           ]
         }
       ],
       "sources": [
         {
-          "label": "Stanford Encyclopedia of Philosophy — Virtue Epistemology",
+          "label": "Stanford Encyclopedia of Philosophy — Modesty and humility",
+          "url": "https://plato.stanford.edu/entries/modesty-humility/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Virtue epistemology",
           "url": "https://plato.stanford.edu/entries/epistemology-virtue/"
         },
         {
-          "label": "Stanford Encyclopedia of Philosophy — Epistemology",
-          "url": "https://plato.stanford.edu/entries/epistemology/"
+          "label": "Stanford Encyclopedia of Philosophy — Wisdom in contemporary analytic philosophy",
+          "url": "https://plato.stanford.edu/entries/wisdom-analytic/"
+        },
+        {
+          "label": "Qur’an 31:18",
+          "url": "https://quran.com/luqman/18"
+        },
+        {
+          "label": "Pirkei Avot 4:1 — Ben Zoma",
+          "url": "https://www.sefaria.org/Pirkei_Avot.4.1?lang=en&ven=english%7CMishnah_Yomit_by_Dr._Joshua_Kulp&with=About"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Virtue ethics",
+          "url": "https://plato.stanford.edu/entries/ethics-virtue/"
         }
       ],
-      "full": "value-humility.html"
+      "full": "value-humility.html",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Socrate_du_Louvre.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Socrate_du_Louvre.jpg",
+        "title": [
+          "تمثال رخامي لسقراط (الفن الروماني) — رمز تاريخي للحوار الفلسفي",
+          "Roman marble portrait of Socrates — historical context for philosophical dialogue"
+        ],
+        "credit": "Eric Gaba (Sting), 2005 / Wikimedia Commons",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/"
+      },
+      "media_count": {
+        "images": 1,
+        "videos": 1
+      }
     },
     "sections": [
       {
         "title": [
-          "التعريف",
-          "Definition"
+          "التواضع دون انتقاص الذات",
+          "Humility without self-denigration"
         ],
         "text": [
-          "التواضع المعرفي هو الاعتراف بأن معرفة الفرد محدودة، وأن الأدلة قد تستدعي تعديل رأيه؛ وليس إنكاراً للكفاءة أو الكرامة.",
-          "Intellectual humility recognizes limits to one's knowledge and openness to revision, not denial of competence or dignity."
+          "التواضع عدم جعل مكانتنا أو معرفتنا سبباً للانتقاص من الآخرين، والقدرة على الاعتراف بحدود فهمنا. لا يعني إنكار الكفاءة أو التنازل عن الكرامة أو قبول الإهانة. يمكن لإنسان أن يدافع عن حقه بثبات ويتواضع في تقدير معلوماته في الوقت نفسه. كذلك لا يُطلب من الطرف الأضعف أن يتظاهر بالرضا بدعوى التواضع.",
+          "Humility means not using status or knowledge to diminish others and acknowledging the limits of understanding. It does not mean denying competence, surrendering dignity or accepting humiliation. One can firmly defend rights while remaining modest about knowledge. A less powerful person should not be required to pretend satisfaction in the name of humility."
         ]
       },
       {
         "title": [
-          "الجذور المرجعية",
-          "Reference context"
+          "التواضع والتواضع المعرفي",
+          "Humility and intellectual humility"
         ],
         "text": [
-          "تتناول إبستمولوجيا الفضائل التواضع والانفتاح على التصحيح بوصفهما جزءاً من السلوك المعرفي؛ لا يتطلبان تساوي جميع الآراء.",
-          "Virtue epistemology examines humility and openness to correction; they do not imply that all opinions are equally justified."
+          "تبحث الفلسفة في الفرق بين التواضع الذي يتصل بتقدير الذات والمنزلة، والتواضع المعرفي المتعلق بالمعتقدات والأحكام. وقد تتطلب الفضيلة تقديراً دقيقاً للقدرات، لا مبالغة في التقليل منها. وتتناول نظرية المعرفة فضيلة الانفتاح على التصحيح ومراجعة الثقة عند ظهور دليل، لا الشك الدائم في كل ما نعرفه. [1–3]",
+          "Philosophy distinguishes humility concerning self-assessment and status from intellectual humility concerning beliefs and judgments. Virtue may require accurate appraisal of ability rather than deliberate understatement. Epistemology examines openness to correction and calibrated confidence when evidence changes, not permanent doubt about everything we know. [1–3]"
         ]
       },
       {
         "title": [
-          "السلوك القابل للملاحظة",
-          "Observable practice"
+          "جذور دينية وفلسفية",
+          "Religious and philosophical roots"
         ],
         "text": [
-          "اكتب حدود معرفتك وأقوى اعتراض، واطلب مراجعة متخصصة لما يتجاوز خبرتك.",
-          "Write your uncertainty and strongest objection; seek specialist review outside your expertise."
+          "في سورة لقمان، الآية 18، يأتي النهي عن التعالي على الناس والاختيال. وفي أقوال الآباء 4:1، يرتبط العلم بالاستعداد للتعلم من الآخرين. وتمنح هذه النصوص مدخلاً للمقارنة حول العلاقة بين المعرفة والمنزلة، لا دليلاً على تماثل العقائد أو على وجوب خفض التقدير الذاتي. وتساعد أخلاق الفضيلة على وضع التواضع ضمن منظومة من القيم. [4–6]",
+          "Qur’an 31:18 warns against arrogance toward others. Pirkei Avot 4:1 connects learning with receptiveness to others. These texts invite comparison of knowledge and standing, not claims that doctrines coincide or that people must diminish self-worth. Virtue ethics helps situate humility within a wider set of virtues. [4–6]"
         ]
       },
       {
         "title": [
-          "الحدود والتوترات",
-          "Boundaries and tensions"
+          "تواضع الباحث",
+          "The humble researcher"
         ],
         "text": [
-          "التواضع الذي يحول دون التعبير عن معرفة مثبتة ليس مطلوباً، كما أن الأدب لا يقتضي إقرار ادعاء غير موثق.",
-          "Humility need not silence established knowledge, and politeness need not endorse unsupported claims."
+          "التواضع في البحث يظهر في صياغة عنوان لا يتجاوز الدليل، وتحديد حدود العينة والترجمة، وإسناد أفكار الآخرين، والبحث عن ما يخالف الفرضية. ولا يكفي قول «أنا متواضع»؛ الأهم أن يستطيع القارئ تتبع الاستنتاج والاعتراض عليه. مثال ذلك تصحيح حكمة منسوبة لفيلسوف إذا لم نجد أصلها.",
+          "Research humility appears in titles proportionate to evidence, clear sample and translation limits, attribution of other people’s ideas, and seeking counterevidence. Claiming humility is insufficient; readers should be able to trace and challenge a conclusion. A maxim attributed to a philosopher can be corrected when no original is found."
         ]
       },
       {
         "title": [
-          "مثال واختبار عملي",
-          "Example and practical check"
+          "خلاصة القراءة",
+          "Reading conclusion"
         ],
         "text": [
-          "في كل بحث ضع فقرة: ماذا نعرف، ماذا لا نعرف، وما الذي قد يغيّر رأينا؟",
-          "For each dossier, state what is known, what remains unknown and what would change the conclusion."
+          "يقترح LuxDot قاعدة مزدوجة: لا نرفع قيمة الإنسان على حساب سواه، ولا نحتقر الذات باسم الزهد. نحترم المعرفة المثبتة، نعلن عدم اليقين حيث يلزم، ونقبل تغيير موقفنا دون أن نعتبر التصحيح هزيمة. يمكن أن تكون العبارة الواضحة «لم أجد دليلاً كافياً» خطوة بحثية مهمة.",
+          "LuxDot proposes a dual rule: do not elevate one human at another’s expense and do not disparage oneself in the name of simplicity. Respect established knowledge, disclose appropriate uncertainty and revise positions without treating correction as defeat. A clear statement that evidence was insufficient can be meaningful research progress."
+        ]
+      },
+      {
+        "title": [
+          "الثقة ليست نقيض التواضع",
+          "Confidence is not the opposite of humility"
+        ],
+        "text": [
+          "قد يقع الإفراط في التواضع حين يخشى المتخصص عرض ما يعرفه رغم قوة الأدلة، أو حين يتنازل شخص عن حاجته إلى حماية حقه. نعاير الثقة بحسب نوع الدليل والسياق ونميز الثقة بالمهارة عن التفوق الأخلاقي على غيرنا. التواضع يسمح بالحزم في الحق مع بقاء الاستعداد للمراجعة.",
+          "Excessive self-effacement may occur when specialists withhold well-supported knowledge or individuals surrender the need to protect a right. Calibrate confidence to evidence and context, distinguishing skill from moral superiority. Humility enables firmness while preserving openness to revision."
+        ]
+      },
+      {
+        "title": [
+          "الاعتراض: التواضع المصطنع",
+          "Objection: performative humility"
+        ],
+        "text": [
+          "قد يستخدم خطاب التواضع لجذب المديح أو إسكات النقد من دون تغيير السلوك. لذلك لا نستنتج نية الشخص الخفية من عبارته؛ نراجع ما إذا كانت عملية البحث تتيح الرد والتصحيح وتنسب العمل لأصحابه. مشاركة السلطة في المراجعة أهم من الإكثار من عبارات الاعتذار.",
+          "Humility language may attract praise or silence criticism without changing conduct. Rather than infer hidden motives, examine whether research processes permit response and correction and attribute contributions. Shared review authority matters more than repeated expressions of apology."
+        ]
+      },
+      {
+        "title": [
+          "الاختلاف مع خبير",
+          "Disagreement with an expert"
+        ],
+        "text": [
+          "في مثال افتراضي حول تاريخ أثر، يملك خبير خبرة قوية لكن الباحث يجد وثيقة لا تتوافق مع التاريخ المتداول. يعرض السؤال والوثيقة، ويفحص صحة النسبة، ويطلب تفسيراً دون اتهام. قد يصحح الخبير الوثيقة أو تصحح الوثيقة التأريخ؛ لا نقرر النتيجة تبعاً لمكانة أحدهما.",
+          "In a hypothetical dispute about an artifact’s date, an expert has strong experience while a researcher finds a seemingly contradictory document. Present the question and document, verify provenance and seek an explanation without accusation. The expert may clarify the document or the document may correct the date; status alone does not settle it."
+        ]
+      },
+      {
+        "title": [
+          "كايزن و5S للتواضع المعرفي",
+          "Kaizen and 5S for intellectual humility"
+        ],
+        "text": [
+          "افرز الملاحظات المؤيدة والمعارضة معاً، رتّب الأدلة حسب صلتها لا شأن صاحبها، نظّف عبارات اليقين الزائد، وحّد حقول الحدود والمراجعة، ثم استمر في قبول التصحيحات. اختبر تعديلاً صغيراً في صياغة إشارات اليقين، واسأل قارئاً إن كان يستطيع التفريق بين الدليل والتفسير.",
+          "Sort supporting and opposing notes together, organise evidence by relevance rather than status, remove overstated certainty, standardise limitation and revision fields, and sustain correction. Test a small wording change and ask whether a reader can distinguish evidence from interpretation."
+        ]
+      },
+      {
+        "title": [
+          "حدود ومؤشرات مقترحة",
+          "Limits and suggested measures"
+        ],
+        "text": [
+          "وجود سجل تصحيح وذكر مصادر مخالفة ذات صلة وإتاحة الرد مؤشرات للعملية، لا اختباراً لصفات النفس ولا مقياساً لقيمة الفرد. قد يبقى رأي ما ثابتاً بعد مراجعة دقيقة إن بقي الدليل مؤيداً له. البحث يعرض مفاهيم منتقاة ولم يختبر آثارها ميدانياً.",
+          "Correction records, pertinent contrary sources and response opportunities are process indicators, not tests of personality or human worth. An opinion may remain unchanged after thorough review if the evidence supports it. This study selects concepts and does not field-test their effects."
         ]
       }
     ],
     "sources": [
       {
-        "label": "Stanford Encyclopedia of Philosophy — Virtue Epistemology",
-        "url": "https://plato.stanford.edu/entries/epistemology-virtue/",
-        "kind": "Scholarly overview"
+        "label": "Stanford Encyclopedia of Philosophy — Modesty and humility",
+        "url": "https://plato.stanford.edu/entries/modesty-humility/",
+        "kind": "Scholarly reference"
       },
       {
-        "label": "Stanford Encyclopedia of Philosophy — Epistemology",
-        "url": "https://plato.stanford.edu/entries/epistemology/",
-        "kind": "Scholarly overview"
+        "label": "Stanford Encyclopedia of Philosophy — Virtue epistemology",
+        "url": "https://plato.stanford.edu/entries/epistemology-virtue/",
+        "kind": "Scholarly reference"
+      },
+      {
+        "label": "Stanford Encyclopedia of Philosophy — Wisdom in contemporary analytic philosophy",
+        "url": "https://plato.stanford.edu/entries/wisdom-analytic/",
+        "kind": "Scholarly reference"
+      },
+      {
+        "label": "Qur’an 31:18",
+        "url": "https://quran.com/luqman/18",
+        "kind": "Primary religious text (translation)"
+      },
+      {
+        "label": "Pirkei Avot 4:1 — Ben Zoma",
+        "url": "https://www.sefaria.org/Pirkei_Avot.4.1?lang=en&ven=english%7CMishnah_Yomit_by_Dr._Joshua_Kulp&with=About",
+        "kind": "Primary religious text (translation)"
+      },
+      {
+        "label": "Stanford Encyclopedia of Philosophy — Virtue ethics",
+        "url": "https://plato.stanford.edu/entries/ethics-virtue/",
+        "kind": "Scholarly reference"
       }
     ],
     "methods": [
@@ -2494,9 +3099,40 @@ window.LUX_VALUES = [
           "كايزن",
           "Kaizen"
         ]
+      },
+      {
+        "code": "SM02",
+        "path": "praxis-five-s.html",
+        "title": [
+          "فايف إس",
+          "5S"
+        ]
       }
     ],
-    "status": "concept-reviewed-v1"
+    "status": "expanded-v1",
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Socrate_du_Louvre.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Socrate_du_Louvre.jpg",
+        "title": [
+          "تمثال رخامي لسقراط (الفن الروماني) — رمز تاريخي للحوار الفلسفي",
+          "Roman marble portrait of Socrates — historical context for philosophical dialogue"
+        ],
+        "credit": "Eric Gaba (Sting), 2005 / Wikimedia Commons",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/"
+      }
+    ],
+    "videos": [
+      {
+        "title": [
+          "اليونسكو — إدغار موران في اليوم العالمي للفلسفة 2020",
+          "UNESCO — Edgar Morin, World Philosophy Day 2020"
+        ],
+        "url": "https://www.youtube.com/watch?v=7VdyinM7juA",
+        "provider": "UNESCO"
+      }
+    ]
   },
   {
     "ar": "التضامن",
@@ -2513,7 +3149,7 @@ window.LUX_VALUES = [
     "path": "value-solidarity.html",
     "slug": "solidarity",
     "preview": {
-      "status": "concept-reading",
+      "status": "expanded-reading",
       "updated": "2026-12-18",
       "titles": [
         "التضامن",
@@ -2522,36 +3158,68 @@ window.LUX_VALUES = [
       "sections": [
         {
           "title": [
-            "التعريف",
-            "Definition"
+            "التضامن مسؤولية مشتركة",
+            "Solidarity as shared responsibility"
           ],
           "text": [
-            "التضامن مشاركة في حمل أعباء الآخرين وبناء قدرة جماعية دون إلغاء الاختلاف أو استقلالهم.",
-            "Solidarity means sharing burdens and building collective capacity without erasing difference or autonomy."
+            "التضامن مشاركة في حمل أعباء الآخرين وبناء قدرة مشتركة على مواجهة مشكلة، مع احترام استقلالهم واختلافهم. وهو أوسع من شعور التعاطف الفردي ولا يقتصر على التبرع، إذ قد يشمل التعاون في مؤسسة أو رفع عائق أو حماية حق. ولا يبرر الانتماء الجماعي التستر على الخطأ أو الإضرار بمن هم خارج الجماعة.",
+            "Solidarity means sharing burdens and building collective capacity to address a problem while respecting autonomy and differences. It extends beyond individual sympathy or donation to cooperation, removal of barriers and protection of rights. Group belonging does not justify concealing wrongdoing or harming outsiders."
           ]
         },
         {
           "title": [
-            "الجذور المرجعية",
-            "Reference context"
+            "مسار تاريخي وفلسفي",
+            "Historical and philosophical trajectory"
           ],
           "text": [
-            "تعبّر مبادئ الإنسانية والوحدة والعالمية للحركة الدولية للصليب الأحمر عن أطر مؤسسية للمساعدة؛ وتقر أجندة 2030 بالحاجة إلى الشراكة.",
-            "The Red Cross movement's humanity, unity and universality provide institutional frames for aid; Agenda 2030 emphasizes partnership."
+            "تعيد مراجعة فلسفية [1] استخدام مصطلح التضامن في أوروبا الحديثة إلى مفهوم الالتزام القانوني المشترك في فرنسا، ثم توسع دلالته في النقاشات الاجتماعية والسياسية في القرن التاسع عشر. تختلف تصورات التضامن بين الروابط الخاصة بالجماعة والمشاريع التي تتخطى الحدود. لا يدعي هذا المنشأ اللغوي أن التعاون الإنساني بدأ في ذلك المكان أو الزمن.",
+            "A philosophical survey [1] traces the modern European term to shared legal obligations in France and its expansion in nineteenth-century social and political debates. Accounts differ between particular group bonds and projects crossing boundaries. This linguistic genealogy does not imply human cooperation originated there or then."
           ]
         },
         {
           "title": [
-            "السلوك القابل للملاحظة",
-            "Observable practice"
+            "التعاون والإنسانية",
+            "Cooperation and humanity"
           ],
           "text": [
-            "نظم مشاركة الموارد وفق حاجة معلنة، واحفظ موافقة من تُساعده وخصوصيته.",
-            "Organize resource sharing around stated needs; retain beneficiaries' consent and privacy."
+            "تقرن المائدة 2 التعاون بالبر والتقوى وتحذر من التعاون على العدوان، بما يوضح أن الغاية تؤثر في مشروعية التعاون. ويجعل الإعلان العالمي في المادة الأولى الكرامة المتساوية مرتبطة بروح الأخوة. وتبرز مبادئ الصليب الأحمر والهلال الأحمر الإنسانية وعدم التحيز والوحدة والعالمية؛ وهي أطر معيارية وليست دليلاً على تحققها في كل عمل. [2–4]",
+            "Qur’an 5:2 links cooperation with goodness and warns against cooperation in wrongdoing, showing the relevance of purpose. UDHR Article 1 relates equal dignity to fellowship. Red Cross and Red Crescent principles include humanity, impartiality, unity and universality; these are normative frameworks, not proof of compliance in every activity. [2–4]"
+          ]
+        },
+        {
+          "title": [
+            "تضامن مؤسسي ومجتمعي",
+            "Institutional and community solidarity"
+          ],
+          "text": [
+            "تقدم أجندة التنمية المستدامة 2030 إطاراً للتعاون الدولي يربط أهداف التنمية بعدم ترك أحد خلف الركب. وتعرض مفوضية اللاجئين برامج الرعاية المجتمعية التي يشارك فيها السكان والمؤسسات لدعم استقبال واندماج من وصلوا بالفعل عبر مسارات معترف بها. ولا يعد وصف البرنامج تقييماً مستقلاً لنتائجه أو ضماناً لتساوي أثره لكل فئة. [5،6]",
+            "The 2030 Agenda frames international cooperation around inclusive development. UNHCR describes community sponsorship through residents and organisations supporting reception and integration of refugees already admitted through recognised pathways. A programme description is not an independent evaluation or a guarantee of equal effects across groups. [5,6]"
+          ]
+        },
+        {
+          "title": [
+            "خلاصة القراءة",
+            "Reading conclusion"
+          ],
+          "text": [
+            "يقترح LuxDot الانتقال من شعار التضامن إلى خريطة حاجات وخيارات مساهمة طوعية، بالتعاون مع جهات مؤهلة واستناداً إلى ما يطلبه المستفيدون، مع معايير عادلة ومراجعة التغطية. لا نقيس التضامن بعدد المشاركين فقط، ولا نستخدمه لتصنيف من لا يستطيع التبرع بوقته أو ماله.",
+            "LuxDot proposes mapping needs and voluntary contributions with competent partners and recipient input, fair criteria and coverage review. Solidarity is not measured only by participant numbers, and people unable to give time or money should not be judged by those limits."
           ]
         }
       ],
       "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Solidarity in social and political philosophy",
+          "url": "https://plato.stanford.edu/entries/solidarity/"
+        },
+        {
+          "label": "Qur’an 5:2",
+          "url": "https://quran.com/al-maidah/2"
+        },
+        {
+          "label": "United Nations — Universal Declaration of Human Rights (1948)",
+          "url": "https://www.un.org/about-us/universal-declaration-of-human-rights"
+        },
         {
           "label": "ICRC — Fundamental Principles",
           "url": "https://www.icrc.org/en/fundamental-principles"
@@ -2559,72 +3227,161 @@ window.LUX_VALUES = [
         {
           "label": "United Nations — 2030 Agenda for Sustainable Development",
           "url": "https://sdgs.un.org/2030agenda"
+        },
+        {
+          "label": "UNHCR — Community sponsorship",
+          "url": "https://www.unhcr.org/community-sponsorship"
         }
       ],
-      "full": "value-solidarity.html"
+      "full": "value-solidarity.html",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/2june2006_149.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:2june2006_149.jpg",
+        "title": [
+          "متطوعون بالصليب الأحمر الإيطالي، عرض يوم الجمهورية في روما 2006 — شاهد على حضور العمل التطوعي لا على نتائج الإغاثة",
+          "Italian Red Cross volunteers at the 2006 Republic Day parade in Rome — witness to volunteer organisation, not aid outcomes"
+        ],
+        "credit": "Jollyroger / Wikimedia Commons",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/"
+      },
+      "media_count": {
+        "images": 1,
+        "videos": 1
+      }
     },
     "sections": [
       {
         "title": [
-          "التعريف",
-          "Definition"
+          "التضامن مسؤولية مشتركة",
+          "Solidarity as shared responsibility"
         ],
         "text": [
-          "التضامن مشاركة في حمل أعباء الآخرين وبناء قدرة جماعية دون إلغاء الاختلاف أو استقلالهم.",
-          "Solidarity means sharing burdens and building collective capacity without erasing difference or autonomy."
+          "التضامن مشاركة في حمل أعباء الآخرين وبناء قدرة مشتركة على مواجهة مشكلة، مع احترام استقلالهم واختلافهم. وهو أوسع من شعور التعاطف الفردي ولا يقتصر على التبرع، إذ قد يشمل التعاون في مؤسسة أو رفع عائق أو حماية حق. ولا يبرر الانتماء الجماعي التستر على الخطأ أو الإضرار بمن هم خارج الجماعة.",
+          "Solidarity means sharing burdens and building collective capacity to address a problem while respecting autonomy and differences. It extends beyond individual sympathy or donation to cooperation, removal of barriers and protection of rights. Group belonging does not justify concealing wrongdoing or harming outsiders."
         ]
       },
       {
         "title": [
-          "الجذور المرجعية",
-          "Reference context"
+          "مسار تاريخي وفلسفي",
+          "Historical and philosophical trajectory"
         ],
         "text": [
-          "تعبّر مبادئ الإنسانية والوحدة والعالمية للحركة الدولية للصليب الأحمر عن أطر مؤسسية للمساعدة؛ وتقر أجندة 2030 بالحاجة إلى الشراكة.",
-          "The Red Cross movement's humanity, unity and universality provide institutional frames for aid; Agenda 2030 emphasizes partnership."
+          "تعيد مراجعة فلسفية [1] استخدام مصطلح التضامن في أوروبا الحديثة إلى مفهوم الالتزام القانوني المشترك في فرنسا، ثم توسع دلالته في النقاشات الاجتماعية والسياسية في القرن التاسع عشر. تختلف تصورات التضامن بين الروابط الخاصة بالجماعة والمشاريع التي تتخطى الحدود. لا يدعي هذا المنشأ اللغوي أن التعاون الإنساني بدأ في ذلك المكان أو الزمن.",
+          "A philosophical survey [1] traces the modern European term to shared legal obligations in France and its expansion in nineteenth-century social and political debates. Accounts differ between particular group bonds and projects crossing boundaries. This linguistic genealogy does not imply human cooperation originated there or then."
         ]
       },
       {
         "title": [
-          "السلوك القابل للملاحظة",
-          "Observable practice"
+          "التعاون والإنسانية",
+          "Cooperation and humanity"
         ],
         "text": [
-          "نظم مشاركة الموارد وفق حاجة معلنة، واحفظ موافقة من تُساعده وخصوصيته.",
-          "Organize resource sharing around stated needs; retain beneficiaries' consent and privacy."
+          "تقرن المائدة 2 التعاون بالبر والتقوى وتحذر من التعاون على العدوان، بما يوضح أن الغاية تؤثر في مشروعية التعاون. ويجعل الإعلان العالمي في المادة الأولى الكرامة المتساوية مرتبطة بروح الأخوة. وتبرز مبادئ الصليب الأحمر والهلال الأحمر الإنسانية وعدم التحيز والوحدة والعالمية؛ وهي أطر معيارية وليست دليلاً على تحققها في كل عمل. [2–4]",
+          "Qur’an 5:2 links cooperation with goodness and warns against cooperation in wrongdoing, showing the relevance of purpose. UDHR Article 1 relates equal dignity to fellowship. Red Cross and Red Crescent principles include humanity, impartiality, unity and universality; these are normative frameworks, not proof of compliance in every activity. [2–4]"
         ]
       },
       {
         "title": [
-          "الحدود والتوترات",
-          "Boundaries and tensions"
+          "تضامن مؤسسي ومجتمعي",
+          "Institutional and community solidarity"
         ],
         "text": [
-          "التضامن مع جماعة لا يستلزم عداء جماعة أخرى. راجع من بقي مستبعداً من المساعدة.",
-          "Solidarity with one group does not require hostility toward another. Review who remains excluded."
+          "تقدم أجندة التنمية المستدامة 2030 إطاراً للتعاون الدولي يربط أهداف التنمية بعدم ترك أحد خلف الركب. وتعرض مفوضية اللاجئين برامج الرعاية المجتمعية التي يشارك فيها السكان والمؤسسات لدعم استقبال واندماج من وصلوا بالفعل عبر مسارات معترف بها. ولا يعد وصف البرنامج تقييماً مستقلاً لنتائجه أو ضماناً لتساوي أثره لكل فئة. [5،6]",
+          "The 2030 Agenda frames international cooperation around inclusive development. UNHCR describes community sponsorship through residents and organisations supporting reception and integration of refugees already admitted through recognised pathways. A programme description is not an independent evaluation or a guarantee of equal effects across groups. [5,6]"
         ]
       },
       {
         "title": [
-          "مثال واختبار عملي",
-          "Example and practical check"
+          "خلاصة القراءة",
+          "Reading conclusion"
         ],
         "text": [
-          "في مبادرة مجتمعية، اعرض ساعات التطوع والموارد والاحتياجات دون أسماء حساسة؛ اسأل هل وصلت المساعدة إلى الأشد حاجة.",
-          "For a community initiative, record hours, resources and needs without sensitive names; ask whether aid reached those most in need."
+          "يقترح LuxDot الانتقال من شعار التضامن إلى خريطة حاجات وخيارات مساهمة طوعية، بالتعاون مع جهات مؤهلة واستناداً إلى ما يطلبه المستفيدون، مع معايير عادلة ومراجعة التغطية. لا نقيس التضامن بعدد المشاركين فقط، ولا نستخدمه لتصنيف من لا يستطيع التبرع بوقته أو ماله.",
+          "LuxDot proposes mapping needs and voluntary contributions with competent partners and recipient input, fair criteria and coverage review. Solidarity is not measured only by participant numbers, and people unable to give time or money should not be judged by those limits."
+        ]
+      },
+      {
+        "title": [
+          "بين الجماعة والإنسانية",
+          "Between group and humanity"
+        ],
+        "text": [
+          "تقوي الروابط القريبة القدرة على التعاون، لكنها قد تستبعد الغائبين أو المختلفين. يمكن للجماعة دعم أعضائها مع احترام حقوق الآخرين، وإعلان قواعد الموارد وقبول المراجعة. ليست كل شبكة متماسكة عادلة؛ التضامن يصبح قيمة إنسانية حين تقترن القوة الجماعية بالكرامة والعدل.",
+          "Close bonds can support cooperation but may exclude outsiders and dissenters. A group can help members while respecting others’ rights, publishing allocation rules and accepting review. Not every cohesive network is just; solidarity becomes humane when collective capacity is joined to dignity and justice."
+        ]
+      },
+      {
+        "title": [
+          "اعتراض: الاعتماد على المتطوعين",
+          "Objection: dependence on volunteers"
+        ],
+        "text": [
+          "قد تؤدي المبادرات المجتمعية إلى توزيع غير متكافئ للعون أو تحميل المتطوعين أعباء لا يستطيعون تحملها. ينبغي توضيح دور المؤسسات العامة والمختصة، وحدود المتطوعين، ومدة الالتزام وخطة إنهائه أو الإحالة. دعم المجتمع لا يعفي الجهات صاحبة الواجبات من مسؤولياتها.",
+          "Community initiatives can distribute help unevenly or burden volunteers beyond capacity. Clarify the role of public and competent organisations, volunteer boundaries, commitment duration and transition or referral plans. Community support does not relieve institutions of their duties."
+        ]
+      },
+      {
+        "title": [
+          "مثال: استقبال أسرة جديدة",
+          "Example: welcoming new neighbours"
+        ],
+        "text": [
+          "في مبادرة افتراضية، تطلب أسرة وافدة مساعدة للتعرف على الخدمات واللغة. يسأل الفريق عن الأولويات، يقسم المهام اختيارياً، وينسق مع الجهات المختصة، ويمنح الأسرة حق الرفض أو تغيير المساعدة. لا تُنشر الأسماء والصور وقصة الأسرة دون إذن مناسب، ولا يُفترض أن كل وافد يحتاج الشيء نفسه.",
+          "In a hypothetical initiative, a newly arrived family seeks help with services and language. Ask priorities, distribute tasks voluntarily, coordinate with competent services and allow the family to decline or change support. Do not publish names, images or the family’s story without appropriate permission or assume identical needs for every newcomer."
+        ]
+      },
+      {
+        "title": [
+          "كانبان وكايزن و5S",
+          "Kanban, Kaizen and 5S"
+        ],
+        "text": [
+          "افرز الاحتياجات ذات الأولوية والطلبات الخارجة عن اختصاص الفريق، رتّب الموارد وصلاحيات الوصول، ووحّد بطاقة مهمة لا تحمل بيانات حساسة زائدة. في كانبان لا يبدأ الفريق طلبات فوق قدرته. جرّب تحسيناً صغيراً كاختصار انتظار الترجمة، وراجع أثره على المستفيد والمتطوع معاً.",
+          "Sort priority needs and requests outside team competence; organise resources and access; standardise a task card without excessive sensitive data. Use Kanban to avoid taking on work beyond capacity. Trial a small improvement such as shortening translation waits and assess effects on recipients and volunteers."
+        ]
+      },
+      {
+        "title": [
+          "حدود القياس",
+          "Measurement limitations"
+        ],
+        "text": [
+          "مؤشرات مقترحة: وضوح القواعد، نسبة الطلبات التي حصلت على استجابة مناسبة، الوقت والعبء على المتطوعين، وملاحظات المستفيدين الاختيارية. انخفاض الطلبات قد يعني تحسناً أو عدم وصول الفئة إلى الخدمة؛ لذلك لا يحسم الرقم التفسير. لا تتضمن الدراسة بيانات ميدانية عن فعالية برنامج بعينه.",
+          "Proposed measures include clarity of rules, appropriate responses, volunteer time and burden, and optional recipient feedback. Fewer requests might mean improvement or loss of access; the figure alone does not decide. No field data evaluate the effectiveness of a particular programme here."
         ]
       }
     ],
     "sources": [
       {
+        "label": "Stanford Encyclopedia of Philosophy — Solidarity in social and political philosophy",
+        "url": "https://plato.stanford.edu/entries/solidarity/",
+        "kind": "Scholarly reference"
+      },
+      {
+        "label": "Qur’an 5:2",
+        "url": "https://quran.com/al-maidah/2",
+        "kind": "Primary religious text (translation)"
+      },
+      {
+        "label": "United Nations — Universal Declaration of Human Rights (1948)",
+        "url": "https://www.un.org/about-us/universal-declaration-of-human-rights",
+        "kind": "Normative primary document"
+      },
+      {
         "label": "ICRC — Fundamental Principles",
         "url": "https://www.icrc.org/en/fundamental-principles",
-        "kind": "Institutional principles"
+        "kind": "Normative primary document"
       },
       {
         "label": "United Nations — 2030 Agenda for Sustainable Development",
         "url": "https://sdgs.un.org/2030agenda",
         "kind": "Normative primary document"
+      },
+      {
+        "label": "UNHCR — Community sponsorship",
+        "url": "https://www.unhcr.org/community-sponsorship",
+        "kind": "Institutional programme overview"
       }
     ],
     "methods": [
@@ -2643,9 +3400,48 @@ window.LUX_VALUES = [
           "كانبان",
           "Kanban"
         ]
+      },
+      {
+        "code": "SM01",
+        "path": "praxis-kaizen.html",
+        "title": [
+          "كايزن",
+          "Kaizen"
+        ]
+      },
+      {
+        "code": "SM02",
+        "path": "praxis-five-s.html",
+        "title": [
+          "فايف إس",
+          "5S"
+        ]
       }
     ],
-    "status": "concept-reviewed-v1"
+    "status": "expanded-v1",
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/2june2006_149.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:2june2006_149.jpg",
+        "title": [
+          "متطوعون بالصليب الأحمر الإيطالي، عرض يوم الجمهورية في روما 2006 — شاهد على حضور العمل التطوعي لا على نتائج الإغاثة",
+          "Italian Red Cross volunteers at the 2006 Republic Day parade in Rome — witness to volunteer organisation, not aid outcomes"
+        ],
+        "credit": "Jollyroger / Wikimedia Commons",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/"
+      }
+    ],
+    "videos": [
+      {
+        "title": [
+          "مفوضية اللاجئين — متطوعون يدعمون الاندماج المجتمعي في بلباو",
+          "UNHCR — volunteers support community-based integration in Bilbao"
+        ],
+        "url": "https://www.youtube.com/watch?v=3QVnDPkKSUw",
+        "provider": "UNHCR"
+      }
+    ]
   },
   {
     "ar": "الضيافة",
@@ -2662,7 +3458,7 @@ window.LUX_VALUES = [
     "path": "value-hospitality.html",
     "slug": "hospitality",
     "preview": {
-      "status": "concept-reading",
+      "status": "expanded-reading",
       "updated": "2026-12-18",
       "titles": [
         "الضيافة",
@@ -2671,118 +3467,230 @@ window.LUX_VALUES = [
       "sections": [
         {
           "title": [
-            "التعريف",
-            "Definition"
+            "الضيافة والاختلاف",
+            "Hospitality and difference"
           ],
           "text": [
-            "الضيافة إتاحة مكان للغريب مع الحفاظ على استقلاله وهويته، وعلى حدود المضيف المشروعة.",
-            "Hospitality makes room for newcomers while preserving their identity and autonomy and the host's legitimate boundaries."
+            "الضيافة إتاحة مكان أو وقت أو عناية للغريب والضيف مع احترام إنسانيته واستقلاله، وحدود المضيف المشروعة. وهي ليست إلغاءً للخصوصية أو واجباً بأن يستضيف الجميع أشخاصاً في منازلهم. قد تتجسد في تحية مفهومة، أو وجبة، أو دليل خدمات، أو لقاء عام يمكن الانسحاب منه.",
+            "Hospitality offers space, time or care to a stranger or guest while respecting human agency and legitimate host boundaries. It does not abolish privacy or require everyone to host people at home. It can take the form of a comprehensible greeting, meal, service guide or public meeting one can freely leave."
           ]
         },
         {
           "title": [
-            "الجذور المرجعية",
-            "Reference context"
+            "إبراهيم واستقبال الضيوف",
+            "Abraham and welcoming guests"
           ],
           "text": [
-            "تقدم اليونسكو إطار الحوار بين الثقافات وفهم الاختلاف، وتؤسس مبادئ التسامح لحرية الاعتقاد والتعبير.",
-            "UNESCO's intercultural dialogue and tolerance frameworks support understanding difference and freedom of belief and expression."
+            "يمثل استقبال إبراهيم للضيوف في التكوين 18:1–8 شاهداً سردياً مشتركاً في التراثين اليهودي والمسيحي، وتربط الرسالة إلى العبرانيين 13:2 الضيافة باستقبال الغريب. وفي الذاريات 24 ترد قصة ضيف إبراهيم المكرمين، وتمتد المقارنة إلى معنى الرعاية والكرم لا إلى إثبات أن جميع التفاصيل أو التفاسير واحدة. [1،2]",
+            "Abraham’s welcome in Genesis 18:1–8 is a narrative shared by Jewish and Christian traditions, and Hebrews 13:2 connects hospitality to welcoming strangers. Qur’an 51:24 introduces Abraham’s honoured guests. Comparison concerns care and generosity, not proof that every detail or interpretation is identical. [1,2]"
           ]
         },
         {
           "title": [
-            "السلوك القابل للملاحظة",
-            "Observable practice"
+            "الحق والضيافة عند كانط",
+            "Right and hospitality in Kant"
           ],
           "text": [
-            "وفّر معلومات بلغة يفهمها الزائر ووسيلة اختيار وتواصل واضحة. لا تطلب كشفاً شخصياً لا يلزم.",
-            "Offer understandable information and clear choices and contact; avoid unnecessary personal disclosures."
+            "يضع كانط في نقاش السلام الدائم معنى محدوداً للضيافة ضمن الحق الكوسموبوليتي: لا تُفهم ببساطة حقاً غير مشروط في الإقامة الدائمة. وتربط الفلسفة السياسية هذا التصور بعلاقة الأفراد والدول في عالم مترابط. ويؤكد الإعلان العالمي في المادة 14 حق طلب اللجوء والتمتع به من الاضطهاد؛ الوثيقة ليست قانوناً وطنياً للإقامة ولا بديلاً عن مسارات الحماية المقررة. [3،4]",
+            "In discussions of perpetual peace, Kant situates a limited notion of hospitality within cosmopolitan right, not an unconditional entitlement to permanent residence. Political philosophy relates this to individuals and states in an interconnected world. UDHR Article 14 addresses seeking and enjoying asylum from persecution; the declaration is not national residency law or a substitute for established protection procedures. [3,4]"
+          ]
+        },
+        {
+          "title": [
+            "ضيافة المجتمع والحوار",
+            "Community welcome and dialogue"
+          ],
+          "text": [
+            "تقدم اليونسكو إطاراً للتسامح يعترف بالاختلاف ولا يشترط الموافقة على كل معتقد. وتصف مفوضية اللاجئين الرعاية المجتمعية باعتبارها دعماً للاستقبال والاندماج بعد الوصول عبر مسار مقبول. يعرض أحد مقاطع المفوضية مثالاً من بلباو؛ هو رواية مؤسسية عن برنامج، لا دراسة مقارنة تثبت أثره في كل مدينة. [5،6]",
+            "UNESCO’s tolerance framework recognises differences without demanding agreement with every belief. UNHCR describes sponsorship by communities as reception and integration support following admission. One UNHCR film presents Bilbao as a programme example; it is an institutional account, not comparative proof of effects in every city. [5,6]"
+          ]
+        },
+        {
+          "title": [
+            "خلاصة القراءة",
+            "Reading conclusion"
+          ],
+          "text": [
+            "يقترح LuxDot مبدأ الضيافة المتبادلة: نسأل الضيف لا نفترض حاجته، نوضح كيفية المشاركة وحق الرفض، نراعي اللغة والوصول والاختلاف الثقافي، ونحمي البيانات. المضيف أيضاً يحتاج حدوداً واضحة وحماية الخصوصية. هذه صياغة عملية للكرامة والتضامن والحرية، لا تقييم أخلاقي لمن يختار عدم الاستضافة.",
+            "LuxDot proposes mutual hospitality: ask guests rather than assume needs, explain participation and the right to decline, attend to language, accessibility and culture, and safeguard data. Hosts also need boundaries and privacy. This applies dignity, solidarity and freedom, not a moral ranking of people who decline to host."
           ]
         }
       ],
       "sources": [
         {
-          "label": "UNESCO — Declaration of Principles on Tolerance (1995)",
-          "url": "https://www.unesco.org/en/legal-affairs/declaration-principles-tolerance"
+          "label": "Genesis 18:1–8 and Hebrews 13:2 (NIV)",
+          "url": "https://www.biblegateway.com/passage/?search=Hebrews+13%3A2%2CGenesis+18%3A1-8&version=NIV"
         },
         {
-          "label": "UNESCO — Intercultural Dialogue Concepts Glossary",
-          "url": "https://www.unesco.org/interculturaldialogue/en/concept-glossary"
+          "label": "Qur’an 51:24",
+          "url": "https://quran.com/adh-dhariyat/24?translations=20"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy — World government — Kant and cosmopolitan right",
+          "url": "https://plato.stanford.edu/entries/world-government/"
         },
         {
           "label": "United Nations — Universal Declaration of Human Rights (1948)",
           "url": "https://www.un.org/about-us/universal-declaration-of-human-rights"
+        },
+        {
+          "label": "UNESCO — Declaration of Principles on Tolerance (1995)",
+          "url": "https://www.unesco.org/en/legal-affairs/declaration-principles-tolerance"
+        },
+        {
+          "label": "UNHCR — Community sponsorship",
+          "url": "https://www.unhcr.org/community-sponsorship"
         }
       ],
-      "full": "value-hospitality.html"
+      "full": "value-hospitality.html",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Abraham_Entertaining_the_Angels.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Abraham_Entertaining_the_Angels.jpg",
+        "title": [
+          "إبراهيم يستضيف الملائكة، رامبرانت 1656 — تصوير فني لا توثيق للواقعة",
+          "Abraham Entertaining the Angels, Rembrandt, 1656 — artistic depiction, not documentation of the event"
+        ],
+        "credit": "Rembrandt / National Gallery of Art / Wikimedia Commons",
+        "license": "Public domain (PD-Art)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "media_count": {
+        "images": 1,
+        "videos": 2
+      }
     },
     "sections": [
       {
         "title": [
-          "التعريف",
-          "Definition"
+          "الضيافة والاختلاف",
+          "Hospitality and difference"
         ],
         "text": [
-          "الضيافة إتاحة مكان للغريب مع الحفاظ على استقلاله وهويته، وعلى حدود المضيف المشروعة.",
-          "Hospitality makes room for newcomers while preserving their identity and autonomy and the host's legitimate boundaries."
+          "الضيافة إتاحة مكان أو وقت أو عناية للغريب والضيف مع احترام إنسانيته واستقلاله، وحدود المضيف المشروعة. وهي ليست إلغاءً للخصوصية أو واجباً بأن يستضيف الجميع أشخاصاً في منازلهم. قد تتجسد في تحية مفهومة، أو وجبة، أو دليل خدمات، أو لقاء عام يمكن الانسحاب منه.",
+          "Hospitality offers space, time or care to a stranger or guest while respecting human agency and legitimate host boundaries. It does not abolish privacy or require everyone to host people at home. It can take the form of a comprehensible greeting, meal, service guide or public meeting one can freely leave."
         ]
       },
       {
         "title": [
-          "الجذور المرجعية",
-          "Reference context"
+          "إبراهيم واستقبال الضيوف",
+          "Abraham and welcoming guests"
         ],
         "text": [
-          "تقدم اليونسكو إطار الحوار بين الثقافات وفهم الاختلاف، وتؤسس مبادئ التسامح لحرية الاعتقاد والتعبير.",
-          "UNESCO's intercultural dialogue and tolerance frameworks support understanding difference and freedom of belief and expression."
+          "يمثل استقبال إبراهيم للضيوف في التكوين 18:1–8 شاهداً سردياً مشتركاً في التراثين اليهودي والمسيحي، وتربط الرسالة إلى العبرانيين 13:2 الضيافة باستقبال الغريب. وفي الذاريات 24 ترد قصة ضيف إبراهيم المكرمين، وتمتد المقارنة إلى معنى الرعاية والكرم لا إلى إثبات أن جميع التفاصيل أو التفاسير واحدة. [1،2]",
+          "Abraham’s welcome in Genesis 18:1–8 is a narrative shared by Jewish and Christian traditions, and Hebrews 13:2 connects hospitality to welcoming strangers. Qur’an 51:24 introduces Abraham’s honoured guests. Comparison concerns care and generosity, not proof that every detail or interpretation is identical. [1,2]"
         ]
       },
       {
         "title": [
-          "السلوك القابل للملاحظة",
-          "Observable practice"
+          "الحق والضيافة عند كانط",
+          "Right and hospitality in Kant"
         ],
         "text": [
-          "وفّر معلومات بلغة يفهمها الزائر ووسيلة اختيار وتواصل واضحة. لا تطلب كشفاً شخصياً لا يلزم.",
-          "Offer understandable information and clear choices and contact; avoid unnecessary personal disclosures."
+          "يضع كانط في نقاش السلام الدائم معنى محدوداً للضيافة ضمن الحق الكوسموبوليتي: لا تُفهم ببساطة حقاً غير مشروط في الإقامة الدائمة. وتربط الفلسفة السياسية هذا التصور بعلاقة الأفراد والدول في عالم مترابط. ويؤكد الإعلان العالمي في المادة 14 حق طلب اللجوء والتمتع به من الاضطهاد؛ الوثيقة ليست قانوناً وطنياً للإقامة ولا بديلاً عن مسارات الحماية المقررة. [3،4]",
+          "In discussions of perpetual peace, Kant situates a limited notion of hospitality within cosmopolitan right, not an unconditional entitlement to permanent residence. Political philosophy relates this to individuals and states in an interconnected world. UDHR Article 14 addresses seeking and enjoying asylum from persecution; the declaration is not national residency law or a substitute for established protection procedures. [3,4]"
         ]
       },
       {
         "title": [
-          "الحدود والتوترات",
-          "Boundaries and tensions"
+          "ضيافة المجتمع والحوار",
+          "Community welcome and dialogue"
         ],
         "text": [
-          "الترحيب لا يلغي السلامة والخصوصية، ووضع الحدود ليس إقصاءً إذا كان مبرراً ومطبقاً باتساق.",
-          "Welcome does not erase safety or privacy; justified, consistent boundaries need not be exclusionary."
+          "تقدم اليونسكو إطاراً للتسامح يعترف بالاختلاف ولا يشترط الموافقة على كل معتقد. وتصف مفوضية اللاجئين الرعاية المجتمعية باعتبارها دعماً للاستقبال والاندماج بعد الوصول عبر مسار مقبول. يعرض أحد مقاطع المفوضية مثالاً من بلباو؛ هو رواية مؤسسية عن برنامج، لا دراسة مقارنة تثبت أثره في كل مدينة. [5،6]",
+          "UNESCO’s tolerance framework recognises differences without demanding agreement with every belief. UNHCR describes sponsorship by communities as reception and integration support following admission. One UNHCR film presents Bilbao as a programme example; it is an institutional account, not comparative proof of effects in every city. [5,6]"
         ]
       },
       {
         "title": [
-          "مثال واختبار عملي",
-          "Example and practical check"
+          "خلاصة القراءة",
+          "Reading conclusion"
         ],
         "text": [
-          "اختبر الموقع كزائر جديد بلغات مختلفة ومع قارئ شاشة، واطلب ملاحظات عن مواضع الارتباك.",
-          "Test the site as a newcomer in different languages and with a screen reader; request feedback on confusing steps."
+          "يقترح LuxDot مبدأ الضيافة المتبادلة: نسأل الضيف لا نفترض حاجته، نوضح كيفية المشاركة وحق الرفض، نراعي اللغة والوصول والاختلاف الثقافي، ونحمي البيانات. المضيف أيضاً يحتاج حدوداً واضحة وحماية الخصوصية. هذه صياغة عملية للكرامة والتضامن والحرية، لا تقييم أخلاقي لمن يختار عدم الاستضافة.",
+          "LuxDot proposes mutual hospitality: ask guests rather than assume needs, explain participation and the right to decline, attend to language, accessibility and culture, and safeguard data. Hosts also need boundaries and privacy. This applies dignity, solidarity and freedom, not a moral ranking of people who decline to host."
+        ]
+      },
+      {
+        "title": [
+          "ضيافة مشروطة أم مطلقة؟",
+          "Conditional or unconditional welcome?"
+        ],
+        "text": [
+          "تطرح الضيافة توتراً بين الانفتاح على الغريب وبين الموارد والأمان والخصوصية. قد تصبح الشروط مفرطة فتمنع دون مبرر، وقد يصبح الترحيب غير المنظم سبباً في تعريض الجميع للضرر. ينبغي صياغة حدود واضحة ومتناسبة، لا اشتراط الامتثال لهوية المضيف أو رأيه للانتفاع بخدمة عامة.",
+          "Hospitality creates tensions between openness and resources, safety and privacy. Excessive conditions may exclude without justification; unorganised welcome may expose everyone to harm. Set clear proportionate boundaries without requiring adoption of the host’s identity or opinions to access a public service."
+        ]
+      },
+      {
+        "title": [
+          "من ضيف إلى شريك",
+          "From guest to partner"
+        ],
+        "text": [
+          "قد تتحول صفة الضيف إلى تبعية دائمة إذا احتكر المضيف الكلام عن حاجات الآخر وتوجيه حياته. يقترح نموذج الشراكة أن يختار الشخص الدعم الملائم ويشارك في تصميمه إن أراد، مع حقه في الاستقلال والانسحاب. ليست الضيافة استحواذاً على قصة الآخر أو استخدامه للمدح الشخصي.",
+          "Guest status can become long-term dependence if hosts monopolise decisions and representations of another’s needs. A partnership model lets people select relevant support and help shape it if they wish while retaining autonomy and exit. Hospitality does not confer ownership of someone else’s story."
+        ]
+      },
+      {
+        "title": [
+          "الضيافة الرقمية",
+          "Digital hospitality"
+        ],
+        "text": [
+          "في منصة معرفية متعددة اللغات، يدخل الزائر دون إلزامه بالصوت أو الاعتقاد أو كشف بياناته. تساعد واجهة واضحة وقراءة قابلة للوصول والقدرة على تغيير اللغة في إزالة عوائق المشاركة. لا تعني الترجمة وحدها أن النص مفهوم؛ نختبره مع قراء مختلفين بموافقتهم.",
+          "A multilingual knowledge platform welcomes visitors without forcing sound, belief or disclosure. Clear interfaces, accessible reading and reversible language selection can reduce barriers. Translation alone does not establish comprehension; test with diverse consenting readers."
+        ]
+      },
+      {
+        "title": [
+          "5S والكايزن في الاستقبال",
+          "5S and Kaizen in welcoming"
+        ],
+        "text": [
+          "افرز المعلومات الأساسية للقادم الجديد، رتّبها حسب المهام، راجع الروابط المنتهية، وحّد لغة الإرشاد والخصوصية، واستمر في التحديث. اختبر خطوة واحدة كالعثور على اللغة المناسبة أو جهة مساعدة دون طلب بيانات غير ضرورية. لا تجعل إتاحة الترحيب مرتبطة بجمع معلومات للتسويق.",
+          "Sort information a newcomer needs, organise it by task, repair expired links, standardise guidance and privacy wording, and sustain updates. Test one step such as finding a language or help service without unnecessary data. Do not make welcome conditional on marketing data collection."
+        ]
+      },
+      {
+        "title": [
+          "مؤشرات وحدود",
+          "Measures and limits"
+        ],
+        "text": [
+          "مؤشرات مقترحة: الوصول إلى المعلومات باللغة المناسبة، إمكانية رفض خيار دون عقوبة، وضوح التوقعات وحدود الخدمة، وتغذية راجعة اختيارية. لا يقاس الكرم بقيمة الضيافة المالية فقط. الدراسة لا تستوعب كل تقاليد الضيافة ولا تقيم قانون حالة لجوء فردية أو فعالية برنامج دون بيانات.",
+          "Proposed measures include finding information in a suitable language, declining without penalty, clear expectations and service boundaries, and optional feedback. Generosity is not measured by monetary hospitality alone. The study is not exhaustive of traditions, does not assess an individual asylum case and does not evaluate programmes without data."
         ]
       }
     ],
     "sources": [
+      {
+        "label": "Genesis 18:1–8 and Hebrews 13:2 (NIV)",
+        "url": "https://www.biblegateway.com/passage/?search=Hebrews+13%3A2%2CGenesis+18%3A1-8&version=NIV",
+        "kind": "Primary religious text (translation)"
+      },
+      {
+        "label": "Qur’an 51:24",
+        "url": "https://quran.com/adh-dhariyat/24?translations=20",
+        "kind": "Primary religious text (translation)"
+      },
+      {
+        "label": "Stanford Encyclopedia of Philosophy — World government — Kant and cosmopolitan right",
+        "url": "https://plato.stanford.edu/entries/world-government/",
+        "kind": "Scholarly reference"
+      },
+      {
+        "label": "United Nations — Universal Declaration of Human Rights (1948)",
+        "url": "https://www.un.org/about-us/universal-declaration-of-human-rights",
+        "kind": "Normative primary document"
+      },
       {
         "label": "UNESCO — Declaration of Principles on Tolerance (1995)",
         "url": "https://www.unesco.org/en/legal-affairs/declaration-principles-tolerance",
         "kind": "Normative primary document"
       },
       {
-        "label": "UNESCO — Intercultural Dialogue Concepts Glossary",
-        "url": "https://www.unesco.org/interculturaldialogue/en/concept-glossary",
-        "kind": "Institutional glossary"
-      },
-      {
-        "label": "United Nations — Universal Declaration of Human Rights (1948)",
-        "url": "https://www.un.org/about-us/universal-declaration-of-human-rights",
-        "kind": "Normative primary document"
+        "label": "UNHCR — Community sponsorship",
+        "url": "https://www.unhcr.org/community-sponsorship",
+        "kind": "Institutional programme overview"
       }
     ],
     "methods": [
@@ -2801,9 +3709,48 @@ window.LUX_VALUES = [
           "أوبونتو",
           "Ubuntu"
         ]
+      },
+      {
+        "code": "SM01",
+        "path": "praxis-kaizen.html",
+        "title": [
+          "كايزن",
+          "Kaizen"
+        ]
       }
     ],
-    "status": "concept-reviewed-v1"
+    "status": "expanded-v1",
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Abraham_Entertaining_the_Angels.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Abraham_Entertaining_the_Angels.jpg",
+        "title": [
+          "إبراهيم يستضيف الملائكة، رامبرانت 1656 — تصوير فني لا توثيق للواقعة",
+          "Abraham Entertaining the Angels, Rembrandt, 1656 — artistic depiction, not documentation of the event"
+        ],
+        "credit": "Rembrandt / National Gallery of Art / Wikimedia Commons",
+        "license": "Public domain (PD-Art)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    ],
+    "videos": [
+      {
+        "title": [
+          "مفوضية اللاجئين — متطوعون يدعمون الاندماج المجتمعي في بلباو",
+          "UNHCR — volunteers support community-based integration in Bilbao"
+        ],
+        "url": "https://www.youtube.com/watch?v=3QVnDPkKSUw",
+        "provider": "UNHCR"
+      },
+      {
+        "title": [
+          "مفوضية اللاجئين — استقبال أسرة سورية ضمن برنامج رعاية مجتمعية في إيرلندا",
+          "UNHCR — Syrian refugee family welcomed by community sponsors in Ireland"
+        ],
+        "url": "https://www.youtube.com/watch?v=NsC09YvkLFs",
+        "provider": "UNHCR"
+      }
+    ]
   },
   {
     "ar": "الإحسان",

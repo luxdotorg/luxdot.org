@@ -4549,66 +4549,162 @@
   ],
   "value-courage.html": [
     {
+      "url": "https://plato.stanford.edu/entries/aristotle-ethics/",
+      "class_suggestion": "Scholarly reference"
+    },
+    {
       "url": "https://plato.stanford.edu/entries/ethics-virtue/",
-      "class_suggestion": "Scholarly overview"
+      "class_suggestion": "Scholarly reference"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/stoicism/",
+      "class_suggestion": "Scholarly reference"
     },
     {
       "url": "https://plato.stanford.edu/entries/epistemology-virtue/",
-      "class_suggestion": "Scholarly overview"
+      "class_suggestion": "Scholarly reference"
+    },
+    {
+      "url": "https://quran.com/an-nisa/135",
+      "class_suggestion": "Primary religious text (translation)"
+    },
+    {
+      "url": "https://www.loc.gov/exhibitions/rosa-parks-in-her-own-words/",
+      "class_suggestion": "Institutional historical archive"
+    },
+    {
+      "url": "https://www.archives.gov/education/lessons/rosa-parks",
+      "class_suggestion": "Archive record"
     }
   ],
   "value-wisdom.html": [
     {
-      "url": "https://plato.stanford.edu/entries/ethics-virtue/",
-      "class_suggestion": "Scholarly overview"
+      "url": "https://plato.stanford.edu/entries/aristotle-ethics/",
+      "class_suggestion": "Scholarly reference"
     },
     {
-      "url": "https://plato.stanford.edu/entries/epistemology/",
-      "class_suggestion": "Scholarly overview"
+      "url": "https://plato.stanford.edu/entries/ethics-virtue/",
+      "class_suggestion": "Scholarly reference"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/wisdom-analytic/",
+      "class_suggestion": "Scholarly reference"
+    },
+    {
+      "url": "https://quran.com/luqman/12",
+      "class_suggestion": "Primary religious text (translation)"
+    },
+    {
+      "url": "https://www.sefaria.org/Pirkei_Avot.4.1?lang=en&ven=english%7CMishnah_Yomit_by_Dr._Joshua_Kulp&with=About",
+      "class_suggestion": "Primary religious text (translation)"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/epistemology-virtue/",
+      "class_suggestion": "Scholarly reference"
     }
   ],
   "value-integrity.html": [
     {
+      "url": "https://quran.com/an-nisa/58",
+      "class_suggestion": "Primary religious text (translation)"
+    },
+    {
       "url": "https://plato.stanford.edu/entries/integrity/",
-      "class_suggestion": "Scholarly overview"
+      "class_suggestion": "Scholarly reference"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/epistemology-virtue/",
+      "class_suggestion": "Scholarly reference"
+    },
+    {
+      "url": "https://www.oecd.org/en/publications/oecd-public-integrity-handbook_ac8ed8e8-en.html",
+      "class_suggestion": "Institutional guidance"
     },
     {
       "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
+      "class_suggestion": "Normative primary document"
+    },
+    {
+      "url": "https://legalinstruments.oecd.org/en/instruments/oecd-legal-0435",
       "class_suggestion": "Normative primary document"
     }
   ],
   "value-humility.html": [
     {
-      "url": "https://plato.stanford.edu/entries/epistemology-virtue/",
-      "class_suggestion": "Scholarly overview"
+      "url": "https://plato.stanford.edu/entries/modesty-humility/",
+      "class_suggestion": "Scholarly reference"
     },
     {
-      "url": "https://plato.stanford.edu/entries/epistemology/",
-      "class_suggestion": "Scholarly overview"
+      "url": "https://plato.stanford.edu/entries/epistemology-virtue/",
+      "class_suggestion": "Scholarly reference"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/wisdom-analytic/",
+      "class_suggestion": "Scholarly reference"
+    },
+    {
+      "url": "https://quran.com/luqman/18",
+      "class_suggestion": "Primary religious text (translation)"
+    },
+    {
+      "url": "https://www.sefaria.org/Pirkei_Avot.4.1?lang=en&ven=english%7CMishnah_Yomit_by_Dr._Joshua_Kulp&with=About",
+      "class_suggestion": "Primary religious text (translation)"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/ethics-virtue/",
+      "class_suggestion": "Scholarly reference"
     }
   ],
   "value-solidarity.html": [
     {
+      "url": "https://plato.stanford.edu/entries/solidarity/",
+      "class_suggestion": "Scholarly reference"
+    },
+    {
+      "url": "https://quran.com/al-maidah/2",
+      "class_suggestion": "Primary religious text (translation)"
+    },
+    {
+      "url": "https://www.un.org/about-us/universal-declaration-of-human-rights",
+      "class_suggestion": "Normative primary document"
+    },
+    {
       "url": "https://www.icrc.org/en/fundamental-principles",
-      "class_suggestion": "Institutional principles"
+      "class_suggestion": "Normative primary document"
     },
     {
       "url": "https://sdgs.un.org/2030agenda",
       "class_suggestion": "Normative primary document"
+    },
+    {
+      "url": "https://www.unhcr.org/community-sponsorship",
+      "class_suggestion": "Institutional programme overview"
     }
   ],
   "value-hospitality.html": [
+    {
+      "url": "https://www.biblegateway.com/passage/?search=Hebrews+13%3A2%2CGenesis+18%3A1-8&version=NIV",
+      "class_suggestion": "Primary religious text (translation)"
+    },
+    {
+      "url": "https://quran.com/adh-dhariyat/24?translations=20",
+      "class_suggestion": "Primary religious text (translation)"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/world-government/",
+      "class_suggestion": "Scholarly reference"
+    },
+    {
+      "url": "https://www.un.org/about-us/universal-declaration-of-human-rights",
+      "class_suggestion": "Normative primary document"
+    },
     {
       "url": "https://www.unesco.org/en/legal-affairs/declaration-principles-tolerance",
       "class_suggestion": "Normative primary document"
     },
     {
-      "url": "https://www.unesco.org/interculturaldialogue/en/concept-glossary",
-      "class_suggestion": "Institutional glossary"
-    },
-    {
-      "url": "https://www.un.org/about-us/universal-declaration-of-human-rights",
-      "class_suggestion": "Normative primary document"
+      "url": "https://www.unhcr.org/community-sponsorship",
+      "class_suggestion": "Institutional programme overview"
     }
   ],
   "value-beneficence.html": [
