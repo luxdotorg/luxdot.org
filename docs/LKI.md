@@ -29,3 +29,7 @@ SS (Society / Human Systems) identifies the organizational parent SS00 and the f
 ## SS02 activated — 2026-12-18
 
 The Human Systems Comparative Observatory is a linked reference dossier within SS00, not an overall country ranking. Ten indicators across all nine system dossiers, six purposively selected countries, 58 source-checked values and two explicitly unverified cells. Reference years 2023 (or the most recent available for schooling, as noted) and 2025 editions. The published CSV and JSON preserve original units, sources and notes. No automatic live data feed; changes require a dated source review. No renumbering.
+
+### SS03 — Human Systems Solutions & Simulation
+
+SS03 expands SS00 without renumbering existing research. Nine illustrative operational scenarios use editable synthetic assumptions, a baseline and two alternatives. SS02 and the nine dossiers are linked context, not calibration. Native Arabic and English; no empirical outcome or policy recommendation.

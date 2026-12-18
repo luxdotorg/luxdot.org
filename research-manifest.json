@@ -6024,7 +6024,7 @@
     "source_class_suggestions": {
       "institutional reference": 0
     },
-    "internal_connections": 10,
+    "internal_connections": 11,
     "related": [
       {
         "id": "hsl-education.html",
@@ -6075,6 +6075,11 @@
         "id": "human-systems-observatory.html",
         "title": "مرصد النظم الإنسانية المقارن",
         "relationship": "comparative-observatory"
+      },
+      {
+        "id": "human-systems-simulation.html",
+        "title": "مختبر الحلول والمحاكاة · LuxDot",
+        "relationship": "illustrative-simulation"
       }
     ],
     "lki": "SS00",
@@ -6091,7 +6096,7 @@
     "source_class_suggestions": {
       "institutional reference": 1
     },
-    "internal_connections": 6,
+    "internal_connections": 7,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6122,6 +6127,11 @@
         "id": "human-systems-observatory.html",
         "title": "مرصد النظم الإنسانية المقارن",
         "relationship": "indicator-data"
+      },
+      {
+        "id": "human-systems-simulation.html",
+        "title": "مختبر الحلول والمحاكاة · LuxDot",
+        "relationship": "illustrative-simulation"
       }
     ],
     "lki": "YE02",
@@ -6138,7 +6148,7 @@
     "source_class_suggestions": {
       "institutional reference": 1
     },
-    "internal_connections": 5,
+    "internal_connections": 6,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6164,6 +6174,11 @@
         "id": "human-systems-observatory.html",
         "title": "مرصد النظم الإنسانية المقارن",
         "relationship": "indicator-data"
+      },
+      {
+        "id": "human-systems-simulation.html",
+        "title": "مختبر الحلول والمحاكاة · LuxDot",
+        "relationship": "illustrative-simulation"
       }
     ],
     "lki": "JG03",
@@ -6180,7 +6195,7 @@
     "source_class_suggestions": {
       "institutional reference": 1
     },
-    "internal_connections": 5,
+    "internal_connections": 6,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6206,6 +6221,11 @@
         "id": "human-systems-observatory.html",
         "title": "مرصد النظم الإنسانية المقارن",
         "relationship": "indicator-data"
+      },
+      {
+        "id": "human-systems-simulation.html",
+        "title": "مختبر الحلول والمحاكاة · LuxDot",
+        "relationship": "illustrative-simulation"
       }
     ],
     "lki": "MG01",
@@ -6222,7 +6242,7 @@
     "source_class_suggestions": {
       "institutional reference": 1
     },
-    "internal_connections": 5,
+    "internal_connections": 6,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6248,6 +6268,11 @@
         "id": "human-systems-observatory.html",
         "title": "مرصد النظم الإنسانية المقارن",
         "relationship": "indicator-data"
+      },
+      {
+        "id": "human-systems-simulation.html",
+        "title": "مختبر الحلول والمحاكاة · LuxDot",
+        "relationship": "illustrative-simulation"
       }
     ],
     "lki": "EG01",
@@ -6264,7 +6289,7 @@
     "source_class_suggestions": {
       "institutional reference": 1
     },
-    "internal_connections": 5,
+    "internal_connections": 6,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6290,6 +6315,11 @@
         "id": "human-systems-observatory.html",
         "title": "مرصد النظم الإنسانية المقارن",
         "relationship": "indicator-data"
+      },
+      {
+        "id": "human-systems-simulation.html",
+        "title": "مختبر الحلول والمحاكاة · LuxDot",
+        "relationship": "illustrative-simulation"
       }
     ],
     "lki": "SS01",
@@ -6306,7 +6336,7 @@
     "source_class_suggestions": {
       "institutional reference": 1
     },
-    "internal_connections": 5,
+    "internal_connections": 6,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6332,6 +6362,11 @@
         "id": "human-systems-observatory.html",
         "title": "مرصد النظم الإنسانية المقارن",
         "relationship": "indicator-data"
+      },
+      {
+        "id": "human-systems-simulation.html",
+        "title": "مختبر الحلول والمحاكاة · LuxDot",
+        "relationship": "illustrative-simulation"
       }
     ],
     "lki": "DC02",
@@ -6348,7 +6383,7 @@
     "source_class_suggestions": {
       "institutional reference": 1
     },
-    "internal_connections": 5,
+    "internal_connections": 6,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6374,6 +6409,11 @@
         "id": "human-systems-observatory.html",
         "title": "مرصد النظم الإنسانية المقارن",
         "relationship": "indicator-data"
+      },
+      {
+        "id": "human-systems-simulation.html",
+        "title": "مختبر الحلول والمحاكاة · LuxDot",
+        "relationship": "illustrative-simulation"
       }
     ],
     "lki": "VM05",
@@ -6390,7 +6430,7 @@
     "source_class_suggestions": {
       "institutional reference": 1
     },
-    "internal_connections": 5,
+    "internal_connections": 6,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6416,6 +6456,11 @@
         "id": "human-systems-observatory.html",
         "title": "مرصد النظم الإنسانية المقارن",
         "relationship": "indicator-data"
+      },
+      {
+        "id": "human-systems-simulation.html",
+        "title": "مختبر الحلول والمحاكاة · LuxDot",
+        "relationship": "illustrative-simulation"
       }
     ],
     "lki": "IG01",
@@ -6432,7 +6477,7 @@
     "source_class_suggestions": {
       "institutional reference": 1
     },
-    "internal_connections": 5,
+    "internal_connections": 6,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6458,6 +6503,11 @@
         "id": "human-systems-observatory.html",
         "title": "مرصد النظم الإنسانية المقارن",
         "relationship": "indicator-data"
+      },
+      {
+        "id": "human-systems-simulation.html",
+        "title": "مختبر الحلول والمحاكاة · LuxDot",
+        "relationship": "illustrative-simulation"
       }
     ],
     "lki": "TG01",
@@ -6474,7 +6524,7 @@
     "source_class_suggestions": {
       "published indicator providers": 6
     },
-    "internal_connections": 10,
+    "internal_connections": 11,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6525,10 +6575,87 @@
         "id": "hsl-ai.html",
         "title": "الذكاء الاصطناعي ومستقبل الإنسان · LuxDot",
         "relationship": "indicator-for"
+      },
+      {
+        "id": "human-systems-simulation.html",
+        "title": "مختبر الحلول والمحاكاة · LuxDot",
+        "relationship": "illustrative-simulation"
       }
     ],
     "lki": "SS02",
     "cluster": "SS00",
     "epistemic_scope": "Transcribed historical indicators (2023 or most recent, 2025 editions), with per-value sources, missing values, no composite ranking or causal claim."
+  },
+  "human-systems-simulation.html": {
+    "id": "human-systems-simulation.html",
+    "title": "مختبر الحلول والمحاكاة · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "illustrative-model",
+    "confidence": "C",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "methodological references": 2
+    },
+    "internal_connections": 11,
+    "related": [
+      {
+        "id": "human-systems-lab.html",
+        "title": "مختبر النظم الإنسانية · LuxDot",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "human-systems-observatory.html",
+        "title": "مرصد النظم الإنسانية المقارن · LuxDot",
+        "relationship": "research-context"
+      },
+      {
+        "id": "hsl-education.html",
+        "title": "التعليم والتربية · LuxDot",
+        "relationship": "illustrative-scenario-for"
+      },
+      {
+        "id": "hsl-justice.html",
+        "title": "القضاء والعدالة · LuxDot",
+        "relationship": "illustrative-scenario-for"
+      },
+      {
+        "id": "hsl-health.html",
+        "title": "الصحة الجسدية والنفسية · LuxDot",
+        "relationship": "illustrative-scenario-for"
+      },
+      {
+        "id": "hsl-economy.html",
+        "title": "الاقتصاد وتوزيع الموارد · LuxDot",
+        "relationship": "illustrative-scenario-for"
+      },
+      {
+        "id": "hsl-family.html",
+        "title": "الأسرة وحماية الأطفال · LuxDot",
+        "relationship": "illustrative-scenario-for"
+      },
+      {
+        "id": "hsl-belief.html",
+        "title": "الأديان والمؤسسات الدينية · LuxDot",
+        "relationship": "illustrative-scenario-for"
+      },
+      {
+        "id": "hsl-media.html",
+        "title": "الإعلام وتأثيره على الوعي · LuxDot",
+        "relationship": "illustrative-scenario-for"
+      },
+      {
+        "id": "hsl-governance.html",
+        "title": "السياسة والحوكمة · LuxDot",
+        "relationship": "illustrative-scenario-for"
+      },
+      {
+        "id": "hsl-ai.html",
+        "title": "الذكاء الاصطناعي ومستقبل الإنسان · LuxDot",
+        "relationship": "illustrative-scenario-for"
+      }
+    ],
+    "lki": "SS03",
+    "cluster": "SS00",
+    "epistemic_scope": "Illustrative deterministic capacity/budget arithmetic using hypothetical editable inputs; not empirical outcomes, forecasting or country scores."
   }
 }
