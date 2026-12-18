@@ -1,0 +1,101 @@
+{
+  "id": "LRS-CMP",
+  "version": "1.0",
+  "adopted": "2026-12-18",
+  "status": "adopted-editorial-standard",
+  "scope": {
+    "new_hypotheses": "required",
+    "existing_hypotheses": "required on next review",
+    "automatic_reassessment": false
+  },
+  "example": "shaam-breda-comparative-study.html",
+  "method": "luxdot-method.html#comparative-standard",
+  "fields": [
+    {
+      "key": "original_hypothesis",
+      "ar": "الفرضية الأصلية",
+      "en": "Original hypothesis",
+      "required": [
+        "wording",
+        "scope",
+        "date",
+        "provenance"
+      ]
+    },
+    {
+      "key": "supporting_evidence",
+      "ar": "الأدلة المؤيدة وحدودها",
+      "en": "Supporting evidence and limitations",
+      "required": [
+        "source",
+        "date",
+        "source_class",
+        "independence",
+        "supported_claim",
+        "limitations"
+      ]
+    },
+    {
+      "key": "counterevidence",
+      "ar": "الأدلة المعارضة",
+      "en": "Counterevidence",
+      "required": [
+        "strongest_objections",
+        "negative_results",
+        "gaps",
+        "sources_or_explicitly_missing"
+      ]
+    },
+    {
+      "key": "alternatives",
+      "ar": "التفسيرات البديلة",
+      "en": "Alternative explanations",
+      "required": [
+        "competing_explanations",
+        "comparative_tests"
+      ]
+    },
+    {
+      "key": "conclusion",
+      "ar": "النتيجة ودرجة الثقة",
+      "en": "Conclusion, confidence and revision criterion",
+      "required": [
+        "result_status",
+        "qualitative_confidence",
+        "rationale",
+        "uncertainties",
+        "revision_criterion",
+        "review_date",
+        "change_log"
+      ]
+    }
+  ],
+  "result_status": [
+    "documented",
+    "partial",
+    "against",
+    "open"
+  ],
+  "confidence": "qualitative explanation; use existing LuxDot source and confidence frameworks without speculative percentages",
+  "rules": [
+    "preserve original question and prior versions",
+    "distinguish documented facts, tradition, testimony, interpretation and hypothesis",
+    "seek disconfirming evidence with equal care",
+    "record all predictions including misses and use appropriate controls",
+    "compare common units and cite textual witnesses",
+    "do not infer identity, supernatural claims or historical links from coincidences or personal experience",
+    "disclose missing evidence; do not invent results",
+    "research activity is separate from evidential status"
+  ],
+  "revision": {
+    "required": [
+      "review_date",
+      "reviewer",
+      "new_evidence",
+      "previous_result",
+      "new_result",
+      "reason"
+    ]
+  },
+  "automation": "No automatic certification of existing records; editorial adoption is separate from technical validation."
+}
