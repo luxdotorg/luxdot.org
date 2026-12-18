@@ -1,0 +1,1494 @@
+{
+  "version": "0.4.0",
+  "date": "2026-12-18",
+  "scope": "Experimental educational pictograms; no official safety or traffic signage, no claim of universal comprehension. Reference means related external family, not a standardized drawing.",
+  "groups": {
+    "safety": {
+      "ar": "السلامة والتنبيه",
+      "en": "Safety & alerts",
+      "nl": "Veiligheid & waarschuwingen"
+    },
+    "movement": {
+      "ar": "الاتجاه والحركة",
+      "en": "Movement & orientation",
+      "nl": "Beweging & richting"
+    },
+    "people": {
+      "ar": "الإنسان والخدمات",
+      "en": "People & services",
+      "nl": "Mensen & voorzieningen"
+    },
+    "nature": {
+      "ar": "الطبيعة والموارد",
+      "en": "Nature & resources",
+      "nl": "Natuur & grondstoffen"
+    },
+    "communication": {
+      "ar": "التواصل والأفعال",
+      "en": "Communication & actions",
+      "nl": "Communicatie & handelingen"
+    },
+    "logic": {
+      "ar": "المنطق والمعرفة",
+      "en": "Logic & knowledge",
+      "nl": "Logica & kennis"
+    },
+    "values": {
+      "ar": "القيم الإنسانية",
+      "en": "Human values",
+      "nl": "Menselijke waarden"
+    },
+    "time": {
+      "ar": "الزمن والكمية",
+      "en": "Time & quantity",
+      "nl": "Tijd & hoeveelheid"
+    }
+  },
+  "sources": {
+    "safety": {
+      "title": "ISO 7010:2019 — safety signs",
+      "url": "https://www.iso.org/standard/72424.html"
+    },
+    "public": {
+      "title": "ISO 7001:2023 — public information symbols",
+      "url": "https://www.iso.org/standard/77442.html"
+    },
+    "road": {
+      "title": "UNECE / UN — Convention on Road Signs and Signals (1968)",
+      "url": "https://treaties.un.org/pages/ViewDetailsIII.aspx?chapter=11&mtdsg_no=XI-B-20&src=TREATY"
+    },
+    "test": {
+      "title": "ISO 9186-1:2014 — comprehensibility testing",
+      "url": "https://www.iso.org/standard/59226.html"
+    },
+    "access": {
+      "title": "W3C WCAG 2.2 — Use of Color",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html"
+    },
+    "unicode": {
+      "title": "Unicode — character charts",
+      "url": "https://www.unicode.org/charts/"
+    },
+    "lux": {
+      "title": "LuxDot — SLS and candidate design",
+      "url": "sls-system.html"
+    }
+  },
+  "symbols": [
+    {
+      "id": "SLS-U-001",
+      "key": "warning",
+      "glyph": "⚠",
+      "group": "safety",
+      "origin": "reference",
+      "source": "safety",
+      "role": "intent",
+      "labels": {
+        "ar": "تحذير عام",
+        "en": "General warning",
+        "nl": "Algemene waarschuwing"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-002",
+      "key": "prohibit",
+      "glyph": "🚫",
+      "group": "safety",
+      "origin": "reference",
+      "source": "safety",
+      "role": "intent",
+      "labels": {
+        "ar": "ممنوع",
+        "en": "Prohibited",
+        "nl": "Verboden"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-003",
+      "key": "stop",
+      "glyph": "🛑",
+      "group": "safety",
+      "origin": "reference",
+      "source": "road",
+      "role": "action",
+      "labels": {
+        "ar": "توقّف",
+        "en": "Stop",
+        "nl": "Stop"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-004",
+      "key": "required",
+      "glyph": "● !",
+      "group": "safety",
+      "origin": "prototype",
+      "source": "lux",
+      "role": "intent",
+      "labels": {
+        "ar": "إجراء مطلوب",
+        "en": "Required action",
+        "nl": "Verplichte handeling"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-005",
+      "key": "fire",
+      "glyph": "🔥",
+      "group": "safety",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "object",
+      "labels": {
+        "ar": "نار أو حريق",
+        "en": "Fire",
+        "nl": "Vuur of brand"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-006",
+      "key": "electricity",
+      "glyph": "ϟ",
+      "group": "safety",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "object",
+      "labels": {
+        "ar": "كهرباء",
+        "en": "Electricity",
+        "nl": "Elektriciteit"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-007",
+      "key": "toxic",
+      "glyph": "☠",
+      "group": "safety",
+      "origin": "reference",
+      "source": "safety",
+      "role": "object",
+      "labels": {
+        "ar": "خطر سمّية",
+        "en": "Toxic hazard",
+        "nl": "Giftig gevaar"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-008",
+      "key": "radiation",
+      "glyph": "☢",
+      "group": "safety",
+      "origin": "reference",
+      "source": "safety",
+      "role": "object",
+      "labels": {
+        "ar": "إشعاع مؤيّن",
+        "en": "Ionizing radiation",
+        "nl": "Ioniserende straling"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-009",
+      "key": "biohazard",
+      "glyph": "☣",
+      "group": "safety",
+      "origin": "reference",
+      "source": "safety",
+      "role": "object",
+      "labels": {
+        "ar": "خطر بيولوجي",
+        "en": "Biological hazard",
+        "nl": "Biologisch gevaar"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-010",
+      "key": "first-aid",
+      "glyph": "✚",
+      "group": "safety",
+      "origin": "reference",
+      "source": "safety",
+      "role": "object",
+      "labels": {
+        "ar": "إسعاف أولي",
+        "en": "First aid",
+        "nl": "Eerste hulp"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-011",
+      "key": "exit",
+      "glyph": "🚪 →",
+      "group": "safety",
+      "origin": "reference",
+      "source": "safety",
+      "role": "object",
+      "labels": {
+        "ar": "مخرج",
+        "en": "Exit",
+        "nl": "Uitgang"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-012",
+      "key": "emergency",
+      "glyph": "! !",
+      "group": "safety",
+      "origin": "prototype",
+      "source": "lux",
+      "role": "intent",
+      "labels": {
+        "ar": "حالة طارئة",
+        "en": "Emergency",
+        "nl": "Noodgeval"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-013",
+      "key": "left",
+      "glyph": "←",
+      "group": "movement",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "context",
+      "labels": {
+        "ar": "يسار",
+        "en": "Left",
+        "nl": "Links"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-014",
+      "key": "right",
+      "glyph": "→",
+      "group": "movement",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "context",
+      "labels": {
+        "ar": "يمين",
+        "en": "Right",
+        "nl": "Rechts"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-015",
+      "key": "up",
+      "glyph": "↑",
+      "group": "movement",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "context",
+      "labels": {
+        "ar": "أعلى",
+        "en": "Up",
+        "nl": "Omhoog"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-016",
+      "key": "down",
+      "glyph": "↓",
+      "group": "movement",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "context",
+      "labels": {
+        "ar": "أسفل",
+        "en": "Down",
+        "nl": "Omlaag"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-017",
+      "key": "forward",
+      "glyph": "⇧",
+      "group": "movement",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "action",
+      "labels": {
+        "ar": "تقدّم",
+        "en": "Move forward",
+        "nl": "Ga vooruit"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-018",
+      "key": "return",
+      "glyph": "↶",
+      "group": "movement",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "action",
+      "labels": {
+        "ar": "عُد",
+        "en": "Return",
+        "nl": "Keer terug"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-019",
+      "key": "crossing",
+      "glyph": "🚶",
+      "group": "movement",
+      "origin": "reference",
+      "source": "road",
+      "role": "object",
+      "labels": {
+        "ar": "عبور مشاة",
+        "en": "Pedestrian crossing",
+        "nl": "Voetgangersoversteek"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-020",
+      "key": "location",
+      "glyph": "📍",
+      "group": "movement",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "context",
+      "labels": {
+        "ar": "موقع",
+        "en": "Location",
+        "nl": "Locatie"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-021",
+      "key": "route",
+      "glyph": "↦",
+      "group": "movement",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "object",
+      "labels": {
+        "ar": "مسار",
+        "en": "Route",
+        "nl": "Route"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-022",
+      "key": "transport",
+      "glyph": "🚌",
+      "group": "movement",
+      "origin": "reference",
+      "source": "public",
+      "role": "object",
+      "labels": {
+        "ar": "حافلة",
+        "en": "Bus",
+        "nl": "Bus"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-023",
+      "key": "person",
+      "glyph": "👤",
+      "group": "people",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "object",
+      "labels": {
+        "ar": "شخص",
+        "en": "Person",
+        "nl": "Persoon"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-024",
+      "key": "people",
+      "glyph": "👥",
+      "group": "people",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "object",
+      "labels": {
+        "ar": "مجموعة أشخاص",
+        "en": "Group of people",
+        "nl": "Groep mensen"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-025",
+      "key": "child",
+      "glyph": "👶",
+      "group": "people",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "object",
+      "labels": {
+        "ar": "طفل صغير",
+        "en": "Young child",
+        "nl": "Jong kind"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-026",
+      "key": "accessibility",
+      "glyph": "♿",
+      "group": "people",
+      "origin": "reference",
+      "source": "public",
+      "role": "object",
+      "labels": {
+        "ar": "إتاحة لمستخدمي الكراسي المتحركة",
+        "en": "Wheelchair access",
+        "nl": "Rolstoeltoegang"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-027",
+      "key": "toilet",
+      "glyph": "🚻",
+      "group": "people",
+      "origin": "reference",
+      "source": "public",
+      "role": "object",
+      "labels": {
+        "ar": "دورات مياه",
+        "en": "Toilets",
+        "nl": "Toiletten"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-028",
+      "key": "home",
+      "glyph": "⌂",
+      "group": "people",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "object",
+      "labels": {
+        "ar": "منزل",
+        "en": "Home",
+        "nl": "Huis"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-029",
+      "key": "medical-care",
+      "glyph": "🏥",
+      "group": "people",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "object",
+      "labels": {
+        "ar": "مرفق طبي",
+        "en": "Medical facility",
+        "nl": "Zorginstelling"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-030",
+      "key": "food",
+      "glyph": "🍽",
+      "group": "people",
+      "origin": "reference",
+      "source": "public",
+      "role": "object",
+      "labels": {
+        "ar": "طعام",
+        "en": "Food",
+        "nl": "Eten"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-031",
+      "key": "phone",
+      "glyph": "☎",
+      "group": "people",
+      "origin": "reference",
+      "source": "public",
+      "role": "object",
+      "labels": {
+        "ar": "هاتف",
+        "en": "Telephone",
+        "nl": "Telefoon"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-032",
+      "key": "information",
+      "glyph": "ℹ",
+      "group": "people",
+      "origin": "reference",
+      "source": "public",
+      "role": "intent",
+      "labels": {
+        "ar": "معلومة",
+        "en": "Information",
+        "nl": "Informatie"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-033",
+      "key": "water",
+      "glyph": "💧",
+      "group": "nature",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "object",
+      "labels": {
+        "ar": "ماء (لا يدل على صلاحيته للشرب)",
+        "en": "Water (not necessarily potable)",
+        "nl": "Water (niet per se drinkbaar)"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-034",
+      "key": "tree",
+      "glyph": "🌳",
+      "group": "nature",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "object",
+      "labels": {
+        "ar": "شجرة",
+        "en": "Tree",
+        "nl": "Boom"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-035",
+      "key": "animal",
+      "glyph": "🐾",
+      "group": "nature",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "object",
+      "labels": {
+        "ar": "حيوان",
+        "en": "Animal",
+        "nl": "Dier"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-036",
+      "key": "earth",
+      "glyph": "🌍",
+      "group": "nature",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "object",
+      "labels": {
+        "ar": "الأرض",
+        "en": "Earth",
+        "nl": "Aarde"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-037",
+      "key": "sun",
+      "glyph": "☀",
+      "group": "nature",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "object",
+      "labels": {
+        "ar": "شمس",
+        "en": "Sun",
+        "nl": "Zon"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-038",
+      "key": "rain",
+      "glyph": "☂",
+      "group": "nature",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "object",
+      "labels": {
+        "ar": "مطر",
+        "en": "Rain",
+        "nl": "Regen"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-039",
+      "key": "wind",
+      "glyph": "≈ ≈",
+      "group": "nature",
+      "origin": "prototype",
+      "source": "lux",
+      "role": "object",
+      "labels": {
+        "ar": "رياح",
+        "en": "Wind",
+        "nl": "Wind"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-040",
+      "key": "recycling",
+      "glyph": "♻",
+      "group": "nature",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "object",
+      "labels": {
+        "ar": "إعادة تدوير",
+        "en": "Recycling",
+        "nl": "Recycling"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-041",
+      "key": "request",
+      "glyph": "? →",
+      "group": "communication",
+      "origin": "prototype",
+      "source": "lux",
+      "role": "intent",
+      "labels": {
+        "ar": "طلب",
+        "en": "Request",
+        "nl": "Verzoek"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-042",
+      "key": "question",
+      "glyph": "?",
+      "group": "communication",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "intent",
+      "labels": {
+        "ar": "سؤال",
+        "en": "Question",
+        "nl": "Vraag"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-043",
+      "key": "yes",
+      "glyph": "✓",
+      "group": "communication",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "intent",
+      "labels": {
+        "ar": "نعم / موافقة",
+        "en": "Yes / agree",
+        "nl": "Ja / akkoord"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-044",
+      "key": "no",
+      "glyph": "×",
+      "group": "communication",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "intent",
+      "labels": {
+        "ar": "لا / رفض",
+        "en": "No / decline",
+        "nl": "Nee / afwijzen"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-045",
+      "key": "help",
+      "glyph": "🤝",
+      "group": "communication",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "action",
+      "labels": {
+        "ar": "ساعد",
+        "en": "Help",
+        "nl": "Help"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-046",
+      "key": "read",
+      "glyph": "📖",
+      "group": "communication",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "action",
+      "labels": {
+        "ar": "اقرأ",
+        "en": "Read",
+        "nl": "Lees"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-047",
+      "key": "write",
+      "glyph": "✎",
+      "group": "communication",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "action",
+      "labels": {
+        "ar": "اكتب",
+        "en": "Write",
+        "nl": "Schrijf"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-048",
+      "key": "listen",
+      "glyph": "👂",
+      "group": "communication",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "action",
+      "labels": {
+        "ar": "استمع",
+        "en": "Listen",
+        "nl": "Luister"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-049",
+      "key": "look",
+      "glyph": "👁",
+      "group": "communication",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "action",
+      "labels": {
+        "ar": "انظر",
+        "en": "Look",
+        "nl": "Kijk"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-050",
+      "key": "give",
+      "glyph": "→ □",
+      "group": "communication",
+      "origin": "prototype",
+      "source": "lux",
+      "role": "action",
+      "labels": {
+        "ar": "أعطِ",
+        "en": "Give",
+        "nl": "Geef"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-051",
+      "key": "take",
+      "glyph": "□ ←",
+      "group": "communication",
+      "origin": "prototype",
+      "source": "lux",
+      "role": "action",
+      "labels": {
+        "ar": "استلم",
+        "en": "Receive",
+        "nl": "Ontvang"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-052",
+      "key": "wait",
+      "glyph": "⏸",
+      "group": "communication",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "action",
+      "labels": {
+        "ar": "انتظر",
+        "en": "Wait",
+        "nl": "Wacht"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-053",
+      "key": "protect",
+      "glyph": "🛡",
+      "group": "communication",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "action",
+      "labels": {
+        "ar": "احمِ",
+        "en": "Protect",
+        "nl": "Bescherm"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-054",
+      "key": "share",
+      "glyph": "↗ ↙",
+      "group": "communication",
+      "origin": "prototype",
+      "source": "lux",
+      "role": "action",
+      "labels": {
+        "ar": "شارك",
+        "en": "Share",
+        "nl": "Deel"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-055",
+      "key": "equal",
+      "glyph": "=",
+      "group": "logic",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "relation",
+      "labels": {
+        "ar": "يساوي",
+        "en": "Equals",
+        "nl": "Is gelijk aan"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-056",
+      "key": "different",
+      "glyph": "≠",
+      "group": "logic",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "relation",
+      "labels": {
+        "ar": "لا يساوي",
+        "en": "Not equal",
+        "nl": "Niet gelijk"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-057",
+      "key": "approx",
+      "glyph": "≈",
+      "group": "logic",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "relation",
+      "labels": {
+        "ar": "تقريباً",
+        "en": "Approximately",
+        "nl": "Ongeveer"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-058",
+      "key": "and",
+      "glyph": "∧",
+      "group": "logic",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "relation",
+      "labels": {
+        "ar": "و (منطقياً)",
+        "en": "And (logical)",
+        "nl": "En (logisch)"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-059",
+      "key": "or",
+      "glyph": "∨",
+      "group": "logic",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "relation",
+      "labels": {
+        "ar": "أو (منطقياً)",
+        "en": "Or (logical)",
+        "nl": "Of (logisch)"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-060",
+      "key": "unknown",
+      "glyph": "□ ?",
+      "group": "logic",
+      "origin": "prototype",
+      "source": "lux",
+      "role": "object",
+      "labels": {
+        "ar": "مجهول",
+        "en": "Unknown",
+        "nl": "Onbekend"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-061",
+      "key": "evidence",
+      "glyph": "▤ ✓",
+      "group": "logic",
+      "origin": "prototype",
+      "source": "lux",
+      "role": "object",
+      "labels": {
+        "ar": "دليل يحتاج فحصاً",
+        "en": "Evidence to examine",
+        "nl": "Te toetsen bewijs"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-062",
+      "key": "verify",
+      "glyph": "⌕ ?",
+      "group": "logic",
+      "origin": "prototype",
+      "source": "lux",
+      "role": "action",
+      "labels": {
+        "ar": "تحقّق من",
+        "en": "Verify",
+        "nl": "Controleer"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-063",
+      "key": "review",
+      "glyph": "↻ ▤",
+      "group": "logic",
+      "origin": "prototype",
+      "source": "lux",
+      "role": "action",
+      "labels": {
+        "ar": "راجع",
+        "en": "Review",
+        "nl": "Herzie"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-064",
+      "key": "coincidence",
+      "glyph": "⊙ ≈",
+      "group": "logic",
+      "origin": "prototype",
+      "source": "lux",
+      "role": "object",
+      "labels": {
+        "ar": "مصادفة لا تثبت السببية",
+        "en": "Coincidence, not causation",
+        "nl": "Toeval, geen oorzakelijk bewijs"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-065",
+      "key": "hypothesis",
+      "glyph": "◇ ?",
+      "group": "logic",
+      "origin": "prototype",
+      "source": "lux",
+      "role": "object",
+      "labels": {
+        "ar": "فرضية قابلة للاختبار",
+        "en": "Testable hypothesis",
+        "nl": "Toetsbare hypothese"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-066",
+      "key": "care",
+      "glyph": "♡",
+      "group": "values",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "object",
+      "labels": {
+        "ar": "رعاية أو مودة",
+        "en": "Care or affection",
+        "nl": "Zorg of genegenheid"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-067",
+      "key": "peace",
+      "glyph": "☮",
+      "group": "values",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "object",
+      "labels": {
+        "ar": "سلام",
+        "en": "Peace",
+        "nl": "Vrede"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-068",
+      "key": "justice",
+      "glyph": "⚖",
+      "group": "values",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "object",
+      "labels": {
+        "ar": "عدالة",
+        "en": "Justice",
+        "nl": "Rechtvaardigheid"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-069",
+      "key": "respect",
+      "glyph": "◇ ↔ ◇",
+      "group": "values",
+      "origin": "prototype",
+      "source": "lux",
+      "role": "object",
+      "labels": {
+        "ar": "احترام متبادل",
+        "en": "Mutual respect",
+        "nl": "Wederzijds respect"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-070",
+      "key": "solidarity",
+      "glyph": "○—○—○",
+      "group": "values",
+      "origin": "prototype",
+      "source": "lux",
+      "role": "object",
+      "labels": {
+        "ar": "تضامن",
+        "en": "Solidarity",
+        "nl": "Solidariteit"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-071",
+      "key": "dignity",
+      "glyph": "○ ◇",
+      "group": "values",
+      "origin": "prototype",
+      "source": "lux",
+      "role": "object",
+      "labels": {
+        "ar": "كرامة",
+        "en": "Dignity",
+        "nl": "Waardigheid"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-072",
+      "key": "repair",
+      "glyph": "□ ↻",
+      "group": "values",
+      "origin": "prototype",
+      "source": "lux",
+      "role": "action",
+      "labels": {
+        "ar": "أصلح",
+        "en": "Repair",
+        "nl": "Herstel"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-073",
+      "key": "time",
+      "glyph": "◷",
+      "group": "time",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "context",
+      "labels": {
+        "ar": "وقت",
+        "en": "Time",
+        "nl": "Tijd"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-074",
+      "key": "now",
+      "glyph": "● ◷",
+      "group": "time",
+      "origin": "prototype",
+      "source": "lux",
+      "role": "context",
+      "labels": {
+        "ar": "الآن",
+        "en": "Now",
+        "nl": "Nu"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-075",
+      "key": "later",
+      "glyph": "◷ →",
+      "group": "time",
+      "origin": "prototype",
+      "source": "lux",
+      "role": "context",
+      "labels": {
+        "ar": "لاحقاً",
+        "en": "Later",
+        "nl": "Later"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-076",
+      "key": "before",
+      "glyph": "← ◷",
+      "group": "time",
+      "origin": "prototype",
+      "source": "lux",
+      "role": "context",
+      "labels": {
+        "ar": "قبل",
+        "en": "Before",
+        "nl": "Voor"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-077",
+      "key": "day",
+      "glyph": "☀ ◷",
+      "group": "time",
+      "origin": "prototype",
+      "source": "lux",
+      "role": "context",
+      "labels": {
+        "ar": "نهار",
+        "en": "Daytime",
+        "nl": "Overdag"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-078",
+      "key": "night",
+      "glyph": "☾",
+      "group": "time",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "context",
+      "labels": {
+        "ar": "ليل",
+        "en": "Night",
+        "nl": "Nacht"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-079",
+      "key": "increase",
+      "glyph": "+",
+      "group": "time",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "relation",
+      "labels": {
+        "ar": "زيادة",
+        "en": "Increase",
+        "nl": "Toename"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-080",
+      "key": "decrease",
+      "glyph": "−",
+      "group": "time",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "relation",
+      "labels": {
+        "ar": "نقصان",
+        "en": "Decrease",
+        "nl": "Afname"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-081",
+      "key": "all",
+      "glyph": "∀",
+      "group": "time",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "relation",
+      "labels": {
+        "ar": "الكل (منطقياً)",
+        "en": "All (logical)",
+        "nl": "Alle (logisch)"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "SLS-U-082",
+      "key": "none",
+      "glyph": "∅",
+      "group": "time",
+      "origin": "familiar",
+      "source": "unicode",
+      "role": "relation",
+      "labels": {
+        "ar": "لا شيء / مجموعة خالية",
+        "en": "None / empty set",
+        "nl": "Geen / lege verzameling"
+      },
+      "revision": 1,
+      "comprehension": "not-tested",
+      "status": "candidate"
+    }
+  ],
+  "grammar": {
+    "direction": "fixed left-to-right sequence regardless of labels; text direction is localized",
+    "slots": [
+      "intent",
+      "action",
+      "object",
+      "context"
+    ],
+    "required": [
+      "action",
+      "object"
+    ],
+    "relationSymbols": "Dictionary only in this release; logical statements are not automatically parsed.",
+    "encoding": "Stable symbol IDs in slot order separated by |; empty slot = -; prefix SLS-U/0.4",
+    "maxSlots": 4
+  },
+  "testing": {
+    "method": "Open interpretation before reveal; local practice; record no personal information. No validation results yet.",
+    "gate": "Independent diverse participant study, confusion analysis, accessibility checks, revise or retire with permanent IDs; no official safety substitution",
+    "revisionPolicy": "Never change meaning silently or recycle IDs. Minor visual update increments revision; material semantic change requires a new ID with old record archived."
+  }
+}
