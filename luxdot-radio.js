@@ -14,7 +14,7 @@ const audio=new Audio(); audio.preload='none'; audio.muted=false; audio.volume=1
 // autoplay on the next visit or navigation.
 let userOn=false, current=null, sacredLock=false, identBusy=false, prayerBusy=false;
 localStorage.setItem('luxdot.radio.on','0');
-let activeSeasonKey=null, statusMessage='', consecutiveErrors=0,lastErrorAt=0,loadToken=0,sourceTimer=null;
+let manualId=null, activeSeasonKey=null, statusMessage='', consecutiveErrors=0,lastErrorAt=0,loadToken=0,sourceTimer=null;
 let prayerTimes=null, prayerDate='', lastPrayerKey='', lastIdentKey='';
 
 const LOCAL_FALLBACK={id:'luxdot-fallback',title:'نقطة نور · سرير صوتي احتياطي',artist:'LuxDot generated audio',kind:'music',tags:['quiet','ambient','arab-quiet','quiet-world','world-window','instrumental'],duration:180,url:asset('assets/audio/system/point-of-light-fallback.wav'),license:'LuxDot original generated audio'};
@@ -23,7 +23,7 @@ const CATALOG=[
  {id:'quran-fatiha',title:'سورة الفاتحة',artist:'محمد صديق المنشاوي',kind:'sacred',tags:['quran-selected'],duration:52,url:commonsFile('Sura Minshawi 1.ogg'),license:'Public domain'},
  {id:'quran-yusuf',title:'سورة يوسف',artist:'محمد صديق المنشاوي',kind:'sacred',tags:['quran-selected'],duration:2701,url:commonsFile('Sura Minshawi 12.ogg'),license:'Public domain'},
  {id:'quran-ibrahim',title:'سورة إبراهيم',artist:'محمد صديق المنشاوي',kind:'sacred',tags:['quran-selected'],duration:1118,url:commonsFile('Sura Minshawi 14.ogg'),license:'Public domain'},
- {id:'oud',title:'عود عربي',artist:'Houssem Bettaibi',kind:'music',tags:['oud','arab-quiet','instrumental','quiet'],duration:50,url:commonsFile('OUD.ogg'),license:'CC BY-SA 3.0'},
+ {id:'oud',title:'عود عربي',artist:'Houssem Bettaibi',kind:'music',tags:['oud','arab-quiet','instrumental','quiet'],duration:50,url:commonsFile('OUD.ogg'),license:'CC BY-SA 3.0 · composition rights not confirmed',broadcast:false},
  {id:'muwashah-musili',title:'للعاشق في الهوى دلائل · موشح',artist:'أحمد عبد القادر الموصلي',kind:'music',tags:['muwashshah','muwashah-classic','andalusian-night','arab-classic','maqam'],duration:203,url:commonsFile('Ahmed al-Musili, Muwashah 02.ogg'),license:'Public domain'},
  {id:'lamma-bada',title:'لما بدا يتثنى · موشح',artist:'الشيخ سيد الصفتي',kind:'music',tags:['muwashshah','muwashah-classic','andalusian-night','arab-classic','halab-night'],duration:210,url:commonsFile('Muwashah lamma bada yatathanna.OGG'),license:'Public domain'},
  {id:'andalusi-free',title:'أندلسيات · مادة أرشيفية كلامية',artist:'Anass Sedrati',kind:'spoken',tags:['archive','andalusian-spoken'],duration:81,url:commonsFile('أوديو أندلسي.ogg'),license:'CC BY-SA 4.0',broadcast:false},
@@ -69,6 +69,16 @@ const SEASON_TRACKS=[
  seasonalRecording('season-ganapati','Ganapathi Suktha · Mantra Manjusha','VedadhayanaGosthi','03-GANAPATHI SUKTHA-MANTRA MANJUSHA.ogg',179,'CC BY 3.0',by3)
 ];
 CATALOG.push(...SEASON_TRACKS);
+const MUSIC_LIBRARY=[{"id":"beethoven-5-1","title":"بيتهوفن · السيمفونية الخامسة · I allegro con brio","artist":"Ludwig van Beethoven / Skidmore College Orchestra · Musopen","file":"Ludwig van Beethoven - symphony no. 5 in c minor, op. 67 - i. allegro con brio.ogg","duration":500,"license":"Public domain","category":"symphony","tags":["symphonic","classical"],"work":"beethoven-5","movement":1},{"id":"beethoven-5-2","title":"بيتهوفن · السيمفونية الخامسة · II andante con moto","artist":"Ludwig van Beethoven / Skidmore College Orchestra · Musopen","file":"Ludwig van Beethoven - symphony no. 5 in c minor, op. 67 - ii. andante con moto.ogg","duration":599,"license":"Public domain","category":"symphony","tags":["symphonic","classical"],"work":"beethoven-5","movement":2},{"id":"beethoven-5-3","title":"بيتهوفن · السيمفونية الخامسة · III allegro","artist":"Ludwig van Beethoven / Skidmore College Orchestra · Musopen","file":"Ludwig van Beethoven - symphony no. 5 in c minor, op. 67 - iii. allegro.ogg","duration":336,"license":"Public domain","category":"symphony","tags":["symphonic","classical"],"work":"beethoven-5","movement":3},{"id":"beethoven-5-4","title":"بيتهوفن · السيمفونية الخامسة · IV allegro","artist":"Ludwig van Beethoven / Skidmore College Orchestra · Musopen","file":"Ludwig van Beethoven - symphony no. 5 in c minor, op. 67 - iv. allegro.ogg","duration":707,"license":"Public domain","category":"symphony","tags":["symphonic","classical"],"work":"beethoven-5","movement":4},{"id":"tchai-5-12","title":"تشايكوفسكي · السيمفونية الخامسة · I–II","artist":"Pyotr Ilyich Tchaikovsky / Royal Concertgebouw Orchestra · Paul van Kempen (1951)","file":"Tchaikovsky - Symphony No.5, E minor, Op.64 - van Kempen - I Andante II Andante.ogg","duration":1337,"license":"Public domain","category":"symphony","tags":["symphonic","classical"],"work":"tchai-5","movement":1},{"id":"tchai-5-34","title":"تشايكوفسكي · السيمفونية الخامسة · III–IV","artist":"Pyotr Ilyich Tchaikovsky / Royal Concertgebouw Orchestra · Paul van Kempen (1951)","file":"Tchaikovsky - Symphony No.5, E minor, Op.64 - van Kempen - III Allegro IV Andante.ogg","duration":1261,"license":"Public domain","category":"symphony","tags":["symphonic","classical"],"work":"tchai-5","movement":2},{"id":"vivaldi-spring-1","title":"فيفالدي · الربيع · 1. Allegro","artist":"Antonio Vivaldi / John Harrison (violin), Robert Turizziani (conductor), Wichita State University Chamber Players (2000)","file":"Vivaldi - Four Seasons 1 Spring mvt 1 Allegro - John Harrison violin.oga","duration":215,"license":"CC BY-SA 4.0","category":"concerto","tags":["classical","symphonic"],"work":"vivaldi-four-seasons","movement":1},{"id":"vivaldi-spring-2","title":"فيفالدي · الربيع · 2. Largo","artist":"Antonio Vivaldi / John Harrison (violin), Robert Turizziani (conductor), Wichita State University Chamber Players (2000)","file":"Vivaldi - Four Seasons 1 Spring mvt 2 Largo - John Harrison violin.oga","duration":172,"license":"CC BY-SA 4.0","category":"concerto","tags":["classical","symphonic"],"work":"vivaldi-four-seasons","movement":2},{"id":"vivaldi-spring-3","title":"فيفالدي · الربيع · 3. Allegro","artist":"Antonio Vivaldi / John Harrison (violin), Robert Turizziani (conductor), Wichita State University Chamber Players (2000)","file":"Vivaldi - Four Seasons 1 Spring mvt 3 Allegro - John Harrison violin.oga","duration":244,"license":"CC BY-SA 4.0","category":"concerto","tags":["classical","symphonic"],"work":"vivaldi-four-seasons","movement":3},{"id":"vivaldi-summer-1","title":"فيفالدي · الصيف · 1. Allegro non molto","artist":"Antonio Vivaldi / John Harrison (violin), Robert Turizziani (conductor), Wichita State University Chamber Players (2000)","file":"Vivaldi - Four Seasons 2 Summer mvt 1 Allegro non molto - John Harrison violin.oga","duration":302,"license":"CC BY-SA 4.0","category":"concerto","tags":["classical","symphonic"],"work":"vivaldi-four-seasons","movement":4},{"id":"vivaldi-summer-2","title":"فيفالدي · الصيف · 2. Adagio","artist":"Antonio Vivaldi / John Harrison (violin), Robert Turizziani (conductor), Wichita State University Chamber Players (2000)","file":"Vivaldi - Four Seasons 2 Summer mvt 2 Adagio - John Harrison violin.oga","duration":108,"license":"CC BY-SA 4.0","category":"concerto","tags":["classical","symphonic"],"work":"vivaldi-four-seasons","movement":5},{"id":"vivaldi-summer-3","title":"فيفالدي · الصيف · 3. Presto","artist":"Antonio Vivaldi / John Harrison (violin), Robert Turizziani (conductor), Wichita State University Chamber Players (2000)","file":"Vivaldi - Four Seasons 2 Summer mvt 3 Presto - John Harrison violin.oga","duration":159,"license":"CC BY-SA 4.0","category":"concerto","tags":["classical","symphonic"],"work":"vivaldi-four-seasons","movement":6},{"id":"vivaldi-autumn-1","title":"فيفالدي · الخريف · 1. Allegro","artist":"Antonio Vivaldi / John Harrison (violin), Robert Turizziani (conductor), Wichita State University Chamber Players (2000)","file":"Vivaldi - Four Seasons 3 Autumn mvt 1 Allegro - John Harrison violin.oga","duration":304,"license":"CC BY-SA 4.0","category":"concerto","tags":["classical","symphonic"],"work":"vivaldi-four-seasons","movement":7},{"id":"vivaldi-autumn-2","title":"فيفالدي · الخريف · 2. Adagio molto","artist":"Antonio Vivaldi / John Harrison (violin), Robert Turizziani (conductor), Wichita State University Chamber Players (2000)","file":"Vivaldi - Four Seasons 3 Autumn mvt 2 Adagio molto - John Harrison violin.oga","duration":153,"license":"CC BY-SA 4.0","category":"concerto","tags":["classical","symphonic"],"work":"vivaldi-four-seasons","movement":8},{"id":"vivaldi-autumn-3","title":"فيفالدي · الخريف · 3. Allegro","artist":"Antonio Vivaldi / John Harrison (violin), Robert Turizziani (conductor), Wichita State University Chamber Players (2000)","file":"Vivaldi - Four Seasons 3 Autumn mvt 3 Allegro - John Harrison violin.oga","duration":201,"license":"CC BY-SA 4.0","category":"concerto","tags":["classical","symphonic"],"work":"vivaldi-four-seasons","movement":9},{"id":"vivaldi-winter-1","title":"فيفالدي · الشتاء · 1. Allegro non molto","artist":"Antonio Vivaldi / John Harrison (violin), Robert Turizziani (conductor), Wichita State University Chamber Players (2000)","file":"Vivaldi - Four Seasons 4 Winter mvt 1 Allegro non molto - John Harrison violin.oga","duration":209,"license":"CC BY-SA 4.0","category":"concerto","tags":["classical","symphonic"],"work":"vivaldi-four-seasons","movement":10},{"id":"vivaldi-winter-2","title":"فيفالدي · الشتاء · 2. Largo","artist":"Antonio Vivaldi / John Harrison (violin), Robert Turizziani (conductor), Wichita State University Chamber Players (2000)","file":"11 - Vivaldi Winter mvt 2 Largo - John Harrison violin.ogg","duration":132,"license":"CC BY-SA 4.0","category":"concerto","tags":["classical","symphonic"],"work":"vivaldi-four-seasons","movement":11},{"id":"vivaldi-winter-3","title":"فيفالدي · الشتاء · 3. Allegro","artist":"Antonio Vivaldi / John Harrison (violin), Robert Turizziani (conductor), Wichita State University Chamber Players (2000)","file":"12 - Vivaldi Winter mvt 3 Allegro - John Harrison violin.ogg","duration":193,"license":"CC BY-SA 4.0","category":"concerto","tags":["classical","symphonic"],"work":"vivaldi-four-seasons","movement":12},{"id":"chopin-nocturne-9-1","title":"شوبان · نوكتورن Op. 9 No. 1","artist":"Frédéric Chopin / Patrizia Prati (2015)","file":"Fryderyk Chopin - Nocturne op. 9 n.1 b-moll - Patrizia Prati.ogg","duration":393,"license":"CC BY-SA 4.0","category":"piano","tags":["piano","quiet-world","instrumental","classical"],"work":null,"movement":null},{"id":"chopin-nocturne-9-2","title":"شوبان · نوكتورن Op. 9 No. 2","artist":"Frédéric Chopin / Patrizia Prati (2015)","file":"Fryderyk Chopin - Nocturne op. 9 n.2 Es-dur - Patrizia Prati.ogg","duration":302,"license":"CC BY-SA 4.0","category":"piano","tags":["piano","quiet-world","instrumental","classical"],"work":null,"movement":null},{"id":"chopin-nocturne-9-3","title":"شوبان · نوكتورن Op. 9 No. 3","artist":"Frédéric Chopin / Patrizia Prati (2015)","file":"Fryderyk Chopin - Nocturne op. 9 n.3 H-dur - Patrizia Prati.ogg","duration":369,"license":"CC BY-SA 4.0","category":"piano","tags":["piano","quiet-world","instrumental","classical"],"work":null,"movement":null},{"id":"song-munira-1914","title":"الدهر قطع أوصالي · 1914","artist":"Munira al-Mahdiyya / منيرة المهدية","file":"Aldahre Kata Awsali (c. 1914).ogg","duration":190,"license":"Public domain","category":"song","tags":["song","arab-classic","sham","world-window"],"work":null,"movement":null},{"id":"song-scarborough","title":"Scarborough Fair · أغنية إنجليزية تراثية","artist":"Makemi · English traditional","file":"Scarborough Fair.ogg","duration":168,"license":"CC BY-SA 3.0","category":"song","tags":["song","world-window"],"work":null,"movement":null},{"id":"song-kismad","title":"A Frail Little Bird · أغنية مجرية","artist":"Dorottya Iszak / Attila Szervác","file":"Kismad.ogg","duration":72,"license":"CC BY-SA 4.0","category":"song","tags":["song","world-window"],"work":null,"movement":null},{"id":"song-swedish-garden","title":"Uti vår hage · غناء سويدي كورالي","artist":"Harmonica choir / Sofie Sigrinn","file":"Uti vår hage.ogg","duration":117,"license":"CC BY-SA 4.0","category":"song","tags":["song","world-window"],"work":null,"movement":null},{"id":"song-auld-lang-syne","title":"Auld Lang Syne · أيام مضت","artist":"Nelly Melba (1905) / Robert Burns, traditional","file":"Auld Lang Syne - Nelly Melba (1905).ogg","duration":205,"license":"Public domain","category":"song","tags":["song","world-window"],"work":null,"movement":null},{"id":"song-chinese-1920","title":"Yu Wang Tan Ming · تراث صيني","artist":"Jianhong He (c. 1920)","file":"Yu Wang Tan Ming (c. 1920).ogg","duration":179,"license":"Public domain","category":"song","tags":["song","world-window"],"work":null,"movement":null},{"id":"song-tirol","title":"Wann i morgens früh aufsteh · تراث تيرولي","artist":"Agnes Palmisano Trio (2025)","file":"Agnes Palmisano Trio – Wann i morgens früh aufsteh (Tiroler Volkslied nach Beethoven) Live 2025.ogg","duration":150,"license":"CC BY-SA 4.0","category":"song","tags":["song","world-window"],"work":null,"movement":null},{"id":"song-cucaracha","title":"La Cucaracha · المقطع التراثي","artist":"Kenmayer (mix), Sean Buss (guitar), Elisa (voice)","file":"La Cucaracha.ogg","duration":43,"license":"CC BY-SA 3.0","category":"song","tags":["song","world-window"],"work":null,"movement":null},{"id":"instrumental-santa-lucia","title":"Santa Lucia · لحن نابولي","artist":"Erik Damskier / traditional","file":"Santa Lucia.ogg","duration":66,"license":"CC BY-SA 3.0","category":"instrumental","tags":["instrumental","quiet-world","world-window"],"work":null,"movement":null},{"id":"instrumental-skye","title":"The Skye Boat Song · لحن اسكتلندي","artist":"Jules Grandgagnage / traditional","file":"The skye boat song.ogg","duration":81,"license":"CC BY-SA 4.0","category":"instrumental","tags":["instrumental","quiet-world","world-window"],"work":null,"movement":null}].map(({file,...t})=>({...t,kind:'music',url:commonsFile(file),source:sourcePage(file),licenseUrl:t.license==='CC BY-SA 4.0'?sa4:t.license==='CC BY-SA 3.0'?'https://creativecommons.org/licenses/by-sa/3.0/':null}));
+CATALOG.push(...MUSIC_LIBRARY);
+for(const t of CATALOG){
+ if(!t.source&&t.url.includes('commons.wikimedia.org/wiki/Special:Redirect/file/'))t.source=sourcePage(decodeURIComponent(t.url.split('/file/')[1]));
+ if(['muwashah-musili','lamma-bada'].includes(t.id)){t.category='song';t.tags.push('song')}
+}
+const playable=t=>!!t&&t.broadcast!==false&&!String(t.license).includes('publication rights to be confirmed');
+const usable=t=>playable(t)&&!failed.has(t.id);
+const songIds=()=>CATALOG.filter(t=>usable(t)&&t.category==='song').map(t=>t.id);
+const concertWorks=['beethoven-5','tchai-5','vivaldi-four-seasons'];
 const SEASON_PROGRAMS={
  islam:{ar:'الجمعة · استقبال شهر رجب',en:'Friday · Welcoming Rajab',group:'islam',tracks:['season-fatiha','season-fath'],detail:'تلاوات قرآنية كاملة بلا موسيقى أو فواصل داخل التلاوة؛ بداية رجب تختلف حسب التقويم ورؤية الهلال.'},
  shabbat:{ar:'شبات · سلام السبت',en:'Shabbat · A Sabbath of peace',group:'jewish',tracks:['season-adon','luxdot-fallback'],detail:'تسجيل تاريخي لترنيمة أدون عولام ووقفة هادئة؛ نافذة ثقافية لا تمثل خدمة دينية أو موعد دخول السبت الرسمي.'},
@@ -76,7 +86,7 @@ const SEASON_PROGRAMS={
  tevet:{ar:'العاشر من طيفيت · ذاكرة وصوم',en:'10 Tevet · Remembrance and fasting',group:'jewish',tracks:['luxdot-fallback'],detail:'وقفة تأمل أصلية من لوكسدوت حول ذكرى حصار القدس؛ ليست تسجيلاً لشعيرة يهودية.'},
  gita:{ar:'غيتا جايانتي · صوت الحكمة',en:'Gita Jayanti · Words of wisdom',group:'hindu',tracks:['season-gita','luxdot-fallback'],detail:'تلاوة الفصل الأول من البهاغافاد غيتا بالسنسكريتية؛ نافذة ثقافية مستقلة.'},
  ganapati:{ar:'بانشا غاناباتي · الأسرة والوئام',en:'Pancha Ganapati · Family and harmony',group:'hindu',tracks:['season-ganapati','luxdot-fallback'],detail:'مانترا غاناباتي بصوت مسجّل، وتأمل حول العائلة والوئام؛ ليس تمثيلاً لطقس العيد كاملاً.'},
- solstice:{ar:'الانقلاب الشتوي · عودة النور',en:'Winter solstice · Return of light',group:'culture',tracks:['luxdot-fallback'],detail:'تأمل صوتي أصلي من لوكسدوت في دورة الفصول والطبيعة، مع الإشارة إلى تقاليد يول؛ ليس طقساً دينياً.'},
+ solstice:{ar:'الانقلاب الشتوي · عودة النور',en:'Winter solstice · Return of light',group:'culture',tracks:['vivaldi-winter-1','vivaldi-winter-2','vivaldi-winter-3','luxdot-fallback'],detail:'الشتاء من فصول فيفالدي الأربعة، وتأمل في دورة الفصول والطبيعة؛ ليست شعيرة دينية.'},
  christmas:{ar:'ميلاد المسيح · ليلة النور',en:'Christmas · Night of Light',group:'christian',tracks:['season-silent-voice','season-joy','season-syriac','season-koleda','season-silent-piano','luxdot-fallback'],detail:'تراتيل الميلاد باللغة الإنجليزية والتشيكية والصلاة السريانية وموسيقى هادئة؛ لا نقل مباشر لأي كنيسة.'},
  zarathustra:{ar:'ذكرى زرادشت · الفكر الصالح',en:'Zarathosht Diso · Good thoughts',group:'zoroastrian',tracks:['luxdot-fallback'],detail:'وقفة تأمل أصلية احتراماً لذكرى وفاة زرادشت وفق التقويم الشائع؛ لا ندّعي تسجيل أفستا أو طقس زرادشتي.'}
 };
@@ -94,6 +104,51 @@ const SEASON_WINDOWS=[
 ].map(([date,start,end,id])=>({...SEASON_PROGRAMS[id],id,date,start,end,key:date+'|'+start+'|'+id,seasonal:true,tags:[]}));
 function seasonAt(d=new Date()){return SEASON_WINDOWS.find(w=>w.date===dateKey(d)&&inRange(hm(d),w.start,w.end))||null}
 function seasonWindowForDisplay(d=new Date()){return SEASON_WINDOWS.filter(w=>w.date===dateKey(d))}
+function calendarDay(date){return window.LuxDotCalendarData?.forDay(date)||{date,layers:[],events:[]}}
+const quietTracks=['chopin-nocturne-9-1','chopin-nocturne-9-2','chopin-nocturne-9-3','bach-air','luxdot-fallback'];
+function eventAudio(e){
+ const solemn=e.tone==='solemn'||/صوم|صيام|ذكرى|العظيمة/.test(e.ar);
+ if(solemn)return (e.type==='islam'?['season-fatiha','season-fath']:['luxdot-fallback']);
+ if(e.type==='islam')return ['season-fatiha','season-fath'];
+ if(e.type==='jewish')return ['season-adon','luxdot-fallback'];
+ if(e.type==='christian'){
+  if(/ميلاد|Nativity|Christmas/.test(e.ar+' '+e.en))return SEASON_PROGRAMS.christmas.tracks;
+  return ['season-syriac','gregorian','luxdot-fallback'];
+ }
+ if(e.type==='hindu'&&/غيتا/.test(e.ar))return SEASON_PROGRAMS.gita.tracks;
+ if(e.type==='hindu'&&/غاناباتي/.test(e.ar))return SEASON_PROGRAMS.ganapati.tracks;
+ return quietTracks;
+}
+function calendarPlan(date){
+ const day=calendarDay(date),fixed=SEASON_WINDOWS.filter(w=>w.date===date),out=[...fixed];
+ const weekday=new Date(date+'T12:00:00Z').getUTCDay(),seed=hash32(date),dateWindow=(start,end,id,ar,en,group,tracks,detail,extra={})=>({date,start,end,id,key:date+'|'+start+'|'+id,ar,en,group,tracks,detail,seasonal:true,tags:[],calendar:true,...extra});
+ const fits=(start,end)=>!out.some(w=>minutes(start)<minutes(w.end)&&minutes(end)>minutes(w.start));
+ const offer=w=>{if(fits(w.start,w.end)){out.push(w);return true}return false};
+ const rel=['islam','christian','jewish','hindu','buddhist','sikh','jain','bahai','pagan','zoroastrian','shinto','culture','nature','astronomy','world','multilateral','luxdot'];
+ const matched={islam:['islam'],jewish:['shabbat','tevet'],christian:['advent','christmas'],hindu:['gita','ganapati'],zoroastrian:['zarathustra'],nature:['solstice']};
+ const slots=[['09:00','10:00'],['12:00','13:00'],['17:00','18:00'],['20:30','21:30'],['10:00','11:00']];
+ for(const [i,e] of day.events.filter(e=>rel.includes(e.type)).entries()){
+  if(fixed.some(w=>(matched[e.type]||[]).includes(w.id)))continue;
+  const preferred=/begins at sunset|Christmas Eve/i.test(e.en)?[slots[3],slots[2],slots[1],slots[0],slots[4]]:slots;const slot=preferred.find(([a,b])=>fits(a,b));if(!slot)break;
+  const note=e.note?' · '+e.note:'';
+  const tracks=eventAudio(e),neutral=tracks===quietTracks||tracks.length===1&&tracks[0]==='luxdot-fallback';
+  offer(dateWindow(...slot,'event-'+i,e.ar,e.en,e.type,tracks,(neutral?'وقفة ثقافية هادئة غير طقسية؛ ليست تسجيلاً لشعيرة.':'مختارات صوتية ذات صلة بالتقليد، لا تدّعي تمثيل الشعيرة كاملة.')+note,{source:e.source||null}));
+ }
+ const weekly=weekday===5?['islam','الجمعة · تلاوة وتأمل','Friday · Qur’an and reflection',['season-fatiha','season-fath']]:weekday===6?['jewish','السبت · سلام الشبات','Saturday · Shabbat',['season-adon','luxdot-fallback']]:weekday===0?['christian','الأحد · تراتيل وتأمل','Sunday · Sacred music',['season-syriac','gregorian','luxdot-fallback']]:null;
+ if(weekly&&!out.some(w=>w.group===weekly[0]))offer(dateWindow('10:00','11:00','weekly',weekly[1],weekly[2],weekly[0],weekly[3],'نافذة أسبوعية ثقافية؛ ليست توقيتاً رسمياً للشعائر.'));
+ const identity=day.layers.find(x=>x.kind==='value')||day.layers[0],worldDay=day.layers.find(x=>x.kind==='world'),identityName=identity?.title_ar||'قيمة اليوم';
+ const dateTitle=day.layers.filter(l=>l.kind==='world').map(l=>l.title_ar).join(' · ')||identityName, dateTitleEn=day.layers.filter(l=>l.kind==='world').map(l=>l.title_en).join(' · ')||identity?.title_en||'Value of the day';
+ const identityTracks=/لغة عربية|اللغة العربية/.test(dateTitle)?['song-munira-1914','muwashah-musili','lamma-bada']:quietTracks;
+ offer(dateWindow('13:00','13:30','365','هوية اليوم · '+dateTitle,'LuxDot 365 · '+dateTitleEn,'music',identityTracks,'النافذة اليومية المرتبطة برزنامة LuxDot 365. '+(identity?.subtitle_ar||'')));
+ const songs=shuffleStable(songIds(),seed);offer(dateWindow('14:00','16:30','songs','أغاني الشعوب · مختارات رافي','Songs of the world','music',songs,'أغانٍ وموشحات تراثية بتسجيلات متاحة الحقوق؛ تُشغّل متتابعة من البداية.'));
+ const work=concertWorks[seed%concertWorks.length],tracks=MUSIC_LIBRARY.filter(t=>t.work===work).sort((a,b)=>a.movement-b.movement).map(t=>t.id);
+ const labels={'beethoven-5':['بيتهوفن · السيمفونية الخامسة','Beethoven · Symphony No. 5'],'tchai-5':['تشايكوفسكي · السيمفونية الخامسة','Tchaikovsky · Symphony No. 5'],'vivaldi-four-seasons':['فيفالدي · الفصول الأربعة','Vivaldi · The Four Seasons']};
+ offer(dateWindow('18:30','19:30','concert','ساعة الحفل · '+labels[work][0],'Concert hour · '+labels[work][1],'music',tracks,'عمل موسيقي كامل بحركات مرتبة؛ لا يقطع نهاية الحركة عند تغير الفترة.',{concert:true}));
+ return {date,layers:day.layers,events:day.events,windows:out.sort((a,b)=>a.start.localeCompare(b.start))};
+}
+function activeWindow(d=new Date()){return seasonAt(d)||calendarPlan(dateKey(d)).windows.find(w=>inRange(hm(d),w.start,w.end))||null}
+function protectedMusic(){return !!(userOn&&current&&!audio.paused&&(manualId||activeSeasonKey&&['symphony','concerto','song'].includes(current.category)))}
+function ensureCalendar(){if(!window.LuxDotCalendarData){const sc=document.createElement('script');sc.src=asset('luxdot-calendar-data.js?v=20261218b');sc.onload=()=>{if(!userOn)syncToAir(false)};document.head.appendChild(sc)}}
 const LICENSED_SLOTS=[
  {id:'fairuz-sham',title:'فيروز · مختارات عن الشام',artist:'فيروز',tags:['fairuz-licensed'],rights:'Broadcast audio required before activation'},
  {id:'umm-kulthum-night',title:'أم كلثوم · مختارات ما قبل الفجر',artist:'أم كلثوم',tags:['umm-kulthum-licensed'],rights:'Broadcast audio required before activation'},
@@ -152,13 +207,13 @@ function inRange(now,start,end){
  return a<=b ? n>=a&&n<b : n>=a||n<b;
 }
 function daypart(d=new Date()){
- const seasonal=seasonAt(d);if(seasonal)return {...seasonal,nameAr:seasonal.ar,nameEn:seasonal.en};
+ const seasonal=activeWindow(d);if(seasonal)return {...seasonal,nameAr:seasonal.ar,nameEn:seasonal.en};
  const n=hm(d);
  const row=DAYPARTS.find(x=>inRange(n,x[0],x[1]))||DAYPARTS[0];
  return {start:row[0],end:row[1],nameAr:row[2],nameEn:row[3],tags:row[4]};
 }
 function special(d=new Date()){
- const season=seasonAt(d);if(season)return season;
+ const season=activeWindow(d);if(season)return season;
  const p=parts(d),date=`${p.year}-${p.month}-${p.day}`;
  if(date==='2026-08-25')return {key:'mawlid',ar:'المولد النبوي الشريف · 12 ربيع الأول 1448',en:'Mawlid al-Nabi · 12 Rabi al-Awwal 1448'};
  if(date==='2026-08-24')return {key:'hijri-birthday',ar:'ذكرى الميلاد الهجري · 11 ربيع الأول 1448',en:'Hijri birthday anniversary · 11 Rabi al-Awwal 1448'};
@@ -173,22 +228,22 @@ function weekdayLayer(d=new Date()){
 }
 function candidates(dp){
  if(dp.seasonal){
-  const pool=dp.tracks.map(id=>CATALOG.find(t=>t.id===id)).filter(t=>t&&!failed.has(t.id));
+  const pool=dp.tracks.map(id=>CATALOG.find(t=>t.id===id)).filter(usable);
   return pool.length?pool:[LOCAL_FALLBACK];
  }
  let tags=[...dp.tags];
  const sp=special();
  if(sp?.key==='mawlid')tags.unshift('mawlid','muwashshah','qudud','quran-selected','spiritual');
- let real=CATALOG.filter(t=>!String(t.license).includes('publication rights to be confirmed')&&t.broadcast!==false&&!failed.has(t.id)&&t.tags.some(x=>tags.includes(x)));
+ let real=CATALOG.filter(t=>!String(t.license).includes('publication rights to be confirmed')&&t.broadcast!==false&&!t.work&&!failed.has(t.id)&&t.tags.some(x=>tags.includes(x)));
  const wantsSacred=tags.includes('quran-selected')||tags.includes('spiritual')||tags.includes('mawlid');
  if(!wantsSacred) real=real.filter(t=>t.kind!=='sacred'&&t.kind!=='spiritual');
  // Keep the editorial identity, but add a few compatible "breathers" so long blocks do not loop three files.
- const broad=CATALOG.filter(t=>!t.seasonOnly&&!String(t.license).includes('publication rights to be confirmed')&&t.broadcast!==false&&!failed.has(t.id)&&t.kind!=='sacred'&&t.kind!=='spoken');
+ const broad=CATALOG.filter(t=>!t.seasonOnly&&!t.work&&!String(t.license).includes('publication rights to be confirmed')&&t.broadcast!==false&&!failed.has(t.id)&&t.kind!=='sacred'&&t.kind!=='spoken');
  if(dp.nameEn==='Morning of Chaam') real.push(...broad.filter(t=>t.tags.includes('quiet-world')||t.tags.includes('instrumental')));
  if(dp.nameEn==='Point of Light Day') real.push(...broad.filter(t=>t.tags.includes('world-window')));
  if(dp.nameEn==='Rafi Curated Selection'){
    const selected=['memory-julia','heartbeat','memory-not-alone','sarkha','memory-heal-world','memory-one-day'];
-   real=selected.map(id=>CATALOG.find(t=>t.id===id)).filter(Boolean).filter(t=>!failed.has(t.id)&&!String(t.license).includes('publication rights to be confirmed'));if(!real.length)real=broad.filter(t=>t.tags.includes('quiet-world')||t.tags.includes('arab-classic'));
+   real=selected.map(id=>CATALOG.find(t=>t.id===id)).filter(Boolean).filter(t=>!failed.has(t.id)&&!String(t.license).includes('publication rights to be confirmed'));if(!real.length)real=broad.filter(t=>t.category==='song'||t.tags.includes('arab-classic'));
  }
  if(dp.nameEn==='Eastern Evening') real.push(...broad.filter(t=>t.tags.includes('maqam')||t.tags.includes('quiet-world')||t.tags.includes('symphonic')));
  if(dp.nameEn==='Andalusian & Muwashshah Night') real.push(...broad.filter(t=>t.tags.includes('maqam')||t.tags.includes('samaai')||t.tags.includes('oud')));
@@ -247,7 +302,7 @@ function emit(){
 }
 function live(){
  const dp=daypart(), sp=special(), layer=weekdayLayer();
- return {track:current,program:{name:dp.nameAr,nameEn:dp.nameEn,detail:dp.detail||'',key:dp.key},special:sp,layer,prayers:prayerTimes,sacredLock,listening:userOn,status:audio.paused?'paused':'playing'};
+ return {track:current,manual:manualId,program:{name:dp.nameAr,nameEn:dp.nameEn,detail:dp.detail||'',key:dp.key},special:sp,layer,prayers:prayerTimes,sacredLock,listening:userOn,status:audio.paused?'paused':'playing'};
 }
 function setStatus(s){statusMessage=s;document.dispatchEvent(new CustomEvent('luxdotradio-status',{detail:s}))}
 function ensureDock(){
@@ -264,7 +319,7 @@ function updateDock(){
 }
 function load(t,play=true,seek=0){
  clearTimeout(sourceTimer); const token=++loadToken;
- current=t||LOCAL_FALLBACK; activeSeasonKey=seasonAt()?.key||null; statusMessage=''; if(current.kind==='sacred')seek=0; sacredLock=current.kind==='sacred'; audio.loop=false;
+ current=t||LOCAL_FALLBACK; activeSeasonKey=activeWindow()?.key||null; statusMessage=''; if(current.kind==='sacred'||activeSeasonKey||manualId)seek=0; sacredLock=current.kind==='sacred'; audio.loop=false;
  audio.pause(); audio.muted=false; audio.volume=1; audio.src=current.url; audio.load(); updateDock(); emit();
  let sought=false;
  const doSeek=()=>{if(sought||token!==loadToken)return;sought=true;try{const dur=Number.isFinite(audio.duration)&&audio.duration>0?audio.duration:(current.duration||0);if(dur>1)audio.currentTime=Math.max(0,Math.min(seek,dur-0.35));else audio.currentTime=Math.max(0,seek)}catch(e){}};
@@ -273,7 +328,7 @@ function load(t,play=true,seek=0){
  sourceTimer=setTimeout(()=>{
    if(token!==loadToken||!userOn||!audio.paused||audio.readyState>=2)return;
    if(current.id!=='luxdot-fallback'){
-     markFailed(current.id);setStatus('المصدر لم يستجب؛ الانتقال تلقائيًا إلى المسار التالي…');syncToAir(true);
+     markFailed(current.id);manualId=null;setStatus('المصدر لم يستجب؛ الانتقال تلقائيًا إلى المسار التالي…');syncToAir(true);
    }
  },9000);
  if(play&&userOn){
@@ -282,6 +337,7 @@ function load(t,play=true,seek=0){
 }
 function syncToAir(force=false){
  const dp=daypart();
+ if(!force&&manualId&&userOn)return;
  if(!userOn){current=scheduled(dp).track;activeSeasonKey=null;updateDock();emit();return}
  if(!force&&dp.seasonal&&activeSeasonKey===dp.key&&current&&!failed.has(current.id)){updateDock();emit();return}
  const air=scheduled(dp),st=savedState();
@@ -298,18 +354,21 @@ function syncToAir(force=false){
  }
  load(air.track,true,seek);
 }
-function next(){if(current)markFailed('__none__');syncToAir(true)}
+function next(){manualId=null;syncToAir(true)}
+function playTrack(id){const t=CATALOG.find(x=>x.id===id);if(!playable(t)||prayerBusy||identBusy)return false;failed.delete(id);manualId=id;userOn=true;localStorage.setItem('luxdot.radio.on','1');load(t,true,0);return true}
+function resumeProgram(){manualId=null;syncToAir(true);return true}
 function toggle(){
  userOn=!userOn;localStorage.setItem('luxdot.radio.on',userOn?'1':'0');
  if(userOn){audio.muted=false;audio.volume=1;syncToAir(true)}
- else{audio.pause();sacredLock=false;statusMessage='';clearTimeout(sourceTimer);loadToken++;saveState()}
+ else{manualId=null;audio.pause();sacredLock=false;statusMessage='';clearTimeout(sourceTimer);loadToken++;saveState()}
  updateDock();emit();
 }
 audio.onended=()=>{
  clearTimeout(sourceTimer);consecutiveErrors=0;sacredLock=false;saveState();
  if(!userOn)return;
+ if(manualId){manualId=null;syncToAir(true);return}
  const dp=daypart();
- if(pendingPrayer){if(!dp.seasonal||dp.group==='islam'){playPrayer(pendingPrayer,true);return}pendingPrayer=null}
+ if(pendingPrayer&&!dp.concert){if(!dp.seasonal||dp.group==='islam'||dp.group==='music'){playPrayer(pendingPrayer,true);return}pendingPrayer=null}
  if(dp.seasonal&&activeSeasonKey===dp.key){
   const pool=candidates(dp),idx=pool.findIndex(t=>t.id===current?.id);
   load(pool[(idx+1)%pool.length],true,0);
@@ -320,7 +379,7 @@ audio.onplaying=()=>{clearTimeout(sourceTimer);consecutiveErrors=0;statusMessage
 audio.onerror=()=>{
  clearTimeout(sourceTimer);sacredLock=false;if(!userOn)return;consecutiveErrors++;
  if(current&&current.id!=='luxdot-fallback'){
-   markFailed(current.id);setStatus('تعذر هذا المصدر؛ تجاوزته الإذاعة وتتابع البرنامج.');setTimeout(()=>syncToAir(true),350);
+   markFailed(current.id);manualId=null;setStatus('تعذر هذا المصدر؛ تجاوزته الإذاعة وتتابع البرنامج.');setTimeout(()=>syncToAir(true),350);
  }else{
    userOn=false;setStatus('تعذر المصدر المحلي الاحتياطي.');updateDock();emit();
  }
@@ -351,7 +410,7 @@ function gongAgeng(){
  });
 }
 async function hourlyIdent(force=false){
- if(identBusy||prayerBusy||!userOn||sacredLock)return;
+ if(identBusy||prayerBusy||!userOn||sacredLock||protectedMusic()||manualId)return;
  const p=parts(),key=`${p.year}-${p.month}-${p.day}-${p.hour}`;
  if(!force&&key===lastIdentKey)return;
  lastIdentKey=key;identBusy=true;const was=!audio.paused;audio.pause();
@@ -386,7 +445,7 @@ function prayerDue(){
 }
 async function playPrayer(pr,fromQueue=false){
  if(!pr||prayerBusy)return;
- if(sacredLock&&!fromQueue){pendingPrayer=pr;setStatus('الأذان بانتظار نهاية النص المقدس · Sacred Audio Lock');return}
+ if((sacredLock||protectedMusic())&&!fromQueue){pendingPrayer=pr;setStatus('الأذان بانتظار نهاية النص المقدس · Sacred Audio Lock');return}
  pendingPrayer=null;lastPrayerKey=pr.key;prayerBusy=true;const was=userOn;audio.pause();
  const [ar,en]=PRAYER_LABELS[pr.name]||[pr.name,pr.name];
  await speak(`حان الآن موعد أذان ${ar} بتوقيت الشام.`, 'ar-SA');
@@ -399,10 +458,11 @@ async function playPrayer(pr,fromQueue=false){
 function tick(){
  fetchPrayers();
  if(!userOn){syncToAir(false);return}
- const season=seasonAt();
- const pr=prayerDue();if(pr&&(!season||season.group==='islam'))playPrayer(pr);
+ const season=activeWindow();
+ if(manualId){emit();return}
+ const pr=prayerDue();if(pr&&(!season||season.group==='islam'||season.group==='music'))playPrayer(pr);
  const p=parts();if(!season&&p.minute==='00'&&Number(p.second)<18)hourlyIdent(false);
- if(!sacredLock&&!prayerBusy&&!identBusy)syncToAir(false);
+ if(!sacredLock&&!protectedMusic()&&!prayerBusy&&!identBusy)syncToAir(false);
  emit();
 }
 function next24(){
@@ -420,7 +480,7 @@ function getStatus(){return statusMessage||(userOn?(audio.paused?'جاري تج�
 
 function installAudioUnlock(){const unlock=()=>{if(userOn&&current&&audio.paused)audio.play().catch(()=>{});document.removeEventListener('pointerdown',unlock,true);document.removeEventListener('keydown',unlock,true)};document.addEventListener('pointerdown',unlock,true);document.addEventListener('keydown',unlock,true)}
 installAudioUnlock();
-window.LuxDotRadio={TRACKS:Object.fromEntries(CATALOG.map(x=>[x.id,x])),CATALOG,LICENSED_SLOTS,live,next24,week,audio,toggle,sync,hourlyIdent,fetchPrayers,getStatus,seasonal:{windows:SEASON_WINDOWS,at:seasonAt,day:seasonWindowForDisplay,tracks:SEASON_TRACKS}};
-function boot(){ensureDock();syncToAir(false);fetchPrayers();setInterval(tick,15000);setInterval(saveState,2500)}
+window.LuxDotRadio={playTrack,resumeProgram,playable,calendar:{day:calendarPlan,at:activeWindow},musicLibrary:MUSIC_LIBRARY,TRACKS:Object.fromEntries(CATALOG.map(x=>[x.id,x])),CATALOG,LICENSED_SLOTS,live,next24,week,audio,toggle,sync,hourlyIdent,fetchPrayers,getStatus,seasonal:{windows:SEASON_WINDOWS,at:seasonAt,day:seasonWindowForDisplay,tracks:SEASON_TRACKS}};
+function boot(){ensureCalendar();ensureDock();syncToAir(false);fetchPrayers();setInterval(tick,15000);setInterval(saveState,2500)}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot()
 })();
