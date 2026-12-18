@@ -162,12 +162,8 @@ const OPTIONAL_LICENSED=[
  {id:'umm-kulthum-local',title:'أم كلثوم · طرب ما قبل الفجر',artist:'أم كلثوم',kind:'music',tags:['umm-kulthum-licensed','tarab','arab-classic'],duration:1800,url:asset('assets/audio/licensed/umm-kulthum-night.mp3'),license:'User-supplied licensed audio'},
  {id:'qudud-halabi-local',title:'قدود حلبية · مختارات',artist:'مكتبة حلبية',kind:'music',tags:['qudud','qudud-halabi','halab-night','muwashshah'],duration:1800,url:asset('assets/audio/licensed/qudud-halabi.mp3'),license:'User-supplied licensed audio'}
 ];
-async function discoverLicensed(){
- for(const t of OPTIONAL_LICENSED){
-   try{const r=await fetch(t.url,{method:'HEAD',cache:'no-store'});if(r.ok&&!CATALOG.some(x=>x.id===t.id))CATALOG.push(t)}catch(e){}
- }
-}
-discoverLicensed();
+// File existence alone does not establish broadcast permission. Keep the requested slots visible but inactive until an actual licensed recording and rights evidence are recorded.
+CATALOG.push(...OPTIONAL_LICENSED.map(t=>({...t,license:'User-supplied; publication rights to be confirmed',broadcast:false})));
 
 const DAYPARTS=[
  ['06:00','06:35','افتتاح الصباح','Dawn Opening',['quran-selected']],
