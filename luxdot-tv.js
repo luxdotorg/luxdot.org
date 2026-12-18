@@ -31,9 +31,43 @@ const PLANNED=[
 ];
 const v=document.getElementById('luxdotTvVideo'),img=document.getElementById('luxdotTvImage'),embed=document.getElementById('luxdotTvEmbed'),title=document.getElementById('tvNowTitle'),credit=document.getElementById('tvCredit');
 if(!v||!img)return;
-let mawlidMode=false;
-function stopEmbed(){if(!embed)return;embed.hidden=true;embed.removeAttribute('src');mawlidMode=false;document.getElementById('tvAudioNote')&&(document.getElementById('tvAudioNote').textContent='🔊 الصوت يأتي من إذاعة نقطة نور. الفيديو المرئي صامت عمدًا حتى لا يتداخل مع البث.');}
-function playMawlid(videoId,arTitle,source){clearTimeout(timer);v.pause();v.removeAttribute('src');v.style.display='none';img.style.display='none';if(!embed)return;mawlidMode=true;embed.hidden=false;embed.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(videoId)+'?autoplay=1&rel=0&playsinline=1&enablejsapi=1';title.textContent=arTitle;credit.textContent=source+' · Embedded from source';document.getElementById('tvResearchLink')&&(document.getElementById('tvResearchLink').hidden=true);document.getElementById('tvAudioNote')&&(document.getElementById('tvAudioNote').textContent='🔊 الصوت والصورة الآن من بث المولد المرئي. إذا منع المتصفح التشغيل التلقائي اضغط تشغيل داخل الفيديو.');document.querySelectorAll('[data-tv-item]').forEach(b=>b.classList.remove('active'));document.querySelectorAll('[data-mawlid-video]').forEach(b=>b.classList.toggle('active',b.dataset.mawlidVideo===videoId));}
+let externalMode=false,activeButton=null;
+const el=id=>document.getElementById(id);
+const frame=document.querySelector('.tv-frame');
+function radioApi(){try{return window.LuxDotRadio||window.top.LuxDotRadio||null}catch(e){return window.LuxDotRadio||null}}
+function setRadio(on){const r=radioApi();if(r&&!!r.live?.()?.listening!==on)r.toggle()}
+function stopEmbed(){
+ if(!embed)return;
+ externalMode=false;embed.hidden=true;if(embed.hasAttribute('src'))embed.removeAttribute('src');
+ frame?.classList.remove('tv-external');el('tvPlayerStatus').hidden=true;
+ el('tvPlay').disabled=false;
+ if(activeButton){activeButton.classList.remove('active');activeButton=null}
+ el('tvAudioNote').textContent='المشاهد الهادئة صامتة. اختر حلقة لسماع صوتها الأصلي، أو شغّل إذاعة نقطة نور مع المشاهد.';
+}
+function playExternal(b){
+ if(!embed)return;
+ const d=b.dataset,video=d.tvVideo,list=d.tvList;
+ if(!(/^[A-Za-z0-9_-]{11}$/.test(video||'')||/^UU[A-Za-z0-9_-]{22}$/.test(list||'')))return;
+ clearTimeout(timer);externalMode=true;
+ v.pause();v.removeAttribute('src');v.load();v.style.display='none';img.style.display='none';
+ setRadio(false);
+ const url=new URL('https://www.youtube-nocookie.com/embed/'+(video||'videoseries'));
+ url.search=new URLSearchParams({autoplay:'1',rel:'0',playsinline:'1',enablejsapi:'1',origin:location.origin});
+ if(list){url.searchParams.set('listType','playlist');url.searchParams.set('list',list)}
+ if(Number(d.tvStart)>0)url.searchParams.set('start',String(Number(d.tvStart)));
+ embed.title=d.tvTitle;embed.hidden=false;embed.src=url.href;
+ frame?.classList.add('tv-external');
+ title.textContent=d.tvTitle;
+ el('tvPlayerStatus').hidden=false;el('tvPlayerTitle').textContent=d.tvTitle;
+ el('tvPlayerCredit').textContent='المقطع من المصدر الأصلي · YouTube';
+ el('tvOriginal').href=d.tvUrl;
+ el('tvAudioNote').textContent='صوت وصورة من المصدر. استخدم أزرار المشغّل الأصلي؛ إذا تعذّر التضمين افتح المصدر.';
+ el('tvPlay').disabled=true;
+ el('tvResearchLink').hidden=true;
+ document.querySelectorAll('[data-tv-item], [data-tv-video], [data-tv-list]').forEach(x=>x.classList.toggle('active',x===b));
+ activeButton=b;
+ frame?.scrollIntoView({block:'start',behavior:'smooth'});
+}
 let i=Number(localStorage.getItem('luxdot.tv.index')||0)%SCENES.length,timer=null,lastAudio=null;
 let sceneStarted=0,lastSyncAt=0,errorStreak=0;const MIN_SCENE_MS=90000,IMAGE_SCENE_MS=120000,ERROR_RETRY_MS=12000;
 function radioProfile(s){
@@ -68,30 +102,40 @@ function load(n=i){
  else{img.style.display='block';img.src=x.src;requestAnimationFrame(()=>img.classList.add('kenburns'));timer=setTimeout(()=>syncToRadio(true),IMAGE_SCENE_MS);}
  paint(x);
 }
-function syncToRadio(force=false){if(mawlidMode&&!force)return;const now=Date.now(),state=window.LuxDotRadio?.live?.()||null,p=radioProfile(state),n=choose(p);if(!force&&now-sceneStarted<MIN_SCENE_MS)return;if(now-lastSyncAt<2500)return;lastSyncAt=now;if(force||n!==i)load(n)}
-v.muted=true;v.volume=0;v.addEventListener('playing',()=>{errorStreak=0});v.addEventListener('ended',()=>syncToRadio(true));v.addEventListener('error',()=>{errorStreak++;setTimeout(()=>{if(errorStreak<4)syncToRadio(true);else{errorStreak=0;load(SCENES.findIndex(x=>x.id==='night'))}},ERROR_RETRY_MS)});img.addEventListener('error',()=>setTimeout(()=>load(SCENES.findIndex(x=>x.id==='night')),ERROR_RETRY_MS));
-document.getElementById('tvPlay').onclick=()=>{if(mawlidMode){return}if(SCENES[i].kind==='video')v.paused?v.play():v.pause()};
-document.getElementById('tvNext').onclick=()=>syncToRadio(true);
-document.getElementById('tvFull').onclick=()=>document.querySelector('.tv-frame')?.requestFullscreen?.();
-document.getElementById('tvRadio').onclick=()=>{if(mawlidMode)stopEmbed();if(window.LuxDotRadio)LuxDotRadio.toggle();};
-document.getElementById('tvMawlidHome')?.addEventListener('click',()=>{const b=document.querySelector('[data-mawlid-video]');if(b)b.click()});
-document.querySelectorAll('[data-mawlid-video]').forEach(b=>b.addEventListener('click',()=>playMawlid(b.dataset.mawlidVideo,b.dataset.mawlidTitle||b.textContent.trim(),b.dataset.mawlidCredit||'YouTube')));
+function syncToRadio(force=false){if(externalMode)return;const now=Date.now(),state=radioApi()?.live?.()||null,p=radioProfile(state),n=choose(p);if(!force&&now-sceneStarted<MIN_SCENE_MS)return;if(now-lastSyncAt<2500)return;lastSyncAt=now;if(force||n!==i)load(n)}
+v.muted=true;v.volume=0;v.addEventListener('playing',()=>{errorStreak=0});v.addEventListener('ended',()=>{if(!externalMode)syncToRadio(true)});v.addEventListener('error',()=>{if(externalMode)return;const started=sceneStarted;errorStreak++;setTimeout(()=>{if(externalMode||started!==sceneStarted)return;if(errorStreak<4)syncToRadio(true);else{errorStreak=0;load(SCENES.findIndex(x=>x.id==='night'))}},ERROR_RETRY_MS)});img.addEventListener('error',()=>{const started=sceneStarted;setTimeout(()=>{if(!externalMode&&started===sceneStarted)load(SCENES.findIndex(x=>x.id==='night'))},ERROR_RETRY_MS)});
+el('tvPlay').onclick=()=>{if(!externalMode&&SCENES[i].kind==='video')v.paused?v.play().catch(()=>{}):v.pause()};
+el('tvNext').onclick=()=>{
+ if(!externalMode){load(i+1);return}
+ if(activeButton?.dataset.tvList){youtubeCommand('nextVideo');return}
+ const items=[...document.querySelectorAll('[data-tv-video]')].filter(b=>!b.closest('[hidden]'));
+ if(items.length)playExternal(items[(items.indexOf(activeButton)+1)%items.length]);
+};
+el('tvFull').onclick=()=>frame?.requestFullscreen?.();
+el('tvSlowHome').onclick=()=>load(i);
+el('tvRadio').onclick=()=>{if(externalMode)load(i);setRadio(true)};
+document.querySelectorAll('[data-tv-video], [data-tv-list]').forEach(b=>b.addEventListener('click',()=>playExternal(b)));
 document.querySelectorAll('[data-tv-item]').forEach(b=>b.onclick=()=>load(SCENES.findIndex(x=>x.id===b.dataset.tvItem)));
+document.querySelectorAll('[data-tv-filter]').forEach(b=>b.addEventListener('click',()=>{
+ const f=b.dataset.tvFilter;
+ document.querySelectorAll('[data-tv-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+ document.querySelectorAll('[data-tv-cat]').forEach(x=>x.hidden=!(f==='all'||(f==='daheeh'?x.dataset.source===f:x.dataset.tvCat.split(' ').includes(f))));
+}));
 // TV keyboard remote: Space = mute/unmute, F = fullscreen, Esc = exit fullscreen.
 let tvMuted=false;
 function youtubeCommand(func,args=[]){
  if(!embed||embed.hidden||!embed.contentWindow)return;
- try{embed.contentWindow.postMessage(JSON.stringify({event:'command',func,args}),'*')}catch(e){}
+ try{embed.contentWindow.postMessage(JSON.stringify({event:'command',func,args}),new URL(embed.src).origin)}catch(e){}
 }
 function setTvMuted(muted){
  tvMuted=!!muted;
- const ra=window.LuxDotRadio?.audio;
+ const ra=radioApi()?.audio;
  if(ra)ra.muted=tvMuted;
- if(mawlidMode)youtubeCommand(tvMuted?'mute':'unMute');
+ if(externalMode)youtubeCommand(tvMuted?'mute':'unMute');
  const note=document.getElementById('tvAudioNote');
  if(note)note.dataset.keyboardMute=tvMuted?'1':'0';
 }
-function isTypingTarget(el){return !!el&&(el.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName));}
+function isTypingTarget(el){return !!el&&(el.isContentEditable||/^(INPUT|TEXTAREA|SELECT|BUTTON|A)$/.test(el.tagName));}
 document.addEventListener('keydown',e=>{
  if(isTypingTarget(e.target))return;
  if(e.code==='Space'){
@@ -109,9 +153,10 @@ document.addEventListener('keydown',e=>{
  }
 });
 document.addEventListener('luxdotradio',e=>{
- const s=e.detail||{},el=document.getElementById('tvRadioNow');if(el&&s.track)el.textContent=`إذاعة نقطة نور · ${s.track.title} · ${s.track.artist}`;
+ const s=e.detail||{},el=document.getElementById('tvRadioNow');if(externalMode&&s.listening){load(i);}if(el&&s.track)el.textContent=`إذاعة نقطة نور · ${s.track.title} · ${s.track.artist}`;
  const key=(s.track?.id||'');if(key!==lastAudio){lastAudio=key;if(Date.now()-sceneStarted>=MIN_SCENE_MS)syncToRadio(false)}
 });
 load(i);setTimeout(()=>syncToRadio(false),700);
+try{if(window.top!==window&&window.top.location.origin===location.origin)window.top.document.addEventListener('luxdotradio',e=>{if(externalMode&&e.detail?.listening)load(i);else if(!externalMode)document.dispatchEvent(new CustomEvent('luxdotradio',{detail:e.detail}))});}catch(e){}
 window.LuxDotTV={SCENES,PLANNED,load,syncToRadio};
 })();
