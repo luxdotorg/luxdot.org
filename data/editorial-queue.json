@@ -1,0 +1,343 @@
+{
+  "schema": "luxdot.editorial.kaizen.v1",
+  "updated": "2026-12-18",
+  "scope": "Practice and value dossiers only, excludes the separate cross-domain queue. Status derived from indexed dossier status.",
+  "wip_policy": {
+    "substantial_reviews_proposed_max": 2,
+    "measurement_status": "No real cycle-time measurements collected yet."
+  },
+  "practice": [
+    {
+      "code": "SM01",
+      "path": "praxis-kaizen.html",
+      "state": "source-reviewed",
+      "next": "revisit sources and depth"
+    },
+    {
+      "code": "SM02",
+      "path": "praxis-five-s.html",
+      "state": "source-reviewed",
+      "next": "revisit sources and depth"
+    },
+    {
+      "code": "SM03",
+      "path": "praxis-feng-shui.html",
+      "state": "source-reviewed",
+      "next": "revisit sources and depth"
+    },
+    {
+      "code": "SM04",
+      "path": "praxis-pdca.html",
+      "state": "source-reviewed",
+      "next": "revisit sources and depth"
+    },
+    {
+      "code": "SM05",
+      "path": "praxis-kanban.html",
+      "state": "source-reviewed",
+      "next": "revisit sources and depth"
+    },
+    {
+      "code": "SM06",
+      "path": "praxis-kintsugi.html",
+      "state": "queued",
+      "next": "expand with independent sources, evidence and licensed media"
+    },
+    {
+      "code": "SM07",
+      "path": "praxis-wabi-sabi.html",
+      "state": "queued",
+      "next": "expand with independent sources, evidence and licensed media"
+    },
+    {
+      "code": "SM08",
+      "path": "praxis-mottainai.html",
+      "state": "queued",
+      "next": "expand with independent sources, evidence and licensed media"
+    },
+    {
+      "code": "SM09",
+      "path": "praxis-ikigai.html",
+      "state": "queued",
+      "next": "expand with independent sources, evidence and licensed media"
+    },
+    {
+      "code": "SM10",
+      "path": "praxis-qigong.html",
+      "state": "queued",
+      "next": "expand with independent sources, evidence and licensed media"
+    },
+    {
+      "code": "SM11",
+      "path": "praxis-tai-chi.html",
+      "state": "queued",
+      "next": "expand with independent sources, evidence and licensed media"
+    },
+    {
+      "code": "SM12",
+      "path": "praxis-vastu-shastra.html",
+      "state": "queued",
+      "next": "expand with independent sources, evidence and licensed media"
+    },
+    {
+      "code": "SM13",
+      "path": "praxis-yoga.html",
+      "state": "queued",
+      "next": "expand with independent sources, evidence and licensed media"
+    },
+    {
+      "code": "SM14",
+      "path": "praxis-prana-and-chakras.html",
+      "state": "queued",
+      "next": "expand with independent sources, evidence and licensed media"
+    },
+    {
+      "code": "SM15",
+      "path": "praxis-karma.html",
+      "state": "queued",
+      "next": "expand with independent sources, evidence and licensed media"
+    },
+    {
+      "code": "SM16",
+      "path": "praxis-mandala-and-yantra.html",
+      "state": "queued",
+      "next": "expand with independent sources, evidence and licensed media"
+    },
+    {
+      "code": "SM17",
+      "path": "praxis-mindfulness.html",
+      "state": "queued",
+      "next": "expand with independent sources, evidence and licensed media"
+    },
+    {
+      "code": "SM18",
+      "path": "praxis-mantra-chant.html",
+      "state": "queued",
+      "next": "expand with independent sources, evidence and licensed media"
+    },
+    {
+      "code": "SM19",
+      "path": "praxis-dhikr.html",
+      "state": "queued",
+      "next": "expand with independent sources, evidence and licensed media"
+    },
+    {
+      "code": "SM20",
+      "path": "praxis-muraqabah-and-muhasabah.html",
+      "state": "queued",
+      "next": "expand with independent sources, evidence and licensed media"
+    },
+    {
+      "code": "SM21",
+      "path": "praxis-sabbath-shabbat.html",
+      "state": "queued",
+      "next": "expand with independent sources, evidence and licensed media"
+    },
+    {
+      "code": "SM22",
+      "path": "praxis-lectio-divina.html",
+      "state": "queued",
+      "next": "expand with independent sources, evidence and licensed media"
+    },
+    {
+      "code": "SM23",
+      "path": "praxis-stoic-practice.html",
+      "state": "queued",
+      "next": "expand with independent sources, evidence and licensed media"
+    },
+    {
+      "code": "SM24",
+      "path": "praxis-ubuntu.html",
+      "state": "queued",
+      "next": "expand with independent sources, evidence and licensed media"
+    },
+    {
+      "code": "SM25",
+      "path": "praxis-buen-vivir.html",
+      "state": "queued",
+      "next": "expand with independent sources, evidence and licensed media"
+    },
+    {
+      "code": "SM26",
+      "path": "praxis-hygge.html",
+      "state": "queued",
+      "next": "expand with independent sources, evidence and licensed media"
+    },
+    {
+      "code": "SM27",
+      "path": "praxis-lagom.html",
+      "state": "queued",
+      "next": "expand with independent sources, evidence and licensed media"
+    },
+    {
+      "code": "SM28",
+      "path": "praxis-law-of-attraction-the-secret.html",
+      "state": "queued",
+      "next": "expand with independent sources, evidence and licensed media"
+    },
+    {
+      "code": "SM29",
+      "path": "praxis-reiki.html",
+      "state": "queued",
+      "next": "expand with independent sources, evidence and licensed media"
+    },
+    {
+      "code": "SM30",
+      "path": "praxis-pyramid-power.html",
+      "state": "queued",
+      "next": "expand with independent sources, evidence and licensed media"
+    },
+    {
+      "code": "SM31",
+      "path": "praxis-sacred-geometry.html",
+      "state": "queued",
+      "next": "expand with independent sources, evidence and licensed media"
+    }
+  ],
+  "values": [
+    {
+      "code": "FV01",
+      "path": "value-dignity.html",
+      "state": "concept-reviewed-v1",
+      "next": "deeper comparative cultural research, evidence and relevant media"
+    },
+    {
+      "code": "FV02",
+      "path": "value-truth.html",
+      "state": "concept-reviewed-v1",
+      "next": "deeper comparative cultural research, evidence and relevant media"
+    },
+    {
+      "code": "FV03",
+      "path": "value-compassion.html",
+      "state": "concept-reviewed-v1",
+      "next": "deeper comparative cultural research, evidence and relevant media"
+    },
+    {
+      "code": "FV04",
+      "path": "value-justice.html",
+      "state": "concept-reviewed-v1",
+      "next": "deeper comparative cultural research, evidence and relevant media"
+    },
+    {
+      "code": "FV05",
+      "path": "value-freedom.html",
+      "state": "concept-reviewed-v1",
+      "next": "deeper comparative cultural research, evidence and relevant media"
+    },
+    {
+      "code": "FV06",
+      "path": "value-responsibility.html",
+      "state": "concept-reviewed-v1",
+      "next": "deeper comparative cultural research, evidence and relevant media"
+    },
+    {
+      "code": "FV07",
+      "path": "value-courage.html",
+      "state": "concept-reviewed-v1",
+      "next": "deeper comparative cultural research, evidence and relevant media"
+    },
+    {
+      "code": "FV08",
+      "path": "value-wisdom.html",
+      "state": "concept-reviewed-v1",
+      "next": "deeper comparative cultural research, evidence and relevant media"
+    },
+    {
+      "code": "FV09",
+      "path": "value-integrity.html",
+      "state": "concept-reviewed-v1",
+      "next": "deeper comparative cultural research, evidence and relevant media"
+    },
+    {
+      "code": "FV10",
+      "path": "value-humility.html",
+      "state": "concept-reviewed-v1",
+      "next": "deeper comparative cultural research, evidence and relevant media"
+    },
+    {
+      "code": "FV11",
+      "path": "value-solidarity.html",
+      "state": "concept-reviewed-v1",
+      "next": "deeper comparative cultural research, evidence and relevant media"
+    },
+    {
+      "code": "FV12",
+      "path": "value-hospitality.html",
+      "state": "concept-reviewed-v1",
+      "next": "deeper comparative cultural research, evidence and relevant media"
+    },
+    {
+      "code": "FV13",
+      "path": "value-beneficence.html",
+      "state": "concept-reviewed-v1",
+      "next": "deeper comparative cultural research, evidence and relevant media"
+    },
+    {
+      "code": "FV14",
+      "path": "value-loyalty.html",
+      "state": "concept-reviewed-v1",
+      "next": "deeper comparative cultural research, evidence and relevant media"
+    },
+    {
+      "code": "FV15",
+      "path": "value-tolerance.html",
+      "state": "concept-reviewed-v1",
+      "next": "deeper comparative cultural research, evidence and relevant media"
+    },
+    {
+      "code": "FV16",
+      "path": "value-peace.html",
+      "state": "concept-reviewed-v1",
+      "next": "deeper comparative cultural research, evidence and relevant media"
+    },
+    {
+      "code": "FV17",
+      "path": "value-repair.html",
+      "state": "concept-reviewed-v1",
+      "next": "deeper comparative cultural research, evidence and relevant media"
+    },
+    {
+      "code": "FV18",
+      "path": "value-curiosity.html",
+      "state": "concept-reviewed-v1",
+      "next": "deeper comparative cultural research, evidence and relevant media"
+    },
+    {
+      "code": "FV19",
+      "path": "value-creativity.html",
+      "state": "concept-reviewed-v1",
+      "next": "deeper comparative cultural research, evidence and relevant media"
+    },
+    {
+      "code": "FV20",
+      "path": "value-precision.html",
+      "state": "concept-reviewed-v1",
+      "next": "deeper comparative cultural research, evidence and relevant media"
+    },
+    {
+      "code": "FV21",
+      "path": "value-care.html",
+      "state": "concept-reviewed-v1",
+      "next": "deeper comparative cultural research, evidence and relevant media"
+    },
+    {
+      "code": "FV22",
+      "path": "value-sustainability.html",
+      "state": "concept-reviewed-v1",
+      "next": "deeper comparative cultural research, evidence and relevant media"
+    },
+    {
+      "code": "FV23",
+      "path": "value-beauty.html",
+      "state": "concept-reviewed-v1",
+      "next": "deeper comparative cultural research, evidence and relevant media"
+    },
+    {
+      "code": "FV24",
+      "path": "value-hope.html",
+      "state": "concept-reviewed-v1",
+      "next": "deeper comparative cultural research, evidence and relevant media"
+    }
+  ]
+}

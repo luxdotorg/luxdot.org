@@ -40,3 +40,6 @@ SS04 expands SS00 with draft, not authorized or launched protocols for the nine 
 
 ## SP01 Praxis atlas — 2026-12-18
 Preserve the existing SP01 index. Add the SM (Methods & practices) prefix under Society and allocate SM01–SM31 as permanent canonical pages. SM01 Kaizen, SM02 5S, SM03 Feng Shui are source-reviewed expanded dossiers. SM04 PDCA, SM05 Kanban and SM06–SM31 retain explicitly unverified foundational atlas excerpts until individual expansion. No previous LKI assignment changes.
+
+## FM09 Living Values — 2026-12-18
+Keep FM09 as the existing parent. FV (Philosophy / Human values) assigns FV01–FV24 to the existing 24 values in original atlas order. The first conceptual reviews use source-informed definitions, reference context, observable behavior, boundaries and application examples; they are not complete cross-cultural histories or rankings of people. Links to SM practice dossiers suggest methodological connections, not causal findings. All original assignments remain unchanged.
