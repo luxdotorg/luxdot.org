@@ -84,4 +84,4 @@ try{
 })();
 
 /* SLS v0.2 – shared site-wide loading, guarded against duplicate inclusion. */
-(()=>{const p=location.pathname.replace(/\/+$/,"");if(!p||/\/(?:index|player-shell)(?:\.html)?$/i.test(p)||window.__luxdotSLSLoader)return;window.__luxdotSLSLoader=true;const s=document.createElement("script");s.src="/luxdot-sls-spectrum.js?v=20261218gkb1";s.defer=true;s.dataset.luxSls="1";document.head.append(s)})();
+(()=>{const p=location.pathname.replace(/\/+$/,"");if(!p||/\/(?:index|player-shell)(?:\.html)?$/i.test(p)||window.__luxdotSLSLoader)return;window.__luxdotSLSLoader=true;const s=document.createElement("script");s.src="/luxdot-sls-spectrum.js?v=20261218cmp1";s.defer=true;s.dataset.luxSls="1";document.head.append(s)})();

@@ -464,6 +464,173 @@
         "gothic-architecture.html",
         "savior-atlas.html"
       ]
+    },
+    {
+      "path": "shaam-breda-comparative-study.html",
+      "code": "HA09",
+      "ar": "الشام وشام وبريدا — الدراسة المقارنة",
+      "en": "Bilad al-Sham, Chaam & Breda — Comparative Study",
+      "summary": "دراسة نقدية متعددة التخصصات: 15 سؤالاً، لكل سؤال فرضية وأدلة مؤيدة ومعارضة وبدائل ونتيجة قابلة للمراجعة.",
+      "summaryen": "Interdisciplinary critical study: 15 questions, each with a hypothesis, supporting and contrary evidence, alternatives and a reviewable conclusion.",
+      "domains": [
+        "history",
+        "linguistics",
+        "religion",
+        "geography",
+        "archive",
+        "philosophy"
+      ],
+      "confidence": "B",
+      "sections": [
+        [
+          "هل شام الهولندية هي بلاد الشام التاريخية؟",
+          "Is Dutch Chaam the historical Bilad al-Sham?",
+          "الثقة عالية في الفصل الجغرافي والتاريخي، ولا دليل على الهوية أو القرابة الاشتقاقية. لإعادة فتح الملف: نص قديم مؤرخ يربط الاسمين ومسار صوتي تاريخي منتظم.",
+          "High confidence in historical and geographic distinction; identity and etymological kinship are unsupported. Reopen with a dated linking text and regular historical sound correspondences."
+        ],
+        [
+          "المنارة البيضاء وبرج بريدا",
+          "White minaret and Breda tower",
+          "الأدلة المتاحة تعارض مطابقة برج بريدا بالمنارة. معيار المراجعة: شاهد نصي أقدم، موثق السند والتاريخ، يذكر موضعاً آخر؛ لا تكفي صورة برج.",
+          "Available evidence contradicts the identification. Revisit only with independently dated textual witnesses locating it elsewhere; an image of a tower is insufficient."
+        ],
+        [
+          "سورة الروم والأراضي المنخفضة",
+          "Qur’an 30 and the Low Countries",
+          "الاحتمال الدلالي موجود، لكن التعريف بهولندا لا تدعمه القرائن؛ الثقة عالية في التفسير السياقي العام، مع بقاء موقع المعركة الدقيق موضع نقاش.",
+          "Lexical ambiguity exists, but identifying the Netherlands is unsupported; high confidence in the broad historical context, while the precise battle location remains debated."
+        ],
+        [
+          "المشيح والمسيح والمهدي: تشابه أم تطابق؟",
+          "Messiah, Christ and Mahdi: analogy or identity?",
+          "المقارنة الموضوعية مدعومة؛ وحدة الشخصية أو تحقق التوقعات في شخص معاصر غير مثبتة. لا تستنتج هوية أو مكاناً أو موعداً من تشابه عام.",
+          "The thematic comparison is supported; one identity or a modern fulfilment is not established. General similarity identifies no person, place or date."
+        ],
+        [
+          "كثافة الرعاية في محيط شام وبريدا",
+          "Density of care around Chaam and Breda",
+          "بحث تجريبي مفتوح لا نتيجة مثبتة. ثبّت حدود الدائرة والفئات قبل الجرد، قارن الكثافة لكل عشرة آلاف نسمة بمناطق مماثلة؛ وحتى إن ثبت الفرق فهو اجتماعي لا نبوي.",
+          "Open empirical study, not a result. Fix the area and categories before counting; compare facilities per 10,000 residents with matched regions. A difference would be social evidence, not prophetic evidence."
+        ],
+        [
+          "ناساو والمدافن والحق الملكي",
+          "Nassau burials and royal status",
+          "الثقة عالية في اتصال بريدا التاريخي بناساو؛ لا نتيجة بشأن مكانة أو نسب أشخاص آخرين. تحقق من جرد القبور والنقوش والسجلات المدنية جيلًا بعد جيل.",
+          "High confidence in historical Nassau connections; no inference about other individuals’ status or descent. Use burial registers, inscriptions and civil records generation by generation."
+        ],
+        [
+          "القط بولّيكه وحروف الأجراس",
+          "Polleke and bell inscriptions",
+          "حقيقة القط موثقة؛ معنى النقوش وسبب وجود القط مفتوحان. سجّل موضع القط وتقرير اكتشافه، تاريخ الجرس والجهة المصبوبة والصورة الأصلية قبل التأويل.",
+          "The cat is documented; inscription interpretation and the reason for the cat’s presence remain open. Record provenance, find report, bell date, casting side and original photographs before interpretation."
+        ],
+        [
+          "97 متر: قصد عددي وقانون ارتفاع؟",
+          "97 metres: intended number and height law?",
+          "ارتفاع البرج والسياسة الحديثة موثقان. أصل الرقم الهندسي وقصد رمزي محدد ومن صاغ أول معيار تاريخي أسئلة أرشيفية؛ لا دليل عددي مستقل.",
+          "Height and modern policy are documented. Original design units, specific symbolic intent and the first historical height benchmark remain archival questions; no independent numerical evidence."
+        ],
+        [
+          "97 والمسلات المصرية: مقارنة القياس",
+          "97 and Egyptian obelisks: measurement comparison",
+          "المطابقة بالمتر مرفوضة. المقارنة العددية صالحة كمثال منهجي، لا كبرهان اتصال تاريخي. مصدر التطابق في الدفتر غير معلوم؛ لا نفترض أنه قصد القدم.",
+          "The metric match is rejected. Numerical comparison is pedagogically useful, not proof of contact. The notebook’s source for the claimed match is unknown; we do not assume it meant feet."
+        ],
+        [
+          "العجلة الحمراء بين الطقس والتوقعات",
+          "Red heifer: ritual and expectation",
+          "النص والنقل موثقان، أما الأهلية وإجراء الطقس والتفسير الأخروي فتُدرس كل على حدة. لا توقع تاريخاً أو تربطها بأشخاص من خلال مصادفات.",
+          "Text and shipment are documented. Eligibility, ritual performance and eschatological interpretation require separate study. No date or personal identity is inferred from coincidences."
+        ],
+        [
+          "البيسون الأبيض وتراث لاكوتا",
+          "White bison and Lakota tradition",
+          "الثقة عالية في واقعة الولادة ووجود تقليد موثق؛ لا دليل على حدث نبوي عابر للأديان. استعمل مصادر يرويها أهل التقليد، لا إعادة توظيفها كإشارات شخصية.",
+          "High confidence in the birth and documented tradition; no evidence of cross-religious prophetic fulfilment. Prioritise accounts by tradition holders rather than personal sign readings."
+        ],
+        [
+          "راتو عادل والملك العادل",
+          "Ratu Adil and the just ruler",
+          "المقارنة الثقافية مشروع موثق؛ فرضية التطابق الشخصي أو الزمن المشترك غير مدعومة. مطلوب فهرس نسخ جاوية ومصادر باحثين محليين.",
+          "Cultural comparison is warranted; identical person or timing is unsupported. Catalogue Javanese versions and scholarship by local researchers."
+        ],
+        [
+          "كتاب التغيرات ولايبنتز: اتصال موثق وحدوده",
+          "I Ching and Leibniz: a documented contact and its limits",
+          "صلة بنيوية وتاريخية مثبتة جيداً. هذه نموذج إيجابي لمعيار الاتصال: وثيقة مؤرخة وتسلسل زمني مستقل، مع تحديد ما لا تثبته.",
+          "The structural and historical link is well supported. This is a positive control for transmission: dated documentation and independent chronology, with clear limits."
+        ],
+        [
+          "النصوص والرؤى والحركات الحديثة",
+          "Prophetic texts, visions and modern movements",
+          "الأشخاص والمؤلفات موضوعات تاريخية، أما الدقة التنبؤية فتحتاج اختباراً معمى ومسبق التسجيل يشمل النجاحات والإخفاقات. لا دليل على قدرة خارقة أو نبوءة جامعة.",
+          "People and works are historical topics; predictive accuracy requires blinded, preregistered tests including hits and misses. No extraordinary ability or common prophecy is established."
+        ],
+        [
+          "وعد بلفور والحركات المسيحية المؤيدة لإسرائيل",
+          "Balfour and Christian pro-Israel movements",
+          "التواريخ والمؤسسات موثقة، والعلاقات السببية تظل سؤالاً تاريخياً محدداً. افصل وثائق الدولة ومواقف المنظمات عن ادعاءات التحقق النبوي.",
+          "Dates and organisations are documented; individual causal connections remain historical questions. Separate state records and organisational positions from prophecy fulfilment."
+        ]
+      ],
+      "sources": [
+        "arabi",
+        "balfour",
+        "bourg",
+        "bukh",
+        "burial",
+        "cambe",
+        "cambe2",
+        "cayce",
+        "caycecrit",
+        "cbs",
+        "cbsmap",
+        "cufi",
+        "delft",
+        "egypt",
+        "gilde",
+        "heifers",
+        "heritage",
+        "iching",
+        "iranica",
+        "israel1948",
+        "java",
+        "lakota",
+        "lateran",
+        "leibniz",
+        "maa",
+        "mahdi",
+        "map",
+        "met",
+        "mo",
+        "moon",
+        "muslim",
+        "nost",
+        "nt",
+        "numbers19",
+        "oxford",
+        "policy",
+        "policy2",
+        "polleke",
+        "q30",
+        "q4",
+        "rce",
+        "reg",
+        "royal",
+        "sham",
+        "tabari",
+        "tirm",
+        "white"
+      ],
+      "extra": "",
+      "connections": [
+        "grote-kerk-breda.html",
+        "shaam-chaam-textual-review.html",
+        "savior-atlas.html",
+        "messianic-method-comparison.html",
+        "sacred-verticality-atlas.html",
+        "shaam-brabant-network.html"
+      ]
     }
   ],
   "sources": {
@@ -618,6 +785,86 @@
     "iching": [
       "Library of Congress · Bouvet–Leibniz hexagrams, 1701",
       "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/21/75/87/17/2021758717/2021758717.pdf#page=201"
+    ],
+    "map": [
+      "Mapcarta · Chaam village, southeast of Breda",
+      "https://mapcarta.com/17861616"
+    ],
+    "cbs": [
+      "CBS · Wijk- en buurtstatistieken",
+      "https://www.cbs.nl/nl-nl/dossier/nederland-regionaal/wijk-en-buurtstatistieken"
+    ],
+    "cbsmap": [
+      "CBS · Wijk- en buurtkaart 2026",
+      "https://www.cbs.nl/nl-nl/dossier/nederland-regionaal/geografische-data/wijk-en-buurtkaart-2026"
+    ],
+    "mo": [
+      "Maimonides · Mishneh Torah, Kings and Wars 11:3–4",
+      "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.11.3-4?lang=en"
+    ],
+    "nt": [
+      "New Testament · Matthew 24 and Acts 1",
+      "https://www.biblegateway.com/passage/?search=Mat+24-25%3BActs+1%3A1-12&version=NIV"
+    ],
+    "q4": [
+      "Qur’an · 4:157–159",
+      "https://legacy.quran.com/4/157-160"
+    ],
+    "mahdi": [
+      "Sunan Abi Dawud · Kitab al-Mahdi 4284",
+      "https://sunnah.com/abudawud:4284"
+    ],
+    "iranica": [
+      "Encyclopaedia Iranica · The concept of Mahdi in Sunni Islam",
+      "https://www.iranicaonline.org/articles/islam-in-iran-vi-the-concept-of-mahdi-in-sunni-islam/"
+    ],
+    "oxford": [
+      "Rebekka Voss · Messianic Thought and Movements (Oxford Bibliographies)",
+      "https://academic.oup.com/reference/62376/reference-article-abstract/554965770"
+    ],
+    "java": [
+      "Brill · Adam Knobler, Prester John, the Ten Tribes, and the Raja Rum",
+      "https://brill.com/edcollchap-oa/book/9789004335066/B9789004335066_008.pdf#page=14"
+    ],
+    "lakota": [
+      "Smithsonian NMAI · White Buffalo Calf Woman, John Lame Deer (1967)",
+      "https://americanindian.si.edu/nk360/plains-belonging/pdf/Plains_Question1_OcetiSakowin_WhiteBuffaloLameDeer_Excerpt.pdf"
+    ],
+    "leibniz": [
+      "David Singmaster · An historical tour of binary and tours, Cambridge University Press",
+      "https://www.cambridge.org/core/books/abs/games-of-no-chance-5/an-historical-tour-of-binary-and-tours/9806AAA62FA3B0A086C492EC697A2AC4"
+    ],
+    "maa": [
+      "Mathematical Association of America · Leibniz and binary numbers",
+      "https://old.maa.org/press/periodicals/convergence/russian-multiplication-microprocessors-and-leibniz"
+    ],
+    "cufi": [
+      "CUFI · John Hagee, official organisational biography",
+      "https://cufi.org/leadership/pastor-john-hagee/"
+    ],
+    "moon": [
+      "Yonhap · Unification Church founder dies, 3 September 2012",
+      "https://en.yna.co.kr/view/AEN20120903000351315"
+    ],
+    "nost": [
+      "SAGE Encyclopedia of Time · Nostradamus (1503–1566)",
+      "https://sk.sagepub.com/ency/edvol/embed/time/chpt/nostradamus-1503-1566"
+    ],
+    "arabi": [
+      "Stanford Encyclopedia of Philosophy · Ibn ‘Arabī",
+      "https://plato.stanford.edu/entries/ibn-arabi/"
+    ],
+    "cayce": [
+      "Edgar Cayce Foundation · Archivist’s FAQs (institutional perspective)",
+      "https://content.edgarcayce.org/about-us/blog/blog-posts/foundation-faqs-and-answers-from-the-edgar-cayce-foundation-archivist/"
+    ],
+    "caycecrit": [
+      "Skeptical Inquirer · Edgar Cayce, critical review",
+      "https://skepticalinquirer.org/wp-content/uploads/sites/29/2019/03/Issue-01-17.pdf#page=33"
+    ],
+    "heritage": [
+      "Erfgoedweb Breda · Grote Kerk is monument van de maand",
+      "https://erfgoed.breda.nl/nieuws/grote-kerk-is-monument-van-de-maand"
     ]
   }
 }
