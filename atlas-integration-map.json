@@ -1,0 +1,1128 @@
+{
+  "phi-01.html": {
+    "title": [
+      "تاريخ الفلسفة",
+      "History of philosophy"
+    ],
+    "desc": "الفلسفة ليست سلسلة أوروبية واحدة. نقرأ الفكر اليوناني والهندي والصيني والإسلامي واليهودي والمسيحي والإفريقي مع مراعاة زمن النص واللغة وانتقال الأفكار. قد تتشابه الأسئلة دون اتصال تاريخي مباشر.",
+    "code": "FL01",
+    "domains": [
+      "philosophy",
+      "society"
+    ],
+    "links": [
+      "philosophy-atlas.html",
+      "history-galaxy.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 3,
+    "sections": [
+      [
+        "مدخل معرفي",
+        "Reading brief",
+        "الفلسفة ليست سلسلة أوروبية واحدة. نقرأ الفكر اليوناني والهندي والصيني والإسلامي واليهودي والمسيحي والإفريقي مع مراعاة زمن النص واللغة وانتقال الأفكار. قد تتشابه الأسئلة دون اتصال تاريخي مباشر.",
+        "Philosophy is not a single European lineage. Read Greek, Indian, Chinese, Islamic, Jewish, Christian and African traditions in their historical and linguistic context; similar questions need not imply direct transmission."
+      ],
+      [
+        "تطبيق لوكسدوت",
+        "LuxDot inquiry",
+        "قارن مفهوم الفضيلة لدى أرسطو وكونفوشيوس قبل افتراض تطابقهما.",
+        "Compare Aristotle and Confucius on virtue before assuming equivalence."
+      ]
+    ],
+    "cluster": "FL00"
+  },
+  "phi-02.html": {
+    "title": [
+      "الوجود والميتافيزيقا",
+      "Metaphysics"
+    ],
+    "desc": "تتناول الميتافيزيقا الوجود والماهية والهوية والضرورة والإمكان. تختلف النظريات في تفسير الموجودات وطبيعة الواقع؛ ويجب تمييز الادعاء الميتافيزيقي عن المسألة الفيزيائية التجريبية.",
+    "code": "FL02",
+    "domains": [
+      "philosophy",
+      "society"
+    ],
+    "links": [
+      "philosophy-atlas.html",
+      "luxdot-philosophy.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 3,
+    "sections": [
+      [
+        "مدخل معرفي",
+        "Reading brief",
+        "تتناول الميتافيزيقا الوجود والماهية والهوية والضرورة والإمكان. تختلف النظريات في تفسير الموجودات وطبيعة الواقع؛ ويجب تمييز الادعاء الميتافيزيقي عن المسألة الفيزيائية التجريبية.",
+        "Metaphysics studies being, essence, identity, necessity and possibility. Theories differ about what reality contains; metaphysical claims must be distinguished from experimentally testable physics."
+      ],
+      [
+        "تطبيق لوكسدوت",
+        "LuxDot inquiry",
+        "افصل سؤال حقيقة العالم الخارجي عن السؤال التجريبي عن تركيبه.",
+        "Separate the reality of the external world from empirical questions about its composition."
+      ]
+    ],
+    "cluster": "FL00"
+  },
+  "phi-03.html": {
+    "title": [
+      "نظرية المعرفة",
+      "Epistemology"
+    ],
+    "desc": "الصدق والتبرير لا يكفيان دائماً لإزالة دور المصادفة. تدرس العقلانية والتجريبية مصادر المعرفة، بينما تسأل النظريات المعاصرة عن الموثوقية والشهادة والحظ المعرفي. لا تتحول المشاهدة إلى تفسير لمجرد تكرارها.",
+    "code": "FL03",
+    "domains": [
+      "philosophy",
+      "cognition"
+    ],
+    "links": [
+      "philosophy-atlas.html",
+      "extraterrestrial-intelligence-atlas.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 3,
+    "sections": [
+      [
+        "مدخل معرفي",
+        "Reading brief",
+        "الصدق والتبرير لا يكفيان دائماً لإزالة دور المصادفة. تدرس العقلانية والتجريبية مصادر المعرفة، بينما تسأل النظريات المعاصرة عن الموثوقية والشهادة والحظ المعرفي. لا تتحول المشاهدة إلى تفسير لمجرد تكرارها.",
+        "Truth and justification do not always remove epistemic luck. Rationalism and empiricism emphasize different sources; contemporary approaches examine reliability, testimony and luck. Repeated observation is not automatically explanation."
+      ],
+      [
+        "تطبيق لوكسدوت",
+        "LuxDot inquiry",
+        "حلل أي ادعاء إلى ملاحظة ومصدر ودليل وتفسير وبدائل؛ هل المصادر مستقلة؟",
+        "Separate observation, provenance, evidence, interpretation and alternatives; are the sources independent?"
+      ]
+    ],
+    "cluster": "FL00"
+  },
+  "phi-04.html": {
+    "title": [
+      "المنطق والاستدلال",
+      "Logic & reasoning"
+    ],
+    "desc": "الاستنباط الصحيح يضمن النتيجة إذا صحت المقدمات، بينما الاستقراء والاستدلال لأفضل تفسير يعملان بدرجات من القوة. لا تكفي صحة الشكل المنطقي لإثبات صدق المقدمات.",
+    "code": "FL04",
+    "domains": [
+      "philosophy",
+      "society"
+    ],
+    "links": [
+      "philosophy-atlas.html",
+      "laws-principles-atlas.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 3,
+    "sections": [
+      [
+        "مدخل معرفي",
+        "Reading brief",
+        "الاستنباط الصحيح يضمن النتيجة إذا صحت المقدمات، بينما الاستقراء والاستدلال لأفضل تفسير يعملان بدرجات من القوة. لا تكفي صحة الشكل المنطقي لإثبات صدق المقدمات.",
+        "Valid deduction preserves truth if premises are true; induction and inference to the best explanation have degrees of strength. Valid form does not establish true premises."
+      ],
+      [
+        "تطبيق لوكسدوت",
+        "LuxDot inquiry",
+        "اكتب حجة ثم ابحث عن مقدمة خفية أو مثال مضاد أو تفسير أقل افتراضاً.",
+        "Write an argument, then look for a hidden premise, counterexample or less assumption-heavy explanation."
+      ]
+    ],
+    "cluster": "FL00"
+  },
+  "phi-05.html": {
+    "title": [
+      "الأخلاق والقيم",
+      "Ethics & values"
+    ],
+    "desc": "أخلاق الفضيلة تهتم بالشخصية والممارسة، والواجب يركز على الالتزام والمبادئ، والعواقبية على النتائج، وأخلاق الرعاية على العلاقات والاحتياجات. ليست أي منها مجرد معادلة حسابية للخير.",
+    "code": "FL05",
+    "domains": [
+      "philosophy",
+      "society"
+    ],
+    "links": [
+      "philosophy-atlas.html",
+      "values.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 3,
+    "sections": [
+      [
+        "مدخل معرفي",
+        "Reading brief",
+        "أخلاق الفضيلة تهتم بالشخصية والممارسة، والواجب يركز على الالتزام والمبادئ، والعواقبية على النتائج، وأخلاق الرعاية على العلاقات والاحتياجات. ليست أي منها مجرد معادلة حسابية للخير.",
+        "Virtue ethics emphasizes character and practice, deontology duties, consequentialism outcomes, and care ethics relationships and needs. None reduces ethics to a single simple score."
+      ],
+      [
+        "تطبيق لوكسدوت",
+        "LuxDot inquiry",
+        "قارن قراراً واحداً من أربع زوايا مع حفظ الكرامة والآثار الواقعية.",
+        "Compare one decision from four perspectives while preserving dignity and real consequences."
+      ]
+    ],
+    "cluster": "FL00"
+  },
+  "phi-06.html": {
+    "title": [
+      "فلسفة العقل والوعي",
+      "Philosophy of mind"
+    ],
+    "desc": "تبحث فلسفة العقل في الوعي والقصد والإدراك والهوية الشخصية. تختلف المادية والثنائية وغيرها في تفسير العلاقة، بينما يدرس علم الأعصاب الارتباطات والآليات. الارتباط لا يحسم الموقف الميتافيزيقي وحده.",
+    "code": "FL06",
+    "domains": [
+      "philosophy",
+      "cognition"
+    ],
+    "links": [
+      "philosophy-atlas.html",
+      "cos.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 3,
+    "sections": [
+      [
+        "مدخل معرفي",
+        "Reading brief",
+        "تبحث فلسفة العقل في الوعي والقصد والإدراك والهوية الشخصية. تختلف المادية والثنائية وغيرها في تفسير العلاقة، بينما يدرس علم الأعصاب الارتباطات والآليات. الارتباط لا يحسم الموقف الميتافيزيقي وحده.",
+        "Philosophy of mind studies consciousness, intentionality, perception and personal identity. Physicalism, dualism and other views differ; neuroscience studies correlations and mechanisms without alone settling metaphysics."
+      ],
+      [
+        "تطبيق لوكسدوت",
+        "LuxDot inquiry",
+        "ميز وصف التجربة الذاتية عن تفسيرها العصبي وعن الاعتقاد حول الروح.",
+        "Distinguish description of experience from neural explanation and belief about the soul."
+      ]
+    ],
+    "cluster": "FL00"
+  },
+  "phi-07.html": {
+    "title": [
+      "فلسفة الدين",
+      "Philosophy of religion"
+    ],
+    "desc": "ندرس حجج وجود الإله ومشكلة الشر والمعتقد والتجربة الدينية والتأويل. الحجة الفلسفية ليست بديلاً عن النص الديني، ولا يثبت اتفاق الرموز أن الأديان متطابقة.",
+    "code": "FL07",
+    "domains": [
+      "philosophy",
+      "religion"
+    ],
+    "links": [
+      "philosophy-atlas.html",
+      "faith.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 3,
+    "sections": [
+      [
+        "مدخل معرفي",
+        "Reading brief",
+        "ندرس حجج وجود الإله ومشكلة الشر والمعتقد والتجربة الدينية والتأويل. الحجة الفلسفية ليست بديلاً عن النص الديني، ولا يثبت اتفاق الرموز أن الأديان متطابقة.",
+        "Study arguments about God, the problem of evil, belief, experience and interpretation. Philosophical argument is not a substitute for sacred texts, and shared symbols do not prove identical traditions."
+      ],
+      [
+        "تطبيق لوكسدوت",
+        "LuxDot inquiry",
+        "اعرض الحجة بأقوى صيغة ثم اعتراضاً قوياً دون الحكم على كرامة المؤمن أو غير المؤمن.",
+        "Present the strongest version of an argument and a serious objection without judging a person's dignity."
+      ]
+    ],
+    "cluster": "FL00"
+  },
+  "phi-08.html": {
+    "title": [
+      "فلسفة اللغة والرموز",
+      "Philosophy of language"
+    ],
+    "desc": "الدلالة قد تعتمد على المرجع أو الاستعمال أو السياق؛ وتبحث التداولية فيما يفعله الكلام. الرموز لها تاريخ وثقافة ولا ينبغي تفسير التطابق العددي أو الشكلي على أنه اتصال سببي بلا وثيقة.",
+    "code": "FL08",
+    "domains": [
+      "philosophy",
+      "linguistics"
+    ],
+    "links": [
+      "philosophy-atlas.html",
+      "sls-spectrum.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 3,
+    "sections": [
+      [
+        "مدخل معرفي",
+        "Reading brief",
+        "الدلالة قد تعتمد على المرجع أو الاستعمال أو السياق؛ وتبحث التداولية فيما يفعله الكلام. الرموز لها تاريخ وثقافة ولا ينبغي تفسير التطابق العددي أو الشكلي على أنه اتصال سببي بلا وثيقة.",
+        "Meaning can depend on reference, use or context; pragmatics examines what speech does. Symbols have histories and cultures: visual or numerical matches alone do not prove causation."
+      ],
+      [
+        "تطبيق لوكسدوت",
+        "LuxDot inquiry",
+        "تتبع معنى كلمة في ثلاثة نصوص بدلاً من مساواة الترجمة بالتطابق الدلالي.",
+        "Trace a word across three texts rather than equating translation with identical meaning."
+      ]
+    ],
+    "cluster": "FL00"
+  },
+  "phi-09.html": {
+    "title": [
+      "فلسفة العلم",
+      "Philosophy of science"
+    ],
+    "desc": "تختبر المناهج العلمية فرضيات عبر الرصد والتجربة والنمذجة، ويؤكد بوبر قابلية التفنيد، فيما تدرس مناهج أخرى دور التاريخ والنماذج وتراكم الأدلة. النظرية القابلة للاختبار لا تصبح صحيحة بمجرد إمكان اختبارها.",
+    "code": "FL09",
+    "domains": [
+      "philosophy",
+      "science"
+    ],
+    "links": [
+      "philosophy-atlas.html",
+      "science-unknown-frontier.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 3,
+    "sections": [
+      [
+        "مدخل معرفي",
+        "Reading brief",
+        "تختبر المناهج العلمية فرضيات عبر الرصد والتجربة والنمذجة، ويؤكد بوبر قابلية التفنيد، فيما تدرس مناهج أخرى دور التاريخ والنماذج وتراكم الأدلة. النظرية القابلة للاختبار لا تصبح صحيحة بمجرد إمكان اختبارها.",
+        "Science uses observation, experiment and modeling. Popper emphasized falsifiability, while other accounts examine history, paradigms and cumulative evidence. Testability itself does not establish truth."
+      ],
+      [
+        "تطبيق لوكسدوت",
+        "LuxDot inquiry",
+        "حدد مسبقاً ما النتيجة التي ستضعف فرضيتك وما النموذج المنافس.",
+        "Specify in advance what result would weaken your hypothesis and what alternative model competes."
+      ]
+    ],
+    "cluster": "FL00"
+  },
+  "phi-10.html": {
+    "title": [
+      "الفلسفة السياسية والاجتماعية",
+      "Political & social philosophy"
+    ],
+    "desc": "تتناول الفلسفة السياسية شرعية السلطة والحقوق والواجبات وتوزيع الفرص، وتدرس الاجتماعية المؤسسات والعلاقات. تختلف المذاهب في الأولويات وفي معنى العدل ذاته.",
+    "code": "FL10",
+    "domains": [
+      "philosophy",
+      "politics",
+      "society"
+    ],
+    "links": [
+      "philosophy-atlas.html",
+      "human-systems-lab.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 3,
+    "sections": [
+      [
+        "مدخل معرفي",
+        "Reading brief",
+        "تتناول الفلسفة السياسية شرعية السلطة والحقوق والواجبات وتوزيع الفرص، وتدرس الاجتماعية المؤسسات والعلاقات. تختلف المذاهب في الأولويات وفي معنى العدل ذاته.",
+        "Political philosophy addresses legitimacy, rights, duties and distribution; social philosophy focuses on institutions and relationships. Traditions differ about priorities and justice itself."
+      ],
+      [
+        "تطبيق لوكسدوت",
+        "LuxDot inquiry",
+        "ميّز بين وصف نظام اجتماعي والتقييم الأخلاقي له والاقتراح العملي لتحسينه.",
+        "Separate description of a social system, moral evaluation and a proposal to improve it."
+      ]
+    ],
+    "cluster": "FL00"
+  },
+  "phi-11.html": {
+    "title": [
+      "فلسفة الجمال والفن",
+      "Aesthetics"
+    ],
+    "desc": "يبحث علم الجمال في الخبرة الجمالية والذوق والتمثيل والتأويل. لا يعني اختلاف أذواقنا غياب كل حجة نقدية؛ ولا تقتصر قيمة الفن على الزينة أو المحاكاة.",
+    "code": "FL11",
+    "domains": [
+      "philosophy",
+      "arts"
+    ],
+    "links": [
+      "philosophy-atlas.html",
+      "civilization-transformers-atlas.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 3,
+    "sections": [
+      [
+        "مدخل معرفي",
+        "Reading brief",
+        "يبحث علم الجمال في الخبرة الجمالية والذوق والتمثيل والتأويل. لا يعني اختلاف أذواقنا غياب كل حجة نقدية؛ ولا تقتصر قيمة الفن على الزينة أو المحاكاة.",
+        "Aesthetics examines aesthetic experience, taste, representation and interpretation. Differences in taste do not preclude criticism; art is more than ornament or imitation."
+      ],
+      [
+        "تطبيق لوكسدوت",
+        "LuxDot inquiry",
+        "قارن عملاً فنياً من حيث الشكل والسياق والتجربة دون اختزالها في رسالة واحدة.",
+        "Compare an artwork by form, context and experience without reducing it to a single message."
+      ]
+    ],
+    "cluster": "FL00"
+  },
+  "phi-12.html": {
+    "title": [
+      "فلسفة الزمن والمكان",
+      "Space & time"
+    ],
+    "desc": "تبحث الفلسفة في الحاضر والماضي والمستقبل والهوية عبر الزمن؛ وتقدم الفيزياء نماذج كمية لقياس المكان والزمان. السفر عبر الزمن في الخيال ليس برهاناً على إمكانه الهندسي.",
+    "code": "FL12",
+    "domains": [
+      "philosophy",
+      "science"
+    ],
+    "links": [
+      "philosophy-atlas.html",
+      "science-galaxy.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 3,
+    "sections": [
+      [
+        "مدخل معرفي",
+        "Reading brief",
+        "تبحث الفلسفة في الحاضر والماضي والمستقبل والهوية عبر الزمن؛ وتقدم الفيزياء نماذج كمية لقياس المكان والزمان. السفر عبر الزمن في الخيال ليس برهاناً على إمكانه الهندسي.",
+        "Philosophy examines present, past, future and identity over time; physics provides quantitative models of spacetime. Fictional time travel is not evidence that it can be engineered."
+      ],
+      [
+        "تطبيق لوكسدوت",
+        "LuxDot inquiry",
+        "افصل معنى الزمن المعاش عن الزمن المقاس والسفر الزمني الافتراضي.",
+        "Separate lived time, measured time and hypothetical time travel."
+      ]
+    ],
+    "cluster": "FL00"
+  },
+  "phi-13.html": {
+    "title": [
+      "فلسفة التكنولوجيا والذكاء الاصطناعي",
+      "Technology & AI"
+    ],
+    "desc": "التكنولوجيا تغير شروط الفعل والمعرفة والخصوصية. ينبغي التمييز بين أداء نظام ذكاء اصطناعي وبين ادعاء وعيه أو نيته؛ تبقى المسؤولية والمراجعة البشرية أساسية.",
+    "code": "FL13",
+    "domains": [
+      "philosophy",
+      "technology"
+    ],
+    "links": [
+      "philosophy-atlas.html",
+      "human-systems-lab.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 3,
+    "sections": [
+      [
+        "مدخل معرفي",
+        "Reading brief",
+        "التكنولوجيا تغير شروط الفعل والمعرفة والخصوصية. ينبغي التمييز بين أداء نظام ذكاء اصطناعي وبين ادعاء وعيه أو نيته؛ تبقى المسؤولية والمراجعة البشرية أساسية.",
+        "Technology changes the conditions of action, knowledge and privacy. Separate AI performance from claims of consciousness or intention; human accountability and review remain essential."
+      ],
+      [
+        "تطبيق لوكسدوت",
+        "LuxDot inquiry",
+        "وثق البيانات والافتراضات والقرار البشري في كل تطبيق مؤثر.",
+        "Document data, assumptions and accountable human decisions in consequential applications."
+      ]
+    ],
+    "cluster": "FL00"
+  },
+  "phi-14.html": {
+    "title": [
+      "فلسفة الحياة والموت والمعنى",
+      "Meaning & mortality"
+    ],
+    "desc": "تتباين المقاربات الدينية والوجودية والطبيعية في معنى الحياة والموت والسعادة. يمكن دراسة هذه الرؤى دون فرض جواب واحد على الجميع أو تحويل المعاناة إلى حكم على قيمة الإنسان.",
+    "code": "FL14",
+    "domains": [
+      "philosophy",
+      "society"
+    ],
+    "links": [
+      "philosophy-atlas.html",
+      "humanity.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 3,
+    "sections": [
+      [
+        "مدخل معرفي",
+        "Reading brief",
+        "تتباين المقاربات الدينية والوجودية والطبيعية في معنى الحياة والموت والسعادة. يمكن دراسة هذه الرؤى دون فرض جواب واحد على الجميع أو تحويل المعاناة إلى حكم على قيمة الإنسان.",
+        "Religious, existential and naturalistic accounts differ on meaning, death and happiness. Study them without imposing a single answer or reducing human worth to suffering."
+      ],
+      [
+        "تطبيق لوكسدوت",
+        "LuxDot inquiry",
+        "قارن معنى الحياة باعتباره غاية أو علاقة أو عملًا ذا قيمة.",
+        "Compare purpose, relationships and meaningful activity as accounts of meaning."
+      ]
+    ],
+    "cluster": "FL00"
+  },
+  "phi-15.html": {
+    "title": [
+      "الفلسفة التطبيقية ومناهج الحياة",
+      "Applied philosophy"
+    ],
+    "desc": "الحوار السقراطي والشك المنهجي والتوازن التأملي أدوات لتدقيق المعتقد والعمل. الكايزن و5S منهجان عمليان للتحسين والتنظيم لا مدرستان ميتافيزيقيتان؛ يجري تقييم كل أداة وفق وظيفتها وسياقها.",
+    "code": "FL15",
+    "domains": [
+      "philosophy",
+      "society"
+    ],
+    "links": [
+      "philosophy-atlas.html",
+      "praxis.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 3,
+    "sections": [
+      [
+        "مدخل معرفي",
+        "Reading brief",
+        "الحوار السقراطي والشك المنهجي والتوازن التأملي أدوات لتدقيق المعتقد والعمل. الكايزن و5S منهجان عمليان للتحسين والتنظيم لا مدرستان ميتافيزيقيتان؛ يجري تقييم كل أداة وفق وظيفتها وسياقها.",
+        "Socratic dialogue, methodological doubt and reflective equilibrium refine beliefs and action. Kaizen and 5S are practical improvement methods, not metaphysical schools; assess each within its role."
+      ],
+      [
+        "تطبيق لوكسدوت",
+        "LuxDot inquiry",
+        "اختبر تحسيناً صغيراً قابلاً للقياس، ثم راجع نتائجه وحدوده.",
+        "Test a small measurable improvement, then review outcomes and limitations."
+      ]
+    ],
+    "cluster": "FL00"
+  },
+  "phi-16.html": {
+    "title": [
+      "الفلسفة المقارنة",
+      "Comparative philosophy"
+    ],
+    "desc": "المقارنة تبدأ بالسياق واللغة الأصلية والمشكلة التي يحاول النص حلها. التشابه المفاهيمي قد يكون مفيداً لكن لا يثبت الاقتباس أو الوحدة التاريخية. ندرس التقاليد المحلية والمعاصرة جنباً إلى جنب.",
+    "code": "FL16",
+    "domains": [
+      "philosophy",
+      "history"
+    ],
+    "links": [
+      "philosophy-atlas.html",
+      "library.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 3,
+    "sections": [
+      [
+        "مدخل معرفي",
+        "Reading brief",
+        "المقارنة تبدأ بالسياق واللغة الأصلية والمشكلة التي يحاول النص حلها. التشابه المفاهيمي قد يكون مفيداً لكن لا يثبت الاقتباس أو الوحدة التاريخية. ندرس التقاليد المحلية والمعاصرة جنباً إلى جنب.",
+        "Comparison begins with context, original language and the problem a text addresses. Conceptual likeness can be valuable without proving borrowing or historical unity; include local and contemporary traditions."
+      ],
+      [
+        "تطبيق لوكسدوت",
+        "LuxDot inquiry",
+        "كوّن جدولاً للمفهوم والنص والممارسة والتباين بدلاً من الاكتفاء بكلمات متشابهة.",
+        "Build a comparison of concept, text, practice and difference instead of matching words alone."
+      ]
+    ],
+    "cluster": "FL00"
+  },
+  "philosophy-atlas.html": {
+    "title": [
+      "أطلس الفلسفة العالمية",
+      "World Philosophy Atlas"
+    ],
+    "desc": "ستة عشر مساراً و29 مدخلاً للشخصيات والمدارس و24 مفهوماً فلسفياً.",
+    "code": "FL00",
+    "domains": [
+      "philosophy",
+      "cognition",
+      "society"
+    ],
+    "links": [
+      "phi-01.html",
+      "phi-02.html",
+      "phi-03.html",
+      "phi-04.html",
+      "phi-05.html",
+      "phi-06.html",
+      "phi-07.html",
+      "phi-08.html",
+      "phi-09.html",
+      "phi-10.html",
+      "phi-11.html",
+      "phi-12.html",
+      "phi-13.html",
+      "phi-14.html",
+      "phi-15.html",
+      "phi-16.html",
+      "values.html",
+      "praxis.html",
+      "sls-spectrum.html",
+      "sufi-scholar-philosophy-path.html",
+      "extraterrestrial-intelligence-atlas.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 5,
+    "sections": [
+      [
+        "الهدف",
+        "Purpose",
+        "ستة عشر مساراً لتاريخ الفلسفة والوجود والمعرفة والمنطق والأخلاق والفلسفة التطبيقية والمقارنة.",
+        "Sixteen tracks covering history, metaphysics, knowledge, logic, ethics, applied and comparative philosophy."
+      ]
+    ],
+    "cluster": "FL00"
+  },
+  "eti-01.html": {
+    "title": [
+      "الحياة خارج الأرض",
+      "Astrobiology"
+    ],
+    "desc": "يفحص علم الأحياء الفلكي قابلية البيئات للسكن والبصمات الحيوية المحتملة. وجود ماء أو جزيئات عضوية أو كوكب في نطاق صالح للسكن لا يثبت وجود حياة.",
+    "code": "ZX01",
+    "domains": [
+      "astronomy",
+      "science"
+    ],
+    "links": [
+      "extraterrestrial-intelligence-atlas.html",
+      "science-galaxy.html",
+      "philosophy-atlas.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 2,
+    "sections": [
+      [
+        "المعرفة السائدة",
+        "Current understanding",
+        "يفحص علم الأحياء الفلكي قابلية البيئات للسكن والبصمات الحيوية المحتملة. وجود ماء أو جزيئات عضوية أو كوكب في نطاق صالح للسكن لا يثبت وجود حياة.",
+        "Astrobiology studies habitability and potential biosignatures. Water, organics or a planet in a habitable zone do not establish life."
+      ],
+      [
+        "السؤال",
+        "Research question",
+        "أين يمكن أن تنشأ الحياة؟",
+        "Where might life originate?"
+      ]
+    ],
+    "cluster": "ZX00"
+  },
+  "eti-02.html": {
+    "title": [
+      "الكائنات غير البشرية في الروايات",
+      "Reported non-human beings"
+    ],
+    "desc": "الرماديون والنورديون والزواحف والكائنات الحشرية تصنيفات في روايات شعبية وأدب UFO، لا تصنيفات لكائنات ثبت وجودها. نقارن الشهادات بتاريخ الخيال والفلكلور ونبحث عن مصادر مستقلة.",
+    "code": "ZX02",
+    "domains": [
+      "astronomy",
+      "science",
+      "history"
+    ],
+    "links": [
+      "extraterrestrial-intelligence-atlas.html",
+      "extraordinary-claims-lab.html",
+      "philosophy-atlas.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 2,
+    "sections": [
+      [
+        "المعرفة السائدة",
+        "Current understanding",
+        "الرماديون والنورديون والزواحف والكائنات الحشرية تصنيفات في روايات شعبية وأدب UFO، لا تصنيفات لكائنات ثبت وجودها. نقارن الشهادات بتاريخ الخيال والفلكلور ونبحث عن مصادر مستقلة.",
+        "Greys, Nordics, reptilians and mantids are categories in popular UFO narratives, not verified biological taxa. Compare testimony with fiction and folklore and look for independent evidence."
+      ],
+      [
+        "السؤال",
+        "Research question",
+        "من أين جاءت أوصاف الكائنات؟",
+        "Where did the descriptions originate?"
+      ]
+    ],
+    "cluster": "ZX00"
+  },
+  "eti-03.html": {
+    "title": [
+      "الظواهر الجوية المجهولة",
+      "UFO / UAP cases"
+    ],
+    "desc": "تقارير UAP تعني أن هوية ظاهرة لم تحدد بالمعلومات المتاحة؛ لا تعني أنها مركبة غير أرضية. تقرير ناسا 2023 يدعو إلى بيانات أدق ومعايير موحدة ولا يجد دليلاً حاسماً على أصل فضائي.",
+    "code": "ZX03",
+    "domains": [
+      "astronomy",
+      "science"
+    ],
+    "links": [
+      "extraterrestrial-intelligence-atlas.html",
+      "extraordinary-claims-lab.html",
+      "philosophy-atlas.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 2,
+    "sections": [
+      [
+        "المعرفة السائدة",
+        "Current understanding",
+        "تقارير UAP تعني أن هوية ظاهرة لم تحدد بالمعلومات المتاحة؛ لا تعني أنها مركبة غير أرضية. تقرير ناسا 2023 يدعو إلى بيانات أدق ومعايير موحدة ولا يجد دليلاً حاسماً على أصل فضائي.",
+        "UAP describes observations not identified with available information. NASA’s 2023 study calls for better standardized data and finds no conclusive evidence of extraterrestrial origin."
+      ],
+      [
+        "السؤال",
+        "Research question",
+        "كيف نفرق بين جسم لم يُحدد وبين أصل خارج الأرض؟",
+        "How do we distinguish unidentified objects from extraterrestrial origin?"
+      ]
+    ],
+    "cluster": "ZX00"
+  },
+  "eti-04.html": {
+    "title": [
+      "الأرشيف الحكومي",
+      "Government archives"
+    ],
+    "desc": "تقرير AARO التاريخي 2024 لم يجد دليلاً على أن التحقيقات الرسمية أكدت تكنولوجيا خارج الأرض. وجود وثيقة أو جلسة استماع يثبت تسجيل ادعاء أو إجراءً رسمياً، لا صحة كل ما ورد فيها.",
+    "code": "ZX04",
+    "domains": [
+      "astronomy",
+      "science",
+      "archive"
+    ],
+    "links": [
+      "extraterrestrial-intelligence-atlas.html",
+      "research.html",
+      "philosophy-atlas.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 2,
+    "sections": [
+      [
+        "المعرفة السائدة",
+        "Current understanding",
+        "تقرير AARO التاريخي 2024 لم يجد دليلاً على أن التحقيقات الرسمية أكدت تكنولوجيا خارج الأرض. وجود وثيقة أو جلسة استماع يثبت تسجيل ادعاء أو إجراءً رسمياً، لا صحة كل ما ورد فيها.",
+        "AARO’s 2024 historical review found no evidence that official investigations confirmed off-world technology. A released record or hearing documents a claim or official proceeding, not every allegation’s truth."
+      ],
+      [
+        "السؤال",
+        "Research question",
+        "ماذا تقول الوثائق وما لا تقوله؟",
+        "What do the released records actually support?"
+      ]
+    ],
+    "cluster": "ZX00"
+  },
+  "eti-05.html": {
+    "title": [
+      "موسوعة الشخصيات",
+      "People and testimony"
+    ],
+    "desc": "نميز السيرة المهنية عن الادعاء الشخصي. لا تكفي مكانة المتحدث أو شهرة البرنامج لإثبات رواية؛ يقيّم كل دليل بحد ذاته.",
+    "code": "ZX05",
+    "domains": [
+      "astronomy",
+      "science"
+    ],
+    "links": [
+      "extraterrestrial-intelligence-atlas.html",
+      "media-observatory.html",
+      "philosophy-atlas.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 2,
+    "sections": [
+      [
+        "المعرفة السائدة",
+        "Current understanding",
+        "نميز السيرة المهنية عن الادعاء الشخصي. لا تكفي مكانة المتحدث أو شهرة البرنامج لإثبات رواية؛ يقيّم كل دليل بحد ذاته.",
+        "Distinguish professional biography from personal allegation. An individual's credentials or a program’s popularity do not establish a claim; each piece of evidence needs evaluation."
+      ],
+      [
+        "السؤال",
+        "Research question",
+        "ما الفرق بين الباحث والشاهد والمروّج؟",
+        "How do researchers, witnesses and advocates differ?"
+      ]
+    ],
+    "cluster": "ZX00"
+  },
+  "eti-06.html": {
+    "title": [
+      "التكنولوجيا والسفر بين النجوم",
+      "Technology & interstellar travel"
+    ],
+    "desc": "توجد تقنيات فضائية مؤكدة مثل الدفع الصاروخي والأشرعة الشمسية، فيما تظل الكثير من أفكار الدفع بين النجوم نظرية أو هندسياً غير متاحة. لا يثبت وجود العنصر 115 الادعاءات المرتبطة بمركبات مجهولة.",
+    "code": "ZX06",
+    "domains": [
+      "astronomy",
+      "science",
+      "technology"
+    ],
+    "links": [
+      "extraterrestrial-intelligence-atlas.html",
+      "science-unknown-frontier.html",
+      "philosophy-atlas.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 2,
+    "sections": [
+      [
+        "المعرفة السائدة",
+        "Current understanding",
+        "توجد تقنيات فضائية مؤكدة مثل الدفع الصاروخي والأشرعة الشمسية، فيما تظل الكثير من أفكار الدفع بين النجوم نظرية أو هندسياً غير متاحة. لا يثبت وجود العنصر 115 الادعاءات المرتبطة بمركبات مجهولة.",
+        "Rocket propulsion and solar sails are real; many interstellar propulsion ideas remain theoretical or engineering challenges. Element 115's existence does not establish claims about unknown craft."
+      ],
+      [
+        "السؤال",
+        "Research question",
+        "ما الذي تسمح به الفيزياء وما الذي لم يُثبت؟",
+        "What does physics permit and what remains unproven?"
+      ]
+    ],
+    "cluster": "ZX00"
+  },
+  "eti-07.html": {
+    "title": [
+      "الفرضيات المفتوحة",
+      "Open hypotheses"
+    ],
+    "desc": "تسجل الفرضيات مع ادعائها وتنبؤها وشرط تفنيدها. لا ننتقل من احتمال منطقي إلى واقع مثبت، ولا من غياب التفسير إلى تأكيد تفسير خارق.",
+    "code": "ZX07",
+    "domains": [
+      "astronomy",
+      "science",
+      "philosophy"
+    ],
+    "links": [
+      "extraterrestrial-intelligence-atlas.html",
+      "philosophy-atlas.html",
+      "philosophy-atlas.html",
+      "media-observatory.html"
+    ],
+    "status": "hypothesis",
+    "confidence": "D",
+    "sources": 2,
+    "sections": [
+      [
+        "المعرفة السائدة",
+        "Current understanding",
+        "تسجل الفرضيات مع ادعائها وتنبؤها وشرط تفنيدها. لا ننتقل من احتمال منطقي إلى واقع مثبت، ولا من غياب التفسير إلى تأكيد تفسير خارق.",
+        "Record hypotheses along with claims, predictions and falsification criteria. Logical possibility is not proof; unexplained does not mean extraordinary."
+      ],
+      [
+        "السؤال",
+        "Research question",
+        "ما التنبؤ الذي يميز كل فرضية؟",
+        "What prediction distinguishes each hypothesis?"
+      ]
+    ],
+    "cluster": "ZX00"
+  },
+  "eti-08.html": {
+    "title": [
+      "جغرافيا الظواهر الغامضة",
+      "Geography of anomalous reports"
+    ],
+    "desc": "الربط الجغرافي يتيح فحص ظروف الرصد والطقس والمجال الجوي وسياق القصص. شهرة موقع مثل Skinwalker Ranch أو Area 51 لا تثبت وجود كائنات أو قواعد فضائية.",
+    "code": "ZX08",
+    "domains": [
+      "astronomy",
+      "science",
+      "geography"
+    ],
+    "links": [
+      "extraterrestrial-intelligence-atlas.html",
+      "mysterious-islands-atlas.html",
+      "philosophy-atlas.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 2,
+    "sections": [
+      [
+        "المعرفة السائدة",
+        "Current understanding",
+        "الربط الجغرافي يتيح فحص ظروف الرصد والطقس والمجال الجوي وسياق القصص. شهرة موقع مثل Skinwalker Ranch أو Area 51 لا تثبت وجود كائنات أو قواعد فضائية.",
+        "Geography helps test observing conditions, weather, airspace and context. Fame of a site such as Skinwalker Ranch or Area 51 does not demonstrate alien presence or bases."
+      ],
+      [
+        "السؤال",
+        "Research question",
+        "كيف يؤثر المكان في الرصد والتفسير؟",
+        "How does place affect observations?"
+      ]
+    ],
+    "cluster": "ZX00"
+  },
+  "eti-09.html": {
+    "title": [
+      "الآثار ورواد الفضاء القدماء",
+      "Archaeology & ancient astronauts"
+    ],
+    "desc": "تُقرأ الآثار في سياق المواد والأدوات والتقنيات والتأريخ والنصوص الأصلية. الدقة الهندسية لا تكفي لإسناد المبنى إلى الفضائيين؛ نحترم قدرة الحضارات البشرية ونختبر فرضياتها المنافسة.",
+    "code": "ZX09",
+    "domains": [
+      "astronomy",
+      "science",
+      "archaeology",
+      "history"
+    ],
+    "links": [
+      "extraterrestrial-intelligence-atlas.html",
+      "gobekli-tepe.html",
+      "philosophy-atlas.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 2,
+    "sections": [
+      [
+        "المعرفة السائدة",
+        "Current understanding",
+        "تُقرأ الآثار في سياق المواد والأدوات والتقنيات والتأريخ والنصوص الأصلية. الدقة الهندسية لا تكفي لإسناد المبنى إلى الفضائيين؛ نحترم قدرة الحضارات البشرية ونختبر فرضياتها المنافسة.",
+        "Interpret artifacts through materials, tools, techniques, dates and original texts. Engineering precision cannot establish alien builders; respect human ingenuity and test competing accounts."
+      ],
+      [
+        "السؤال",
+        "Research question",
+        "هل الأدلة الأثرية تقتضي تفسيراً غير بشري؟",
+        "Do archaeological findings require a non-human explanation?"
+      ]
+    ],
+    "cluster": "ZX00"
+  },
+  "eti-10.html": {
+    "title": [
+      "الأديان والنصوص السماوية",
+      "Religion & celestial narratives"
+    ],
+    "desc": "الملائكة والجن والنفيليم والمراقبون والفيمانا مفاهيم مختلفة في سياقات دينية متنوعة. نقدم القراءة الأصلية والتقليدية أولاً، ثم نميز إعادة تفسيرها بوصفها تكنولوجيا عن النص نفسه.",
+    "code": "ZX10",
+    "domains": [
+      "astronomy",
+      "science",
+      "religion"
+    ],
+    "links": [
+      "extraterrestrial-intelligence-atlas.html",
+      "faith.html",
+      "philosophy-atlas.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 2,
+    "sections": [
+      [
+        "المعرفة السائدة",
+        "Current understanding",
+        "الملائكة والجن والنفيليم والمراقبون والفيمانا مفاهيم مختلفة في سياقات دينية متنوعة. نقدم القراءة الأصلية والتقليدية أولاً، ثم نميز إعادة تفسيرها بوصفها تكنولوجيا عن النص نفسه.",
+        "Angels, jinn, Nephilim, Watchers and vimanas are distinct concepts in different religious contexts. Read original and traditional interpretations before evaluating modern technological reinterpretations."
+      ],
+      [
+        "السؤال",
+        "Research question",
+        "هل تؤيد النصوص فعلاً فرضية الاتصال؟",
+        "Do the texts actually support a contact hypothesis?"
+      ]
+    ],
+    "cluster": "ZX00"
+  },
+  "eti-11.html": {
+    "title": [
+      "الأساطير والفولكلور",
+      "Mythology & folklore"
+    ],
+    "desc": "تتغير الروايات مع الترجمة والتدوين والتلقي، وقد تنشأ تشابهات دون أصل واحد. نبحث في أول ظهور موثق، والنسخ المتباينة، والسياق الأنثروبولوجي قبل افتراض اتصال قديم.",
+    "code": "ZX11",
+    "domains": [
+      "astronomy",
+      "science",
+      "history"
+    ],
+    "links": [
+      "extraterrestrial-intelligence-atlas.html",
+      "history-galaxy.html",
+      "philosophy-atlas.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 2,
+    "sections": [
+      [
+        "المعرفة السائدة",
+        "Current understanding",
+        "تتغير الروايات مع الترجمة والتدوين والتلقي، وقد تنشأ تشابهات دون أصل واحد. نبحث في أول ظهور موثق، والنسخ المتباينة، والسياق الأنثروبولوجي قبل افتراض اتصال قديم.",
+        "Stories change through translation, recording and reception; resemblance may arise without a shared origin. Examine earliest attestation, variants and anthropological context before inferring contact."
+      ],
+      [
+        "السؤال",
+        "Research question",
+        "كيف تنتقل القصص بين الأجيال والثقافات؟",
+        "How do stories move across generations and cultures?"
+      ]
+    ],
+    "cluster": "ZX00"
+  },
+  "eti-12.html": {
+    "title": [
+      "الاتصال والإشارات",
+      "SETI & contact"
+    ],
+    "desc": "SETI يبحث عن بصمات تكنولوجية قابلة للرصد ويختبر التداخل البشري والمصادر الطبيعية والتكرار. معادلة دريك إطار لتوضيح المجهولات وليست إحصاءً للحضارات؛ ما زال احتمال الحياة الذكية مجهولاً.",
+    "code": "ZX12",
+    "domains": [
+      "astronomy",
+      "science"
+    ],
+    "links": [
+      "extraterrestrial-intelligence-atlas.html",
+      "universal-signals-atlas.html",
+      "philosophy-atlas.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 2,
+    "sections": [
+      [
+        "المعرفة السائدة",
+        "Current understanding",
+        "SETI يبحث عن بصمات تكنولوجية قابلة للرصد ويختبر التداخل البشري والمصادر الطبيعية والتكرار. معادلة دريك إطار لتوضيح المجهولات وليست إحصاءً للحضارات؛ ما زال احتمال الحياة الذكية مجهولاً.",
+        "SETI searches for detectable technosignatures while testing human interference, natural sources and repeatability. The Drake equation structures uncertainties; it is not a census of civilizations."
+      ],
+      [
+        "السؤال",
+        "Research question",
+        "كيف نميز إشارة اصطناعية عن مصدر طبيعي؟",
+        "How can we distinguish artificial signals from natural sources?"
+      ]
+    ],
+    "cluster": "ZX00"
+  },
+  "extraterrestrial-intelligence-atlas.html": {
+    "title": [
+      "عنقود الذكاء خارج الأرض",
+      "Extraterrestrial Intelligence Atlas"
+    ],
+    "desc": "اثنا عشر مساراً من الحياة خارج الأرض إلى الإشارات والوثائق والآثار والفرضيات المفتوحة.",
+    "code": "ZX00",
+    "domains": [
+      "astronomy",
+      "science",
+      "archaeology"
+    ],
+    "links": [
+      "eti-01.html",
+      "eti-02.html",
+      "eti-03.html",
+      "eti-04.html",
+      "eti-05.html",
+      "eti-06.html",
+      "eti-07.html",
+      "eti-08.html",
+      "eti-09.html",
+      "eti-10.html",
+      "eti-11.html",
+      "eti-12.html",
+      "science-galaxy.html",
+      "philosophy-atlas.html",
+      "media-observatory.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 4,
+    "sections": [
+      [
+        "السؤال المركزي",
+        "Central question",
+        "هل نحن وحدنا؟ يدرس العنقود الحياة والذكاء والظواهر دون اعتبار مجهول الهوية دليلاً على زيارة فضائية.",
+        "Are we alone? The cluster studies life, intelligence and phenomena without treating unidentified objects as proof of visitation."
+      ]
+    ],
+    "cluster": "ZX00"
+  },
+  "media-observatory.html": {
+    "title": [
+      "مرصد لوكسدوت الإعلامي والمعرفي",
+      "LuxDot Media Observatory"
+    ],
+    "desc": "فهرس مصادر إعلامية وعلمية مع منهج تصنيف وتحويل المادة إلى أبحاث مترابطة.",
+    "code": "UO00",
+    "domains": [
+      "archive",
+      "cognition",
+      "society"
+    ],
+    "links": [
+      "philosophy-atlas.html",
+      "extraterrestrial-intelligence-atlas.html",
+      "media.html",
+      "hsl-media.html",
+      "savior-atlas.html",
+      "hurufism-fazlallah-nasimi.html"
+    ],
+    "status": "ongoing",
+    "confidence": "E",
+    "sources": 9,
+    "sections": [
+      [
+        "مبدأ المرصد",
+        "Observatory principle",
+        "المصادر الإعلامية للاكتشاف والمصادر الأصلية للتحقق؛ الفهرسة التفصيلية قيد التطوير.",
+        "Media sources are for discovery and original sources for verification; detailed indexing remains in progress."
+      ]
+    ],
+    "cluster": "UO00"
+  }
+}
