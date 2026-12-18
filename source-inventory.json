@@ -4373,62 +4373,174 @@
       "class_suggestion": "Normative primary document"
     },
     {
+      "url": "https://plato.stanford.edu/entries/dignity/",
+      "class_suggestion": "Scholarly reference"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/kant-moral/",
+      "class_suggestion": "Scholarly reference"
+    },
+    {
+      "url": "https://quran.com/en/al-isra/70",
+      "class_suggestion": "Primary religious text (translation)"
+    },
+    {
+      "url": "https://www.biblegateway.com/passage/?search=Genesis+1%3A27%2CGenesis+1%3A31%2CLuke+10%3A25-37%2CGalatians+3%3A26-28%2C2+Corinthians+5%3A18&version=NIV",
+      "class_suggestion": "Primary religious text (translation)"
+    },
+    {
       "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
       "class_suggestion": "Normative primary document"
+    },
+    {
+      "url": "https://www.un.org/en/about-us/udhr/history-of-the-declaration",
+      "class_suggestion": "Institutional historical reference"
     }
   ],
   "value-truth.html": [
     {
+      "url": "https://plato.stanford.edu/entries/truth/",
+      "class_suggestion": "Scholarly reference"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/truth-correspondence/",
+      "class_suggestion": "Scholarly reference"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/truth-coherence/",
+      "class_suggestion": "Scholarly reference"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/truth-pragmatic/",
+      "class_suggestion": "Scholarly reference"
+    },
+    {
+      "url": "https://quran.com/al-hujurat/6",
+      "class_suggestion": "Primary religious text (translation)"
+    },
+    {
       "url": "https://plato.stanford.edu/entries/epistemology/",
-      "class_suggestion": "Scholarly overview"
+      "class_suggestion": "Scholarly reference"
     },
     {
-      "url": "https://plato.stanford.edu/entries/epistemology-virtue/",
-      "class_suggestion": "Scholarly overview"
-    },
-    {
-      "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
-      "class_suggestion": "Normative primary document"
+      "url": "https://www.unesco.org/archives/multimedia/document-5566",
+      "class_suggestion": "Institutional educational resource"
     }
   ],
   "value-compassion.html": [
     {
-      "url": "https://www.icrc.org/en/fundamental-principles",
-      "class_suggestion": "Institutional principles"
+      "url": "https://www.biblegateway.com/passage/?search=Genesis+1%3A27%2CGenesis+1%3A31%2CLuke+10%3A25-37%2CGalatians+3%3A26-28%2C2+Corinthians+5%3A18&version=NIV",
+      "class_suggestion": "Primary religious text (translation)"
     },
     {
-      "url": "https://plato.stanford.edu/entries/ethics-virtue/",
-      "class_suggestion": "Scholarly overview"
+      "url": "https://plato.stanford.edu/entries/ethics-indian-buddhism/",
+      "class_suggestion": "Scholarly reference"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/emotions-chinese/",
+      "class_suggestion": "Scholarly reference"
+    },
+    {
+      "url": "https://www.icrc.org/en/fundamental-principles",
+      "class_suggestion": "Normative primary document"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/empathy/",
+      "class_suggestion": "Scholarly reference"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/altruism/",
+      "class_suggestion": "Scholarly reference"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/364148",
+      "class_suggestion": "Museum catalogue"
+    },
+    {
+      "url": "https://suttacentral.net/snp1.8/en/amaravati?highlight=false&reference=none",
+      "class_suggestion": "Primary religious text (translation)"
     }
   ],
   "value-justice.html": [
     {
       "url": "https://plato.stanford.edu/entries/justice/",
-      "class_suggestion": "Scholarly overview"
+      "class_suggestion": "Scholarly reference"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/justice-distributive/",
+      "class_suggestion": "Scholarly reference"
+    },
+    {
+      "url": "https://www.louvre.fr/en/the-code-of-hammurabi",
+      "class_suggestion": "Museum catalogue"
+    },
+    {
+      "url": "https://www.parliament.uk/magnacarta/",
+      "class_suggestion": "Institutional historical reference"
+    },
+    {
+      "url": "https://quran.com/an-nisa/135",
+      "class_suggestion": "Primary religious text (translation)"
+    },
+    {
+      "url": "https://www.sefaria.org/Deuteronomy.16.18-20?lang=en",
+      "class_suggestion": "Primary religious text (translation)"
     },
     {
       "url": "https://www.un.org/about-us/universal-declaration-of-human-rights",
       "class_suggestion": "Normative primary document"
     },
     {
-      "url": "https://sdgs.un.org/2030agenda",
-      "class_suggestion": "Normative primary document"
+      "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/magna-carta/",
+      "class_suggestion": "Archive record"
     }
   ],
   "value-freedom.html": [
     {
+      "url": "https://plato.stanford.edu/entries/liberty-positive-negative/",
+      "class_suggestion": "Scholarly reference"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/republicanism/",
+      "class_suggestion": "Scholarly reference"
+    },
+    {
+      "url": "https://quran.com/en/al-baqarah/256",
+      "class_suggestion": "Primary religious text (translation)"
+    },
+    {
       "url": "https://www.un.org/about-us/universal-declaration-of-human-rights",
       "class_suggestion": "Normative primary document"
     },
     {
-      "url": "https://www.unesco.org/en/legal-affairs/declaration-principles-tolerance",
-      "class_suggestion": "Normative primary document"
+      "url": "https://www.ohchr.org/sites/default/files/ccpr.pdf",
+      "class_suggestion": "Treaty text"
+    },
+    {
+      "url": "https://www.parliament.uk/magnacarta/",
+      "class_suggestion": "Institutional historical reference"
     }
   ],
   "value-responsibility.html": [
     {
       "url": "https://plato.stanford.edu/entries/moral-responsibility/",
-      "class_suggestion": "Scholarly overview"
+      "class_suggestion": "Scholarly reference"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/moral-responsibility-epistemic/",
+      "class_suggestion": "Scholarly reference"
+    },
+    {
+      "url": "https://quran.com/en/al-anam/164",
+      "class_suggestion": "Primary religious text (translation)"
+    },
+    {
+      "url": "https://www.sefaria.org/Pirkei_Avot.1.14?lang=en",
+      "class_suggestion": "Primary religious text (translation)"
+    },
+    {
+      "url": "https://www.un.org/about-us/universal-declaration-of-human-rights",
+      "class_suggestion": "Normative primary document"
     },
     {
       "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",

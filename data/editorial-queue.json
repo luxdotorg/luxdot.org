@@ -198,38 +198,38 @@
     {
       "code": "FV01",
       "path": "value-dignity.html",
-      "state": "concept-reviewed-v1",
-      "next": "deeper comparative cultural research, evidence and relevant media"
+      "state": "expanded-v1",
+      "next": "extend cultural evidence and evaluate proposed practices; maintain citation and media availability checks"
     },
     {
       "code": "FV02",
       "path": "value-truth.html",
-      "state": "concept-reviewed-v1",
-      "next": "deeper comparative cultural research, evidence and relevant media"
+      "state": "expanded-v1",
+      "next": "extend cultural evidence and evaluate proposed practices; maintain citation and media availability checks"
     },
     {
       "code": "FV03",
       "path": "value-compassion.html",
-      "state": "concept-reviewed-v1",
-      "next": "deeper comparative cultural research, evidence and relevant media"
+      "state": "expanded-v1",
+      "next": "extend cultural evidence and evaluate proposed practices; maintain citation and media availability checks"
     },
     {
       "code": "FV04",
       "path": "value-justice.html",
-      "state": "concept-reviewed-v1",
-      "next": "deeper comparative cultural research, evidence and relevant media"
+      "state": "expanded-v1",
+      "next": "extend cultural evidence and evaluate proposed practices; maintain citation and media availability checks"
     },
     {
       "code": "FV05",
       "path": "value-freedom.html",
-      "state": "concept-reviewed-v1",
-      "next": "deeper comparative cultural research, evidence and relevant media"
+      "state": "expanded-v1",
+      "next": "extend cultural evidence and evaluate proposed practices; maintain citation and media availability checks"
     },
     {
       "code": "FV06",
       "path": "value-responsibility.html",
-      "state": "concept-reviewed-v1",
-      "next": "deeper comparative cultural research, evidence and relevant media"
+      "state": "expanded-v1",
+      "next": "extend cultural evidence and evaluate proposed practices; maintain citation and media availability checks"
     },
     {
       "code": "FV07",
