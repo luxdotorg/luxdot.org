@@ -1,7 +1,7 @@
 (()=>{
 'use strict';
 const ARTISTS=['فيروز','عمر دياب','أصالة نصري','نجوى كرم','وائل جسار','أم كلثوم','صباح فخري','ميادة الحناوي','ماجدة الرومي','جوليا بطرس','وائل كفوري'];
-const LOCATION={name:'Chaam / الشام',lat:33.5138,lon:36.2765,timeZone:'Asia/Damascus',method:4,school:0};
+const LOCATION={name:'Chaam / الشام',lat:51.50526,lon:4.86117,timeZone:'Europe/Amsterdam',method:2,school:0};
 const RECITERS=['عمر بن ضياء الدين','محمد صديق المنشاوي','محمود خليل الحصري','عبد الباسط عبد الصمد','محمد أيوب'];
 const pad=n=>String(n).padStart(2,'0');
 const mins=s=>{const m=String(s||'').match(/(\d{1,2}):(\d{2})/);return m?Number(m[1])*60+Number(m[2]):null};
@@ -19,7 +19,7 @@ function build(){
   {start:395,end:510,key:'morning',name:'صباح الشام',detail:'موسيقى عربية صباحية هادئة · عود ومقامات',energy:2},
   {start:510,end:690,key:'fairuz',name:'فيروز والشام',detail:'فيروز عن الشام · شعر وحكايات عن الشام، عند توفر الملفات المصرّح ببثها',energy:2},
   {start:690,end:840,key:'day',name:'نهار نقطة نور',detail:'معرفة · قصة قصيرة · نافذة عالمية · ذاكرة إنسانية',energy:3},
-  {start:840,end:990,key:'rafi',name:'مختارات رافي',detail:'الأغاني التي اختارها رافي من مكتبة نقطة نور · سوريا والطفولة والذاكرة الإنسانية',energy:3},
+  {start:840,end:990,key:'rafi',name:'مختارات رافي',detail:'مختارات الذاكرة من مكتبة نقطة نور عند ثبوت حقوق البث؛ تليها بدائل موسيقية متاحة',energy:3},
   {start:990,end:1170,key:'east',name:'مساء الشرق',detail:'موسيقى عربية وشرقية وكلاسيكية هادئة',energy:3},
   {start:1170,end:1320,key:'andalus',name:'ليلة أندلسية',detail:'أندلسيات · موشحات · سماعي',energy:2},
   {start:1320,end:90,key:'aleppo',name:'حلب تسهر',detail:'قدود حلبية · موشحات · موالد وروحانيات',energy:2},

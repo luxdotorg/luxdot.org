@@ -8,13 +8,13 @@ const asset=path=>new URL(path,ROOT_URL).href;
 const STATE_KEY='luxdot.radio.liveState.v2', FAIL_KEY='luxdot.radio.failedSources.v2';
 const failed=new Set(JSON.parse(sessionStorage.getItem(FAIL_KEY)||'[]'));
 const commonsFile=n=>'https://commons.wikimedia.org/wiki/Special:Redirect/file/'+encodeURIComponent(n).replace(/%2F/g,'/');
-const TZ='Asia/Damascus';
-const audio=new Audio(); audio.preload='auto'; audio.muted=false; audio.volume=1; audio.removeAttribute('crossorigin');
+const TZ='Europe/Amsterdam';
+const audio=new Audio(); audio.preload='none'; audio.muted=false; audio.volume=1; audio.removeAttribute('crossorigin');
 // Every page starts silent. A previous choice to listen must never become
 // autoplay on the next visit or navigation.
 let userOn=false, current=null, sacredLock=false, identBusy=false, prayerBusy=false;
 localStorage.setItem('luxdot.radio.on','0');
-let consecutiveErrors=0,lastErrorAt=0,loadToken=0,sourceTimer=null;
+let activeSeasonKey=null, statusMessage='', consecutiveErrors=0,lastErrorAt=0,loadToken=0,sourceTimer=null;
 let prayerTimes=null, prayerDate='', lastPrayerKey='', lastIdentKey='';
 
 const LOCAL_FALLBACK={id:'luxdot-fallback',title:'نقطة نور · سرير صوتي احتياطي',artist:'LuxDot generated audio',kind:'music',tags:['quiet','ambient','arab-quiet','quiet-world','world-window','instrumental'],duration:180,url:asset('assets/audio/system/point-of-light-fallback.wav'),license:'LuxDot original generated audio'};
@@ -48,6 +48,52 @@ const CATALOG=[
  {id:'sarkha',title:'صرخة · رسالة طفل لاجئ',artist:'Provisional identification',kind:'children',tags:['children','memory','short-story'],duration:393,url:asset('assets/audio/memorial/sarkha-child-refugee.mp3'),license:'User-supplied; publication rights to be confirmed'}
 ];
 
+// Season of Light · source recordings are streamed unmodified.
+const cc0='https://creativecommons.org/publicdomain/zero/1.0/', by3='https://creativecommons.org/licenses/by/3.0/', sa4='https://creativecommons.org/licenses/by-sa/4.0/';
+const sourcePage=n=>'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(n.replace(/ /g,'_'));
+function seasonalRecording(id,title,artist,file,duration,license,licenseUrl,kind='sacred'){
+ return {id,title,artist,kind,tags:['season-2026'],duration,url:commonsFile(file),source:sourcePage(file),license,licenseUrl,seasonOnly:true};
+}
+const SEASON_TRACKS=[
+ seasonalRecording('season-fatiha','سورة الفاتحة · Al-Fatiha','Ibrahimmusa4','AlFātihatulKitāb.ogg',60,'CC0 1.0',cc0),
+ seasonalRecording('season-fath','سورة الفتح · Al-Fath','Aaqib Azeez / Atcovi','Chapter 48, Al-Fath (Murattal) - Recitation of the Holy Qur\'an.mp3',849,'CC0 1.0',cc0),
+ seasonalRecording('season-adon','Adon Olam · אדון עולם','Gershon Sirota (1903)','Adoin oilom (1903).ogg',212,'Public domain (recording)',null),
+ seasonalRecording('season-rorate','Rorate · الأحد الرابع للمجيء','Membeth','Rorate.ogg',62,'Public domain (author dedication)',null),
+ seasonalRecording('season-advent','Come, thou Redeemer of the earth','St. Paul’s Episcopal Church, Indianapolis','Come, thou redeemer of the earth.ogg',181,'CC0 1.0',cc0),
+ seasonalRecording('season-syriac','أبون دبشمايو · ܐܒܘܢ ܕܒܫܡܝܐ','PaddyMacConghaile','Abunbshmayo.ogg',80,'CC0 1.0',cc0),
+ seasonalRecording('season-silent-voice','Silent Night · ليلة هادئة','Catharine Eastman / LibriVox','Silent Night Librivox 2009.ogg',163,'CC0 1.0',cc0),
+ seasonalRecording('season-silent-piano','Silent Night · Piano','Kevin MacLeod (incompetech.com)','Silent Night (ISRC USUAN1100075).mp3',131,'CC BY 3.0',by3,'music'),
+ seasonalRecording('season-joy','Joy to the World','Richard MS Irwin / Hymns Without Words','HWW Joy To The World.ogg',91,'CC BY-SA 2.5','https://creativecommons.org/licenses/by-sa/2.5/'),
+ seasonalRecording('season-koleda','Narodil se Kristus Pán · Czech carol','Pavel Fric','Koleda Narodil se Kristus Pán.ogg',32,'CC BY-SA 4.0',sa4),
+ seasonalRecording('season-gita','Bhagavad Gita · الفصل الأول','Soorya Hebbar','Bhagavadgita-1st Chapter.wav',351,'CC BY-SA 4.0',sa4),
+ seasonalRecording('season-ganapati','Ganapathi Suktha · Mantra Manjusha','VedadhayanaGosthi','03-GANAPATHI SUKTHA-MANTRA MANJUSHA.ogg',179,'CC BY 3.0',by3)
+];
+CATALOG.push(...SEASON_TRACKS);
+const SEASON_PROGRAMS={
+ islam:{ar:'الجمعة · استقبال شهر رجب',en:'Friday · Welcoming Rajab',group:'islam',tracks:['season-fatiha','season-fath'],detail:'تلاوات قرآنية كاملة بلا موسيقى أو فواصل داخل التلاوة؛ بداية رجب تختلف حسب التقويم ورؤية الهلال.'},
+ shabbat:{ar:'شبات · سلام السبت',en:'Shabbat · A Sabbath of peace',group:'jewish',tracks:['season-adon','luxdot-fallback'],detail:'تسجيل تاريخي لترنيمة أدون عولام ووقفة هادئة؛ نافذة ثقافية لا تمثل خدمة دينية أو موعد دخول السبت الرسمي.'},
+ advent:{ar:'زمن المجيء · انتظار النور',en:'Advent · Waiting for light',group:'christian',tracks:['season-rorate','season-advent','season-syriac','luxdot-fallback'],detail:'تراتيل المجيء المسيحي، وصلاة ربانية سريانية، ووقفة تأمل.'},
+ tevet:{ar:'العاشر من طيفيت · ذاكرة وصوم',en:'10 Tevet · Remembrance and fasting',group:'jewish',tracks:['luxdot-fallback'],detail:'وقفة تأمل أصلية من لوكسدوت حول ذكرى حصار القدس؛ ليست تسجيلاً لشعيرة يهودية.'},
+ gita:{ar:'غيتا جايانتي · صوت الحكمة',en:'Gita Jayanti · Words of wisdom',group:'hindu',tracks:['season-gita','luxdot-fallback'],detail:'تلاوة الفصل الأول من البهاغافاد غيتا بالسنسكريتية؛ نافذة ثقافية مستقلة.'},
+ ganapati:{ar:'بانشا غاناباتي · الأسرة والوئام',en:'Pancha Ganapati · Family and harmony',group:'hindu',tracks:['season-ganapati','luxdot-fallback'],detail:'مانترا غاناباتي بصوت مسجّل، وتأمل حول العائلة والوئام؛ ليس تمثيلاً لطقس العيد كاملاً.'},
+ solstice:{ar:'الانقلاب الشتوي · عودة النور',en:'Winter solstice · Return of light',group:'culture',tracks:['luxdot-fallback'],detail:'تأمل صوتي أصلي من لوكسدوت في دورة الفصول والطبيعة، مع الإشارة إلى تقاليد يول؛ ليس طقساً دينياً.'},
+ christmas:{ar:'ميلاد المسيح · ليلة النور',en:'Christmas · Night of Light',group:'christian',tracks:['season-silent-voice','season-joy','season-syriac','season-koleda','season-silent-piano','luxdot-fallback'],detail:'تراتيل الميلاد باللغة الإنجليزية والتشيكية والصلاة السريانية وموسيقى هادئة؛ لا نقل مباشر لأي كنيسة.'},
+ zarathustra:{ar:'ذكرى زرادشت · الفكر الصالح',en:'Zarathosht Diso · Good thoughts',group:'zoroastrian',tracks:['luxdot-fallback'],detail:'وقفة تأمل أصلية احتراماً لذكرى وفاة زرادشت وفق التقويم الشائع؛ لا ندّعي تسجيل أفستا أو طقس زرادشتي.'}
+};
+const SEASON_WINDOWS=[
+ ['2026-12-18','14:00','16:30','islam'],['2026-12-18','16:30','19:30','shabbat'],
+ ['2026-12-19','09:00','11:30','shabbat'],['2026-12-19','16:30','17:30','shabbat'],
+ ['2026-12-20','08:30','11:30','advent'],['2026-12-20','11:30','12:00','tevet'],['2026-12-20','17:00','17:30','gita'],
+ ['2026-12-21','18:00','18:30','ganapati'],['2026-12-21','21:30','22:00','solstice'],
+ ['2026-12-22','18:00','18:30','ganapati'],['2026-12-22','19:30','20:30','advent'],
+ ['2026-12-23','18:00','18:30','ganapati'],['2026-12-23','19:30','20:30','advent'],
+ ['2026-12-24','17:00','17:30','ganapati'],['2026-12-24','18:00','23:59','christmas'],
+ ['2026-12-25','08:30','12:00','christmas'],['2026-12-25','16:30','18:00','christmas'],['2026-12-25','18:00','18:30','ganapati'],
+ ['2026-12-26','10:00','10:30','zarathustra'],['2026-12-26','16:30','18:00','christmas'],
+ ['2026-12-27','09:00','11:30','christmas']
+].map(([date,start,end,id])=>({...SEASON_PROGRAMS[id],id,date,start,end,key:date+'|'+start+'|'+id,seasonal:true,tags:[]}));
+function seasonAt(d=new Date()){return SEASON_WINDOWS.find(w=>w.date===dateKey(d)&&inRange(hm(d),w.start,w.end))||null}
+function seasonWindowForDisplay(d=new Date()){return SEASON_WINDOWS.filter(w=>w.date===dateKey(d))}
 const LICENSED_SLOTS=[
  {id:'fairuz-sham',title:'فيروز · مختارات عن الشام',artist:'فيروز',tags:['fairuz-licensed'],rights:'Broadcast audio required before activation'},
  {id:'umm-kulthum-night',title:'أم كلثوم · مختارات ما قبل الفجر',artist:'أم كلثوم',tags:['umm-kulthum-licensed'],rights:'Broadcast audio required before activation'},
@@ -83,16 +129,16 @@ const DAYPARTS=[
 
 const ID_LANG=['ar','en','nl','he','jv','id','fr','es','de','tr'];
 const ID_TEXT={
- ar:t=>`هنا الشام. الساعة الآن ${t} بتوقيت الشام. أنتم تستمعون إلى البث المباشر لإذاعة لوكسدوت — نقطة نور، من الشام.`,
- en:t=>`This is Chaam. The time is now ${t}, Chaam time. You are listening to the live broadcast of LuxDot Radio — Point of Light, from Chaam.`,
- nl:t=>`Hier is Chaam. Het is nu ${t}, Chaam-tijd. U luistert naar de live-uitzending van LuxDot Radio — Punt van Licht, vanuit Chaam.`,
- he:t=>`מצ'אם… נקודת אור אל העולם. אתם מאזינים לשידור החי של LuxDot Radio — נקודת אור. השעה כעת ${t} בצ'אם.`,
+ ar:t=>`هنا الشام. الساعة الآن ${t} بتوقيت الشام. أنتم تستمعون إلى برنامج إذاعة لوكسدوت — نقطة نور، من الشام.`,
+ en:t=>`This is Chaam. The time is now ${t}, Chaam time. You are listening to the programme of LuxDot Radio — Point of Light, from Chaam.`,
+ nl:t=>`Hier is Chaam. Het is nu ${t}, Chaam-tijd. U luistert naar het programma van LuxDot Radio — Punt van Licht, vanuit Chaam.`,
+ he:t=>`מצ'אם… נקודת אור אל העולם. אתם מאזינים לתוכנית של LuxDot Radio — נקודת אור. השעה כעת ${t} בצ'אם.`,
  fr:t=>`Depuis Chaam… un point de lumière vers le monde. Vous écoutez LuxDot Radio — Point de Lumière. Il est ${t} à Chaam.`,
  es:t=>`Desde Chaam… un punto de luz hacia el mundo. Escuchas LuxDot Radio — Punto de Luz. En Chaam son las ${t}.`,
  de:t=>`Aus Chaam… ein Lichtpunkt für die Welt. Sie hören LuxDot Radio — Lichtpunkt. In Chaam ist es jetzt ${t} Uhr.`,
- tr:t=>`Chaam'dan… dünyaya bir ışık noktası. LuxDot Radio — Işık Noktası canlı yayınını dinliyorsunuz. Chaam'da saat ${t}.`,
- id:t=>`Dari Chaam… setitik cahaya untuk dunia. Anda mendengarkan siaran langsung LuxDot Radio — Titik Cahaya. Waktu di Chaam sekarang ${t}.`,
- jv:t=>`Saka Chaam… titik cahya tumuju donya. Sampeyan ngrungokake siaran langsung LuxDot Radio — Titik Cahya. Saiki jam ${t} ing Chaam.`
+ tr:t=>`Chaam'dan… dünyaya bir ışık noktası. LuxDot Radio — Işık Noktası programını dinliyorsunuz. Chaam'da saat ${t}.`,
+ id:t=>`Dari Chaam… setitik cahaya untuk dunia. Anda mendengarkan program LuxDot Radio — Titik Cahaya. Waktu di Chaam sekarang ${t}.`,
+ jv:t=>`Saka Chaam… titik cahya tumuju donya. Sampeyan ngrungokake program LuxDot Radio — Titik Cahya. Saiki jam ${t} ing Chaam.`
 };
 
 function parts(d=new Date()){
@@ -106,11 +152,13 @@ function inRange(now,start,end){
  return a<=b ? n>=a&&n<b : n>=a||n<b;
 }
 function daypart(d=new Date()){
+ const seasonal=seasonAt(d);if(seasonal)return {...seasonal,nameAr:seasonal.ar,nameEn:seasonal.en};
  const n=hm(d);
  const row=DAYPARTS.find(x=>inRange(n,x[0],x[1]))||DAYPARTS[0];
  return {start:row[0],end:row[1],nameAr:row[2],nameEn:row[3],tags:row[4]};
 }
 function special(d=new Date()){
+ const season=seasonAt(d);if(season)return season;
  const p=parts(d),date=`${p.year}-${p.month}-${p.day}`;
  if(date==='2026-08-25')return {key:'mawlid',ar:'المولد النبوي الشريف · 12 ربيع الأول 1448',en:'Mawlid al-Nabi · 12 Rabi al-Awwal 1448'};
  if(date==='2026-08-24')return {key:'hijri-birthday',ar:'ذكرى الميلاد الهجري · 11 ربيع الأول 1448',en:'Hijri birthday anniversary · 11 Rabi al-Awwal 1448'};
@@ -124,19 +172,23 @@ function weekdayLayer(d=new Date()){
  return {ar:'هوية شرقية عالمية',en:'Eastern / world identity'};
 }
 function candidates(dp){
+ if(dp.seasonal){
+  const pool=dp.tracks.map(id=>CATALOG.find(t=>t.id===id)).filter(t=>t&&!failed.has(t.id));
+  return pool.length?pool:[LOCAL_FALLBACK];
+ }
  let tags=[...dp.tags];
  const sp=special();
  if(sp?.key==='mawlid')tags.unshift('mawlid','muwashshah','qudud','quran-selected','spiritual');
- let real=CATALOG.filter(t=>t.broadcast!==false&&!failed.has(t.id)&&t.tags.some(x=>tags.includes(x)));
+ let real=CATALOG.filter(t=>!String(t.license).includes('publication rights to be confirmed')&&t.broadcast!==false&&!failed.has(t.id)&&t.tags.some(x=>tags.includes(x)));
  const wantsSacred=tags.includes('quran-selected')||tags.includes('spiritual')||tags.includes('mawlid');
  if(!wantsSacred) real=real.filter(t=>t.kind!=='sacred'&&t.kind!=='spiritual');
  // Keep the editorial identity, but add a few compatible "breathers" so long blocks do not loop three files.
- const broad=CATALOG.filter(t=>t.broadcast!==false&&!failed.has(t.id)&&t.kind!=='sacred'&&t.kind!=='spoken');
+ const broad=CATALOG.filter(t=>!t.seasonOnly&&!String(t.license).includes('publication rights to be confirmed')&&t.broadcast!==false&&!failed.has(t.id)&&t.kind!=='sacred'&&t.kind!=='spoken');
  if(dp.nameEn==='Morning of Chaam') real.push(...broad.filter(t=>t.tags.includes('quiet-world')||t.tags.includes('instrumental')));
  if(dp.nameEn==='Point of Light Day') real.push(...broad.filter(t=>t.tags.includes('world-window')));
  if(dp.nameEn==='Rafi Curated Selection'){
    const selected=['memory-julia','heartbeat','memory-not-alone','sarkha','memory-heal-world','memory-one-day'];
-   real=selected.map(id=>CATALOG.find(t=>t.id===id)).filter(Boolean).filter(t=>!failed.has(t.id));
+   real=selected.map(id=>CATALOG.find(t=>t.id===id)).filter(Boolean).filter(t=>!failed.has(t.id)&&!String(t.license).includes('publication rights to be confirmed'));if(!real.length)real=broad.filter(t=>t.tags.includes('quiet-world')||t.tags.includes('arab-classic'));
  }
  if(dp.nameEn==='Eastern Evening') real.push(...broad.filter(t=>t.tags.includes('maqam')||t.tags.includes('quiet-world')||t.tags.includes('symphonic')));
  if(dp.nameEn==='Andalusian & Muwashshah Night') real.push(...broad.filter(t=>t.tags.includes('maqam')||t.tags.includes('samaai')||t.tags.includes('oud')));
@@ -161,6 +213,7 @@ function elapsedInDaypart(dp,d=new Date()){
 }
 function scheduled(dp,d=new Date()){
  const pool=candidates(dp);
+ if(dp.seasonal)return {track:pool[0],offset:0};
  if(pool.length===1)return {track:pool[0],offset:elapsedInDaypart(dp,d)%Math.max(20,pool[0].duration||180)};
  let remain=elapsedInDaypart(dp,d),cycle=0;
  while(cycle<200){
@@ -194,13 +247,13 @@ function emit(){
 }
 function live(){
  const dp=daypart(), sp=special(), layer=weekdayLayer();
- return {track:current,program:{name:dp.nameAr,nameEn:dp.nameEn},special:sp,layer,prayers:prayerTimes,sacredLock,status:audio.paused?'paused':'live'};
+ return {track:current,program:{name:dp.nameAr,nameEn:dp.nameEn,detail:dp.detail||'',key:dp.key},special:sp,layer,prayers:prayerTimes,sacredLock,listening:userOn,status:audio.paused?'paused':'playing'};
 }
-function setStatus(s){document.dispatchEvent(new CustomEvent('luxdotradio-status',{detail:s}))}
+function setStatus(s){statusMessage=s;document.dispatchEvent(new CustomEvent('luxdotradio-status',{detail:s}))}
 function ensureDock(){
  if(document.getElementById('luxdot-radio-dock'))return;
  const d=document.createElement('div');d.id='luxdot-radio-dock';
- d.innerHTML=`<div class="lrd-main"><button id="luxdot-radio-play">▶</button><div><div class="lrd-title"><span class="lrd-pulse"></span>إذاعة نقطة نور · LuxDot من الشام</div><div class="lrd-track" id="luxdot-radio-track">من الشام… نقطة نور إلى العالم</div></div><span class="lrd-live">LIVE</span></div><div class="lrd-sub"><span>Chaam · الشام · 24/7</span><a href="${asset('radio.html')}">OPEN ↗</a></div>`;
+ d.innerHTML=`<div class="lrd-main"><button id="luxdot-radio-play">▶</button><div><div class="lrd-title"><span class="lrd-pulse"></span>إذاعة نقطة نور · LuxDot من الشام</div><div class="lrd-track" id="luxdot-radio-track">من الشام… نقطة نور إلى العالم</div></div><span class="lrd-live">RADIO</span></div><div class="lrd-sub"><span>Chaam · الشام · 24/7</span><a href="${asset('radio.html')}">OPEN ↗</a></div>`;
  document.body.appendChild(d);
  d.querySelector('#luxdot-radio-play').onclick=toggle;
 }
@@ -211,7 +264,7 @@ function updateDock(){
 }
 function load(t,play=true,seek=0){
  clearTimeout(sourceTimer); const token=++loadToken;
- current=t||LOCAL_FALLBACK; sacredLock=current.kind==='sacred'; audio.loop=false;
+ current=t||LOCAL_FALLBACK; activeSeasonKey=seasonAt()?.key||null; statusMessage=''; if(current.kind==='sacred')seek=0; sacredLock=current.kind==='sacred'; audio.loop=false;
  audio.pause(); audio.muted=false; audio.volume=1; audio.src=current.url; audio.load(); updateDock(); emit();
  let sought=false;
  const doSeek=()=>{if(sought||token!==loadToken)return;sought=true;try{const dur=Number.isFinite(audio.duration)&&audio.duration>0?audio.duration:(current.duration||0);if(dur>1)audio.currentTime=Math.max(0,Math.min(seek,dur-0.35));else audio.currentTime=Math.max(0,seek)}catch(e){}};
@@ -224,19 +277,21 @@ function load(t,play=true,seek=0){
    }
  },9000);
  if(play&&userOn){
-   const tryPlay=()=>{doSeek();const pr=audio.play();if(pr&&pr.catch)pr.catch(()=>setStatus('اضغط ▶ مرة واحدة للسماح باستمرار البث بين الصفحات.'))};
-   if(audio.readyState>=1)tryPlay();else audio.addEventListener('loadedmetadata',tryPlay,{once:true});
+   const pr=audio.play();if(pr&&pr.catch)pr.catch(err=>{if(token===loadToken&&userOn&&err?.name==='NotAllowedError'){userOn=false;sacredLock=false;setStatus('اضغط ▶ للسماح بتشغيل الصوت.');updateDock();emit()}});
  }
 }
 function syncToAir(force=false){
- const dp=daypart(),air=scheduled(dp),st=savedState();
+ const dp=daypart();
+ if(!userOn){current=scheduled(dp).track;activeSeasonKey=null;updateDock();emit();return}
+ if(!force&&dp.seasonal&&activeSeasonKey===dp.key&&current&&!failed.has(current.id)){updateDock();emit();return}
+ const air=scheduled(dp),st=savedState();
  let seek=air.offset;
  // During quick same-site navigation, continue the exact stream position from the page just left.
- if(st&&st.id===air.track.id&&st.program===dp.start){
+ if(!dp.seasonal&&air.track.kind!=='sacred'&&st&&st.id===air.track.id&&st.program===dp.start){
    seek=(st.pos||0)+(Date.now()-st.at)/1000;
    const dur=Math.max(20,air.track.duration||180);seek%=dur;
  }
- if(!force&&current?.id===air.track.id){
+ if(!force&&current?.id===air.track.id&&(!dp.seasonal||activeSeasonKey===dp.key)&&(!activeSeasonKey||dp.seasonal)){
    if(userOn&&audio.paused)audio.play().catch(()=>{});
    if(Math.abs((audio.currentTime||0)-seek)>15&&!sacredLock&&!identBusy&&!prayerBusy){try{audio.currentTime=seek}catch(e){}}
    updateDock();emit();return;
@@ -247,21 +302,27 @@ function next(){if(current)markFailed('__none__');syncToAir(true)}
 function toggle(){
  userOn=!userOn;localStorage.setItem('luxdot.radio.on',userOn?'1':'0');
  if(userOn){audio.muted=false;audio.volume=1;syncToAir(true)}
- else{audio.pause();saveState()}
+ else{audio.pause();sacredLock=false;statusMessage='';clearTimeout(sourceTimer);loadToken++;saveState()}
  updateDock();emit();
 }
 audio.onended=()=>{
  clearTimeout(sourceTimer);consecutiveErrors=0;sacredLock=false;saveState();
- if(pendingPrayer)playPrayer(pendingPrayer,true);else syncToAir(true);
+ if(!userOn)return;
+ const dp=daypart();
+ if(pendingPrayer){if(!dp.seasonal||dp.group==='islam'){playPrayer(pendingPrayer,true);return}pendingPrayer=null}
+ if(dp.seasonal&&activeSeasonKey===dp.key){
+  const pool=candidates(dp),idx=pool.findIndex(t=>t.id===current?.id);
+  load(pool[(idx+1)%pool.length],true,0);
+ }else syncToAir(true);
 };
 audio.ontimeupdate=()=>{if(Math.floor(audio.currentTime)%3===0)saveState()};
-audio.onplaying=()=>{clearTimeout(sourceTimer);consecutiveErrors=0;updateDock();saveState();emit()};
+audio.onplaying=()=>{clearTimeout(sourceTimer);consecutiveErrors=0;statusMessage='';updateDock();saveState();emit()};
 audio.onerror=()=>{
- clearTimeout(sourceTimer);sacredLock=false;consecutiveErrors++;
+ clearTimeout(sourceTimer);sacredLock=false;if(!userOn)return;consecutiveErrors++;
  if(current&&current.id!=='luxdot-fallback'){
    markFailed(current.id);setStatus('تعذر هذا المصدر؛ تجاوزته الإذاعة وتتابع البرنامج.');setTimeout(()=>syncToAir(true),350);
  }else{
-   setStatus('تعذر المصدر المحلي الاحتياطي.');updateDock();
+   userOn=false;setStatus('تعذر المصدر المحلي الاحتياطي.');updateDock();emit();
  }
 };
 window.addEventListener('pagehide',saveState);
@@ -306,7 +367,7 @@ async function fetchPrayers(){
  const p=parts(),date=`${p.year}-${p.month}-${p.day}`; if(prayerDate===date&&prayerTimes)return;
  prayerDate=date;
  try{
-  const url=`https://api.aladhan.com/v1/timingsByCity/${p.day}-${p.month}-${p.year}?city=Damascus&country=Syria&method=4`;
+  const url=`https://api.aladhan.com/v1/timings/${p.day}-${p.month}-${p.year}?latitude=51.50526&longitude=4.86117&method=2&school=0&timezonestring=Europe%2FAmsterdam`;
   const r=await fetch(url,{cache:'no-store'}),j=await r.json();
   prayerTimes=j?.data?.timings||null;
  }catch(e){prayerTimes=null}
@@ -326,7 +387,7 @@ function prayerDue(){
 async function playPrayer(pr,fromQueue=false){
  if(!pr||prayerBusy)return;
  if(sacredLock&&!fromQueue){pendingPrayer=pr;setStatus('الأذان بانتظار نهاية النص المقدس · Sacred Audio Lock');return}
- pendingPrayer=null;lastPrayerKey=pr.key;prayerBusy=true;const was=!audio.paused;audio.pause();
+ pendingPrayer=null;lastPrayerKey=pr.key;prayerBusy=true;const was=userOn;audio.pause();
  const [ar,en]=PRAYER_LABELS[pr.name]||[pr.name,pr.name];
  await speak(`حان الآن موعد أذان ${ar} بتوقيت الشام.`, 'ar-SA');
  await speak(`It is now time for the ${en} call to prayer, Chaam time.`, 'en');
@@ -337,9 +398,10 @@ async function playPrayer(pr,fromQueue=false){
 }
 function tick(){
  fetchPrayers();
- if(!userOn){emit();return}
- const pr=prayerDue();if(pr)playPrayer(pr);
- const p=parts();if(p.minute==='00'&&Number(p.second)<18)hourlyIdent(false);
+ if(!userOn){syncToAir(false);return}
+ const season=seasonAt();
+ const pr=prayerDue();if(pr&&(!season||season.group==='islam'))playPrayer(pr);
+ const p=parts();if(!season&&p.minute==='00'&&Number(p.second)<18)hourlyIdent(false);
  if(!sacredLock&&!prayerBusy&&!identBusy)syncToAir(false);
  emit();
 }
@@ -354,11 +416,11 @@ function week(){
  return rows;
 }
 function sync(force=false){syncToAir(force||!current)}
-function getStatus(){return audio.paused?'جاهز · Ready':'يبث الآن من الشام · LIVE from Chaam'}
+function getStatus(){return statusMessage||(userOn?(audio.paused?'جاري تجهيز الصوت… · Loading audio':'يعمل البرنامج الصوتي من شام · Playing from Chaam'):'جاهز · Ready')}
 
 function installAudioUnlock(){const unlock=()=>{if(userOn&&current&&audio.paused)audio.play().catch(()=>{});document.removeEventListener('pointerdown',unlock,true);document.removeEventListener('keydown',unlock,true)};document.addEventListener('pointerdown',unlock,true);document.addEventListener('keydown',unlock,true)}
 installAudioUnlock();
-window.LuxDotRadio={TRACKS:Object.fromEntries(CATALOG.map(x=>[x.id,x])),CATALOG,LICENSED_SLOTS,live,next24,week,audio,toggle,sync,hourlyIdent,fetchPrayers,getStatus};
-function boot(){ensureDock();syncToAir(true);fetchPrayers();setInterval(tick,15000);setInterval(saveState,2500)}
+window.LuxDotRadio={TRACKS:Object.fromEntries(CATALOG.map(x=>[x.id,x])),CATALOG,LICENSED_SLOTS,live,next24,week,audio,toggle,sync,hourlyIdent,fetchPrayers,getStatus,seasonal:{windows:SEASON_WINDOWS,at:seasonAt,day:seasonWindowForDisplay,tracks:SEASON_TRACKS}};
+function boot(){ensureDock();syncToAir(false);fetchPrayers();setInterval(tick,15000);setInterval(saveState,2500)}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot()
 })();
