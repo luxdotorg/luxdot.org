@@ -4190,5 +4190,123 @@
       "url": "https://www.gov.uk/government/publications/the-magenta-book/magenta-book-central-government-guidance-on-evaluation-html",
       "class_suggestion": "Methodological guidance; not field results"
     }
-  ]
+  ],
+  "praxis-kaizen.html": [
+    {
+      "url": "https://global.toyota/en/company/vision-and-philosophy/production-system/",
+      "class_suggestion": "Institutional description"
+    },
+    {
+      "url": "https://asq.org/quality-resources/continuous-improvement/",
+      "class_suggestion": "Professional guide"
+    },
+    {
+      "url": "https://asq.org/quality-resources/pdca-cycle/",
+      "class_suggestion": "Professional guide"
+    },
+    {
+      "url": "https://www.jica.go.jp/english/activities/issues/private_sec/aki_20250317.html",
+      "class_suggestion": "Institutional implementation report"
+    },
+    {
+      "url": "https://www.jica.go.jp/Resource/activities/issues/health/5S-KAIZEN-TQM-02/ku57pq00001pi3y4-att/uga_KAIZEN_Handbook.pdf",
+      "class_suggestion": "Institutional handbook"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26811118/",
+      "class_suggestion": "Peer-reviewed systematic review (broader Lean, not Kaizen alone)"
+    },
+    {
+      "url": "https://www.lean.org/lexicon-terms/kanban/",
+      "class_suggestion": "Professional lexicon"
+    }
+  ],
+  "praxis-five-s.html": [
+    {
+      "url": "https://asq.org/quality-resources/five-s-tutorial",
+      "class_suggestion": "Professional guide"
+    },
+    {
+      "url": "https://www.epa.gov/sustainability/lean-thinking-and-methods-5s",
+      "class_suggestion": "Institutional implementation guide"
+    },
+    {
+      "url": "https://www.lean.org/lexicon-terms/five-s/",
+      "class_suggestion": "Professional lexicon"
+    },
+    {
+      "url": "https://doi.org/10.1186/s41182-016-0022-9",
+      "class_suggestion": "Peer-reviewed narrative review"
+    },
+    {
+      "url": "https://www.jica.go.jp/Resource/activities/issues/health/5S-KAIZEN-TQM-02/ku57pq00001pi3y4-att/uga_KAIZEN_Handbook.pdf",
+      "class_suggestion": "Institutional handbook"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26811118/",
+      "class_suggestion": "Peer-reviewed systematic review (broader Lean, not Kaizen alone)"
+    }
+  ],
+  "praxis-kintsugi.html": [],
+  "praxis-wabi-sabi.html": [],
+  "praxis-mottainai.html": [],
+  "praxis-ikigai.html": [],
+  "praxis-feng-shui.html": [
+    {
+      "url": "https://www.cambridge.org/core/books/abs/an-introduction-to-feng-shui/brief-history-of-feng-shui/463E07D18D67257B821EE9AC062B6F9D",
+      "class_suggestion": "Scholarly historical book chapter"
+    },
+    {
+      "url": "https://www.cambridge.org/core/books/abs/an-introduction-to-feng-shui/cosmological-principles-schools-of-interpretation-and-the-feng-shui-compass/0B99FAD0AF0DC5ECBB9AFCF41F5A77BE",
+      "class_suggestion": "Scholarly historical book chapter"
+    },
+    {
+      "url": "https://doi.org/10.1177/0392192105055171",
+      "class_suggestion": "Peer-reviewed historical / anthropological article"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.heliyon.2023.e19532",
+      "class_suggestion": "Peer-reviewed systematic review"
+    },
+    {
+      "url": "https://www.horniman.ac.uk/object/1996.295.1/",
+      "class_suggestion": "Museum object catalogue"
+    },
+    {
+      "url": "https://video.afe.easia.columbia.edu/teaching-guides/fengshui/",
+      "class_suggestion": "University teaching guide"
+    },
+    {
+      "url": "https://collections.whipplemuseum.cam.ac.uk/objects/12429/",
+      "class_suggestion": "Museum object catalogue"
+    },
+    {
+      "url": "https://www.ikgf.fau.de/videos/documentaries/master-lins-luopan.shtml",
+      "class_suggestion": "University documentary"
+    }
+  ],
+  "praxis-qigong.html": [],
+  "praxis-tai-chi.html": [],
+  "praxis-vastu-shastra.html": [],
+  "praxis-yoga.html": [],
+  "praxis-prana-and-chakras.html": [],
+  "praxis-karma.html": [],
+  "praxis-mandala-and-yantra.html": [],
+  "praxis-mindfulness.html": [],
+  "praxis-mantra-chant.html": [],
+  "praxis-dhikr.html": [],
+  "praxis-muraqabah-and-muhasabah.html": [],
+  "praxis-sabbath-shabbat.html": [],
+  "praxis-lectio-divina.html": [],
+  "praxis-stoic-practice.html": [],
+  "praxis-ubuntu.html": [],
+  "praxis-buen-vivir.html": [],
+  "praxis-hygge.html": [],
+  "praxis-lagom.html": [],
+  "praxis-law-of-attraction-the-secret.html": [],
+  "praxis-reiki.html": [],
+  "praxis-pyramid-power.html": [],
+  "praxis-sacred-geometry.html": [],
+  "praxis-pdca.html": [],
+  "praxis-kanban.html": []
 }

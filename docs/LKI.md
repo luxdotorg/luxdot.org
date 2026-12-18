@@ -37,3 +37,6 @@ SS03 expands SS00 without renumbering existing research. Nine illustrative opera
 ### SS04 — Human Systems Field Lab
 
 SS04 expands SS00 with draft, not authorized or launched protocols for the nine systems. Proposed first local pilot in Chaam: fictional public notice comprehension, adults only. No recruitment or data collection. Research enrichment keeps existing IDs stable, with a reading brief and a separate expanded dossier.
+
+## SP01 Praxis atlas — 2026-12-18
+Preserve the existing SP01 index. Add the SM (Methods & practices) prefix under Society and allocate SM01–SM31 as permanent canonical pages. SM01 Kaizen, SM02 5S, SM03 Feng Shui are source-reviewed expanded dossiers. SM04 PDCA, SM05 Kanban and SM06–SM31 retain explicitly unverified foundational atlas excerpts until individual expansion. No previous LKI assignment changes.
