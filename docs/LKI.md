@@ -25,3 +25,7 @@ AU00 is an organizational parent for 21 child dossiers (16 archaeological/method
 ## SS00 activated — 2026-12-18
 
 SS (Society / Human Systems) identifies the organizational parent SS00 and the family and child protection dossier SS01. The other eight members retain the domain-first convention: YE02 (Education & upbringing), JG03 (Justice & legal systems), MG01 (Physical & mental health), EG01 (Economy & resource distribution), DC02 (Religions & religious institutions), VM05 (Media & public awareness), IG01 (Politics & governance), TG01 (AI & humanity’s future). SLS tags retain cross-domain connections. Links are comparative questions, not established causal relationships. Initial source review, no field outcome data or ranking. Native page content is Arabic and English; other interface languages fall back to English.
+
+## SS02 activated — 2026-12-18
+
+The Human Systems Comparative Observatory is a linked reference dossier within SS00, not an overall country ranking. Ten indicators across all nine system dossiers, six purposively selected countries, 58 source-checked values and two explicitly unverified cells. Reference years 2023 (or the most recent available for schooling, as noted) and 2025 editions. The published CSV and JSON preserve original units, sources and notes. No automatic live data feed; changes require a dated source review. No renumbering.
