@@ -15,16 +15,16 @@ async function fetchPrayers(date=new Date()){
 }
 function build(){
  const rows=[
-  {start:360,end:395,key:'dawn',name:'افتتاح الصباح',detail:'تلاوة قرآن مختارة · Sacred Audio Lock يمنع قطع النص المقدس',energy:1},
-  {start:395,end:510,key:'morning',name:'صباح الشام',detail:'موسيقى عربية صباحية هادئة · عود ومقامات',energy:2},
+  {start:360,end:395,key:'dawn',name:'بداية هادئة',detail:'بيانو · قيثارة · موسيقى هادئة. القرآن في نافذة مستقلة بعد الفجر',energy:1},
+  {start:395,end:510,key:'morning',name:'صباح الشام',detail:'عود ومقامات · جاز هادئ · قيثارة وغيتار',energy:2},
   {start:510,end:690,key:'fairuz',name:'فيروز والشام',detail:'فيروز عن الشام · شعر وحكايات عن الشام، عند توفر الملفات المصرّح ببثها',energy:2},
-  {start:690,end:840,key:'day',name:'نهار نقطة نور',detail:'معرفة · قصة قصيرة · نافذة عالمية · ذاكرة إنسانية',energy:3},
+  {start:690,end:840,key:'day',name:'نهار نقطة نور',detail:'جاز عالمي ومقامات · موسيقى الشعوب · الذاكرة',energy:3},
   {start:840,end:990,key:'rafi',name:'مختارات رافي',detail:'مختارات الذاكرة من مكتبة نقطة نور عند ثبوت حقوق البث؛ تليها بدائل موسيقية متاحة',energy:3},
-  {start:990,end:1170,key:'east',name:'مساء الشرق',detail:'موسيقى عربية وشرقية وكلاسيكية هادئة',energy:3},
+  {start:990,end:1170,key:'east',name:'مساء الشرق',detail:'موسيقى فارسية وكردية وتركية · عود · جاز وكلاسيك عالمي',energy:3},
   {start:1170,end:1320,key:'andalus',name:'ليلة أندلسية',detail:'أندلسيات · موشحات · سماعي',energy:2},
   {start:1320,end:90,key:'aleppo',name:'حلب تسهر',detail:'قدود حلبية · موشحات · موالد وروحانيات',energy:2},
   {start:90,end:255,key:'tarab',name:'طرب الليل',detail:'أم كلثوم وطرب عربي هادئ عند توفر الملفات المصرّح ببثها',energy:1},
-  {start:255,end:360,key:'before-dawn',name:'ما قبل الفجر',detail:'هدوء · ناي · قرآن مختار وصولاً إلى السادسة بتوقيت الشام',energy:1}
+  {start:255,end:360,key:'before-dawn',name:'ما قبل الفجر',detail:'موسيقى هادئة · عود وقيثارة؛ نافذة القرآن بعد الفجر منفصلة',energy:1}
  ];
  return rows.map(r=>({...r,startText:hm(r.start),endText:hm(r.end)}));
 }
