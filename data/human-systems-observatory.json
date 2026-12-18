@@ -1,0 +1,632 @@
+{
+  "version": "1.0",
+  "snapshot": "2026-12-18",
+  "scope": "Selected historical indicators; not a live feed or overall country ranking.",
+  "countries": [
+    {
+      "iso": "NLD",
+      "ar": "هولندا",
+      "en": "Netherlands"
+    },
+    {
+      "iso": "DEU",
+      "ar": "ألمانيا",
+      "en": "Germany"
+    },
+    {
+      "iso": "JPN",
+      "ar": "اليابان",
+      "en": "Japan"
+    },
+    {
+      "iso": "IDN",
+      "ar": "إندونيسيا",
+      "en": "Indonesia"
+    },
+    {
+      "iso": "JOR",
+      "ar": "الأردن",
+      "en": "Jordan"
+    },
+    {
+      "iso": "SYR",
+      "ar": "سوريا",
+      "en": "Syria"
+    }
+  ],
+  "sources": {
+    "undp": {
+      "name": "UNDP · Human Development Report 2025, Table 1",
+      "method": "https://hdr.undp.org/sites/default/files/2025_HDR/hd2025_technical_notes.pdf"
+    },
+    "unicef": {
+      "name": "UNICEF DATA · UN IGME",
+      "method": "https://childmortality.org/"
+    },
+    "wjp": {
+      "name": "World Justice Project · Rule of Law Index 2025",
+      "method": "https://worldjusticeproject.org/rule-of-law-index/downloads/Index-Methodology-2025.pdf"
+    },
+    "rsf": {
+      "name": "Reporters Without Borders · World Press Freedom Index 2025",
+      "method": "https://rsf.org/en/methodology-used-compiling-world-press-freedom-index-2025"
+    },
+    "pew": {
+      "name": "Pew Research Center · Religious restrictions in 2023 (2026 report)",
+      "method": "https://www.pewresearch.org/religion/2026/06/15/religious-restrictions-2023-methodology/"
+    },
+    "oxford": {
+      "name": "Oxford Insights · Government AI Readiness Index 2025",
+      "method": "https://oxfordinsights.com/ai-readiness/government-ai-readiness-index-2025/"
+    }
+  },
+  "indicators": [
+    {
+      "id": "school-mean",
+      "lki": "YE02",
+      "ar": "متوسط سنوات الدراسة",
+      "en": "Mean years of schooling",
+      "unitAr": "سنة",
+      "unitEn": "years",
+      "year": "2023*",
+      "source": "undp",
+      "max": 20,
+      "decimals": 1,
+      "descriptionAr": "متوسط التعليم المحصّل لدى البالغين بعمر 25 سنة فأكثر.",
+      "descriptionEn": "Average completed schooling of adults aged 25 and over.",
+      "limitAr": "مدة التعليم لا تقيس جودة التعلم. 2023 أو أحدث سنة متاحة وفق التقرير؛ بعض القيم تقديرية.",
+      "limitEn": "Duration is not learning quality. 2023 or most recent available under the report; some estimates.",
+      "observations": [
+        {
+          "iso": "NLD",
+          "value": 12.7,
+          "sourceUrl": "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf#page=288",
+          "note": {
+            "ar": "تحديث HDRO وفق بيانات معهد اليونسكو للإحصاء 2024 (الحاشية e).",
+            "en": "HDRO update based on UNESCO Institute for Statistics 2024 (footnote e)."
+          }
+        },
+        {
+          "iso": "DEU",
+          "value": 14.3,
+          "sourceUrl": "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf#page=288",
+          "note": {
+            "ar": "تحديث HDRO وفق بيانات معهد اليونسكو للإحصاء 2024 (الحاشية e).",
+            "en": "HDRO update based on UNESCO Institute for Statistics 2024 (footnote e)."
+          }
+        },
+        {
+          "iso": "JPN",
+          "value": 12.7,
+          "sourceUrl": "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf#page=288",
+          "note": {
+            "ar": "تحديث HDRO وفق بيانات معهد اليونسكو للإحصاء 2024 (الحاشية e).",
+            "en": "HDRO update based on UNESCO Institute for Statistics 2024 (footnote e)."
+          }
+        },
+        {
+          "iso": "IDN",
+          "value": 8.7,
+          "sourceUrl": "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf#page=288",
+          "note": {
+            "ar": "تحديث HDRO وفق بيانات معهد اليونسكو للإحصاء 2024 (الحاشية e).",
+            "en": "HDRO update based on UNESCO Institute for Statistics 2024 (footnote e)."
+          }
+        },
+        {
+          "iso": "JOR",
+          "value": 10.2,
+          "sourceUrl": "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf#page=288",
+          "note": null
+        },
+        {
+          "iso": "SYR",
+          "value": 5.9,
+          "sourceUrl": "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf#page=288",
+          "note": {
+            "ar": "تقدير HDRO بانحدار بين الدول وبيانات اليونسكو (حاشية p).",
+            "en": "HDRO update using cross-country regression estimates and UNESCO data (footnote p)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "school-expected",
+      "lki": "YE02",
+      "ar": "سنوات الدراسة المتوقعة",
+      "en": "Expected years of schooling",
+      "unitAr": "سنة",
+      "unitEn": "years",
+      "year": "2023*",
+      "source": "undp",
+      "max": 20,
+      "decimals": 1,
+      "descriptionAr": "مدة التعليم المتوقعة لطفل بسن دخول المدرسة وفق أنماط الالتحاق.",
+      "descriptionEn": "Expected schooling for a child of entry age under existing enrolment patterns.",
+      "limitAr": "توقع إحصائي، لا ضمان للتخرج. 2023 أو أحدث سنة متاحة.",
+      "limitEn": "Statistical expectation, not a guarantee of graduation. 2023 or most recent available.",
+      "observations": [
+        {
+          "iso": "NLD",
+          "value": 18.6,
+          "sourceUrl": "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf#page=288",
+          "note": {
+            "ar": "18.6 هي القيمة المنشورة؛ السقف 18 في حساب HDI فقط.",
+            "en": "18.6 is the reported value; capped at 18 only in HDI calculation."
+          }
+        },
+        {
+          "iso": "DEU",
+          "value": 17.3,
+          "sourceUrl": "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf#page=288",
+          "note": null
+        },
+        {
+          "iso": "JPN",
+          "value": 15.5,
+          "sourceUrl": "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf#page=288",
+          "note": null
+        },
+        {
+          "iso": "IDN",
+          "value": 13.3,
+          "sourceUrl": "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf#page=288",
+          "note": null
+        },
+        {
+          "iso": "JOR",
+          "value": 13.1,
+          "sourceUrl": "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf#page=288",
+          "note": null
+        },
+        {
+          "iso": "SYR",
+          "value": 7.4,
+          "sourceUrl": "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf#page=288",
+          "note": {
+            "ar": "تحديث وفق مسوح MICS لسنوات متعددة (حاشية v).",
+            "en": "Update based on MICS surveys from multiple years (footnote v)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "civil-justice",
+      "lki": "JG03",
+      "ar": "العدالة المدنية",
+      "en": "Civil justice score",
+      "unitAr": "درجة / 1",
+      "unitEn": "score / 1",
+      "year": "2025",
+      "source": "wjp",
+      "max": 1,
+      "decimals": 2,
+      "descriptionAr": "العامل السابع في مؤشر سيادة القانون: الوصول للعدالة المدنية واستقلالها وفعاليتها.",
+      "descriptionEn": "Factor 7 of the Rule of Law Index: access, impartiality and effectiveness of civil justice.",
+      "limitAr": "مؤشر مركب من مسوح وتقييمات؛ ليس حكماً على كل قضية. الأعلى أقوى وفق منهج المصدر.",
+      "limitEn": "Survey-based composite, not an appraisal of any particular case. Higher is stronger under the source method.",
+      "observations": [
+        {
+          "iso": "NLD",
+          "value": 0.82,
+          "sourceUrl": "https://worldjusticeproject.org/rule-of-law-index/country/2025/Netherlands",
+          "note": null
+        },
+        {
+          "iso": "DEU",
+          "value": 0.82,
+          "sourceUrl": "https://worldjusticeproject.org/rule-of-law-index/country/2025/Germany/wjp-index",
+          "note": null
+        },
+        {
+          "iso": "JPN",
+          "value": 0.76,
+          "sourceUrl": "https://worldjusticeproject.org/rule-of-law-index/country/2025/Japan",
+          "note": null
+        },
+        {
+          "iso": "IDN",
+          "value": 0.47,
+          "sourceUrl": "https://worldjusticeproject.org/rule-of-law-index/country/2025/Indonesia",
+          "note": null
+        },
+        {
+          "iso": "JOR",
+          "value": 0.61,
+          "sourceUrl": "https://worldjusticeproject.org/rule-of-law-index/country/2025/Jordan",
+          "note": null
+        },
+        {
+          "iso": "SYR",
+          "value": null,
+          "sourceUrl": null,
+          "note": {
+            "ar": "لم نتحقق من قيمة قابلة للمقارنة في هذا الإصدار.",
+            "en": "No comparable value verified in this release."
+          }
+        }
+      ]
+    },
+    {
+      "id": "life",
+      "lki": "MG01",
+      "ar": "العمر المتوقع عند الولادة",
+      "en": "Life expectancy at birth",
+      "unitAr": "سنة",
+      "unitEn": "years",
+      "year": "2023",
+      "source": "undp",
+      "max": 100,
+      "decimals": 1,
+      "descriptionAr": "العمر المتوقع لمولود إذا استمرت معدلات الوفيات حسب العمر السائدة.",
+      "descriptionEn": "Years a newborn would be expected to live under prevailing age-specific mortality patterns.",
+      "limitAr": "يتأثر بعوامل واسعة ولا يقيس جودة الرعاية أو الصحة النفسية منفردة.",
+      "limitEn": "Influenced by many factors; not a standalone measure of care quality or mental health.",
+      "observations": [
+        {
+          "iso": "NLD",
+          "value": 82.2,
+          "sourceUrl": "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf#page=288",
+          "note": null
+        },
+        {
+          "iso": "DEU",
+          "value": 81.4,
+          "sourceUrl": "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf#page=288",
+          "note": null
+        },
+        {
+          "iso": "JPN",
+          "value": 84.7,
+          "sourceUrl": "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf#page=288",
+          "note": null
+        },
+        {
+          "iso": "IDN",
+          "value": 71.1,
+          "sourceUrl": "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf#page=288",
+          "note": null
+        },
+        {
+          "iso": "JOR",
+          "value": 77.8,
+          "sourceUrl": "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf#page=288",
+          "note": null
+        },
+        {
+          "iso": "SYR",
+          "value": 72.1,
+          "sourceUrl": "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf#page=288",
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "income",
+      "lki": "EG01",
+      "ar": "الدخل القومي الإجمالي للفرد",
+      "en": "GNI per capita",
+      "unitAr": "دولار دولي (PPP 2021)",
+      "unitEn": "international $ (2021 PPP)",
+      "year": "2023",
+      "source": "undp",
+      "max": 80000,
+      "decimals": 0,
+      "descriptionAr": "الدخل القومي للفرد مصححاً بفروق القوة الشرائية بوحدات الدولار الدولي لعام 2021.",
+      "descriptionEn": "Gross national income per person adjusted for purchasing power in 2021 international dollars.",
+      "limitAr": "متوسط اقتصادي، لا يصف توزيع الثروة أو دخل الأسرة الفعلي.",
+      "limitEn": "An economic average, not wealth distribution or actual household income.",
+      "observations": [
+        {
+          "iso": "NLD",
+          "value": 68344,
+          "sourceUrl": "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf#page=288",
+          "note": null
+        },
+        {
+          "iso": "DEU",
+          "value": 64053,
+          "sourceUrl": "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf#page=288",
+          "note": null
+        },
+        {
+          "iso": "JPN",
+          "value": 47775,
+          "sourceUrl": "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf#page=288",
+          "note": null
+        },
+        {
+          "iso": "IDN",
+          "value": 13700,
+          "sourceUrl": "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf#page=288",
+          "note": null
+        },
+        {
+          "iso": "JOR",
+          "value": 9222,
+          "sourceUrl": "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf#page=288",
+          "note": null
+        },
+        {
+          "iso": "SYR",
+          "value": 3918,
+          "sourceUrl": "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf#page=288",
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "child-survival",
+      "lki": "SS01",
+      "ar": "وفيات الأطفال دون الخامسة",
+      "en": "Under-five mortality rate",
+      "unitAr": "لكل 1,000 ولادة حية",
+      "unitEn": "per 1,000 live births",
+      "year": "2023",
+      "source": "unicef",
+      "max": 25,
+      "decimals": 1,
+      "descriptionAr": "احتمال الوفاة قبل إتمام الخامسة لكل ألف ولادة حية، وفق تقديرات UN IGME.",
+      "descriptionEn": "Estimated probability of dying before age five per 1,000 live births (UN IGME).",
+      "limitAr": "مؤشر بقاء وصحة الطفل وليس تقييماً لأجهزة حماية الأطفال أو الأسر. الأقل يعني وفيات أقل.",
+      "limitEn": "Child survival measure, not an assessment of child protection agencies or families. Lower means fewer deaths.",
+      "observations": [
+        {
+          "iso": "NLD",
+          "value": 3.9,
+          "sourceUrl": "https://data.unicef.org/country/nld/",
+          "note": null
+        },
+        {
+          "iso": "DEU",
+          "value": 3.7,
+          "sourceUrl": "https://data.unicef.org/country/deu/",
+          "note": null
+        },
+        {
+          "iso": "JPN",
+          "value": 2.4,
+          "sourceUrl": "https://data.unicef.org/country/jpn/",
+          "note": null
+        },
+        {
+          "iso": "IDN",
+          "value": 18.4,
+          "sourceUrl": "https://data.unicef.org/country/idn/",
+          "note": null
+        },
+        {
+          "iso": "JOR",
+          "value": 13.3,
+          "sourceUrl": "https://data.unicef.org/country/jor/",
+          "note": null
+        },
+        {
+          "iso": "SYR",
+          "value": 20.1,
+          "sourceUrl": "https://data.unicef.org/country/syr/",
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "belief",
+      "lki": "DC02",
+      "ar": "القيود الحكومية على الدين",
+      "en": "Government Restrictions Index (religion)",
+      "unitAr": "درجة / 10",
+      "unitEn": "score / 10",
+      "year": "2023",
+      "source": "pew",
+      "max": 10,
+      "decimals": 1,
+      "descriptionAr": "مؤشر Pew للقيود التي تفرضها السلطات على المعتقد والممارسة الدينية (GRI).",
+      "descriptionEn": "Pew index of restrictions on religious beliefs and practices imposed by authorities (GRI).",
+      "limitAr": "الأعلى يعني قيوداً أكثر، لا أن ديناً أو شعباً أفضل أو أسوأ. لا يقيس العداء المجتمعي أو العقائد.",
+      "limitEn": "Higher means more restrictions, not a better or worse religion or people. Not social hostilities or doctrine.",
+      "observations": [
+        {
+          "iso": "NLD",
+          "value": 3,
+          "sourceUrl": "https://www.pewresearch.org/religion/2026/06/15/restrictions-on-religion-rose-in-most-regions-in-2023-but-declined-in-sub-saharan-africa/",
+          "note": null
+        },
+        {
+          "iso": "DEU",
+          "value": 4,
+          "sourceUrl": "https://www.pewresearch.org/religion/2026/06/15/restrictions-on-religion-rose-in-most-regions-in-2023-but-declined-in-sub-saharan-africa/",
+          "note": null
+        },
+        {
+          "iso": "JPN",
+          "value": 1.3,
+          "sourceUrl": "https://www.pewresearch.org/religion/2026/06/15/restrictions-on-religion-rose-in-most-regions-in-2023-but-declined-in-sub-saharan-africa/",
+          "note": null
+        },
+        {
+          "iso": "IDN",
+          "value": 7.9,
+          "sourceUrl": "https://www.pewresearch.org/religion/2026/06/15/restrictions-on-religion-rose-in-most-regions-in-2023-but-declined-in-sub-saharan-africa/",
+          "note": null
+        },
+        {
+          "iso": "JOR",
+          "value": 6.4,
+          "sourceUrl": "https://www.pewresearch.org/religion/2026/06/15/restrictions-on-religion-rose-in-most-regions-in-2023-but-declined-in-sub-saharan-africa/",
+          "note": null
+        },
+        {
+          "iso": "SYR",
+          "value": 7.8,
+          "sourceUrl": "https://www.pewresearch.org/religion/2026/06/15/restrictions-on-religion-rose-in-most-regions-in-2023-but-declined-in-sub-saharan-africa/",
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "press",
+      "lki": "VM05",
+      "ar": "حرية الصحافة",
+      "en": "World Press Freedom Index",
+      "unitAr": "درجة / 100",
+      "unitEn": "score / 100",
+      "year": "2025",
+      "source": "rsf",
+      "max": 100,
+      "decimals": 2,
+      "descriptionAr": "تقييم RSF لبيئة عمل الصحافة من جوانب سياسية واقتصادية وقانونية واجتماعية وأمنية.",
+      "descriptionEn": "RSF assessment of the press environment across political, economic, legal, social and safety dimensions.",
+      "limitAr": "الأعلى يعني حرية صحافة أكبر وفق المصدر؛ لا يقيس دقة كل خبر أو وعي الفرد.",
+      "limitEn": "Higher means greater press freedom under RSF’s method; not the accuracy of every report or individual awareness.",
+      "observations": [
+        {
+          "iso": "NLD",
+          "value": 88.64,
+          "sourceUrl": "https://rsf.org/en/country/netherlands",
+          "note": null
+        },
+        {
+          "iso": "DEU",
+          "value": 83.85,
+          "sourceUrl": "https://rsf.org/en/country/germany",
+          "note": null
+        },
+        {
+          "iso": "JPN",
+          "value": 63.14,
+          "sourceUrl": "https://rsf.org/en/country/japan",
+          "note": null
+        },
+        {
+          "iso": "IDN",
+          "value": 44.13,
+          "sourceUrl": "https://rsf.org/en/country/indonesia",
+          "note": null
+        },
+        {
+          "iso": "JOR",
+          "value": 35.25,
+          "sourceUrl": "https://rsf.org/en/country/jordan",
+          "note": null
+        },
+        {
+          "iso": "SYR",
+          "value": 15.82,
+          "sourceUrl": "https://rsf.org/en/country/syria",
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "open-government",
+      "lki": "IG01",
+      "ar": "الحكومة المنفتحة",
+      "en": "Open government score",
+      "unitAr": "درجة / 1",
+      "unitEn": "score / 1",
+      "year": "2025",
+      "source": "wjp",
+      "max": 1,
+      "decimals": 2,
+      "descriptionAr": "العامل الثالث من مؤشر سيادة القانون: إتاحة المعلومات، والمشاركة المدنية وآليات الشكاوى.",
+      "descriptionEn": "Factor 3 of the Rule of Law Index: access to information, civic participation and complaint mechanisms.",
+      "limitAr": "مؤشر مركب من مسوح وتقييمات؛ لا يختزل الحوكمة أو الديمقراطية. الأعلى أقوى وفق المصدر.",
+      "limitEn": "Survey-based composite, not the entirety of governance or democracy. Higher is stronger under the source method.",
+      "observations": [
+        {
+          "iso": "NLD",
+          "value": 0.8,
+          "sourceUrl": "https://worldjusticeproject.org/rule-of-law-index/country/2025/Netherlands",
+          "note": null
+        },
+        {
+          "iso": "DEU",
+          "value": 0.79,
+          "sourceUrl": "https://worldjusticeproject.org/rule-of-law-index/country/2025/Germany/wjp-index",
+          "note": null
+        },
+        {
+          "iso": "JPN",
+          "value": 0.71,
+          "sourceUrl": "https://worldjusticeproject.org/rule-of-law-index/country/2025/Japan",
+          "note": null
+        },
+        {
+          "iso": "IDN",
+          "value": 0.55,
+          "sourceUrl": "https://worldjusticeproject.org/rule-of-law-index/country/2025/Indonesia",
+          "note": null
+        },
+        {
+          "iso": "JOR",
+          "value": 0.39,
+          "sourceUrl": "https://worldjusticeproject.org/rule-of-law-index/country/2025/Jordan",
+          "note": null
+        },
+        {
+          "iso": "SYR",
+          "value": null,
+          "sourceUrl": null,
+          "note": {
+            "ar": "لم نتحقق من قيمة قابلة للمقارنة في هذا الإصدار.",
+            "en": "No comparable value verified in this release."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai-adoption",
+      "lki": "TG01",
+      "ar": "تبني الذكاء الاصطناعي في القطاع العام",
+      "en": "AI Public Sector Adoption pillar",
+      "unitAr": "درجة / 100",
+      "unitEn": "score / 100",
+      "year": "2025",
+      "source": "oxford",
+      "max": 100,
+      "decimals": 2,
+      "descriptionAr": "ركيزة تبني القطاع العام في مؤشر جاهزية الحكومة للذكاء الاصطناعي من Oxford Insights.",
+      "descriptionEn": "Public Sector Adoption pillar of Oxford Insights’ Government AI Readiness Index.",
+      "limitAr": "درجة مركبة تشمل سياسات وإمكانات الخدمات الرقمية؛ ليست نسبة استعمال أو إثباتاً للفائدة أو السلامة.",
+      "limitEn": "Composite of policy and digital delivery capabilities; not a usage percentage or proof of benefit or safety.",
+      "observations": [
+        {
+          "iso": "NLD",
+          "value": 94.01,
+          "sourceUrl": "https://oxfordinsights.com/wp-content/uploads/2025/12/2025-Government-AI-Readiness-Index-2.pdf",
+          "note": null
+        },
+        {
+          "iso": "DEU",
+          "value": 82.89,
+          "sourceUrl": "https://oxfordinsights.com/wp-content/uploads/2025/12/2025-Government-AI-Readiness-Index-2.pdf",
+          "note": null
+        },
+        {
+          "iso": "JPN",
+          "value": 72.71,
+          "sourceUrl": "https://oxfordinsights.com/wp-content/uploads/2025/12/2025-Government-AI-Readiness-Index-2.pdf",
+          "note": null
+        },
+        {
+          "iso": "IDN",
+          "value": 73.77,
+          "sourceUrl": "https://oxfordinsights.com/wp-content/uploads/2025/12/2025-Government-AI-Readiness-Index-2.pdf",
+          "note": null
+        },
+        {
+          "iso": "JOR",
+          "value": 79.99,
+          "sourceUrl": "https://oxfordinsights.com/wp-content/uploads/2025/12/2025-Government-AI-Readiness-Index-2.pdf",
+          "note": null
+        },
+        {
+          "iso": "SYR",
+          "value": 6.77,
+          "sourceUrl": "https://oxfordinsights.com/wp-content/uploads/2025/12/2025-Government-AI-Readiness-Index-2.pdf",
+          "note": null
+        }
+      ]
+    }
+  ]
+}

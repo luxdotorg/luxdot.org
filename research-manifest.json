@@ -6024,7 +6024,7 @@
     "source_class_suggestions": {
       "institutional reference": 0
     },
-    "internal_connections": 9,
+    "internal_connections": 10,
     "related": [
       {
         "id": "hsl-education.html",
@@ -6070,6 +6070,11 @@
         "id": "hsl-ai.html",
         "title": "الذكاء الاصطناعي ومستقبل الإنسان",
         "relationship": "cluster-child"
+      },
+      {
+        "id": "human-systems-observatory.html",
+        "title": "مرصد النظم الإنسانية المقارن",
+        "relationship": "comparative-observatory"
       }
     ],
     "lki": "SS00",
@@ -6079,6 +6084,95 @@
   "hsl-education.html": {
     "id": "hsl-education.html",
     "title": "التعليم والتربية · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 1,
+    "source_class_suggestions": {
+      "institutional reference": 1
+    },
+    "internal_connections": 6,
+    "related": [
+      {
+        "id": "human-systems-lab.html",
+        "title": "مختبر النظم الإنسانية",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "hsl-family.html",
+        "title": "الأسرة وحماية الأطفال",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hsl-health.html",
+        "title": "الصحة الجسدية والنفسية",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hsl-media.html",
+        "title": "الإعلام وتأثيره على الوعي",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hsl-ai.html",
+        "title": "الذكاء الاصطناعي ومستقبل الإنسان",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "human-systems-observatory.html",
+        "title": "مرصد النظم الإنسانية المقارن",
+        "relationship": "indicator-data"
+      }
+    ],
+    "lki": "YE02",
+    "cluster": "SS00",
+    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings."
+  },
+  "hsl-justice.html": {
+    "id": "hsl-justice.html",
+    "title": "القضاء والعدالة · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-source-review",
+    "confidence": "B",
+    "external_sources": 1,
+    "source_class_suggestions": {
+      "institutional reference": 1
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "human-systems-lab.html",
+        "title": "مختبر النظم الإنسانية",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "hsl-governance.html",
+        "title": "السياسة والحوكمة",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hsl-family.html",
+        "title": "الأسرة وحماية الأطفال",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "hsl-economy.html",
+        "title": "الاقتصاد وتوزيع الموارد",
+        "relationship": "thematic-comparison"
+      },
+      {
+        "id": "human-systems-observatory.html",
+        "title": "مرصد النظم الإنسانية المقارن",
+        "relationship": "indicator-data"
+      }
+    ],
+    "lki": "JG03",
+    "cluster": "SS00",
+    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings."
+  },
+  "hsl-health.html": {
+    "id": "hsl-health.html",
+    "title": "الصحة الجسدية والنفسية · LuxDot",
     "standard": "LuxDot Research Standard v0.2 PREVIEW",
     "review_status": "foundational-source-review",
     "confidence": "B",
@@ -6099,85 +6193,6 @@
         "relationship": "thematic-comparison"
       },
       {
-        "id": "hsl-health.html",
-        "title": "الصحة الجسدية والنفسية",
-        "relationship": "thematic-comparison"
-      },
-      {
-        "id": "hsl-media.html",
-        "title": "الإعلام وتأثيره على الوعي",
-        "relationship": "thematic-comparison"
-      },
-      {
-        "id": "hsl-ai.html",
-        "title": "الذكاء الاصطناعي ومستقبل الإنسان",
-        "relationship": "thematic-comparison"
-      }
-    ],
-    "lki": "YE02",
-    "cluster": "SS00",
-    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings."
-  },
-  "hsl-justice.html": {
-    "id": "hsl-justice.html",
-    "title": "القضاء والعدالة · LuxDot",
-    "standard": "LuxDot Research Standard v0.2 PREVIEW",
-    "review_status": "foundational-source-review",
-    "confidence": "B",
-    "external_sources": 1,
-    "source_class_suggestions": {
-      "institutional reference": 1
-    },
-    "internal_connections": 4,
-    "related": [
-      {
-        "id": "human-systems-lab.html",
-        "title": "مختبر النظم الإنسانية",
-        "relationship": "cluster-parent"
-      },
-      {
-        "id": "hsl-governance.html",
-        "title": "السياسة والحوكمة",
-        "relationship": "thematic-comparison"
-      },
-      {
-        "id": "hsl-family.html",
-        "title": "الأسرة وحماية الأطفال",
-        "relationship": "thematic-comparison"
-      },
-      {
-        "id": "hsl-economy.html",
-        "title": "الاقتصاد وتوزيع الموارد",
-        "relationship": "thematic-comparison"
-      }
-    ],
-    "lki": "JG03",
-    "cluster": "SS00",
-    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings."
-  },
-  "hsl-health.html": {
-    "id": "hsl-health.html",
-    "title": "الصحة الجسدية والنفسية · LuxDot",
-    "standard": "LuxDot Research Standard v0.2 PREVIEW",
-    "review_status": "foundational-source-review",
-    "confidence": "B",
-    "external_sources": 1,
-    "source_class_suggestions": {
-      "institutional reference": 1
-    },
-    "internal_connections": 4,
-    "related": [
-      {
-        "id": "human-systems-lab.html",
-        "title": "مختبر النظم الإنسانية",
-        "relationship": "cluster-parent"
-      },
-      {
-        "id": "hsl-family.html",
-        "title": "الأسرة وحماية الأطفال",
-        "relationship": "thematic-comparison"
-      },
-      {
         "id": "hsl-economy.html",
         "title": "الاقتصاد وتوزيع الموارد",
         "relationship": "thematic-comparison"
@@ -6186,6 +6201,11 @@
         "id": "hsl-education.html",
         "title": "التعليم والتربية",
         "relationship": "thematic-comparison"
+      },
+      {
+        "id": "human-systems-observatory.html",
+        "title": "مرصد النظم الإنسانية المقارن",
+        "relationship": "indicator-data"
       }
     ],
     "lki": "MG01",
@@ -6202,7 +6222,7 @@
     "source_class_suggestions": {
       "institutional reference": 1
     },
-    "internal_connections": 4,
+    "internal_connections": 5,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6223,6 +6243,11 @@
         "id": "hsl-education.html",
         "title": "التعليم والتربية",
         "relationship": "thematic-comparison"
+      },
+      {
+        "id": "human-systems-observatory.html",
+        "title": "مرصد النظم الإنسانية المقارن",
+        "relationship": "indicator-data"
       }
     ],
     "lki": "EG01",
@@ -6239,7 +6264,7 @@
     "source_class_suggestions": {
       "institutional reference": 1
     },
-    "internal_connections": 4,
+    "internal_connections": 5,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6260,6 +6285,11 @@
         "id": "hsl-education.html",
         "title": "التعليم والتربية",
         "relationship": "thematic-comparison"
+      },
+      {
+        "id": "human-systems-observatory.html",
+        "title": "مرصد النظم الإنسانية المقارن",
+        "relationship": "indicator-data"
       }
     ],
     "lki": "SS01",
@@ -6276,7 +6306,7 @@
     "source_class_suggestions": {
       "institutional reference": 1
     },
-    "internal_connections": 4,
+    "internal_connections": 5,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6297,6 +6327,11 @@
         "id": "hsl-governance.html",
         "title": "السياسة والحوكمة",
         "relationship": "thematic-comparison"
+      },
+      {
+        "id": "human-systems-observatory.html",
+        "title": "مرصد النظم الإنسانية المقارن",
+        "relationship": "indicator-data"
       }
     ],
     "lki": "DC02",
@@ -6313,7 +6348,7 @@
     "source_class_suggestions": {
       "institutional reference": 1
     },
-    "internal_connections": 4,
+    "internal_connections": 5,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6334,6 +6369,11 @@
         "id": "hsl-ai.html",
         "title": "الذكاء الاصطناعي ومستقبل الإنسان",
         "relationship": "thematic-comparison"
+      },
+      {
+        "id": "human-systems-observatory.html",
+        "title": "مرصد النظم الإنسانية المقارن",
+        "relationship": "indicator-data"
       }
     ],
     "lki": "VM05",
@@ -6350,7 +6390,7 @@
     "source_class_suggestions": {
       "institutional reference": 1
     },
-    "internal_connections": 4,
+    "internal_connections": 5,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6371,6 +6411,11 @@
         "id": "hsl-ai.html",
         "title": "الذكاء الاصطناعي ومستقبل الإنسان",
         "relationship": "thematic-comparison"
+      },
+      {
+        "id": "human-systems-observatory.html",
+        "title": "مرصد النظم الإنسانية المقارن",
+        "relationship": "indicator-data"
       }
     ],
     "lki": "IG01",
@@ -6387,7 +6432,7 @@
     "source_class_suggestions": {
       "institutional reference": 1
     },
-    "internal_connections": 4,
+    "internal_connections": 5,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6408,10 +6453,82 @@
         "id": "hsl-governance.html",
         "title": "السياسة والحوكمة",
         "relationship": "thematic-comparison"
+      },
+      {
+        "id": "human-systems-observatory.html",
+        "title": "مرصد النظم الإنسانية المقارن",
+        "relationship": "indicator-data"
       }
     ],
     "lki": "TG01",
     "cluster": "SS00",
     "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings."
+  },
+  "human-systems-observatory.html": {
+    "id": "human-systems-observatory.html",
+    "title": "مرصد النظم الإنسانية المقارن · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "source-checked-historical-snapshot",
+    "confidence": "B",
+    "external_sources": 6,
+    "source_class_suggestions": {
+      "published indicator providers": 6
+    },
+    "internal_connections": 10,
+    "related": [
+      {
+        "id": "human-systems-lab.html",
+        "title": "مختبر النظم الإنسانية",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "hsl-education.html",
+        "title": "التعليم والتربية · LuxDot",
+        "relationship": "indicator-for"
+      },
+      {
+        "id": "hsl-justice.html",
+        "title": "القضاء والعدالة · LuxDot",
+        "relationship": "indicator-for"
+      },
+      {
+        "id": "hsl-health.html",
+        "title": "الصحة الجسدية والنفسية · LuxDot",
+        "relationship": "indicator-for"
+      },
+      {
+        "id": "hsl-economy.html",
+        "title": "الاقتصاد وتوزيع الموارد · LuxDot",
+        "relationship": "indicator-for"
+      },
+      {
+        "id": "hsl-family.html",
+        "title": "الأسرة وحماية الأطفال · LuxDot",
+        "relationship": "indicator-for"
+      },
+      {
+        "id": "hsl-belief.html",
+        "title": "الأديان والمؤسسات الدينية · LuxDot",
+        "relationship": "indicator-for"
+      },
+      {
+        "id": "hsl-media.html",
+        "title": "الإعلام وتأثيره على الوعي · LuxDot",
+        "relationship": "indicator-for"
+      },
+      {
+        "id": "hsl-governance.html",
+        "title": "السياسة والحوكمة · LuxDot",
+        "relationship": "indicator-for"
+      },
+      {
+        "id": "hsl-ai.html",
+        "title": "الذكاء الاصطناعي ومستقبل الإنسان · LuxDot",
+        "relationship": "indicator-for"
+      }
+    ],
+    "lki": "SS02",
+    "cluster": "SS00",
+    "epistemic_scope": "Transcribed historical indicators (2023 or most recent, 2025 editions), with per-value sources, missing values, no composite ranking or causal claim."
   }
 }
