@@ -43,7 +43,7 @@
     "confidence": "not-assigned",
     "external_sources": 0,
     "source_class_suggestions": {},
-    "internal_connections": 2,
+    "internal_connections": 3,
     "related": [
       {
         "id": "research.html",
@@ -52,6 +52,11 @@
       {
         "id": "laws-principles-atlas.html",
         "title": "أطلس القوانين والمبادئ · LuxDot"
+      },
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "thematic-or-methodological"
       }
     ],
     "lki": "FM00"
@@ -1699,7 +1704,7 @@
     "confidence": "not-assigned",
     "external_sources": 0,
     "source_class_suggestions": {},
-    "internal_connections": 6,
+    "internal_connections": 8,
     "related": [
       {
         "id": "research.html",
@@ -1724,6 +1729,16 @@
       {
         "id": "science-unknown-frontier.html",
         "title": "حدود العلم والمجهول",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "extraterrestrial-intelligence-atlas.html",
+        "title": "عنقود الذكاء خارج الأرض · Extraterrestrial Intelligence Atlas",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
         "relationship": "thematic-or-methodological"
       }
     ],
@@ -3398,7 +3413,7 @@
     "source_class_suggestions": {
       "reference leads": 2
     },
-    "internal_connections": 17,
+    "internal_connections": 18,
     "related": [
       {
         "id": "luxdot-hypothesis-philadelphia.html",
@@ -3484,6 +3499,11 @@
         "id": "underground-world-atlas.html",
         "title": "العالم تحت أقدامنا",
         "relationship": "thematic-comparison"
+      },
+      {
+        "id": "extraterrestrial-intelligence-atlas.html",
+        "title": "عنقود الذكاء خارج الأرض · Extraterrestrial Intelligence Atlas",
+        "relationship": "thematic-or-methodological"
       }
     ],
     "lki": "RE00",
@@ -8042,7 +8062,7 @@
     "source_class_suggestions": {
       "institutional reference": 1
     },
-    "internal_connections": 7,
+    "internal_connections": 8,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -8078,6 +8098,11 @@
         "id": "human-systems-field-lab.html",
         "title": "مختبر التجارب الميدانية · LuxDot",
         "relationship": "draft-pilot-protocol"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
       }
     ],
     "lki": "VM05",
@@ -8571,7 +8596,7 @@
     "confidence": "C",
     "external_sources": 0,
     "source_class_suggestions": {},
-    "internal_connections": 31,
+    "internal_connections": 32,
     "related": [
       {
         "id": "praxis-kaizen.html",
@@ -8727,6 +8752,11 @@
         "id": "praxis-kanban.html",
         "title": "كانبان",
         "relationship": "cluster-child"
+      },
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "thematic-or-methodological"
       }
     ],
     "lki": "SP01",
@@ -13986,7 +14016,7 @@
     "confidence": "B",
     "external_sources": 0,
     "source_class_suggestions": {},
-    "internal_connections": 24,
+    "internal_connections": 25,
     "related": [
       {
         "id": "value-dignity.html",
@@ -14107,10 +14137,2127 @@
         "id": "value-hope.html",
         "title": "الأمل · Hope",
         "relationship": "cluster-child"
+      },
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "thematic-or-methodological"
       }
     ],
     "lki": "FM09",
     "cluster": "FM09",
     "epistemic_scope": "Comparative normative framework; not a rating system."
+  },
+  "phi-01.html": {
+    "id": "phi-01.html",
+    "title": "تاريخ الفلسفة · History of philosophy · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 3,
+    "related": [
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "history-galaxy.html",
+        "title": "مجرة التاريخ · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "FL01",
+    "cluster": "FL00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "تاريخ الفلسفة",
+        "History of philosophy"
+      ],
+      "sections": [
+        {
+          "title": [
+            "مدخل معرفي",
+            "Reading brief"
+          ],
+          "text": [
+            "الفلسفة ليست سلسلة أوروبية واحدة. نقرأ الفكر اليوناني والهندي والصيني والإسلامي واليهودي والمسيحي والإفريقي مع مراعاة زمن النص واللغة وانتقال الأفكار. قد تتشابه الأسئلة دون اتصال تاريخي مباشر.",
+            "Philosophy is not a single European lineage. Read Greek, Indian, Chinese, Islamic, Jewish, Christian and African traditions in their historical and linguistic context; similar questions need not imply direct transmission."
+          ]
+        },
+        {
+          "title": [
+            "تطبيق لوكسدوت",
+            "LuxDot inquiry"
+          ],
+          "text": [
+            "قارن مفهوم الفضيلة لدى أرسطو وكونفوشيوس قبل افتراض تطابقهما.",
+            "Compare Aristotle and Confucius on virtue before assuming equivalence."
+          ]
+        }
+      ],
+      "full": "phi-01.html"
+    }
+  },
+  "phi-02.html": {
+    "id": "phi-02.html",
+    "title": "الوجود والميتافيزيقا · Metaphysics · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 3,
+    "related": [
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "luxdot-philosophy.html",
+        "title": "luxdot philosophy",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "FL02",
+    "cluster": "FL00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "الوجود والميتافيزيقا",
+        "Metaphysics"
+      ],
+      "sections": [
+        {
+          "title": [
+            "مدخل معرفي",
+            "Reading brief"
+          ],
+          "text": [
+            "تتناول الميتافيزيقا الوجود والماهية والهوية والضرورة والإمكان. تختلف النظريات في تفسير الموجودات وطبيعة الواقع؛ ويجب تمييز الادعاء الميتافيزيقي عن المسألة الفيزيائية التجريبية.",
+            "Metaphysics studies being, essence, identity, necessity and possibility. Theories differ about what reality contains; metaphysical claims must be distinguished from experimentally testable physics."
+          ]
+        },
+        {
+          "title": [
+            "تطبيق لوكسدوت",
+            "LuxDot inquiry"
+          ],
+          "text": [
+            "افصل سؤال حقيقة العالم الخارجي عن السؤال التجريبي عن تركيبه.",
+            "Separate the reality of the external world from empirical questions about its composition."
+          ]
+        }
+      ],
+      "full": "phi-02.html"
+    }
+  },
+  "phi-03.html": {
+    "id": "phi-03.html",
+    "title": "نظرية المعرفة · Epistemology · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 3,
+    "related": [
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "extraterrestrial-intelligence-atlas.html",
+        "title": "عنقود الذكاء خارج الأرض · Extraterrestrial Intelligence Atlas",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "FL03",
+    "cluster": "FL00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "نظرية المعرفة",
+        "Epistemology"
+      ],
+      "sections": [
+        {
+          "title": [
+            "مدخل معرفي",
+            "Reading brief"
+          ],
+          "text": [
+            "الصدق والتبرير لا يكفيان دائماً لإزالة دور المصادفة. تدرس العقلانية والتجريبية مصادر المعرفة، بينما تسأل النظريات المعاصرة عن الموثوقية والشهادة والحظ المعرفي. لا تتحول المشاهدة إلى تفسير لمجرد تكرارها.",
+            "Truth and justification do not always remove epistemic luck. Rationalism and empiricism emphasize different sources; contemporary approaches examine reliability, testimony and luck. Repeated observation is not automatically explanation."
+          ]
+        },
+        {
+          "title": [
+            "تطبيق لوكسدوت",
+            "LuxDot inquiry"
+          ],
+          "text": [
+            "حلل أي ادعاء إلى ملاحظة ومصدر ودليل وتفسير وبدائل؛ هل المصادر مستقلة؟",
+            "Separate observation, provenance, evidence, interpretation and alternatives; are the sources independent?"
+          ]
+        }
+      ],
+      "full": "phi-03.html"
+    }
+  },
+  "phi-04.html": {
+    "id": "phi-04.html",
+    "title": "المنطق والاستدلال · Logic & reasoning · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 3,
+    "related": [
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "laws-principles-atlas.html",
+        "title": "أطلس القوانين والمبادئ · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "FL04",
+    "cluster": "FL00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "المنطق والاستدلال",
+        "Logic & reasoning"
+      ],
+      "sections": [
+        {
+          "title": [
+            "مدخل معرفي",
+            "Reading brief"
+          ],
+          "text": [
+            "الاستنباط الصحيح يضمن النتيجة إذا صحت المقدمات، بينما الاستقراء والاستدلال لأفضل تفسير يعملان بدرجات من القوة. لا تكفي صحة الشكل المنطقي لإثبات صدق المقدمات.",
+            "Valid deduction preserves truth if premises are true; induction and inference to the best explanation have degrees of strength. Valid form does not establish true premises."
+          ]
+        },
+        {
+          "title": [
+            "تطبيق لوكسدوت",
+            "LuxDot inquiry"
+          ],
+          "text": [
+            "اكتب حجة ثم ابحث عن مقدمة خفية أو مثال مضاد أو تفسير أقل افتراضاً.",
+            "Write an argument, then look for a hidden premise, counterexample or less assumption-heavy explanation."
+          ]
+        }
+      ],
+      "full": "phi-04.html"
+    }
+  },
+  "phi-05.html": {
+    "id": "phi-05.html",
+    "title": "الأخلاق والقيم · Ethics & values · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 3,
+    "related": [
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "values.html",
+        "title": "شجرة القيم الحيّة · Living Values",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "FL05",
+    "cluster": "FL00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "الأخلاق والقيم",
+        "Ethics & values"
+      ],
+      "sections": [
+        {
+          "title": [
+            "مدخل معرفي",
+            "Reading brief"
+          ],
+          "text": [
+            "أخلاق الفضيلة تهتم بالشخصية والممارسة، والواجب يركز على الالتزام والمبادئ، والعواقبية على النتائج، وأخلاق الرعاية على العلاقات والاحتياجات. ليست أي منها مجرد معادلة حسابية للخير.",
+            "Virtue ethics emphasizes character and practice, deontology duties, consequentialism outcomes, and care ethics relationships and needs. None reduces ethics to a single simple score."
+          ]
+        },
+        {
+          "title": [
+            "تطبيق لوكسدوت",
+            "LuxDot inquiry"
+          ],
+          "text": [
+            "قارن قراراً واحداً من أربع زوايا مع حفظ الكرامة والآثار الواقعية.",
+            "Compare one decision from four perspectives while preserving dignity and real consequences."
+          ]
+        }
+      ],
+      "full": "phi-05.html"
+    }
+  },
+  "phi-06.html": {
+    "id": "phi-06.html",
+    "title": "فلسفة العقل والوعي · Philosophy of mind · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 3,
+    "related": [
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "cos.html",
+        "title": "cos",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "FL06",
+    "cluster": "FL00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "فلسفة العقل والوعي",
+        "Philosophy of mind"
+      ],
+      "sections": [
+        {
+          "title": [
+            "مدخل معرفي",
+            "Reading brief"
+          ],
+          "text": [
+            "تبحث فلسفة العقل في الوعي والقصد والإدراك والهوية الشخصية. تختلف المادية والثنائية وغيرها في تفسير العلاقة، بينما يدرس علم الأعصاب الارتباطات والآليات. الارتباط لا يحسم الموقف الميتافيزيقي وحده.",
+            "Philosophy of mind studies consciousness, intentionality, perception and personal identity. Physicalism, dualism and other views differ; neuroscience studies correlations and mechanisms without alone settling metaphysics."
+          ]
+        },
+        {
+          "title": [
+            "تطبيق لوكسدوت",
+            "LuxDot inquiry"
+          ],
+          "text": [
+            "ميز وصف التجربة الذاتية عن تفسيرها العصبي وعن الاعتقاد حول الروح.",
+            "Distinguish description of experience from neural explanation and belief about the soul."
+          ]
+        }
+      ],
+      "full": "phi-06.html"
+    }
+  },
+  "phi-07.html": {
+    "id": "phi-07.html",
+    "title": "فلسفة الدين · Philosophy of religion · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 3,
+    "related": [
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "faith.html",
+        "title": "faith",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "FL07",
+    "cluster": "FL00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "فلسفة الدين",
+        "Philosophy of religion"
+      ],
+      "sections": [
+        {
+          "title": [
+            "مدخل معرفي",
+            "Reading brief"
+          ],
+          "text": [
+            "ندرس حجج وجود الإله ومشكلة الشر والمعتقد والتجربة الدينية والتأويل. الحجة الفلسفية ليست بديلاً عن النص الديني، ولا يثبت اتفاق الرموز أن الأديان متطابقة.",
+            "Study arguments about God, the problem of evil, belief, experience and interpretation. Philosophical argument is not a substitute for sacred texts, and shared symbols do not prove identical traditions."
+          ]
+        },
+        {
+          "title": [
+            "تطبيق لوكسدوت",
+            "LuxDot inquiry"
+          ],
+          "text": [
+            "اعرض الحجة بأقوى صيغة ثم اعتراضاً قوياً دون الحكم على كرامة المؤمن أو غير المؤمن.",
+            "Present the strongest version of an argument and a serious objection without judging a person's dignity."
+          ]
+        }
+      ],
+      "full": "phi-07.html"
+    }
+  },
+  "phi-08.html": {
+    "id": "phi-08.html",
+    "title": "فلسفة اللغة والرموز · Philosophy of language · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 3,
+    "related": [
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "sls-spectrum.html",
+        "title": "sls spectrum",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "FL08",
+    "cluster": "FL00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "فلسفة اللغة والرموز",
+        "Philosophy of language"
+      ],
+      "sections": [
+        {
+          "title": [
+            "مدخل معرفي",
+            "Reading brief"
+          ],
+          "text": [
+            "الدلالة قد تعتمد على المرجع أو الاستعمال أو السياق؛ وتبحث التداولية فيما يفعله الكلام. الرموز لها تاريخ وثقافة ولا ينبغي تفسير التطابق العددي أو الشكلي على أنه اتصال سببي بلا وثيقة.",
+            "Meaning can depend on reference, use or context; pragmatics examines what speech does. Symbols have histories and cultures: visual or numerical matches alone do not prove causation."
+          ]
+        },
+        {
+          "title": [
+            "تطبيق لوكسدوت",
+            "LuxDot inquiry"
+          ],
+          "text": [
+            "تتبع معنى كلمة في ثلاثة نصوص بدلاً من مساواة الترجمة بالتطابق الدلالي.",
+            "Trace a word across three texts rather than equating translation with identical meaning."
+          ]
+        }
+      ],
+      "full": "phi-08.html"
+    }
+  },
+  "phi-09.html": {
+    "id": "phi-09.html",
+    "title": "فلسفة العلم · Philosophy of science · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 3,
+    "related": [
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "science-unknown-frontier.html",
+        "title": "حدود العلم والمجهول · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "FL09",
+    "cluster": "FL00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "فلسفة العلم",
+        "Philosophy of science"
+      ],
+      "sections": [
+        {
+          "title": [
+            "مدخل معرفي",
+            "Reading brief"
+          ],
+          "text": [
+            "تختبر المناهج العلمية فرضيات عبر الرصد والتجربة والنمذجة، ويؤكد بوبر قابلية التفنيد، فيما تدرس مناهج أخرى دور التاريخ والنماذج وتراكم الأدلة. النظرية القابلة للاختبار لا تصبح صحيحة بمجرد إمكان اختبارها.",
+            "Science uses observation, experiment and modeling. Popper emphasized falsifiability, while other accounts examine history, paradigms and cumulative evidence. Testability itself does not establish truth."
+          ]
+        },
+        {
+          "title": [
+            "تطبيق لوكسدوت",
+            "LuxDot inquiry"
+          ],
+          "text": [
+            "حدد مسبقاً ما النتيجة التي ستضعف فرضيتك وما النموذج المنافس.",
+            "Specify in advance what result would weaken your hypothesis and what alternative model competes."
+          ]
+        }
+      ],
+      "full": "phi-09.html"
+    }
+  },
+  "phi-10.html": {
+    "id": "phi-10.html",
+    "title": "الفلسفة السياسية والاجتماعية · Political & social philosophy · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 3,
+    "related": [
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "human-systems-lab.html",
+        "title": "مختبر النظم الإنسانية · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "FL10",
+    "cluster": "FL00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "الفلسفة السياسية والاجتماعية",
+        "Political & social philosophy"
+      ],
+      "sections": [
+        {
+          "title": [
+            "مدخل معرفي",
+            "Reading brief"
+          ],
+          "text": [
+            "تتناول الفلسفة السياسية شرعية السلطة والحقوق والواجبات وتوزيع الفرص، وتدرس الاجتماعية المؤسسات والعلاقات. تختلف المذاهب في الأولويات وفي معنى العدل ذاته.",
+            "Political philosophy addresses legitimacy, rights, duties and distribution; social philosophy focuses on institutions and relationships. Traditions differ about priorities and justice itself."
+          ]
+        },
+        {
+          "title": [
+            "تطبيق لوكسدوت",
+            "LuxDot inquiry"
+          ],
+          "text": [
+            "ميّز بين وصف نظام اجتماعي والتقييم الأخلاقي له والاقتراح العملي لتحسينه.",
+            "Separate description of a social system, moral evaluation and a proposal to improve it."
+          ]
+        }
+      ],
+      "full": "phi-10.html"
+    }
+  },
+  "phi-11.html": {
+    "id": "phi-11.html",
+    "title": "فلسفة الجمال والفن · Aesthetics · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 3,
+    "related": [
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "civilization-transformers-atlas.html",
+        "title": "civilization transformers atlas",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "FL11",
+    "cluster": "FL00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "فلسفة الجمال والفن",
+        "Aesthetics"
+      ],
+      "sections": [
+        {
+          "title": [
+            "مدخل معرفي",
+            "Reading brief"
+          ],
+          "text": [
+            "يبحث علم الجمال في الخبرة الجمالية والذوق والتمثيل والتأويل. لا يعني اختلاف أذواقنا غياب كل حجة نقدية؛ ولا تقتصر قيمة الفن على الزينة أو المحاكاة.",
+            "Aesthetics examines aesthetic experience, taste, representation and interpretation. Differences in taste do not preclude criticism; art is more than ornament or imitation."
+          ]
+        },
+        {
+          "title": [
+            "تطبيق لوكسدوت",
+            "LuxDot inquiry"
+          ],
+          "text": [
+            "قارن عملاً فنياً من حيث الشكل والسياق والتجربة دون اختزالها في رسالة واحدة.",
+            "Compare an artwork by form, context and experience without reducing it to a single message."
+          ]
+        }
+      ],
+      "full": "phi-11.html"
+    }
+  },
+  "phi-12.html": {
+    "id": "phi-12.html",
+    "title": "فلسفة الزمن والمكان · Space & time · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 3,
+    "related": [
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "science-galaxy.html",
+        "title": "مجرة العلوم · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "FL12",
+    "cluster": "FL00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "فلسفة الزمن والمكان",
+        "Space & time"
+      ],
+      "sections": [
+        {
+          "title": [
+            "مدخل معرفي",
+            "Reading brief"
+          ],
+          "text": [
+            "تبحث الفلسفة في الحاضر والماضي والمستقبل والهوية عبر الزمن؛ وتقدم الفيزياء نماذج كمية لقياس المكان والزمان. السفر عبر الزمن في الخيال ليس برهاناً على إمكانه الهندسي.",
+            "Philosophy examines present, past, future and identity over time; physics provides quantitative models of spacetime. Fictional time travel is not evidence that it can be engineered."
+          ]
+        },
+        {
+          "title": [
+            "تطبيق لوكسدوت",
+            "LuxDot inquiry"
+          ],
+          "text": [
+            "افصل معنى الزمن المعاش عن الزمن المقاس والسفر الزمني الافتراضي.",
+            "Separate lived time, measured time and hypothetical time travel."
+          ]
+        }
+      ],
+      "full": "phi-12.html"
+    }
+  },
+  "phi-13.html": {
+    "id": "phi-13.html",
+    "title": "فلسفة التكنولوجيا والذكاء الاصطناعي · Technology & AI · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 3,
+    "related": [
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "human-systems-lab.html",
+        "title": "مختبر النظم الإنسانية · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "FL13",
+    "cluster": "FL00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "فلسفة التكنولوجيا والذكاء الاصطناعي",
+        "Technology & AI"
+      ],
+      "sections": [
+        {
+          "title": [
+            "مدخل معرفي",
+            "Reading brief"
+          ],
+          "text": [
+            "التكنولوجيا تغير شروط الفعل والمعرفة والخصوصية. ينبغي التمييز بين أداء نظام ذكاء اصطناعي وبين ادعاء وعيه أو نيته؛ تبقى المسؤولية والمراجعة البشرية أساسية.",
+            "Technology changes the conditions of action, knowledge and privacy. Separate AI performance from claims of consciousness or intention; human accountability and review remain essential."
+          ]
+        },
+        {
+          "title": [
+            "تطبيق لوكسدوت",
+            "LuxDot inquiry"
+          ],
+          "text": [
+            "وثق البيانات والافتراضات والقرار البشري في كل تطبيق مؤثر.",
+            "Document data, assumptions and accountable human decisions in consequential applications."
+          ]
+        }
+      ],
+      "full": "phi-13.html"
+    }
+  },
+  "phi-14.html": {
+    "id": "phi-14.html",
+    "title": "فلسفة الحياة والموت والمعنى · Meaning & mortality · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 3,
+    "related": [
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "humanity.html",
+        "title": "humanity",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "FL14",
+    "cluster": "FL00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "فلسفة الحياة والموت والمعنى",
+        "Meaning & mortality"
+      ],
+      "sections": [
+        {
+          "title": [
+            "مدخل معرفي",
+            "Reading brief"
+          ],
+          "text": [
+            "تتباين المقاربات الدينية والوجودية والطبيعية في معنى الحياة والموت والسعادة. يمكن دراسة هذه الرؤى دون فرض جواب واحد على الجميع أو تحويل المعاناة إلى حكم على قيمة الإنسان.",
+            "Religious, existential and naturalistic accounts differ on meaning, death and happiness. Study them without imposing a single answer or reducing human worth to suffering."
+          ]
+        },
+        {
+          "title": [
+            "تطبيق لوكسدوت",
+            "LuxDot inquiry"
+          ],
+          "text": [
+            "قارن معنى الحياة باعتباره غاية أو علاقة أو عملًا ذا قيمة.",
+            "Compare purpose, relationships and meaningful activity as accounts of meaning."
+          ]
+        }
+      ],
+      "full": "phi-14.html"
+    }
+  },
+  "phi-15.html": {
+    "id": "phi-15.html",
+    "title": "الفلسفة التطبيقية ومناهج الحياة · Applied philosophy · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 3,
+    "related": [
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "praxis.html",
+        "title": "المناهج والممارسات · LuxDot Praxis",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "FL15",
+    "cluster": "FL00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "الفلسفة التطبيقية ومناهج الحياة",
+        "Applied philosophy"
+      ],
+      "sections": [
+        {
+          "title": [
+            "مدخل معرفي",
+            "Reading brief"
+          ],
+          "text": [
+            "الحوار السقراطي والشك المنهجي والتوازن التأملي أدوات لتدقيق المعتقد والعمل. الكايزن و5S منهجان عمليان للتحسين والتنظيم لا مدرستان ميتافيزيقيتان؛ يجري تقييم كل أداة وفق وظيفتها وسياقها.",
+            "Socratic dialogue, methodological doubt and reflective equilibrium refine beliefs and action. Kaizen and 5S are practical improvement methods, not metaphysical schools; assess each within its role."
+          ]
+        },
+        {
+          "title": [
+            "تطبيق لوكسدوت",
+            "LuxDot inquiry"
+          ],
+          "text": [
+            "اختبر تحسيناً صغيراً قابلاً للقياس، ثم راجع نتائجه وحدوده.",
+            "Test a small measurable improvement, then review outcomes and limitations."
+          ]
+        }
+      ],
+      "full": "phi-15.html"
+    }
+  },
+  "phi-16.html": {
+    "id": "phi-16.html",
+    "title": "الفلسفة المقارنة · Comparative philosophy · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "reference leads": 3
+    },
+    "internal_connections": 3,
+    "related": [
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "library.html",
+        "title": "library",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "FL16",
+    "cluster": "FL00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "الفلسفة المقارنة",
+        "Comparative philosophy"
+      ],
+      "sections": [
+        {
+          "title": [
+            "مدخل معرفي",
+            "Reading brief"
+          ],
+          "text": [
+            "المقارنة تبدأ بالسياق واللغة الأصلية والمشكلة التي يحاول النص حلها. التشابه المفاهيمي قد يكون مفيداً لكن لا يثبت الاقتباس أو الوحدة التاريخية. ندرس التقاليد المحلية والمعاصرة جنباً إلى جنب.",
+            "Comparison begins with context, original language and the problem a text addresses. Conceptual likeness can be valuable without proving borrowing or historical unity; include local and contemporary traditions."
+          ]
+        },
+        {
+          "title": [
+            "تطبيق لوكسدوت",
+            "LuxDot inquiry"
+          ],
+          "text": [
+            "كوّن جدولاً للمفهوم والنص والممارسة والتباين بدلاً من الاكتفاء بكلمات متشابهة.",
+            "Build a comparison of concept, text, practice and difference instead of matching words alone."
+          ]
+        }
+      ],
+      "full": "phi-16.html"
+    }
+  },
+  "philosophy-atlas.html": {
+    "id": "philosophy-atlas.html",
+    "title": "أطلس الفلسفة العالمية · World Philosophy Atlas · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 5,
+    "source_class_suggestions": {
+      "reference leads": 5
+    },
+    "internal_connections": 22,
+    "related": [
+      {
+        "id": "phi-01.html",
+        "title": "تاريخ الفلسفة · History of philosophy",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "phi-02.html",
+        "title": "الوجود والميتافيزيقا · Metaphysics",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "phi-03.html",
+        "title": "نظرية المعرفة · Epistemology",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "phi-04.html",
+        "title": "المنطق والاستدلال · Logic & reasoning",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "phi-05.html",
+        "title": "الأخلاق والقيم · Ethics & values",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "phi-06.html",
+        "title": "فلسفة العقل والوعي · Philosophy of mind",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "phi-07.html",
+        "title": "فلسفة الدين · Philosophy of religion",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "phi-08.html",
+        "title": "فلسفة اللغة والرموز · Philosophy of language",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "phi-09.html",
+        "title": "فلسفة العلم · Philosophy of science",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "phi-10.html",
+        "title": "الفلسفة السياسية والاجتماعية · Political & social philosophy",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "phi-11.html",
+        "title": "فلسفة الجمال والفن · Aesthetics",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "phi-12.html",
+        "title": "فلسفة الزمن والمكان · Space & time",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "phi-13.html",
+        "title": "فلسفة التكنولوجيا والذكاء الاصطناعي · Technology & AI",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "phi-14.html",
+        "title": "فلسفة الحياة والموت والمعنى · Meaning & mortality",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "phi-15.html",
+        "title": "الفلسفة التطبيقية ومناهج الحياة · Applied philosophy",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "phi-16.html",
+        "title": "الفلسفة المقارنة · Comparative philosophy",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "values.html",
+        "title": "شجرة القيم الحيّة · Living Values",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "praxis.html",
+        "title": "المناهج والممارسات · LuxDot Praxis",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "sls-spectrum.html",
+        "title": "sls spectrum",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "sufi-scholar-philosophy-path.html",
+        "title": "sufi scholar philosophy path",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "extraterrestrial-intelligence-atlas.html",
+        "title": "عنقود الذكاء خارج الأرض · Extraterrestrial Intelligence Atlas",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "FL00",
+    "cluster": "FL00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "أطلس الفلسفة العالمية",
+        "World Philosophy Atlas"
+      ],
+      "sections": [
+        {
+          "title": [
+            "الهدف",
+            "Purpose"
+          ],
+          "text": [
+            "ستة عشر مساراً لتاريخ الفلسفة والوجود والمعرفة والمنطق والأخلاق والفلسفة التطبيقية والمقارنة.",
+            "Sixteen tracks covering history, metaphysics, knowledge, logic, ethics, applied and comparative philosophy."
+          ]
+        }
+      ],
+      "full": "philosophy-atlas.html"
+    }
+  },
+  "eti-01.html": {
+    "id": "eti-01.html",
+    "title": "الحياة خارج الأرض · Astrobiology · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "extraterrestrial-intelligence-atlas.html",
+        "title": "عنقود الذكاء خارج الأرض · Extraterrestrial Intelligence Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "science-galaxy.html",
+        "title": "مجرة العلوم · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "ZX01",
+    "cluster": "ZX00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "الحياة خارج الأرض",
+        "Astrobiology"
+      ],
+      "sections": [
+        {
+          "title": [
+            "المعرفة السائدة",
+            "Current understanding"
+          ],
+          "text": [
+            "يفحص علم الأحياء الفلكي قابلية البيئات للسكن والبصمات الحيوية المحتملة. وجود ماء أو جزيئات عضوية أو كوكب في نطاق صالح للسكن لا يثبت وجود حياة.",
+            "Astrobiology studies habitability and potential biosignatures. Water, organics or a planet in a habitable zone do not establish life."
+          ]
+        },
+        {
+          "title": [
+            "السؤال",
+            "Research question"
+          ],
+          "text": [
+            "أين يمكن أن تنشأ الحياة؟",
+            "Where might life originate?"
+          ]
+        }
+      ],
+      "full": "eti-01.html"
+    }
+  },
+  "eti-02.html": {
+    "id": "eti-02.html",
+    "title": "الكائنات غير البشرية في الروايات · Reported non-human beings · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "extraterrestrial-intelligence-atlas.html",
+        "title": "عنقود الذكاء خارج الأرض · Extraterrestrial Intelligence Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "ZX02",
+    "cluster": "ZX00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "الكائنات غير البشرية في الروايات",
+        "Reported non-human beings"
+      ],
+      "sections": [
+        {
+          "title": [
+            "المعرفة السائدة",
+            "Current understanding"
+          ],
+          "text": [
+            "الرماديون والنورديون والزواحف والكائنات الحشرية تصنيفات في روايات شعبية وأدب UFO، لا تصنيفات لكائنات ثبت وجودها. نقارن الشهادات بتاريخ الخيال والفلكلور ونبحث عن مصادر مستقلة.",
+            "Greys, Nordics, reptilians and mantids are categories in popular UFO narratives, not verified biological taxa. Compare testimony with fiction and folklore and look for independent evidence."
+          ]
+        },
+        {
+          "title": [
+            "السؤال",
+            "Research question"
+          ],
+          "text": [
+            "من أين جاءت أوصاف الكائنات؟",
+            "Where did the descriptions originate?"
+          ]
+        }
+      ],
+      "full": "eti-02.html"
+    }
+  },
+  "eti-03.html": {
+    "id": "eti-03.html",
+    "title": "الظواهر الجوية المجهولة · UFO / UAP cases · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "extraterrestrial-intelligence-atlas.html",
+        "title": "عنقود الذكاء خارج الأرض · Extraterrestrial Intelligence Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "extraordinary-claims-lab.html",
+        "title": "مختبر الادعاءات الاستثنائية · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "ZX03",
+    "cluster": "ZX00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "الظواهر الجوية المجهولة",
+        "UFO / UAP cases"
+      ],
+      "sections": [
+        {
+          "title": [
+            "المعرفة السائدة",
+            "Current understanding"
+          ],
+          "text": [
+            "تقارير UAP تعني أن هوية ظاهرة لم تحدد بالمعلومات المتاحة؛ لا تعني أنها مركبة غير أرضية. تقرير ناسا 2023 يدعو إلى بيانات أدق ومعايير موحدة ولا يجد دليلاً حاسماً على أصل فضائي.",
+            "UAP describes observations not identified with available information. NASA’s 2023 study calls for better standardized data and finds no conclusive evidence of extraterrestrial origin."
+          ]
+        },
+        {
+          "title": [
+            "السؤال",
+            "Research question"
+          ],
+          "text": [
+            "كيف نفرق بين جسم لم يُحدد وبين أصل خارج الأرض؟",
+            "How do we distinguish unidentified objects from extraterrestrial origin?"
+          ]
+        }
+      ],
+      "full": "eti-03.html"
+    }
+  },
+  "eti-04.html": {
+    "id": "eti-04.html",
+    "title": "الأرشيف الحكومي · Government archives · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "extraterrestrial-intelligence-atlas.html",
+        "title": "عنقود الذكاء خارج الأرض · Extraterrestrial Intelligence Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "research.html",
+        "title": "research",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "ZX04",
+    "cluster": "ZX00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "الأرشيف الحكومي",
+        "Government archives"
+      ],
+      "sections": [
+        {
+          "title": [
+            "المعرفة السائدة",
+            "Current understanding"
+          ],
+          "text": [
+            "تقرير AARO التاريخي 2024 لم يجد دليلاً على أن التحقيقات الرسمية أكدت تكنولوجيا خارج الأرض. وجود وثيقة أو جلسة استماع يثبت تسجيل ادعاء أو إجراءً رسمياً، لا صحة كل ما ورد فيها.",
+            "AARO’s 2024 historical review found no evidence that official investigations confirmed off-world technology. A released record or hearing documents a claim or official proceeding, not every allegation’s truth."
+          ]
+        },
+        {
+          "title": [
+            "السؤال",
+            "Research question"
+          ],
+          "text": [
+            "ماذا تقول الوثائق وما لا تقوله؟",
+            "What do the released records actually support?"
+          ]
+        }
+      ],
+      "full": "eti-04.html"
+    }
+  },
+  "eti-05.html": {
+    "id": "eti-05.html",
+    "title": "موسوعة الشخصيات · People and testimony · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 3,
+    "related": [
+      {
+        "id": "extraterrestrial-intelligence-atlas.html",
+        "title": "عنقود الذكاء خارج الأرض · Extraterrestrial Intelligence Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "ZX05",
+    "cluster": "ZX00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "موسوعة الشخصيات",
+        "People and testimony"
+      ],
+      "sections": [
+        {
+          "title": [
+            "المعرفة السائدة",
+            "Current understanding"
+          ],
+          "text": [
+            "نميز السيرة المهنية عن الادعاء الشخصي. لا تكفي مكانة المتحدث أو شهرة البرنامج لإثبات رواية؛ يقيّم كل دليل بحد ذاته.",
+            "Distinguish professional biography from personal allegation. An individual's credentials or a program’s popularity do not establish a claim; each piece of evidence needs evaluation."
+          ]
+        },
+        {
+          "title": [
+            "السؤال",
+            "Research question"
+          ],
+          "text": [
+            "ما الفرق بين الباحث والشاهد والمروّج؟",
+            "How do researchers, witnesses and advocates differ?"
+          ]
+        }
+      ],
+      "full": "eti-05.html"
+    }
+  },
+  "eti-06.html": {
+    "id": "eti-06.html",
+    "title": "التكنولوجيا والسفر بين النجوم · Technology & interstellar travel · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "extraterrestrial-intelligence-atlas.html",
+        "title": "عنقود الذكاء خارج الأرض · Extraterrestrial Intelligence Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "science-unknown-frontier.html",
+        "title": "حدود العلم والمجهول · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "ZX06",
+    "cluster": "ZX00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "التكنولوجيا والسفر بين النجوم",
+        "Technology & interstellar travel"
+      ],
+      "sections": [
+        {
+          "title": [
+            "المعرفة السائدة",
+            "Current understanding"
+          ],
+          "text": [
+            "توجد تقنيات فضائية مؤكدة مثل الدفع الصاروخي والأشرعة الشمسية، فيما تظل الكثير من أفكار الدفع بين النجوم نظرية أو هندسياً غير متاحة. لا يثبت وجود العنصر 115 الادعاءات المرتبطة بمركبات مجهولة.",
+            "Rocket propulsion and solar sails are real; many interstellar propulsion ideas remain theoretical or engineering challenges. Element 115's existence does not establish claims about unknown craft."
+          ]
+        },
+        {
+          "title": [
+            "السؤال",
+            "Research question"
+          ],
+          "text": [
+            "ما الذي تسمح به الفيزياء وما الذي لم يُثبت؟",
+            "What does physics permit and what remains unproven?"
+          ]
+        }
+      ],
+      "full": "eti-06.html"
+    }
+  },
+  "eti-07.html": {
+    "id": "eti-07.html",
+    "title": "الفرضيات المفتوحة · Open hypotheses · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "D",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 3,
+    "related": [
+      {
+        "id": "extraterrestrial-intelligence-atlas.html",
+        "title": "عنقود الذكاء خارج الأرض · Extraterrestrial Intelligence Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "ZX07",
+    "cluster": "ZX00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "الفرضيات المفتوحة",
+        "Open hypotheses"
+      ],
+      "sections": [
+        {
+          "title": [
+            "المعرفة السائدة",
+            "Current understanding"
+          ],
+          "text": [
+            "تسجل الفرضيات مع ادعائها وتنبؤها وشرط تفنيدها. لا ننتقل من احتمال منطقي إلى واقع مثبت، ولا من غياب التفسير إلى تأكيد تفسير خارق.",
+            "Record hypotheses along with claims, predictions and falsification criteria. Logical possibility is not proof; unexplained does not mean extraordinary."
+          ]
+        },
+        {
+          "title": [
+            "السؤال",
+            "Research question"
+          ],
+          "text": [
+            "ما التنبؤ الذي يميز كل فرضية؟",
+            "What prediction distinguishes each hypothesis?"
+          ]
+        }
+      ],
+      "full": "eti-07.html"
+    }
+  },
+  "eti-08.html": {
+    "id": "eti-08.html",
+    "title": "جغرافيا الظواهر الغامضة · Geography of anomalous reports · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "extraterrestrial-intelligence-atlas.html",
+        "title": "عنقود الذكاء خارج الأرض · Extraterrestrial Intelligence Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "mysterious-islands-atlas.html",
+        "title": "أطلس الجزر الغامضة · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "ZX08",
+    "cluster": "ZX00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "جغرافيا الظواهر الغامضة",
+        "Geography of anomalous reports"
+      ],
+      "sections": [
+        {
+          "title": [
+            "المعرفة السائدة",
+            "Current understanding"
+          ],
+          "text": [
+            "الربط الجغرافي يتيح فحص ظروف الرصد والطقس والمجال الجوي وسياق القصص. شهرة موقع مثل Skinwalker Ranch أو Area 51 لا تثبت وجود كائنات أو قواعد فضائية.",
+            "Geography helps test observing conditions, weather, airspace and context. Fame of a site such as Skinwalker Ranch or Area 51 does not demonstrate alien presence or bases."
+          ]
+        },
+        {
+          "title": [
+            "السؤال",
+            "Research question"
+          ],
+          "text": [
+            "كيف يؤثر المكان في الرصد والتفسير؟",
+            "How does place affect observations?"
+          ]
+        }
+      ],
+      "full": "eti-08.html"
+    }
+  },
+  "eti-09.html": {
+    "id": "eti-09.html",
+    "title": "الآثار ورواد الفضاء القدماء · Archaeology & ancient astronauts · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "extraterrestrial-intelligence-atlas.html",
+        "title": "عنقود الذكاء خارج الأرض · Extraterrestrial Intelligence Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "gobekli-tepe.html",
+        "title": "غوبيكلي تبه · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "ZX09",
+    "cluster": "ZX00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "الآثار ورواد الفضاء القدماء",
+        "Archaeology & ancient astronauts"
+      ],
+      "sections": [
+        {
+          "title": [
+            "المعرفة السائدة",
+            "Current understanding"
+          ],
+          "text": [
+            "تُقرأ الآثار في سياق المواد والأدوات والتقنيات والتأريخ والنصوص الأصلية. الدقة الهندسية لا تكفي لإسناد المبنى إلى الفضائيين؛ نحترم قدرة الحضارات البشرية ونختبر فرضياتها المنافسة.",
+            "Interpret artifacts through materials, tools, techniques, dates and original texts. Engineering precision cannot establish alien builders; respect human ingenuity and test competing accounts."
+          ]
+        },
+        {
+          "title": [
+            "السؤال",
+            "Research question"
+          ],
+          "text": [
+            "هل الأدلة الأثرية تقتضي تفسيراً غير بشري؟",
+            "Do archaeological findings require a non-human explanation?"
+          ]
+        }
+      ],
+      "full": "eti-09.html"
+    }
+  },
+  "eti-10.html": {
+    "id": "eti-10.html",
+    "title": "الأديان والنصوص السماوية · Religion & celestial narratives · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "extraterrestrial-intelligence-atlas.html",
+        "title": "عنقود الذكاء خارج الأرض · Extraterrestrial Intelligence Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "faith.html",
+        "title": "faith",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "ZX10",
+    "cluster": "ZX00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "الأديان والنصوص السماوية",
+        "Religion & celestial narratives"
+      ],
+      "sections": [
+        {
+          "title": [
+            "المعرفة السائدة",
+            "Current understanding"
+          ],
+          "text": [
+            "الملائكة والجن والنفيليم والمراقبون والفيمانا مفاهيم مختلفة في سياقات دينية متنوعة. نقدم القراءة الأصلية والتقليدية أولاً، ثم نميز إعادة تفسيرها بوصفها تكنولوجيا عن النص نفسه.",
+            "Angels, jinn, Nephilim, Watchers and vimanas are distinct concepts in different religious contexts. Read original and traditional interpretations before evaluating modern technological reinterpretations."
+          ]
+        },
+        {
+          "title": [
+            "السؤال",
+            "Research question"
+          ],
+          "text": [
+            "هل تؤيد النصوص فعلاً فرضية الاتصال؟",
+            "Do the texts actually support a contact hypothesis?"
+          ]
+        }
+      ],
+      "full": "eti-10.html"
+    }
+  },
+  "eti-11.html": {
+    "id": "eti-11.html",
+    "title": "الأساطير والفولكلور · Mythology & folklore · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "extraterrestrial-intelligence-atlas.html",
+        "title": "عنقود الذكاء خارج الأرض · Extraterrestrial Intelligence Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "history-galaxy.html",
+        "title": "مجرة التاريخ · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "ZX11",
+    "cluster": "ZX00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "الأساطير والفولكلور",
+        "Mythology & folklore"
+      ],
+      "sections": [
+        {
+          "title": [
+            "المعرفة السائدة",
+            "Current understanding"
+          ],
+          "text": [
+            "تتغير الروايات مع الترجمة والتدوين والتلقي، وقد تنشأ تشابهات دون أصل واحد. نبحث في أول ظهور موثق، والنسخ المتباينة، والسياق الأنثروبولوجي قبل افتراض اتصال قديم.",
+            "Stories change through translation, recording and reception; resemblance may arise without a shared origin. Examine earliest attestation, variants and anthropological context before inferring contact."
+          ]
+        },
+        {
+          "title": [
+            "السؤال",
+            "Research question"
+          ],
+          "text": [
+            "كيف تنتقل القصص بين الأجيال والثقافات؟",
+            "How do stories move across generations and cultures?"
+          ]
+        }
+      ],
+      "full": "eti-11.html"
+    }
+  },
+  "eti-12.html": {
+    "id": "eti-12.html",
+    "title": "الاتصال والإشارات · SETI & contact · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "reference leads": 2
+    },
+    "internal_connections": 4,
+    "related": [
+      {
+        "id": "extraterrestrial-intelligence-atlas.html",
+        "title": "عنقود الذكاء خارج الأرض · Extraterrestrial Intelligence Atlas",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "universal-signals-atlas.html",
+        "title": "أطلس الإشارات العالمية",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "ZX12",
+    "cluster": "ZX00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "الاتصال والإشارات",
+        "SETI & contact"
+      ],
+      "sections": [
+        {
+          "title": [
+            "المعرفة السائدة",
+            "Current understanding"
+          ],
+          "text": [
+            "SETI يبحث عن بصمات تكنولوجية قابلة للرصد ويختبر التداخل البشري والمصادر الطبيعية والتكرار. معادلة دريك إطار لتوضيح المجهولات وليست إحصاءً للحضارات؛ ما زال احتمال الحياة الذكية مجهولاً.",
+            "SETI searches for detectable technosignatures while testing human interference, natural sources and repeatability. The Drake equation structures uncertainties; it is not a census of civilizations."
+          ]
+        },
+        {
+          "title": [
+            "السؤال",
+            "Research question"
+          ],
+          "text": [
+            "كيف نميز إشارة اصطناعية عن مصدر طبيعي؟",
+            "How can we distinguish artificial signals from natural sources?"
+          ]
+        }
+      ],
+      "full": "eti-12.html"
+    }
+  },
+  "extraterrestrial-intelligence-atlas.html": {
+    "id": "extraterrestrial-intelligence-atlas.html",
+    "title": "عنقود الذكاء خارج الأرض · Extraterrestrial Intelligence Atlas · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 4,
+    "source_class_suggestions": {
+      "reference leads": 4
+    },
+    "internal_connections": 15,
+    "related": [
+      {
+        "id": "eti-01.html",
+        "title": "الحياة خارج الأرض · Astrobiology",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "eti-02.html",
+        "title": "الكائنات غير البشرية في الروايات · Reported non-human beings",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "eti-03.html",
+        "title": "الظواهر الجوية المجهولة · UFO / UAP cases",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "eti-04.html",
+        "title": "الأرشيف الحكومي · Government archives",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "eti-05.html",
+        "title": "موسوعة الشخصيات · People and testimony",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "eti-06.html",
+        "title": "التكنولوجيا والسفر بين النجوم · Technology & interstellar travel",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "eti-07.html",
+        "title": "الفرضيات المفتوحة · Open hypotheses",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "eti-08.html",
+        "title": "جغرافيا الظواهر الغامضة · Geography of anomalous reports",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "eti-09.html",
+        "title": "الآثار ورواد الفضاء القدماء · Archaeology & ancient astronauts",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "eti-10.html",
+        "title": "الأديان والنصوص السماوية · Religion & celestial narratives",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "eti-11.html",
+        "title": "الأساطير والفولكلور · Mythology & folklore",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "eti-12.html",
+        "title": "الاتصال والإشارات · SETI & contact",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "science-galaxy.html",
+        "title": "مجرة العلوم · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media-observatory.html",
+        "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "ZX00",
+    "cluster": "ZX00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "عنقود الذكاء خارج الأرض",
+        "Extraterrestrial Intelligence Atlas"
+      ],
+      "sections": [
+        {
+          "title": [
+            "السؤال المركزي",
+            "Central question"
+          ],
+          "text": [
+            "هل نحن وحدنا؟ يدرس العنقود الحياة والذكاء والظواهر دون اعتبار مجهول الهوية دليلاً على زيارة فضائية.",
+            "Are we alone? The cluster studies life, intelligence and phenomena without treating unidentified objects as proof of visitation."
+          ]
+        }
+      ],
+      "full": "extraterrestrial-intelligence-atlas.html"
+    }
+  },
+  "media-observatory.html": {
+    "id": "media-observatory.html",
+    "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 9,
+    "source_class_suggestions": {
+      "reference leads": 9
+    },
+    "internal_connections": 6,
+    "related": [
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "extraterrestrial-intelligence-atlas.html",
+        "title": "عنقود الذكاء خارج الأرض · Extraterrestrial Intelligence Atlas",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "media.html",
+        "title": "media",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "hsl-media.html",
+        "title": "الإعلام وتأثيره على الوعي · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "savior-atlas.html",
+        "title": "Savior Atlas · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "hurufism-fazlallah-nasimi.html",
+        "title": "الحروفية: فضل الله الأسترآبادي ونسيمي · LuxDot",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "UO00",
+    "cluster": "UO00",
+    "epistemic_scope": "Foundational overview and research leads; does not establish extraordinary claims or represent exhaustive source review.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "مرصد لوكسدوت الإعلامي والمعرفي",
+        "LuxDot Media Observatory"
+      ],
+      "sections": [
+        {
+          "title": [
+            "مبدأ المرصد",
+            "Observatory principle"
+          ],
+          "text": [
+            "المصادر الإعلامية للاكتشاف والمصادر الأصلية للتحقق؛ الفهرسة التفصيلية قيد التطوير.",
+            "Media sources are for discovery and original sources for verification; detailed indexing remains in progress."
+          ]
+        }
+      ],
+      "full": "media-observatory.html"
+    }
   }
 }
