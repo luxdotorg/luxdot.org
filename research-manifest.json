@@ -348,6 +348,11 @@
       {
         "id": "sabbatai-nathan-test.html",
         "title": "شبتاي تسفي وناتان الغزّي · اختبار المهدوية العددية"
+      },
+      {
+        "id": "shaam-breda-comparative-study.html",
+        "title": "الشام وشام وبريدا — الدراسة المقارنة · Bilad al-Sham, Chaam & Breda — Comparative Study",
+        "relationship": "thematic-or-methodological"
       }
     ],
     "lki": "DS08"
@@ -1942,7 +1947,7 @@
     "source_class_suggestions": {
       "E? · research lead / external": 6
     },
-    "internal_connections": 21,
+    "internal_connections": 9,
     "related": [
       {
         "id": "research.html",
@@ -1975,6 +1980,11 @@
       {
         "id": "hoogstraten.html",
         "title": "Hoogstraten · LuxDot"
+      },
+      {
+        "id": "shaam-breda-comparative-study.html",
+        "title": "الشام وشام وبريدا — الدراسة المقارنة · Bilad al-Sham, Chaam & Breda — Comparative Study",
+        "relationship": "thematic-or-methodological"
       }
     ],
     "lki": "GH09"
@@ -2039,7 +2049,7 @@
     "confidence": "not-assigned",
     "external_sources": 0,
     "source_class_suggestions": {},
-    "internal_connections": 10,
+    "internal_connections": 11,
     "related": [
       {
         "id": "home.html",
@@ -2081,6 +2091,11 @@
       {
         "id": "grote-kerk-breda.html",
         "title": "كنيسة بريدا الكبرى – إرث ناساو · Grote Kerk · 97 — Nassau heritage",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "shaam-breda-comparative-study.html",
+        "title": "الشام وشام وبريدا — الدراسة المقارنة · Bilad al-Sham, Chaam & Breda — Comparative Study",
         "relationship": "thematic-or-methodological"
       }
     ],
@@ -16663,7 +16678,7 @@
     "source_class_suggestions": {
       "documented reference sources": 5
     },
-    "internal_connections": 3,
+    "internal_connections": 4,
     "related": [
       {
         "id": "grote-kerk-breda.html",
@@ -16678,6 +16693,11 @@
       {
         "id": "history-galaxy.html",
         "title": "مجرة التاريخ · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "shaam-breda-comparative-study.html",
+        "title": "الشام وشام وبريدا — الدراسة المقارنة · Bilad al-Sham, Chaam & Breda — Comparative Study",
         "relationship": "thematic-or-methodological"
       }
     ],
@@ -16832,7 +16852,7 @@
     "source_class_suggestions": {
       "documented reference sources": 16
     },
-    "internal_connections": 5,
+    "internal_connections": 6,
     "related": [
       {
         "id": "grote-kerk-breda.html",
@@ -16857,6 +16877,11 @@
       {
         "id": "phi-03.html",
         "title": "نظرية المعرفة · Epistemology · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "shaam-breda-comparative-study.html",
+        "title": "الشام وشام وبريدا — الدراسة المقارنة · Bilad al-Sham, Chaam & Breda — Comparative Study",
         "relationship": "thematic-or-methodological"
       }
     ],
@@ -16964,7 +16989,7 @@
     "source_class_suggestions": {
       "documented reference sources": 6
     },
-    "internal_connections": 11,
+    "internal_connections": 12,
     "related": [
       {
         "id": "grote-kerk-breda-history.html",
@@ -17020,6 +17045,11 @@
         "id": "savior-atlas.html",
         "title": "Savior Atlas · LuxDot",
         "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "shaam-breda-comparative-study.html",
+        "title": "الشام وشام وبريدا — الدراسة المقارنة · Bilad al-Sham, Chaam & Breda — Comparative Study",
+        "relationship": "thematic-or-methodological"
       }
     ],
     "lki": "HA01",
@@ -17064,6 +17094,213 @@
         }
       ],
       "full": "grote-kerk-breda.html"
+    }
+  },
+  "shaam-breda-comparative-study.html": {
+    "id": "shaam-breda-comparative-study.html",
+    "title": "الشام وشام وبريدا — الدراسة المقارنة · Bilad al-Sham, Chaam & Breda — Comparative Study · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "source-based-comparative-review",
+    "confidence": "B",
+    "external_sources": 47,
+    "source_class_suggestions": {
+      "primary, secondary and community sources": 47
+    },
+    "internal_connections": 6,
+    "related": [
+      {
+        "id": "grote-kerk-breda.html",
+        "title": "كنيسة بريدا الكبرى – إرث ناساو · Grote Kerk · 97 — Nassau heritage · LuxDot",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "shaam-chaam-textual-review.html",
+        "title": "الشام وشام: مراجعة لغوية ونصية · Bilad al-Sham and Chaam: textual review · LuxDot",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "savior-atlas.html",
+        "title": "Savior Atlas · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "messianic-method-comparison.html",
+        "title": "مصفوفة المخلّص · مقارنة عابرة للتقاليد",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "sacred-verticality-atlas.html",
+        "title": "أطلس العمارة الرأسية المقدسة · Sacred Verticality Atlas · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "shaam-brabant-network.html",
+        "title": "Shaam–Brabant Network · LuxDot",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "HA09",
+    "cluster": "HA01",
+    "epistemic_scope": "Qualitative confidence applies to documentary review, not prophecy, personal identity or claims of supernatural powers.",
+    "preview": {
+      "status": "source-based-reading-brief",
+      "titles": [
+        "الشام وشام وبريدا — الدراسة المقارنة",
+        "Bilad al-Sham, Chaam & Breda — Comparative Study"
+      ],
+      "sections": [
+        {
+          "title": [
+            "هل شام الهولندية هي بلاد الشام التاريخية؟",
+            "Is Dutch Chaam the historical Bilad al-Sham?"
+          ],
+          "text": [
+            "الثقة عالية في الفصل الجغرافي والتاريخي، ولا دليل على الهوية أو القرابة الاشتقاقية. لإعادة فتح الملف: نص قديم مؤرخ يربط الاسمين ومسار صوتي تاريخي منتظم.",
+            "High confidence in historical and geographic distinction; identity and etymological kinship are unsupported. Reopen with a dated linking text and regular historical sound correspondences."
+          ]
+        },
+        {
+          "title": [
+            "المنارة البيضاء وبرج بريدا",
+            "White minaret and Breda tower"
+          ],
+          "text": [
+            "الأدلة المتاحة تعارض مطابقة برج بريدا بالمنارة. معيار المراجعة: شاهد نصي أقدم، موثق السند والتاريخ، يذكر موضعاً آخر؛ لا تكفي صورة برج.",
+            "Available evidence contradicts the identification. Revisit only with independently dated textual witnesses locating it elsewhere; an image of a tower is insufficient."
+          ]
+        },
+        {
+          "title": [
+            "سورة الروم والأراضي المنخفضة",
+            "Qur’an 30 and the Low Countries"
+          ],
+          "text": [
+            "الاحتمال الدلالي موجود، لكن التعريف بهولندا لا تدعمه القرائن؛ الثقة عالية في التفسير السياقي العام، مع بقاء موقع المعركة الدقيق موضع نقاش.",
+            "Lexical ambiguity exists, but identifying the Netherlands is unsupported; high confidence in the broad historical context, while the precise battle location remains debated."
+          ]
+        },
+        {
+          "title": [
+            "المشيح والمسيح والمهدي: تشابه أم تطابق؟",
+            "Messiah, Christ and Mahdi: analogy or identity?"
+          ],
+          "text": [
+            "المقارنة الموضوعية مدعومة؛ وحدة الشخصية أو تحقق التوقعات في شخص معاصر غير مثبتة. لا تستنتج هوية أو مكاناً أو موعداً من تشابه عام.",
+            "The thematic comparison is supported; one identity or a modern fulfilment is not established. General similarity identifies no person, place or date."
+          ]
+        },
+        {
+          "title": [
+            "كثافة الرعاية في محيط شام وبريدا",
+            "Density of care around Chaam and Breda"
+          ],
+          "text": [
+            "بحث تجريبي مفتوح لا نتيجة مثبتة. ثبّت حدود الدائرة والفئات قبل الجرد، قارن الكثافة لكل عشرة آلاف نسمة بمناطق مماثلة؛ وحتى إن ثبت الفرق فهو اجتماعي لا نبوي.",
+            "Open empirical study, not a result. Fix the area and categories before counting; compare facilities per 10,000 residents with matched regions. A difference would be social evidence, not prophetic evidence."
+          ]
+        },
+        {
+          "title": [
+            "ناساو والمدافن والحق الملكي",
+            "Nassau burials and royal status"
+          ],
+          "text": [
+            "الثقة عالية في اتصال بريدا التاريخي بناساو؛ لا نتيجة بشأن مكانة أو نسب أشخاص آخرين. تحقق من جرد القبور والنقوش والسجلات المدنية جيلًا بعد جيل.",
+            "High confidence in historical Nassau connections; no inference about other individuals’ status or descent. Use burial registers, inscriptions and civil records generation by generation."
+          ]
+        },
+        {
+          "title": [
+            "القط بولّيكه وحروف الأجراس",
+            "Polleke and bell inscriptions"
+          ],
+          "text": [
+            "حقيقة القط موثقة؛ معنى النقوش وسبب وجود القط مفتوحان. سجّل موضع القط وتقرير اكتشافه، تاريخ الجرس والجهة المصبوبة والصورة الأصلية قبل التأويل.",
+            "The cat is documented; inscription interpretation and the reason for the cat’s presence remain open. Record provenance, find report, bell date, casting side and original photographs before interpretation."
+          ]
+        },
+        {
+          "title": [
+            "97 متر: قصد عددي وقانون ارتفاع؟",
+            "97 metres: intended number and height law?"
+          ],
+          "text": [
+            "ارتفاع البرج والسياسة الحديثة موثقان. أصل الرقم الهندسي وقصد رمزي محدد ومن صاغ أول معيار تاريخي أسئلة أرشيفية؛ لا دليل عددي مستقل.",
+            "Height and modern policy are documented. Original design units, specific symbolic intent and the first historical height benchmark remain archival questions; no independent numerical evidence."
+          ]
+        },
+        {
+          "title": [
+            "97 والمسلات المصرية: مقارنة القياس",
+            "97 and Egyptian obelisks: measurement comparison"
+          ],
+          "text": [
+            "المطابقة بالمتر مرفوضة. المقارنة العددية صالحة كمثال منهجي، لا كبرهان اتصال تاريخي. مصدر التطابق في الدفتر غير معلوم؛ لا نفترض أنه قصد القدم.",
+            "The metric match is rejected. Numerical comparison is pedagogically useful, not proof of contact. The notebook’s source for the claimed match is unknown; we do not assume it meant feet."
+          ]
+        },
+        {
+          "title": [
+            "العجلة الحمراء بين الطقس والتوقعات",
+            "Red heifer: ritual and expectation"
+          ],
+          "text": [
+            "النص والنقل موثقان، أما الأهلية وإجراء الطقس والتفسير الأخروي فتُدرس كل على حدة. لا توقع تاريخاً أو تربطها بأشخاص من خلال مصادفات.",
+            "Text and shipment are documented. Eligibility, ritual performance and eschatological interpretation require separate study. No date or personal identity is inferred from coincidences."
+          ]
+        },
+        {
+          "title": [
+            "البيسون الأبيض وتراث لاكوتا",
+            "White bison and Lakota tradition"
+          ],
+          "text": [
+            "الثقة عالية في واقعة الولادة ووجود تقليد موثق؛ لا دليل على حدث نبوي عابر للأديان. استعمل مصادر يرويها أهل التقليد، لا إعادة توظيفها كإشارات شخصية.",
+            "High confidence in the birth and documented tradition; no evidence of cross-religious prophetic fulfilment. Prioritise accounts by tradition holders rather than personal sign readings."
+          ]
+        },
+        {
+          "title": [
+            "راتو عادل والملك العادل",
+            "Ratu Adil and the just ruler"
+          ],
+          "text": [
+            "المقارنة الثقافية مشروع موثق؛ فرضية التطابق الشخصي أو الزمن المشترك غير مدعومة. مطلوب فهرس نسخ جاوية ومصادر باحثين محليين.",
+            "Cultural comparison is warranted; identical person or timing is unsupported. Catalogue Javanese versions and scholarship by local researchers."
+          ]
+        },
+        {
+          "title": [
+            "كتاب التغيرات ولايبنتز: اتصال موثق وحدوده",
+            "I Ching and Leibniz: a documented contact and its limits"
+          ],
+          "text": [
+            "صلة بنيوية وتاريخية مثبتة جيداً. هذه نموذج إيجابي لمعيار الاتصال: وثيقة مؤرخة وتسلسل زمني مستقل، مع تحديد ما لا تثبته.",
+            "The structural and historical link is well supported. This is a positive control for transmission: dated documentation and independent chronology, with clear limits."
+          ]
+        },
+        {
+          "title": [
+            "النصوص والرؤى والحركات الحديثة",
+            "Prophetic texts, visions and modern movements"
+          ],
+          "text": [
+            "الأشخاص والمؤلفات موضوعات تاريخية، أما الدقة التنبؤية فتحتاج اختباراً معمى ومسبق التسجيل يشمل النجاحات والإخفاقات. لا دليل على قدرة خارقة أو نبوءة جامعة.",
+            "People and works are historical topics; predictive accuracy requires blinded, preregistered tests including hits and misses. No extraordinary ability or common prophecy is established."
+          ]
+        },
+        {
+          "title": [
+            "وعد بلفور والحركات المسيحية المؤيدة لإسرائيل",
+            "Balfour and Christian pro-Israel movements"
+          ],
+          "text": [
+            "التواريخ والمؤسسات موثقة، والعلاقات السببية تظل سؤالاً تاريخياً محدداً. افصل وثائق الدولة ومواقف المنظمات عن ادعاءات التحقق النبوي.",
+            "Dates and organisations are documented; individual causal connections remain historical questions. Separate state records and organisational positions from prophecy fulfilment."
+          ]
+        }
+      ],
+      "full": "shaam-breda-comparative-study.html"
     }
   }
 }
