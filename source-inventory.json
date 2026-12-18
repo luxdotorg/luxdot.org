@@ -4112,5 +4112,83 @@
       "url": "https://jainpedia.org/themes/people/tirthankaras/",
       "class_suggestion": "E? · research lead / external"
     }
+  ],
+  "gobekli-tepe.html": [
+    {
+      "url": "https://whc.unesco.org/en/list/1572/",
+      "class_suggestion": "Institutional source / context"
+    },
+    {
+      "url": "https://doi.org/10.1371/journal.pone.0215214",
+      "class_suggestion": "Peer-reviewed publication"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28782013/",
+      "class_suggestion": "Peer-reviewed publication"
+    },
+    {
+      "url": "https://doi.org/10.1371/journal.pone.0358979",
+      "class_suggestion": "Peer-reviewed publication"
+    },
+    {
+      "url": "https://www.dainst.org/en/newsroom/noslug/924",
+      "class_suggestion": "Institutional source / context"
+    },
+    {
+      "url": "https://whc.unesco.org/archive/2018/whc18-42com-inf8B1-en.pdf#page=322",
+      "class_suggestion": "Institutional source / context"
+    }
+  ],
+  "island-socotra.html": [
+    {
+      "url": "https://whc.unesco.org/en/list/1263/",
+      "class_suggestion": "Institutional source / context"
+    },
+    {
+      "url": "https://whc.unesco.org/en/list/1263/maps/",
+      "class_suggestion": "Institutional source / context"
+    },
+    {
+      "url": "https://whc.unesco.org/en/decisions/1463/",
+      "class_suggestion": "Institutional source / context"
+    },
+    {
+      "url": "https://doi.org/10.3390/f14040840",
+      "class_suggestion": "Peer-reviewed publication"
+    },
+    {
+      "url": "https://www.unesco.org/en/mab/socotra-archipelago",
+      "class_suggestion": "Institutional source / context"
+    },
+    {
+      "url": "https://brill.com/flyer/title/26374?pdfGenerator=headless_chrome&print=pdf",
+      "class_suggestion": "Bibliographic reference (not full text)"
+    },
+    {
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb45592245w",
+      "class_suggestion": "Bibliographic reference (not full text)"
+    },
+    {
+      "url": "https://whc.unesco.org/en/decisions/9107/",
+      "class_suggestion": "Institutional source / context"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.biocon.2007.05.009",
+      "class_suggestion": "Peer-reviewed publication"
+    },
+    {
+      "url": "https://glottolog.org/resource/languoid/id/soqo1240",
+      "class_suggestion": "Institutional source / context"
+    },
+    {
+      "url": "https://world-heritage-datasheets.unep-wcmc.org/datasheet/output/site/socotra-archipelago/",
+      "class_suggestion": "Institutional source / context"
+    }
+  ],
+  "human-systems-field-lab.html": [
+    {
+      "url": "https://www.gov.uk/government/publications/the-magenta-book/magenta-book-central-government-guidance-on-evaluation-html",
+      "class_suggestion": "Methodological guidance; not field results"
+    }
   ]
 }

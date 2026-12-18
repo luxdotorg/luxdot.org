@@ -1,0 +1,193 @@
+{
+  "version": "SS04-v1",
+  "status": "draft_not_authorized_or_launched",
+  "location": "Chaam (proposed only)",
+  "seed": "IG01",
+  "firstPilot": {
+    "question": [
+      "هل تزيد إعادة تصميم إعلان عام خيالي فهمه بدون تغيير الحقائق؟",
+      "Does redesigning a fictional public notice improve understanding without changing facts?"
+    ],
+    "design": "Random assignment, adults only, fictional materials, equivalent content. Proposed 12–20 for feasibility only.",
+    "stimulusA": "Fictional example: a reading meeting on Tuesday from 14:00 to 15:00 in Room B, with free entry and no advance registration.",
+    "stimulusB": [
+      "Reading meeting · Tuesday",
+      "14:00–15:00 · Room B",
+      "Free entry · no advance registration"
+    ],
+    "questions": [
+      "Which day?",
+      "Where?",
+      "Is registration required?"
+    ],
+    "answerKey": [
+      "Tuesday",
+      "Room B",
+      "No"
+    ],
+    "primaryMeasure": "Count answering all 3 correctly / count completing per arm; report noncompletion separately. Descriptive only."
+  },
+  "checklist": [
+    {
+      "ar": "مراجعة مستقلّة للمنهج والمخاطر والمواد",
+      "en": "Independent review of method, risks and materials"
+    },
+    {
+      "ar": "التحقق من الإذن وشروط المكان عند الحاجة",
+      "en": "Check host permission and site requirements where applicable"
+    },
+    {
+      "ar": "موافقة طوعية للبالغين وحق الانسحاب دون أثر على الخدمة",
+      "en": "Voluntary adult consent and withdrawal without service consequences"
+    },
+    {
+      "ar": "تحديد طريقة التخصيص والأسئلة والمخرجات قبل البدء",
+      "en": "Predefine assignment, questions and outcomes"
+    },
+    {
+      "ar": "خطة بيانات منخفضة المخاطر: نتائج مجمّعة وأعداد فقط، لا معرّفات أو تسجيلات",
+      "en": "Low-risk data plan: aggregate counts only, no identifiers or recordings"
+    },
+    {
+      "ar": "تحديد معايير التوقف وطريقة الإبلاغ عن حدود العينة",
+      "en": "Define stop rules and reporting limitations"
+    }
+  ],
+  "protocols": [
+    {
+      "code": "YE02",
+      "question": [
+        "هل تحسّن التعليمات المصوّرة فهم مهمة تعليمية بسيطة؟",
+        "Do illustrated instructions improve comprehension of a simple learning task?"
+      ],
+      "comparison": [
+        "تعليمات نصية عادية مقابل تعليمات نصية مصوّرة، بالمحتوى ذاته.",
+        "Plain instructions versus illustrated instructions, same content."
+      ],
+      "measure": [
+        "عدد الإجابات الصحيحة من 3 أسئلة، وزمن القراءة اختيارياً.",
+        "Correct responses to 3 questions; optional reading time."
+      ]
+    },
+    {
+      "code": "JG03",
+      "question": [
+        "هل تزيد اللغة المبسطة فهم إجراء عام خيالي؟",
+        "Does plain language improve comprehension of a fictional procedure?"
+      ],
+      "comparison": [
+        "نص إجرائي خيالي مقابل النص نفسه بلغة مبسطة.",
+        "Fictional procedural notice versus the same content in plain language."
+      ],
+      "measure": [
+        "الإجابات الصحيحة عن الخطوة التالية؛ لا نصيحة قانونية.",
+        "Correct next-step responses; not legal advice."
+      ]
+    },
+    {
+      "code": "MG01",
+      "question": [
+        "هل يسهّل تنظيم دليل خدمات افتراضي العثور على المعلومة؟",
+        "Does organizing a fictional service directory make information easier to find?"
+      ],
+      "comparison": [
+        "دليل عام افتراضي في قائمة مقابل دليل مقسّم بعناوين.",
+        "Fictional general directory as a list versus grouped headings."
+      ],
+      "measure": [
+        "صحة العثور على معلومات غير طبية؛ لا تشخيص أو بيانات صحة.",
+        "Accuracy finding nonmedical information; no diagnosis or health data."
+      ]
+    },
+    {
+      "code": "EG01",
+      "question": [
+        "هل يزيد نموذج الإحالة الواضح فهم الخطوات العامة؟",
+        "Does a clear referral form improve understanding of generic next steps?"
+      ],
+      "comparison": [
+        "نموذج دعم خيالي عادي مقابل نموذج مبسط غير قابل للإرسال.",
+        "Fictional standard form versus a simplified, non-submittable form."
+      ],
+      "measure": [
+        "فهم التعليمات؛ لا معلومات مالية ولا اختبار أهلية.",
+        "Comprehension; no financial data or eligibility assessment."
+      ]
+    },
+    {
+      "code": "SS01",
+      "question": [
+        "هل يسهّل تصميم المعلومات العامة للبالغين معرفة قنوات الدعم؟",
+        "Does redesigning generic adult-facing information improve awareness of support channels?"
+      ],
+      "comparison": [
+        "مادتان خياليتان للمعلومات الطوعية؛ للبالغين فقط.",
+        "Two fictional voluntary information sheets; adults only."
+      ],
+      "measure": [
+        "فهم المعلومات العامة؛ لا بيانات أسر أو أطفال ولا قرارات حماية.",
+        "General comprehension; no family or child data or protection decisions."
+      ]
+    },
+    {
+      "code": "DC02",
+      "question": [
+        "هل تزيد صياغة قواعد حوار طوعي وضوح التوقعات؟",
+        "Do plain-language rules clarify expectations for voluntary dialogue?"
+      ],
+      "comparison": [
+        "قواعد جلسة خيالية بصيغتين متكافئتين.",
+        "Two equivalent versions of fictional session rules."
+      ],
+      "measure": [
+        "فهم حق الانسحاب والاحترام؛ لا جمع معتقدات.",
+        "Understand opt-out and respect; no collection of beliefs."
+      ]
+    },
+    {
+      "code": "VM05",
+      "question": [
+        "هل تساعد قائمة منشأ المصدر على تمييز المعلومة غير المسندة؟",
+        "Does a provenance checklist aid identification of an unsupported fictional claim?"
+      ],
+      "comparison": [
+        "أمثلة خيالية مع قائمة تحقق وبدونها.",
+        "Fictional examples with and without a provenance checklist."
+      ],
+      "measure": [
+        "اختيار الدليل المناسب وفق مفتاح مستقل؛ لا تصنيف أشخاص.",
+        "Evidence selection using an independent answer key; no scoring people."
+      ]
+    },
+    {
+      "code": "IG01",
+      "question": [
+        "هل تزيد إعادة تصميم إعلان عام خيالي فهمه بدون تغيير الحقائق؟",
+        "Does redesigning a fictional public notice improve understanding without changing facts?"
+      ],
+      "comparison": [
+        "نسختان متكافئتان في الحقائق، واحدة فقرة والأخرى نقاط منظمة.",
+        "Fact-equivalent versions: one paragraph, one structured list."
+      ],
+      "measure": [
+        "نسبة المشاركين الذين يجيبون 3/3؛ رصد صعوبة القراءة اختيارياً.",
+        "Share answering all 3 questions correctly; optional reading difficulty."
+      ]
+    },
+    {
+      "code": "TG01",
+      "question": [
+        "هل يحسّن تدقيق بشري بمساعدة مسودة آلية اكتشاف أخطاء في نص خيالي؟",
+        "Does human review of an AI-assisted draft improve detection of errors in fictional text?"
+      ],
+      "comparison": [
+        "نصان متكافئان مع قائمة تدقيق بشرية، بمسودة مساعدة أو بدونها.",
+        "Equivalent fictional drafts with human checklist, with or without AI assistance."
+      ],
+      "measure": [
+        "دقة اكتشاف الأخطاء بمفتاح مستقل؛ لا بيانات أو قرارات عالية الأثر.",
+        "Error detection against an independent key; no personal data or high-impact decisions."
+      ]
+    }
+  ]
+}

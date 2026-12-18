@@ -2891,7 +2891,8 @@
   },
   "island-socotra.html": {
     "native": [
-      "ar"
+      "ar",
+      "en"
     ]
   },
   "island-rapa-nui.html": {
@@ -3001,7 +3002,8 @@
   },
   "gobekli-tepe.html": {
     "native": [
-      "ar"
+      "ar",
+      "en"
     ]
   },
   "karahan-tepe.html": {
@@ -3166,6 +3168,12 @@
     ]
   },
   "human-systems-simulation.html": {
+    "native": [
+      "ar",
+      "en"
+    ]
+  },
+  "human-systems-field-lab.html": {
     "native": [
       "ar",
       "en"
