@@ -64,7 +64,7 @@
    const meta=manifest?.[key]||manifest?.[key+".html"]||{review_status:"not-reviewed",confidence:"not-assigned",external_sources:externalLinks().length,internal_connections:0,related:[]};
    const inv=inventory?.[key]||inventory?.[key+".html"]||externalLinks().map(x=>({url:x.url,class_suggestion:"E? · research lead / external"}));
    if(document.getElementById("luxResearchStandardDock"))return;
-   const l=L(),dock=document.createElement("aside");const expanded=meta.review_status==="expanded-source-review",status=expanded?(lang()==="ar"?"مراجعة مصادر · ملف موسع":lang()==="nl"?"Broncontrole · uitgebreid dossier":"Source review · expanded dossier"):l.nr;dock.id="luxResearchStandardDock";
+   const l=L(),dock=document.createElement("aside");const expanded=meta.review_status==="expanded-source-review",status=expanded?(lang()==="ar"?"مراجعة مصادر · ملف موسع":lang()==="nl"?"Broncontrole · uitgebreid dossier":"Source review · expanded dossier"):meta.review_status==="conceptual-source-review"?(lang()==="ar"?"مراجعة مفاهيمية أولى":lang()==="nl"?"Eerste conceptuele broncontrole":"First conceptual source review"):l.nr;dock.id="luxResearchStandardDock";
    dock.innerHTML=`<div class="lrx-top"><span class="lrx-brand">${l.std}</span><span class="lrx-status">${status}</span>
      <button class="lrx-btn" data-open="evidence">${l.ev}</button><button class="lrx-btn" data-open="related">${l.rel}</button>
      <button class="lrx-btn" data-report>${l.rep}</button><button class="lrx-btn" data-open="challenge">${l.chall}</button>
