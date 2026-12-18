@@ -61,18 +61,18 @@
    const prefix="/";
    const [manifest,inventory]=await Promise.all([json(prefix+"research-manifest.json"),json(prefix+"source-inventory.json")]);
    const key=decodeURIComponent(location.pathname).replace(/^\//,'')||path();
-   const meta=manifest?.[key]||{review_status:"not-reviewed",confidence:"not-assigned",external_sources:externalLinks().length,internal_connections:0,related:[]};
-   const inv=inventory?.[key]||externalLinks().map(x=>({url:x.url,class_suggestion:"E? · research lead / external"}));
+   const meta=manifest?.[key]||manifest?.[key+".html"]||{review_status:"not-reviewed",confidence:"not-assigned",external_sources:externalLinks().length,internal_connections:0,related:[]};
+   const inv=inventory?.[key]||inventory?.[key+".html"]||externalLinks().map(x=>({url:x.url,class_suggestion:"E? · research lead / external"}));
    if(document.getElementById("luxResearchStandardDock"))return;
-   const l=L(),dock=document.createElement("aside");dock.id="luxResearchStandardDock";
-   dock.innerHTML=`<div class="lrx-top"><span class="lrx-brand">${l.std}</span><span class="lrx-status">${l.nr}</span>
+   const l=L(),dock=document.createElement("aside");const expanded=meta.review_status==="expanded-source-review",status=expanded?(lang()==="ar"?"مراجعة مصادر · ملف موسع":lang()==="nl"?"Broncontrole · uitgebreid dossier":"Source review · expanded dossier"):l.nr;dock.id="luxResearchStandardDock";
+   dock.innerHTML=`<div class="lrx-top"><span class="lrx-brand">${l.std}</span><span class="lrx-status">${status}</span>
      <button class="lrx-btn" data-open="evidence">${l.ev}</button><button class="lrx-btn" data-open="related">${l.rel}</button>
      <button class="lrx-btn" data-report>${l.rep}</button><button class="lrx-btn" data-open="challenge">${l.chall}</button>
      <a class="lrx-btn" href="${prefix}knowledge-graph.html?focus=${encodeURIComponent(key)}&lang=${encodeURIComponent(lang())}">${l.graph}</a></div>
      <div id="luxEvidencePanel"><div class="lrx-grid">
        <div class="lrx-metric"><b>${l.sources}</b><span>${meta.external_sources??inv.length}</span></div>
        <div class="lrx-metric"><b>${l.connections}</b><span>${meta.internal_connections??0}</span></div>
-       <div class="lrx-metric"><b>${l.confidence}</b><span>${l.none}</span></div></div>
+       <div class="lrx-metric"><b>${l.confidence}</b><span>${expanded?esc(meta.confidence||l.none):l.none}</span></div></div>
        <p class="lrx-warning">${l.inferred}</p><div class="lrx-list">${inv.slice(0,24).map(s=>`<a target="_blank" rel="noopener" href="${esc(s.url)}"><b>${esc(s.class_suggestion)}</b><br>${esc(s.url)}</a>`).join("")||"<span class='lrx-warning'>No external sources detected.</span>"}</div></div>
      <div id="luxRelatedPanel"><div class="lrx-list">${(meta.related||[]).map(x=>`<a href="${prefix}${encodeURI(x.id)}?lang=${encodeURIComponent(lang())}">${esc(x.title)}</a>`).join("")||"<span class='lrx-warning'>No direct graph links detected.</span>"}</div></div>
      <div id="luxChallengePanel"><b>${l.challengeTitle}</b><p class="lrx-warning">No challenge is published automatically. Export it and send it through the contact channel you choose.</p>

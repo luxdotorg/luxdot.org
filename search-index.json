@@ -1123,9 +1123,9 @@
   },
   {
     "href": "island-socotra.html",
-    "title": "GI01 · سقطرى · LuxDot",
-    "headings": "سقطرى · ما هو موثّق · الرواية والتفسير وحدود الدليل · خطة التحقق",
-    "text": "GI01 سقطرى Socotra اليمن · بحر العرب جزيرة ذات تنوع حيوي استثنائي؛ العزلة وتاريخ المناخ يفسران الكثير من خصوصيتها. تصف اليونسكو الأرخبيل بوصفه موئلاً لأنواع نباتية وحيوانية متوطنة، ومن أبرز سماته شجرة دم الأخوين ذات المظلة المميزة. لا تعني العزلة انعدام التواصل البشري؛ إنها عامل تطوري وبيئي. تُدرس طرق التجارة البحرية واللغة السقطرية والروايات عن النباتات، لكن الأسماء الشعبية والخصائص المنسوبة إليها ليست بحد ذاتها أدلة طبية أو خارقة. نقارن قوائم الأنواع والخرائط وإدارة المحميات، ونوثّق الروايات الشفوية مع متحدثين محليين قبل نسبتها إلى مجتمع الجزيرة."
+    "title": "GI01 · أرخبيل سقطرى | Socotra Archipelago · LuxDot",
+    "headings": "الجغرافيا والتنوع الحيوي · اللغة والملاحة · الحماية 2026 · الصور والفيديوهات",
+    "text": "GI01 Socotra Yemen سقطرى أرخبيل اليمن شجرة دم الأخوين Dracaena cinnabari عدنة Soqotri هوق Hoq UNESCO conservation 2026 endemic biodiversity"
   },
   {
     "href": "island-rapa-nui.html",
@@ -1255,9 +1255,9 @@
   },
   {
     "href": "gobekli-tepe.html",
-    "title": "AS01 · غوبيكلي تبه · LuxDot",
-    "headings": "غوبيكلي تبه · ما هو موثّق · حدود الدليل · خطة التحقق",
-    "text": "AS01 غوبيكلي تبه Göbekli Tepe تركيا · شانلي أورفا منشآت أثرية مكشوفة بالتنقيب؛ ليست مدينة جوفية مجمع من العصر الحجري الحديث قبل الفخار، يحمل أعمدة حجرية منحوتة. وفق اليونسكو ترجع المنشآت الضخمة المعروفة في الموقع إلى نحو 9600–8200 ق.م. وتمتاز بالأعمدة الجيرية على هيئة حرف T والنقوش الحيوانية. يعيد الموقع طرح أسئلة حول التجمعات الاجتماعية وفن البناء في بدايات العصر الحجري الحديث. تفسير المنشآت على أنها أماكن تجمع وطقوس مرجح لكنه لا يحسم كل وظيفة. تسمية الموقع أقدم معبد في العالم أو ربط رموزه بالفلك أو الرسائل المشفرة يحتاج إلى تعريف واضح ومقارنة مستقلة. الموقع ليس دليلاً على حضارة خارقة. مراجعة التسلسل الطبقي والمنشآت المنزلية والمشتركة، ومقارنة الأعمدة والنقوش بكاراهان تبه؛ اختبار الفرضيات باستخدام تاريخ الطبقات لا التشابه الشكلي فقط."
+    "title": "AS01 · غوبيكلي تبه | Göbekli Tepe · LuxDot",
+    "headings": "الموقع والتسلسل · الأدلة المادية · الفرضيات والبدائل · مصادر وصور وفيديو · 2026 burials",
+    "text": "AS01 Göbekli Tepe غوبيكلي تبه شانلي أورفا UNESCO Turkey 9600 8200 BCE Neolithic T pillars cereal processing Dietrich 2019 Gresky Clare 2017 2026 mortuary archaeology archaeology field visit"
   },
   {
     "href": "karahan-tepe.html",
@@ -1444,5 +1444,11 @@
     "title": "SS03 · مختبر الحلول والمحاكاة | Human Systems Solutions & Simulation · LuxDot",
     "headings": "المقارنة · اختبار الحساسية · المنهج · Simulation · sensitivity · methods · CSV",
     "text": "SS03 SS00 SS02 Human Systems Lab solutions simulation capacity budget demand pilot افتراضات اصطناعية نموذج تجريبي YE02 التعليم والتربية Education JG03 القضاء والعدالة Justice MG01 الصحة Health EG01 الاقتصاد والموارد Economy & resources SS01 الأسرة وحماية الأطفال Family & child protection DC02 المعتقدات والحوار Beliefs & dialogue VM05 الإعلام والوعي Media & awareness IG01 الحوكمة Governance TG01 الذكاء الاصطناعي Artificial intelligence"
+  },
+  {
+    "href": "human-systems-field-lab.html",
+    "title": "SS04 · مختبر التجارب الميدانية | Human Systems Field Lab · LuxDot",
+    "headings": "بروتوكولات طوعية · شام · التجربة الأولى · Draft protocol bank",
+    "text": "SS04 SS00 SS02 SS03 IG01 Chaam شام وضوح المعلومات العامة voluntary adult participants draft readiness fictional material no recruitment"
   }
 ]

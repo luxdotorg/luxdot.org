@@ -3609,7 +3609,46 @@
     ],
     "lki": "RE02",
     "cluster": "RE00",
-    "epistemic_scope": "Unverified extraordinary claim"
+    "epistemic_scope": "Unverified extraordinary claim",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "ظهرت الرواية في الصحافة الإيطالية في مايو 1972. وادعى إيرنيتي استعادة مسرحية قديمة وصورة للمسيح. هذه وقائع عن انتشار ادعاء، وليست توثيقاً لتجربة ناجحة.",
+            ""
+          ]
+        },
+        {
+          "title": [
+            "الادعاء أو السؤال المفتوح",
+            ""
+          ],
+          "text": [
+            "تقول الرواية إن أحداث الماضي تترك أثراً مادياً يمكن فكّه بصرياً وصوتياً. لم يُعرض جهاز قابل للفحص أو تصميم وتجربة مستقلة يمكن تكرارها.",
+            ""
+          ]
+        },
+        {
+          "title": [
+            "الرواية والسياق الثقافي",
+            ""
+          ],
+          "text": [
+            "انتشرت القصة في كتب الغموض الديني؛ ينبغي دراسة تحول رواية صحفية إلى أسطورة عن معرفة ممنوعة، لا اعتبار الغموض دليلاً على إخفاء الجهاز.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "الكرونوفايزر: آلة مشاهدة الماضي المزعومة",
+        "Chronovisor: the alleged time viewer"
+      ]
+    }
   },
   "project-pegasus-claim.html": {
     "id": "project-pegasus-claim.html",
@@ -3646,7 +3685,46 @@
     ],
     "lki": "RE03",
     "cluster": "RE00",
-    "epistemic_scope": "Unverified extraordinary claim"
+    "epistemic_scope": "Unverified extraordinary claim",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "نشر أندرو باسياغو في 2010 رسالة تصحيح لمقال عن روايته، ونسب لنفسه مشاركة طفولية ببرنامج سري. الرسالة دليل أولي على أنه قال ذلك، لا على وقوع الرحلات.",
+            ""
+          ]
+        },
+        {
+          "title": [
+            "الادعاء أو السؤال المفتوح",
+            ""
+          ],
+          "text": [
+            "يربط الراوي تجربة النقل المزعوم بالكرونوفايزر ويقول إنه ظهر في صورة من غيتيسبيرغ عام 1863. الإسناد إلى DARPA يحتاج سجلاً مستقلاً لا كلام الراوي وحده.",
+            ""
+          ]
+        },
+        {
+          "title": [
+            "الرواية والسياق الثقافي",
+            ""
+          ],
+          "text": [
+            "الاسم يتردد في الخيال العلمي وفي مشاريع غير مرتبطة؛ لا نجمع مصادفات الأسماء أو الصور كأنها سلسلة سببية.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "مشروع بيغاسوس المزعوم",
+        "Alleged Project Pegasus"
+      ]
+    }
   },
   "majorana-disappearance.html": {
     "id": "majorana-disappearance.html",
@@ -3683,7 +3761,46 @@
     ],
     "lki": "RM01",
     "cluster": "RE00",
-    "epistemic_scope": "Documented disappearance; final fate open"
+    "epistemic_scope": "Documented disappearance; final fate open",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "اختفى الفيزيائي إيتوري ماجورانا في مارس 1938 بعدما كان أستاذاً في نابولي. توثق دراسة سالفاتوري إسبوزيتو الرسائل والبرقيات المحيطة بالاختفاء. وفي 2015 نقلت ANSA نتيجة تحقيق نيابة روما التي رجحت أنه كان حياً في فنزويلا في خمسينيات القرن العشرين.",
+            ""
+          ]
+        },
+        {
+          "title": [
+            "الادعاء أو السؤال المفتوح",
+            ""
+          ],
+          "text": [
+            "ظهرت تفسيرات مختلفة تتعلق بالعزلة أو الهجرة أو الموت، ثم روايات شعبية تربط الاختفاء بالتكنولوجيا السرية. توجد فجوات زمنية في السيرة؛ فجوات التوثيق لا تثبت آلية خارقة.",
+            ""
+          ]
+        },
+        {
+          "title": [
+            "الرواية والسياق الثقافي",
+            ""
+          ],
+          "text": [
+            "رمزية العالم الذي يختفي من التاريخ مفهومة أدبياً، لكن الملف التاريخي منفصل عن فرضيات السفر الزمني.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "اختفاء إيتوري ماجورانا",
+        "The disappearance of Ettore Majorana"
+      ]
+    }
   },
   "ettore-majorana.html": {
     "id": "ettore-majorana.html",
@@ -3720,7 +3837,46 @@
     ],
     "lki": "PH02",
     "cluster": "RE00",
-    "epistemic_scope": "Documented subject or review, not blanket claim validation"
+    "epistemic_scope": "Documented subject or review, not blanket claim validation",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "ولد في كاتانيا سنة 1906 وعمل في محيط مدرسة إنريكو فيرمي في روما. نشر سنة 1937 نظرية متناظرة للإلكترون والبوزيترون، وهي أساس مفهوم الفرميونات التي يمكن أن تكون جسيماتها المضادة ذاتها.",
+            ""
+          ]
+        },
+        {
+          "title": [
+            "الادعاء أو السؤال المفتوح",
+            ""
+          ],
+          "text": [
+            "من أسئلة الفيزياء المفتوحة: هل النيوترينو من نوع ماجورانا أم ديراك؟ هذا سؤال في طبيعة الجسيم، لا فرضية عن اختفاء عالم أو عن سفر عبر الزمن.",
+            ""
+          ]
+        },
+        {
+          "title": [
+            "الرواية والسياق الثقافي",
+            ""
+          ],
+          "text": [
+            "تفصل السيرة العلمية عن اختفاء 1938، المحفوظ في RM01، حتى لا تعزز شهرة اللغز قيمة النظرية أو العكس.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "إيتوري ماجورانا: الفيزياء والسيرة",
+        "Ettore Majorana: physics and biography"
+      ]
+    }
   },
   "neutrino-frontier.html": {
     "id": "neutrino-frontier.html",
@@ -3757,7 +3913,46 @@
     ],
     "lki": "PH03",
     "cluster": "RE00",
-    "epistemic_scope": "Documented subject or review, not blanket claim validation"
+    "epistemic_scope": "Documented subject or review, not blanket claim validation",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "النيوترينوات جسيمات أولية ضعيفة التفاعل مع المادة. حصل تاكاكي كاجيتا وآرثر ماكدونالد على نوبل الفيزياء سنة 2015 لاكتشاف تذبذب النيوترينوات، الذي يدل على أن لها كتلة غير صفرية لبعض الأنواع على الأقل.",
+            ""
+          ]
+        },
+        {
+          "title": [
+            "الادعاء أو السؤال المفتوح",
+            ""
+          ],
+          "text": [
+            "لا يزال تحديد الكتلة المطلقة وطبيعة النيوترينو كجسيم ديراك أو ماجورانا من أسئلة البحث. الحساسية العالية للكواشف تعني أن الندرة لا تساوي الاستحالة ولا الإثبات.",
+            ""
+          ]
+        },
+        {
+          "title": [
+            "الرواية والسياق الثقافي",
+            ""
+          ],
+          "text": [
+            "تسمية الجسيم الشبح استعارة شائعة عن ضعف تفاعله، لا إشارة إلى كائن خارق أو عالم آخر.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "النيوترينو: الجسيم الخفي وحدود القياس",
+        "Neutrino: the elusive particle"
+      ]
+    }
   },
   "john-dee-research.html": {
     "id": "john-dee-research.html",
@@ -3789,7 +3984,46 @@
     ],
     "lki": "RM02",
     "cluster": "RE00",
-    "epistemic_scope": "Documented subject or review, not blanket claim validation"
+    "epistemic_scope": "Documented subject or review, not blanket claim validation",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "كان جون دي عالماً إنجليزياً في عصر إليزابيث الأولى؛ كتب مذكرات عن جلسات استدعاء أرواح. توجد أدوات منسوبة إليه في المتحف البريطاني، منها مرآة سبج. أُجريت دراسات مادية على عناصر المجموعة لمعرفة منشأ المادة.",
+            ""
+          ]
+        },
+        {
+          "title": [
+            "الادعاء أو السؤال المفتوح",
+            ""
+          ],
+          "text": [
+            "اعتقد دي أن هذه الجلسات تتيح رسائل من كائنات روحانية. توثيق المذكرات يثبت أنه سجل التجربة والمعتقد؛ ولا يثبت أن الرسائل جاءت من مصدر خارق.",
+            ""
+          ]
+        },
+        {
+          "title": [
+            "الرواية والسياق الثقافي",
+            ""
+          ],
+          "text": [
+            "دراسة المرآة في السياقات الأوروبية والمكسيكية مهمة لتاريخ الموروث والانتقال الثقافي، لا لتعميم عقيدة واحدة أو تحويلها إلى آلية علمية.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "جون دي: الرياضيات والمرآة والرواية",
+        "John Dee: mathematics, mirrors and claims"
+      ]
+    }
   },
   "edgar-cayce-research.html": {
     "id": "edgar-cayce-research.html",
@@ -3826,7 +4060,46 @@
     ],
     "lki": "RP01",
     "cluster": "RE00",
-    "epistemic_scope": "Unverified extraordinary claim"
+    "epistemic_scope": "Unverified extraordinary claim",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "حفظت مؤسسة إدغار كايسي قراءات ومراسلات مرتبطة به، وتعلن عن أرشيفها وفهارسه. هذا دليل على وجود نصوص وشهادات ومؤسسة، وليس إثباتاً لصحة ادعاءات الاستبصار.",
+            ""
+          ]
+        },
+        {
+          "title": [
+            "الادعاء أو السؤال المفتوح",
+            ""
+          ],
+          "text": [
+            "نسب أتباعه إليه القدرة على إعطاء معلومات عن أشخاص وأحداث في حالة خاصة من الوعي. يمكن دراسة تلك الأقوال نصياً من دون اعتبارها معرفة غيبية مؤكدة.",
+            ""
+          ]
+        },
+        {
+          "title": [
+            "الرواية والسياق الثقافي",
+            ""
+          ],
+          "text": [
+            "الصفة الشعبية «النبي النائم» موضوع لتاريخ الخطاب الروحي والثقافة الأميركية، وليست درجة دليل.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "إدغار كايسي: أرشيف القراءات",
+        "Edgar Cayce: the readings archive"
+      ]
+    }
   },
   "wolf-messing-research.html": {
     "id": "wolf-messing-research.html",
@@ -3863,7 +4136,46 @@
     ],
     "lki": "RP02",
     "cluster": "RE00",
-    "epistemic_scope": "Unverified extraordinary claim"
+    "epistemic_scope": "Unverified extraordinary claim",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "تتناول دراسات تاريخ الثقافة الباطنية الروسية وولف ميسينغ (1899–1974) ضمن الشخصيات المشهورة بظواهر ذهنية وعروض نسبت للتخاطر؛ كما تتداول سيرة له في مصادر أدبية.",
+            ""
+          ]
+        },
+        {
+          "title": [
+            "الادعاء أو السؤال المفتوح",
+            ""
+          ],
+          "text": [
+            "تُروى قصص عن اختبارات خارقة أو لقاءات مع قادة بارزين. لم تتوفر لهذه المراجعة سلسلة وثائق مستقلة تثبت تفاصيل اللقاءات أو القدرات؛ لذا تظل الروايات منسوبة لا مثبتة.",
+            ""
+          ]
+        },
+        {
+          "title": [
+            "الرواية والسياق الثقافي",
+            ""
+          ],
+          "text": [
+            "تُدرس شهرة ميسينغ في الخيال الشعبي السوفيتي بوصفها تاريخاً اجتماعياً للتصديق، لا دليلاً على قدرات سياسية أو خارقة.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "وولف ميسينغ: العرض المسرحي والتخاطر المزعوم",
+        "Wolf Messing: performance and alleged telepathy"
+      ]
+    }
   },
   "telepathy-evidence.html": {
     "id": "telepathy-evidence.html",
@@ -3905,7 +4217,46 @@
     ],
     "lki": "RP03",
     "cluster": "RE00",
-    "epistemic_scope": "Unverified extraordinary claim"
+    "epistemic_scope": "Unverified extraordinary claim",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "وجد تحليل ميلتون ووايزمان (1999) لـ30 دراسة غانزفيلد نتيجة لم تؤكد نجاحاً فوق المصادفة؛ وأعاد ستورم وإرتل (2001) تحليل مجموعات دراسات أوسع وأبلغا عن نتيجة موجبة. الخلاف في النتائج والمنهج قائم.",
+            ""
+          ]
+        },
+        {
+          "title": [
+            "الادعاء أو السؤال المفتوح",
+            ""
+          ],
+          "text": [
+            "تتطلب فرضية التخاطر تعريف قناة بديلة تنتقل عبرها معلومة محددة وتُستعاد على نحو أعلى من توقع الصدفة. تجارب غانزفيلد تختبر نتائج اختيار أهداف تحت ظروف محددة، لا كل ادعاءات قراءة الأفكار.",
+            ""
+          ]
+        },
+        {
+          "title": [
+            "الرواية والسياق الثقافي",
+            ""
+          ],
+          "text": [
+            "الإحساس بأن شخصاً سيتصل أو يفكر بنا شائع؛ يسجل كخبرة شخصية دون حساب النجاحات وحدها أو اتخاذ قرارات بناء عليه.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "التخاطر: اختبار نقل المعلومة",
+        "Telepathy: testing information transfer"
+      ]
+    }
   },
   "clairvoyance-evidence.html": {
     "id": "clairvoyance-evidence.html",
@@ -3947,7 +4298,46 @@
     ],
     "lki": "RP04",
     "cluster": "RE00",
-    "epistemic_scope": "Unverified extraordinary claim"
+    "epistemic_scope": "Unverified extraordinary claim",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "وثقت CIA برامج بحثية في المشاهدة عن بعد عُرفت لاحقاً باسم STARGATE. خلص تقييم 1995 إلى عدم ثبوت فائدتها التشغيلية للاستخبارات؛ لم يُستأنف البرنامج. يؤكد الأرشيف وجود البرنامج لا صحة الظاهرة.",
+            ""
+          ]
+        },
+        {
+          "title": [
+            "الادعاء أو السؤال المفتوح",
+            ""
+          ],
+          "text": [
+            "يقول المدافعون إن بعض المشاركين قدّموا معلومات مطابقة للأهداف دون وسيلة حسية. يجب تحديد نوع الاستبصار: هدف حاضر مخفي، أو موقع بعيد، أو توقع حدث مستقبلي؛ لا تُجمع هذه الأسئلة في مقياس واحد.",
+            ""
+          ]
+        },
+        {
+          "title": [
+            "الرواية والسياق الثقافي",
+            ""
+          ],
+          "text": [
+            "الرؤى والأحلام جزء من تاريخ الروحانيات؛ تُحترم قيمتها الشخصية والثقافية وتُدرس مستقلة عن ادعاء الحصول على معلومات قابلة للتحقق.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "الاستبصار والمشاهدة عن بعد",
+        "Clairvoyance and remote viewing"
+      ]
+    }
   },
   "ningyo-folklore.html": {
     "id": "ningyo-folklore.html",
@@ -3979,7 +4369,46 @@
     ],
     "lki": "DF08",
     "cluster": "RE00",
-    "epistemic_scope": "Documented subject or review, not blanket claim validation"
+    "epistemic_scope": "Documented subject or review, not blanket claim validation",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "تتبع دراسة أندريا كاستيليوني (2021) حضور النينغيو في اليابان القديمة والحديثة المبكرة. وتناول فريق جامعة كوراشيكي ومتحف التاريخ الطبيعي مومياء نينغيو محفوظة في معبد إنجو-إن، وأعلن في 2023 أنها قطعة مركّبة صنعت من مواد وخامات مختلفة بينها أجزاء سمكية.",
+            ""
+          ]
+        },
+        {
+          "title": [
+            "الادعاء أو السؤال المفتوح",
+            ""
+          ],
+          "text": [
+            "تروي التقاليد عن كائنات نصف بشرية ونصف سمكية ذات دلالات دينية وأخلاقية. وجود هذه الروايات لا يثبت أنها نوع بيولوجي موجود.",
+            ""
+          ]
+        },
+        {
+          "title": [
+            "الرواية والسياق الثقافي",
+            ""
+          ],
+          "text": [
+            "يُسجل الموروث باسمه المحلي 人魚 ومعانيه ضمن سياقه الياباني، ويُقارن بحكايات الكائنات البحرية دون ادعاء أصل واحد أو وجود نوع غير مثبت.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "النينغيو اليابانية: الإنسان السمكة",
+        "Ningyo: Japanese human-fish folklore"
+      ]
+    }
   },
   "extraordinary-claims-lab.html": {
     "id": "extraordinary-claims-lab.html",
@@ -4061,7 +4490,46 @@
     ],
     "lki": "RC01",
     "cluster": "RE00",
-    "epistemic_scope": "Documented subject or review, not blanket claim validation"
+    "epistemic_scope": "Documented subject or review, not blanket claim validation",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "تميز الأكاديميات الوطنية الأميركية بين قابلية إعادة التحليل بالبيانات والمنهج نفسيهما، وقابلية إعادة التجربة ببيانات جديدة. وتسمح التقارير المسجلة بتقييم التصميم قبل جمع النتائج.",
+            ""
+          ]
+        },
+        {
+          "title": [
+            "الادعاء أو السؤال المفتوح",
+            ""
+          ],
+          "text": [
+            "أي ادعاء يجب صياغته بدقة: ما الحدث؟ ماذا نتوقع قياسه لو صح؟ وما الذي نتوقعه إذا لم يصح؟ لا يرفع تكرار رواية من مصدر واحد قوة الدليل.",
+            ""
+          ]
+        },
+        {
+          "title": [
+            "الرواية والسياق الثقافي",
+            ""
+          ],
+          "text": [
+            "نحفظ النص الشعبي بوصفه أثراً ثقافياً ونمنحه وصفاً مستقلاً عن حكمنا على صحة الظاهرة. ولا نخلط بين صحة رواية عن اعتقاد وصحة الاعتقاد نفسه.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "مختبر الادعاءات الاستثنائية",
+        "Extraordinary Claims Lab"
+      ]
+    }
   },
   "mysterious-islands-atlas.html": {
     "id": "mysterious-islands-atlas.html",
@@ -4204,13 +4672,14 @@
     "id": "island-socotra.html",
     "title": "سقطرى · LuxDot",
     "standard": "LuxDot Research Standard v0.2 PREVIEW",
-    "review_status": "foundational-source-review",
+    "review_status": "expanded-source-review",
     "confidence": "B",
-    "external_sources": 3,
+    "external_sources": 11,
     "source_class_suggestions": {
-      "reference leads": 3
+      "institutional or bibliographic reference": 9,
+      "peer-reviewed research": 2
     },
-    "internal_connections": 4,
+    "internal_connections": 5,
     "related": [
       {
         "id": "mysterious-islands-atlas.html",
@@ -4231,11 +4700,127 @@
         "id": "extraordinary-claims-lab.html",
         "title": "مختبر الادعاءات الاستثنائية",
         "relationship": "methodological"
+      },
+      {
+        "id": "island-rapa-nui.html",
+        "title": "رابا نوي · LuxDot",
+        "relationship": "thematic-comparison"
       }
     ],
     "lki": "GI01",
     "cluster": "GI00",
-    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+    "epistemic_scope": "Documented natural and cultural context; biodiversity figures are 2008 baseline, 2026 conservation decision summarized; hypotheses explicitly labeled.",
+    "preview": {
+      "status": "expanded-reading",
+      "updated": "2026-12-18",
+      "titles": [
+        "أرخبيل سقطرى",
+        "Socotra Archipelago"
+      ],
+      "sections": [
+        {
+          "title": [
+            "الموقع والجغرافيا",
+            "Geography and setting"
+          ],
+          "text": [
+            "سقطرى اسم للجزيرة الرئيسية وللأرخبيل اليمني الذي تقع ضمنه، في شمال غرب المحيط الهندي عند ملتقى بحر العرب وخليج عدن، قبالة القرن الأفريقي. يضم الأرخبيل أربع جزر رئيسية: سقطرى وعبد الكوري وسمحة ودرسة، إضافة إلى جزيرتين صخريتين صغيرتين. تجمع الجزيرة الكبرى جبال حجهر وهضاباً من الصخور الجيرية وسهولاً ساحلية وودياناً وخلجاناً. ويختلف المناخ والغطاء النباتي بين السواحل والمناطق الجبلية، مما يخلق موائل متباينة في مساحة جغرافية محدودة. ومن المهم التمييز بين حدود الأرخبيل وحدود موقع التراث العالمي ومناطقه البحرية المحمية؛ تقدم خرائط اليونسكو بيانات كل مكوّن منها. [1، 2]",
+            "Socotra is the name of the main island and of its Yemeni archipelago, in the northwestern Indian Ocean near the Gulf of Aden, off the Horn of Africa. The archipelago includes Socotra, Abd al-Kuri, Samha and Darsa, plus two rocky islets. On the largest island, the Haggeher mountains, limestone plateaus, coastal plains, wadis and lagoons form sharply different habitats. Differences in conditions between mountains and sea help sustain varied ecosystems across a relatively small area. The whole archipelago should not be confused with the boundaries of the World Heritage property and marine components; UNESCO maps provide each component’s geographic data. [1, 2]"
+          ]
+        },
+        {
+          "title": [
+            "أهمية سقطرى البيئية",
+            "Ecological significance"
+          ],
+          "text": [
+            "أُدرج أرخبيل سقطرى ضمن التراث العالمي الطبيعي عام 2008 تقديراً لتنوعه الحيوي وارتفاع نسبة الأنواع المتوطنة. ووفق ملف الإدراج، كان نحو 307 أنواع من أصل 825 نوعاً نباتياً متوطناً، أي قرابة 37%، كما سجل الملف نحو 90% من الزواحف و95% من القواقع البرية بوصفها متوطنة. هذه الأرقام مرجع تاريخي للإدراج وليست تعداداً جديداً لعام 2026. كلمة متوطن تعني انحصار الانتشار الطبيعي المعروف في المكان المعني؛ ولا تعني أن كل نوع في الجزيرة فريد أو أن بيئة الأرخبيل لم تتغير. وتشمل القيمة الطبيعية أيضاً البيئات البحرية والشعاب المرجانية والطيور المقيمة والمهاجرة. [1، 3]",
+            "The archipelago was inscribed as natural World Heritage in 2008 because of biodiversity and a high concentration of endemic species. The nomination recorded roughly 307 of 825 plant species as endemic (about 37%), with approximately 90% endemism in reptiles and 95% in land snails. These are historical inscription figures, not a fresh 2026 inventory. Endemic describes a known natural distribution restricted to a particular area; it does not mean every organism on the island is unique or that environments have remained unchanged. Marine habitats, reef-building corals, resident and migrant birds are part of the archipelago’s natural significance as well. [1, 3]"
+          ]
+        },
+        {
+          "title": [
+            "شجرة دم الأخوين والنباتات المميزة",
+            "Dragon’s blood trees and distinctive plants"
+          ],
+          "text": [
+            "من أشهر أيقونات الجزيرة شجرة دم الأخوين Dracaena cinnabari، بمظلتها المتفرعة التي تظهر فوق الهضاب الصخرية. وينبغي عدم الخلط بين شهرتها وبين وضع تجددها الطبيعي. تناولت دراسة منشورة سنة 2023 بيانات 1077 شجرة في هضبة فرمهين من قياسات أعيدت بعد نحو عقد، وناقشت تقدير العمر في نوع لا يكوّن حلقات نمو سنوية منتظمة كالأشجار المعتادة. وتلفت الدراسة إلى ندرة الأفراد الصغيرة المرتبطة على الأرجح بالرعي المفرط. وتبرز العدنة ذات الجذوع المنتفخة مثالاً بصرياً آخر على النباتات المتكيفة مع ظروف المكان. الصور توثق شكل النبات في زمان ومكان بعينهما ولا تصلح وحدها لقياس تغير حجم تجمعاته. [4]",
+            "An iconic plant is the dragon’s blood tree, Dracaena cinnabari, whose branching canopy is visible on the rocky plateaus. Its visual prominence should not be mistaken for healthy regeneration. A 2023 study used repeated measurements of 1,077 trees on the Firmihin plateau about a decade apart, addressing age estimation in a monocot that lacks ordinary annual tree rings. It describes the scarcity of young trees, most likely associated with excessive grazing. The swollen-stemmed Adenium provides another striking example of plants suited to local conditions. Photographs document appearance at specific times and places, not population trends on their own. [4]"
+          ]
+        },
+        {
+          "title": [
+            "السكان واللغة والذاكرة البحرية",
+            "People, language and maritime memory"
+          ],
+          "text": [
+            "سقطرى ليست محمية منفصلة عن الحياة الإنسانية. تشير اليونسكو إلى تراث ثقافي خاص ولغة سقطرية مميزة، ويُدرجها التصنيف اللساني ضمن اللغات العربية الجنوبية الحديثة في العائلة السامية. وثّقت أعمال لغوية منشورة نصوصاً من الأدب الشفوي، مع نسخ وترجمات وشروح معجمية. كما يكشف التراث الكتابي في كهف هوق عن اتصال الجزيرة بعالم الملاحة القديمة؛ جمع مجلد أكاديمي حرره إنغو شتراوخ عام 2012 نقوشاً ورسومات الكهف. وجود نقوش متعددة المنشأ يدل على مسارات اتصال ينبغي دراستها عبر اللغة والسياق والتأريخ، لا على أن كل زائر أقام في الجزيرة أو أن سكانها الحاليين ينحدرون من مجموعة واحدة بعينها. [5–7]",
+            "Socotra is not a conservation site detached from human life. UNESCO recognizes its cultural heritage and distinctive Soqotri language. Linguistic classification places Soqotri in Modern South Arabian, within the Semitic family. Published language documentation preserves oral literature with transcription, translation and lexical commentary. The inscriptions in Hoq Cave also reveal encounters with ancient seafaring worlds; a scholarly volume edited by Ingo Strauch in 2012 collected and studied its inscriptions and drawings. Materials of multiple origins indicate connections to investigate through languages, archaeological contexts and dates, not that every visitor settled on the island or that present inhabitants descend from a single identifiable group. [5–7]"
+          ]
+        },
+        {
+          "title": [
+            "الحالة الراهنة والمعرفة السائدة",
+            "Current conservation and findings"
+          ],
+          "text": [
+            "تفصل الصورة العلمية بين فرادة الأرخبيل الطبيعية وبين التحديات التي تواجهها. وفي قرار لجنة التراث العالمي 48 COM 7B.68 لعام 2026، أشير إلى نتائج بعثة متابعة مشتركة من مركز التراث العالمي والاتحاد الدولي لحفظ الطبيعة في 2025: ما زالت القيمة الحيوية الفريدة موجودة، لكن أجزاء مهمة من النظم البرية والبحرية تتدهور بفعل ضغوط متراكمة تشمل التطوير والأنواع الدخيلة والتلوث وتغير المناخ والاستخدام غير المستدام للموارد. وتبرز مسؤولية البحث في متابعة المؤشرات بمشاركة السكان المحليين؛ لا في وصف الجزيرة بعالم غامض ينعزل عن التاريخ والبيئة. وتبقى نسب الأنواع الحالية، واتجاهات تجدد الأشجار، وتغير الموائل من الأسئلة التي تحتاج إلى مسوح موثقة ومتكررة. [8]",
+            "The scientific account separates natural distinctiveness from the conservation challenges. In 2026, World Heritage Committee Decision 48 COM 7B.68 reported findings from a joint World Heritage Centre/IUCN monitoring mission in 2025: exceptional biodiversity persists, but important terrestrial and marine systems are deteriorating under cumulative development, invasive species, pollution, climate change and unsustainable resource-use pressures. Research should therefore follow indicators with the participation of local people rather than portraying the island as an inexplicable world outside history and nature. Present-day species figures, tree regeneration and habitat trends require repeated documented surveys. [8]"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO · Socotra Archipelago",
+          "url": "https://whc.unesco.org/en/list/1263/"
+        },
+        {
+          "label": "UNESCO · Socotra maps and geographical data",
+          "url": "https://whc.unesco.org/en/list/1263/maps/"
+        },
+        {
+          "label": "UNESCO · Decision 32 COM 8B.5 (2008)",
+          "url": "https://whc.unesco.org/en/decisions/1463/"
+        },
+        {
+          "label": "Bauerová et al. (2023), Forests 14(4), 840",
+          "url": "https://doi.org/10.3390/f14040840"
+        },
+        {
+          "label": "UNESCO · Man and the Biosphere Programme",
+          "url": "https://www.unesco.org/en/mab/socotra-archipelago"
+        },
+        {
+          "label": "Naumkin et al. (2014), Corpus of Soqotri Oral Literature, Brill",
+          "url": "https://brill.com/flyer/title/26374?pdfGenerator=headless_chrome&print=pdf"
+        },
+        {
+          "label": "Strauch, ed. (2012), Foreign Sailors on Socotra · BnF",
+          "url": "https://catalogue.bnf.fr/ark:/12148/cb45592245w"
+        },
+        {
+          "label": "UNESCO · Decision 48 COM 7B.68 (2026)",
+          "url": "https://whc.unesco.org/en/decisions/9107/"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Socotra_dragon_tree.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Socotra_dragon_tree.JPG",
+        "title": [
+          "شجرة دم الأخوين في سقطرى، 2008",
+          "Dragon’s blood tree in Socotra, 2008"
+        ],
+        "credit": "Boris Khvostichenko",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "media_count": {
+        "images": 3,
+        "videos": 2
+      },
+      "full": "island-socotra.html"
+    },
+    "enrichment_status": "expanded-v1"
   },
   "island-rapa-nui.html": {
     "id": "island-rapa-nui.html",
@@ -4247,7 +4832,7 @@
     "source_class_suggestions": {
       "reference leads": 2
     },
-    "internal_connections": 4,
+    "internal_connections": 5,
     "related": [
       {
         "id": "mysterious-islands-atlas.html",
@@ -4268,11 +4853,35 @@
         "id": "extraordinary-claims-lab.html",
         "title": "مختبر الادعاءات الاستثنائية",
         "relationship": "methodological"
+      },
+      {
+        "id": "island-socotra.html",
+        "title": "سقطرى · LuxDot",
+        "relationship": "thematic-comparison"
       }
     ],
     "lki": "GI02",
     "cluster": "GI00",
-    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "توثق حديقة رابا نوي الوطنية التماثيل الحجرية الضخمة ومنصات الأهو بوصفها آثاراً للمجتمع البولينيزي. تقنيات النحت والملامح الأثرية تسمح بتفسيرها ضمن سياق ثقافي بشري.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "رابا نوي",
+        "Rapa Nui / Easter Island"
+      ]
+    }
   },
   "island-hashima.html": {
     "id": "island-hashima.html",
@@ -4314,7 +4923,26 @@
     ],
     "lki": "GI03",
     "cluster": "GI00",
-    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "نشأت هاشيما حول تعدين الفحم وبُنيت فيها مساكن كثيفة ثم أُغلق المنجم. الآثار الصناعية ليست وحدها القصة: توثق أبحاث الذاكرة جلب عمال كوريين في ظروف قسرية خلال الحرب.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "هاشيما",
+        "Hashima / Gunkanjima"
+      ]
+    }
   },
   "island-sable.html": {
     "id": "island-sable.html",
@@ -4351,7 +4979,26 @@
     ],
     "lki": "GI04",
     "cluster": "GI00",
-    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "تصف هيئة المتنزهات الكندية الجزيرة الرملية الهلالية بوصفها محمية تتغير بفعل الرياح والأمواج. تشتهر بالخيول التي تعيش حرة وبمستعمرات الفقمات ونظمها الساحلية.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "جزيرة سابل",
+        "Sable Island"
+      ]
+    }
   },
   "island-island-of-dolls.html": {
     "id": "island-island-of-dolls.html",
@@ -4388,7 +5035,26 @@
     ],
     "lki": "GI05",
     "cluster": "GI00",
-    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "تدرج بلدية مكسيكو الموقع ضمن التراث الشعبي السياحي. الدمى المعلقة في الأشجار عنصر مادي مرئي في حديقة عائمة تاريخياً ضمن نظام التشينامبا.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "جزيرة الدمى",
+        "Isla de las Muñecas"
+      ]
+    }
   },
   "island-java.html": {
     "id": "island-java.html",
@@ -4430,7 +5096,26 @@
     ],
     "lki": "GI06",
     "cluster": "GI00",
-    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "تُظهر دراسات بوروبودور في وسط جاوا شبكة تبادل حضاري وديني عبر المحيط الهندي. يعود بناء المعبد البوذي إلى فترة بين أواخر القرن الثامن ومنتصف التاسع بحسب الدراسة المرجعية.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "جاوا",
+        "Java"
+      ]
+    }
   },
   "island-bikini-atoll.html": {
     "id": "island-bikini-atoll.html",
@@ -4472,7 +5157,26 @@
     ],
     "lki": "GI07",
     "cluster": "GI00",
-    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "تصنف اليونسكو موقع بيكيني ضمن التراث العالمي بوصفه شاهداً على العصر النووي. ارتبطت الاختبارات بتهجير السكان وتغير علاقتهم بالأرض والبيئة.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "بيكيني",
+        "Bikini Atoll"
+      ]
+    }
   },
   "island-tarawa.html": {
     "id": "island-tarawa.html",
@@ -4514,7 +5218,26 @@
     ],
     "lki": "GI08",
     "cluster": "GI00",
-    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "تاراوا موطن مجتمع كيريباتي، ومنطقة تاراوا الجنوبية مركز العاصمة. توثق تقارير المناخ قابلية الجزر المرجانية المنخفضة للتأثر بارتفاع مياه البحر والعواصف والضغط على المياه العذبة.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "تاراوا",
+        "Tarawa"
+      ]
+    }
   },
   "island-iwo-to.html": {
     "id": "island-iwo-to.html",
@@ -4556,7 +5279,26 @@
     ],
     "lki": "GI09",
     "cluster": "GI00",
-    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "تقع الجزيرة ضمن مجموعة جزر بركانية جنوب اليابان. اسم إيو جيما شائع في الأدبيات التاريخية، بينما تستخدم تسمية إيو تو في السياق الياباني الحديث. شكلها ونشاطها الجيولوجي مستقلان عن تاريخ الحرب.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "إيو جيما (إيو تو)",
+        "Iō Tō / Iwo Jima"
+      ]
+    }
   },
   "island-okinawa.html": {
     "id": "island-okinawa.html",
@@ -4598,7 +5340,26 @@
     ],
     "lki": "GI10",
     "cluster": "GI00",
-    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "توثق اليونسكو مواقع غوسوكو والممتلكات المرتبطة بمملكة ريوكيو، وتكشف الحصون والمناظر المقدسة تاريخاً من الاتصالات البحرية والثقافية المميزة عن اختزال الجزيرة في تاريخها العسكري.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "أوكيناوا",
+        "Okinawa"
+      ]
+    }
   },
   "island-bla-jungfrun.html": {
     "id": "island-bla-jungfrun.html",
@@ -4640,7 +5401,26 @@
     ],
     "lki": "GI11",
     "cluster": "GI00",
-    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "يصف المتنزه الوطني السويدي تضاريسها بقبة من الغرانيت، مع غابات ونباتات وأشنات وطيور. الحماية الطبيعية مرتبطة بالصخر القديم والتنوع الحيوي.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "بلو يونغفرون",
+        "Blå Jungfrun"
+      ]
+    }
   },
   "island-hormuz.html": {
     "id": "island-hormuz.html",
@@ -4677,7 +5457,26 @@
     ],
     "lki": "GI12",
     "cluster": "GI00",
-    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "تشرح ناسا تنوع الألوان والطبقات الجيولوجية في صور الرصد الأرضي. وتتضمن القائمة التمهيدية الإيرانية لدى اليونسكو القباب الملحية، بما فيها جزر تتكون من البنى الملحية.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "هرمز",
+        "Hormuz"
+      ]
+    }
   },
   "island-isle-of-wight.html": {
     "id": "island-isle-of-wight.html",
@@ -4719,7 +5518,26 @@
     ],
     "lki": "GI13",
     "cluster": "GI00",
-    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "تغطي محمية المحيط الحيوي الجزيرة والمياه القريبة؛ ويشير متحف التاريخ الطبيعي البريطاني إلى أهميتها لدراسة أحافير الديناصورات. تقدم الصخور والسواحل سجلاً لتاريخ بيئي بعيد.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "جزيرة وايت",
+        "Isle of Wight"
+      ]
+    }
   },
   "island-hy-brasil.html": {
     "id": "island-hy-brasil.html",
@@ -4761,7 +5579,26 @@
     ],
     "lki": "GI14",
     "cluster": "GI00",
-    "epistemic_scope": "Documented cartographic folklore only; no verified geographic site"
+    "epistemic_scope": "Documented cartographic folklore only; no verified geographic site",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "يعرض قسم الخرائط في مكتبة الكونغرس نسخاً تاريخية تُظهر هاي براسيل غرب إيرلندا، ومنها خرائط ملاحية تعود إلى القرن الرابع عشر. وجود الرمز على الخريطة وثيقة لتاريخ الخرائط لا لوجود الجزيرة.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "هاي براسيل",
+        "Hy-Brasil"
+      ]
+    }
   },
   "island-daksa.html": {
     "id": "island-daksa.html",
@@ -4803,7 +5640,26 @@
     ],
     "lki": "GI16",
     "cluster": "GI00",
-    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "توثق الموسوعة الكرواتية الجزيرة، وتقدم دراسة طبية شرعية محكّمة مسار التعرف على رفات ضحايا الحرب فيها. يمثل الملف أولوية حفظ الذاكرة والكرامة.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "داكسا",
+        "Daksa"
+      ]
+    }
   },
   "island-mannar.html": {
     "id": "island-mannar.html",
@@ -4845,7 +5701,26 @@
     ],
     "lki": "GI17",
     "cluster": "GI00",
-    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "تبين صور وكالة الفضاء الأوروبية سلسلة المياه الضحلة بين مانار وراميسوارام، المعروفة باسم جسر آدم أو جسر راما. تشرح الوكالة الأدلة الجيولوجية المتاحة بشأن هذا التكوين.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "مانار",
+        "Mannar"
+      ]
+    }
   },
   "island-pitcairn.html": {
     "id": "island-pitcairn.html",
@@ -4882,7 +5757,26 @@
     ],
     "lki": "GI18",
     "cluster": "GI00",
-    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "يصف التاريخ الحكومي لبيتكيرن آثار استيطان بولينيزي سابق للوصول الأوروبي. كما ترتبط شهرتها بتاريخ سفينة باونتي والمجتمع الذي نشأ في الجزيرة لاحقاً.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "بيتكيرن",
+        "Pitcairn"
+      ]
+    }
   },
   "island-mangareva.html": {
     "id": "island-mangareva.html",
@@ -4919,7 +5813,26 @@
     ],
     "lki": "GI19",
     "cluster": "GI00",
-    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "توثق دراسة أثرية حديثة تأريخ مواد بناء مرجانية من الحقبة الاستعمارية، وتراجع أدلة الاستيطان البولينيزي والبيئة السابقة. ظهرت في القرن التاسع عشر عمارة مرتبطة بالإرساليات الكاثوليكية.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "مانغاريفا",
+        "Mangareva"
+      ]
+    }
   },
   "island-borneo.html": {
     "id": "island-borneo.html",
@@ -4956,7 +5869,26 @@
     ],
     "lki": "GI20",
     "cluster": "GI00",
-    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "توضح الدراسات الجغرافية والتاريخية تنوع التضاريس والأنهار وحدود الجزيرة السياسية. تبرز الغابات الاستوائية وموائل الأنواع وارتباط السكان بالأنهار والموارد.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "بورنيو",
+        "Borneo"
+      ]
+    }
   },
   "island-euboea.html": {
     "id": "island-euboea.html",
@@ -4998,7 +5930,26 @@
     ],
     "lki": "GI21",
     "cluster": "GI00",
-    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation"
+    "epistemic_scope": "Documented subject or introductory review; neither blanket claim validation nor precise navigation",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "تظهر إيوبويا في المصادر حول اليونان القديمة، بما في ذلك تاريخ خالكيس وإريتريا. يوضح سجل الاتحاد الأوروبي الخاص بإحدى التسميات الزراعية تقاليد زراعة العنب والروابط الأدبية القديمة.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "إيوبويا",
+        "Euboea / Evia"
+      ]
+    }
   },
   "malta-hypogeum.html": {
     "id": "malta-hypogeum.html",
@@ -5045,7 +5996,26 @@
     ],
     "lki": "AU01",
     "cluster": "AU00",
-    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "تؤرخ اليونسكو استخدام المجمع الجنائزي تقريباً إلى 4000–2500 ق.م. وتصف مؤسسة Heritage Malta حجراته المنحوتة في ثلاثة مستويات؛ بعضها يحاكي تشييد المعابد الظاهرة على السطح ويحفظ رسوماً بالمغرة الحمراء. هذا سجل معماري وطقسي مادي، لا قصة مدينة جوفية كاملة.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "هيبوغيوم مالطا",
+        "Ħal Saflieni Hypogeum"
+      ]
+    }
   },
   "oracle-room-malta.html": {
     "id": "oracle-room-malta.html",
@@ -5087,17 +6057,37 @@
     ],
     "lki": "AU02",
     "cluster": "AU00",
-    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "تظهر غرفة العرافة بالاسم في مخطط الدراسة الصوتية المنشورة في Antiquity عام 2017. استعمل الباحث قياسات لاستجابة الحجرات للصوت، وأبلغ عن تأييد بعض الملاحظات السابقة دون جميعها. هذا يتيح دراسة أثر هندسة الفراغ في التجربة السمعية.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "غرفة العرافة في مالطا",
+        "Oracle Room · Ħal Saflieni"
+      ]
+    }
   },
   "gobekli-tepe.html": {
     "id": "gobekli-tepe.html",
     "title": "غوبيكلي تبه · LuxDot",
     "standard": "LuxDot Research Standard v0.2 PREVIEW",
-    "review_status": "foundational-source-review",
+    "review_status": "expanded-source-review",
     "confidence": "B",
-    "external_sources": 2,
+    "external_sources": 6,
     "source_class_suggestions": {
-      "reference leads": 2
+      "institutional context": 3,
+      "peer-reviewed research": 3
     },
     "internal_connections": 5,
     "related": [
@@ -5129,7 +6119,106 @@
     ],
     "lki": "AS01",
     "cluster": "AU00",
-    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+    "epistemic_scope": "Documented Neolithic site and material findings; interpretations open. 2026 burial publication included; images and videos are supplementary.",
+    "preview": {
+      "status": "expanded-reading",
+      "updated": "2026-12-18",
+      "titles": [
+        "غوبيكلي تبه",
+        "Göbekli Tepe"
+      ],
+      "sections": [
+        {
+          "title": [
+            "الموقع والسياق",
+            "Place and context"
+          ],
+          "text": [
+            "يقع غوبيكلي تبه قرب شانلي أورفا في جنوب شرقي الأناضول، وفي نطاق شمال بلاد الرافدين. يرجع القسم الأثري المعروف من منشآته الضخمة إلى أواخر الألف العاشر والألف التاسع قبل الميلاد، وتضعه اليونسكو تقريباً بين 9600 و8200 ق.م. أُدرج في قائمة التراث العالمي عام 2018. أهميته لا تعود إلى قِدم الحجارة وحده، بل إلى توثيق مجتمعات قادرة على تنظيم العمل وبناء منشآت مشتركة كبيرة في فترة الانتقال الطويلة من الصيد والجمع إلى أنماط العيش الزراعية. تُدرس هذه المرحلة بوصفها تحولاً تدريجياً ومتفاوتاً بين المناطق، لا لحظة واحدة ولدت فيها الحضارة فجأة. [1]",
+            "Göbekli Tepe lies near Şanlıurfa in southeastern Anatolia, within northern Mesopotamia. The major excavated monuments belong to the late tenth and ninth millennia BCE; UNESCO places them approximately in 9600–8200 BCE. The site entered the World Heritage List in 2018. Its importance does not rest on the age of the stone alone. It records communities able to coordinate labour and construct large communal buildings during the long passage from hunting and gathering to farming lifeways. Archaeologists study this as a gradual, regionally varied transformation, rather than a single instant at which civilization appeared. [1]"
+          ]
+        },
+        {
+          "title": [
+            "ما تشاهده في الموقع",
+            "What the remains show"
+          ],
+          "text": [
+            "تُظهر الحفريات مباني دائرية أو بيضوية كبيرة، إلى جانب منشآت أصغر مستطيلة. تحتوي بعض المباني الضخمة على أعمدة جيرية على هيئة حرف T، مرتفعة قد تبلغ نحو 5.5 متر، ومنها أعمدة تحمل تمثيلات لأذرع وأيدٍ وألبسة. لذلك لا تُقرأ جميع الأعمدة على أنها دعامات إنشائية خالصة؛ لبعضها بعد تصويري ورمزي واضح. كما نُحتت على الأسطح أشكال حيوانات برية، منها الثعالب والطيور والأفاعي. تظل هوية الكائنات المصوَّرة في كل مشهد، ومعاني التجاور والترتيب، مجالاً للبحث الأثري والمقارنة. [1، 2]",
+            "Excavation has revealed large circular or oval buildings alongside smaller rectangular structures. Some monumental buildings contain T-shaped limestone pillars reaching about 5.5 metres. Arms, hands and garments are represented on some stones, supporting the interpretation of abstract human figures. Pillars thus have symbolic as well as architectural significance. Reliefs also portray wild animals, including foxes, birds and snakes. The identity of every depicted creature and the meaning of particular combinations remain questions for archaeological comparison. [1, 2]"
+          ]
+        },
+        {
+          "title": [
+            "المعرفة السائدة وأدلتها",
+            "Mainstream understanding and evidence"
+          ],
+          "text": [
+            "القراءة الأثرية السائدة ترى المنشآت الكبيرة فضاءات ذات وظائف جماعية يحتمل أن تشمل الاجتماعات والطقوس. لا يقتصر الموقع، في ضوء الأدلة المتراكمة، على صورته الشائعة بوصفه «معبداً». تشير المنشآت غير الضخمة والأدوات المكتشفة إلى أنشطة معيشية كذلك. في دراسة محكَّمة عام 2019، فحص الباحثون أكثر من 7000 قطعة من أدوات الطحن وغيرها، ووجدوا دلائل قوية على معالجة الحبوب. تجمع الدراسة بين أشكال الأدوات وتجارب استخدامها وآثار التآكل وبقايا نباتية مجهرية. تساعد هذه الأدلة على فهم تأمين الغذاء والعمل وتنظيم المجتمع، لكنها لا تعطي بمفردها تعداد السكان أو نظام الحكم أو دليلاً على تدجين الحبوب في الموقع ذاته. [1، 2]",
+            "A prevailing archaeological interpretation treats the large buildings as communal spaces probably connected with gatherings and rituals. As evidence has accumulated, the site has become harder to reduce to its popular image as a “temple.” Non-monumental structures and artefacts also indicate everyday activities. A peer-reviewed 2019 study examined over 7,000 artefacts, finding substantial evidence for cereal processing by comparing tool forms, experimental use, wear and microscopic plant traces. These materials help researchers explore food provision and the organization of work. They do not by themselves reveal population size, political structure or whether cereals were domesticated at the site. [1, 2]"
+          ]
+        },
+        {
+          "title": [
+            "ما أضافته الأبحاث الحديثة",
+            "What newer research adds"
+          ],
+          "text": [
+            "قدمت دراسة عام 2017 وصفاً لشظايا من ثلاث جماجم بشرية تحمل تعديلات متعمدة، فطرحت احتمال ممارسة جنائزية غير معروفة سابقاً. كانت المدافن السليمة غير مكتشفة حينها. وفي سبتمبر 2026 نشر الباحثان جوليا غريسكي ولي كلير دراسة عن اكتشاف أول مدفنين سليمين في سياقات من العصر الحجري الحديث قبل الفخار B. اقترحت الدراسة مساراً ترسيبياً قد يفسر وجود قسم من العظام المتفرقة داخل المنشآت المنخفضة؛ ربما انتقلت مواد الردم من مناطق أعلى بعد إزاحة مدافن أقدم. وهي لا تلغي إمكان وجود ممارسات جنائزية أخرى. هذا مثال مهم على أن تفسير الموقع يتغير بتغير الأدلة، وأن الدراسة الحديثة قد تعيد ترتيب الحجج السابقة دون أن تنفي كل ما اكتشفته. [3–5]",
+            "A 2017 study described intentionally modified fragments from three human skulls and suggested an unusual form of mortuary practice. Intact burials had not yet been identified. In September 2026, Julia Gresky and Lee Clare published evidence for the first two intact burials, in Pre-Pottery Neolithic B contexts. Their study offers a depositional explanation for some dispersed bones in lower monumental buildings: sediments containing remains from earlier intact burials may have moved downslope. It leaves open the possibility of additional mortuary practices. The sequence illustrates how new material can reshape the interpretation of old finds without erasing the earlier physical observations. [3, 4, 5]"
+          ]
+        },
+        {
+          "title": [
+            "الخلاصة التي يحملها البحث",
+            "What the evidence supports"
+          ],
+          "text": [
+            "تكشف غوبيكلي تبه عن قدرة المجتمعات المبكرة على البناء المنظم والتعبير الرمزي وتأمين موارد لأنشطة مشتركة قبل ظهور أشكال المدن والدول المعروفة في مراحل لاحقة. لا يلزم من ذلك أن نفترض حضارة مجهولة متقدمة تقنياً، ولا أن نرد كل الرموز إلى منظومة دينية واحدة محددة. ولا تمثل المنشآت المكشوفة بالتنقيب مدينةً جوفية. أهم الأسئلة المفتوحة هي كيفية استخدام المباني خلال مراحلها المتعددة، مقدار الاستقرار السكاني، وتنظيم الطعام والعمل، والمعاني التي حملها الفن لسكان ذلك الزمن. وهذه الأسئلة لا تُحسم بالمظهر وحده؛ يفسرها البحث الموسع عبر طبقات الموقع والأدوات والتأريخ والسياق الإقليمي، ويعرض التفسيرات المتنافسة وشروط اختبارها.",
+            "Göbekli Tepe demonstrates early communities’ capacity for coordinated construction, symbolic expression and the provisioning of shared activities, well before the familiar cities and states of later eras. The remains do not require a technologically advanced unknown civilization or make every symbol part of one identifiable religion. Excavated structures are not an underground city. Important open questions include how particular buildings were used over successive phases, the extent of settlement, the organization of labour and food, and the meanings of imagery. The expanded research examines stratigraphy, artefacts, dating and regional context, and distinguishes competing interpretations from their testable evidence."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO · Göbekli Tepe",
+          "url": "https://whc.unesco.org/en/list/1572/"
+        },
+        {
+          "label": "Dietrich et al. (2019), PLOS ONE · Cereal processing",
+          "url": "https://doi.org/10.1371/journal.pone.0215214"
+        },
+        {
+          "label": "Gresky, Haelm & Clare (2017), Science Advances",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28782013/"
+        },
+        {
+          "label": "Gresky & Clare (2026), PLOS ONE · First burials",
+          "url": "https://doi.org/10.1371/journal.pone.0358979"
+        },
+        {
+          "label": "German Archaeological Institute (2026) · Research update",
+          "url": "https://www.dainst.org/en/newsroom/noslug/924"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/G%C3%B6beklitepe_Building_D_5389.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:G%C3%B6beklitepe_Building_D_5389.jpg",
+        "title": [
+          "المنشأة D والأعمدة الحجرية المركزية (صورة 2019)",
+          "Building D and the central stone pillars (2019 photograph)"
+        ],
+        "credit": "Dosseman",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "media_count": {
+        "images": 3,
+        "videos": 2
+      },
+      "full": "gobekli-tepe.html"
+    },
+    "enrichment_status": "expanded-v1"
   },
   "karahan-tepe.html": {
     "id": "karahan-tepe.html",
@@ -5171,7 +6260,26 @@
     ],
     "lki": "AS02",
     "cluster": "AU00",
-    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "يصف مشروع تاش تبلر الموقع على ارتفاعات جيرية قرب شانلي أورفا، وتظهر فيه أعمدة حجرية مميزة وآثار منشآت دائرية ومناطق مختلفة الاستخدام. تفيد عمليات المسح والتنقيب في تحديد العلاقة بين الأبنية والنشاط اليومي.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "كاراهان تبه",
+        "Karahantepe"
+      ]
+    }
   },
   "panga-ya-saidi.html": {
     "id": "panga-ya-saidi.html",
@@ -5213,7 +6321,26 @@
     ],
     "lki": "AM02",
     "cluster": "AU00",
-    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "نشرت Nature عام 2021 دراسة لدفن طفل في طبقات العصر الحجري الأوسط بموقع بانغا يا سعيدي. قُدّر عمر الدفن بنحو 78.3 ألف سنة مع هامش خطأ 4.1 آلاف سنة. استند الباحثون إلى الأدلة الطبقية والتحليل الدقيق للرواسب والسياق لتقييم أن الدفن كان مقصوداً.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "بانغا يا سعيدي",
+        "Panga ya Saidi"
+      ]
+    }
   },
   "sleeping-lady-malta.html": {
     "id": "sleeping-lady-malta.html",
@@ -5255,7 +6382,26 @@
     ],
     "lki": "AO01",
     "cluster": "AU00",
-    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "يعرض المتحف الوطني للآثار في مالطا القطعة المعروفة باسم السيدة النائمة، والتي عُثر عليها في هيبوغيوم Ħal Saflieni. توضح القطعة الخصائص الفنية للتماثيل في العصر الحجري الحديث وأهمية توثيق موضع الاكتشاف وسياق العرض.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "السيدة النائمة",
+        "The Sleeping Lady"
+      ]
+    }
   },
   "roman-london-buried.html": {
     "id": "roman-london-buried.html",
@@ -5297,7 +6443,26 @@
     ],
     "lki": "AC03",
     "cluster": "AU00",
-    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "الميثريوم معبد روماني مرتبط بعبادة ميثراس اكتُشفت آثاره سنة 1954. يعرض London Mithraeum بقايا معاد تركيبها في موضع عرض قريب من سياقها التاريخي، نحو سبعة أمتار دون مستوى الشارع الحالي. يوضح ذلك كيف تتراكم طبقات المدينة مع الزمن.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "لندن الرومانية المدفونة",
+        "Buried Roman London"
+      ]
+    }
   },
   "nuremberg-burials.html": {
     "id": "nuremberg-burials.html",
@@ -5339,7 +6504,26 @@
     ],
     "lki": "AM03",
     "cluster": "AU00",
-    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "أعلنت جهات محلية وجامعة فريدريش ألكسندر عن اكتشاف رفات بشرية في منطقة يوهانيس في نورمبرغ. كانت الانطباعات الأولية تشير إلى ارتباط محتمل بالأوبئة التاريخية، وهو سؤال يحتاج إلى التأريخ والأبحاث الطبية التاريخية.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "مدافن نورمبرغ التاريخية",
+        "Nuremberg historic burials"
+      ]
+    }
   },
   "derinkuyu.html": {
     "id": "derinkuyu.html",
@@ -5381,7 +6565,26 @@
     ],
     "lki": "AU04",
     "cluster": "AU00",
-    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "تصف وزارة الثقافة والسياحة التركية ديرينكويو بوصفها مدينة جوفية يصل عمقها إلى نحو 85 متراً، وتضم فراغات متعددة الاستخدام داخل الصخر. وهي مثال على قدرة المجتمعات على تشكيل بيئات عمرانية تحت الأرض.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "ديرينكويو",
+        "Derinkuyu Underground City"
+      ]
+    }
   },
   "ellora-caves.html": {
     "id": "ellora-caves.html",
@@ -5423,7 +6626,26 @@
     ],
     "lki": "AS04",
     "cluster": "AU00",
-    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "تصف اليونسكو مجمعاً من 34 معبداً وديراً منحوتاً في جرف صخري في غرب الهند. شهد مراحل عمل من القرون الوسطى الأولى لعدة تقاليد دينية؛ اختلاف أساليب النحت والتخطيط يكشف مسارات فنية وتقنية متعددة.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "كهوف إيلورا",
+        "Ellora Caves"
+      ]
+    }
   },
   "lalibela.html": {
     "id": "lalibela.html",
@@ -5465,7 +6687,26 @@
     ],
     "lki": "AS05",
     "cluster": "AU00",
-    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "توثق اليونسكو إحدى عشرة كنيسة وسيطة منحوتة في الصخر، ترتبط بتقليد المسيحية الإثيوبية وبالملك لاليبيلا ومشروع القدس الجديدة. ما زالت الأماكن تُستعمل للعبادة والحج؛ لذا يجب حفظ طبيعتها كمواقع حية.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "كنائس لاليبيلا",
+        "Rock-hewn Churches of Lalibela"
+      ]
+    }
   },
   "abu-simbel.html": {
     "id": "abu-simbel.html",
@@ -5507,7 +6748,26 @@
     ],
     "lki": "AS06",
     "cluster": "AU00",
-    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "تصف وزارة السياحة والآثار المصرية المعبدين المنحوتين في الصخر في عصر رمسيس الثاني، والواجهات الضخمة والمحاريب الداخلية. تم نقل المعبدين في القرن العشرين ضمن حملة إنقاذ معالم النوبة التي قادتها اليونسكو بسبب تغيرات المياه المرتبطة بالسد.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "أبو سمبل",
+        "Abu Simbel"
+      ]
+    }
   },
   "longyou-grottoes.html": {
     "id": "longyou-grottoes.html",
@@ -5549,7 +6809,26 @@
     ],
     "lki": "AU06",
     "cluster": "AU00",
-    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "تصف دراسة هندسية محكّمة لعام 2009 عدداً من الكهوف الكبيرة المحفورة بشرياً داخل صخور رسوبية، وتبحث خصائص الصخر والاستقرار والحفاظ على الفراغات. تذكر الدراسة أنها انكشفت في عام 1992 وترى أنها قديمة بنحو ألفي عام أو أكثر.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "كهوف لونغيو",
+        "Longyou Grottoes"
+      ]
+    }
   },
   "maastricht-underground.html": {
     "id": "maastricht-underground.html",
@@ -5591,7 +6870,26 @@
     ],
     "lki": "AU07",
     "cluster": "AU00",
-    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "يُظهر أرشيف Zicht op Maastricht تاريخ استخراج الحجر الجيري في ممرات تحت الأرض منذ أواخر العصر الوسيط. تساعد النقوش التاريخية على فهم العمل وملكية الأراضي. كما يحمل تكوين المنطقة سجلاً للأحافير ويعطي اسم الماسترختي لمرحلة جيولوجية في نهاية العصر الطباشيري.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "محاجر ماستريخت الجوفية",
+        "Sint Pietersberg · Maastricht"
+      ]
+    }
   },
   "valkenburg-underground.html": {
     "id": "valkenburg-underground.html",
@@ -5633,7 +6931,26 @@
     ],
     "lki": "AU08",
     "cluster": "AU00",
-    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "تشرح مؤسسة أطلال قلعة فالكنبورخ أن شبكة Fluweelengrot تكونت نتيجة استخراج الحجر الجيري المستخدم في البناء، وتشير إلى مدى تاريخي محتمل يعود إلى القرن الحادي عشر أو الثاني عشر. وتوثق إدارة Gemeentegrot روايات وآثاراً ثقافية مرتبطة بالمحاجر.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "محاجر فالكنبورخ",
+        "Valkenburg marl quarries"
+      ]
+    }
   },
   "archaeoacoustics.html": {
     "id": "archaeoacoustics.html",
@@ -5675,7 +6992,26 @@
     ],
     "lki": "PH06",
     "cluster": "AU00",
-    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "تستعمل الدراسات الصوتية الأثرية قياسات مثل استجابة الفراغ الصوتية وزمن الارتداد وتوزع الترددات لفهم البيئة السمعية. أظهرت دراسة Rupert Till لهيبوغيوم مالطا مثالاً على اختبار الادعاءات السابقة بمنهج قياس منهجي بدلاً من الاعتماد على الانطباع.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "علم الآثار الصوتي",
+        "Archaeoacoustics"
+      ]
+    }
   },
   "earth-interior.html": {
     "id": "earth-interior.html",
@@ -5717,7 +7053,26 @@
     ],
     "lki": "PG02",
     "cluster": "AU00",
-    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "تختلف سماكة القشرة بين المحيطات والقارات. ينتهي الوشاح على عمق نحو 2900 كم؛ يليه اللب الخارجي السائل إلى نحو 5150 كم، ثم اللب الداخلي الصلب إلى مركز الأرض. يعتمد النموذج على دراسة انتشار الموجات الزلزالية وغيرها من القياسات الفيزيائية. معظم الوشاح مادة صخرية صلبة تتشوه ببطء على المدى الجيولوجي.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "بنية الأرض الداخلية",
+        "Earth’s interior"
+      ]
+    }
   },
   "kola-superdeep-borehole.html": {
     "id": "kola-superdeep-borehole.html",
@@ -5754,7 +7109,26 @@
     ],
     "lki": "PG03",
     "cluster": "AU00",
-    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance"
+    "epistemic_scope": "Documented subject or introductory review; depth is approximate where supplied and not navigation guidance",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "تذكر هيئة المسح الجيولوجي الأمريكية حفراً سوفيتياً في شبه جزيرة كولا وصل إلى نحو 12 كم. هذا إنجاز في اختراق القشرة وجلب عينات وقياسات منهجية، لا رحلة إلى الوشاح أو اللب.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "بئر كولا العميق",
+        "Kola Superdeep Borehole"
+      ]
+    }
   },
   "hollow-earth-theory.html": {
     "id": "hollow-earth-theory.html",
@@ -5796,7 +7170,26 @@
     ],
     "lki": "RE04",
     "cluster": "AU00",
-    "epistemic_scope": "Rejected by modern geophysical evidence; historical hypothesis only"
+    "epistemic_scope": "Rejected by modern geophysical evidence; historical hypothesis only",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "يوثق دليل مكتبة الكونغرس تاريخ نماذج الأرض المجوفة، ومنها اقتراحات إدموند هالي لتفسير تغيرات المغناطيسية في عصر سابق للزلازل الحديثة. تظهر الفكرة لاحقاً في الأدب والروايات الباطنية.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "فرضية الأرض المجوفة",
+        "Hollow Earth theory"
+      ]
+    }
   },
   "agartha-tradition.html": {
     "id": "agartha-tradition.html",
@@ -5833,7 +7226,26 @@
     ],
     "lki": "DF09",
     "cluster": "AU00",
-    "epistemic_scope": "Historical or religious tradition only; no verified coordinates or depth"
+    "epistemic_scope": "Historical or religious tradition only; no verified coordinates or depth",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "تتناول كتابات باطنية أوروبية من أواخر القرن التاسع عشر مملكة أغارثا الخفية، ومنها أعمال ألكسندر سان إيف دالفيدر. توجد هذه النصوص بوصفها وثائق لتاريخ الأفكار الروحية والباطنية.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "أغارثا",
+        "Agartha / Agarttha"
+      ]
+    }
   },
   "shambhala-tradition.html": {
     "id": "shambhala-tradition.html",
@@ -5870,7 +7282,26 @@
     ],
     "lki": "DF10",
     "cluster": "AU00",
-    "epistemic_scope": "Historical or religious tradition only; no verified coordinates or depth"
+    "epistemic_scope": "Historical or religious tradition only; no verified coordinates or depth",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "ما هو موثّق",
+            ""
+          ],
+          "text": [
+            "يشرح متحف روبن للفن الهيمالايي في بطاقة لوحة ملك شامبالا معنى المملكة الخفية في تقاليد الكالاتشاكرا البوذية التبتية، ويمثل العمل الفني سلالة حكامها في سياق ديني.",
+            ""
+          ]
+        }
+      ],
+      "titles": [
+        "شامبالا",
+        "Shambhala"
+      ]
+    }
   },
   "underground-world-atlas.html": {
     "id": "underground-world-atlas.html",
@@ -6024,7 +7455,7 @@
     "source_class_suggestions": {
       "institutional reference": 0
     },
-    "internal_connections": 11,
+    "internal_connections": 12,
     "related": [
       {
         "id": "hsl-education.html",
@@ -6080,11 +7511,35 @@
         "id": "human-systems-simulation.html",
         "title": "مختبر الحلول والمحاكاة · LuxDot",
         "relationship": "illustrative-simulation"
+      },
+      {
+        "id": "human-systems-field-lab.html",
+        "title": "مختبر التجارب الميدانية · LuxDot",
+        "relationship": "draft-pilot-protocol"
       }
     ],
     "lki": "SS00",
     "cluster": "SS00",
-    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings."
+    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "مختبر النظم الإنسانية",
+        "Human Systems Lab"
+      ],
+      "sections": [
+        {
+          "title": [
+            "نطاق الملف",
+            "Scope"
+          ],
+          "text": [
+            "تسعة أنظمة مترابطة لدراسة تحديات الإنسان، مع مرصد مقارن ومحاكاة ومسودات تجارب.",
+            "Nine connected human systems with comparative observation, illustrative simulation and draft pilot protocols."
+          ]
+        }
+      ]
+    }
   },
   "hsl-education.html": {
     "id": "hsl-education.html",
@@ -6096,7 +7551,7 @@
     "source_class_suggestions": {
       "institutional reference": 1
     },
-    "internal_connections": 7,
+    "internal_connections": 8,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6132,11 +7587,45 @@
         "id": "human-systems-simulation.html",
         "title": "مختبر الحلول والمحاكاة · LuxDot",
         "relationship": "illustrative-simulation"
+      },
+      {
+        "id": "human-systems-field-lab.html",
+        "title": "مختبر التجارب الميدانية · LuxDot",
+        "relationship": "draft-pilot-protocol"
       }
     ],
     "lki": "YE02",
     "cluster": "SS00",
-    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings."
+    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "المرجع المؤسسي",
+            "Institutional reference"
+          ],
+          "text": [
+            "يربط الهدف الرابع من التنمية المستدامة بين إتاحة التعليم وجودته وفرص التعلم مدى الحياة.\n\nUNESCO · SDG 4 target 4.1\n\nهذا مرجع تأسيسي لموضوع الدراسة، وليس إثباتاً لفعالية الحل المقترح أو حكماً على مؤسسة بعينها.",
+            "SDG 4 connects equitable access, quality education and lifelong learning.\n\nThis is a foundational reference, not evidence that the proposed response works or a judgement of any institution."
+          ]
+        },
+        {
+          "title": [
+            "محاور المشكلة للتحقق",
+            "Problem areas to investigate"
+          ],
+          "text": [
+            "فجوات القراءة والفهم، الاختلاف في احتياجات التعلم، والانقطاع عن الدراسة.",
+            "Learning gaps, diverse learning needs and dropout."
+          ]
+        }
+      ],
+      "titles": [
+        "التعليم والتربية",
+        "Education & upbringing"
+      ]
+    }
   },
   "hsl-justice.html": {
     "id": "hsl-justice.html",
@@ -6148,7 +7637,7 @@
     "source_class_suggestions": {
       "institutional reference": 1
     },
-    "internal_connections": 6,
+    "internal_connections": 7,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6179,11 +7668,45 @@
         "id": "human-systems-simulation.html",
         "title": "مختبر الحلول والمحاكاة · LuxDot",
         "relationship": "illustrative-simulation"
+      },
+      {
+        "id": "human-systems-field-lab.html",
+        "title": "مختبر التجارب الميدانية · LuxDot",
+        "relationship": "draft-pilot-protocol"
       }
     ],
     "lki": "JG03",
     "cluster": "SS00",
-    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings."
+    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "المرجع المؤسسي",
+            "Institutional reference"
+          ],
+          "text": [
+            "يدعو الهدف 16 إلى المساواة في الوصول إلى العدالة وسيادة القانون ومؤسسات خاضعة للمساءلة.\n\nUnited Nations · SDG 16\n\nهذا مرجع تأسيسي لموضوع الدراسة، وليس إثباتاً لفعالية الحل المقترح أو حكماً على مؤسسة بعينها.",
+            "SDG 16 calls for equal access to justice, rule of law and accountable institutions.\n\nThis is a foundational reference, not evidence that the proposed response works or a judgement of any institution."
+          ]
+        },
+        {
+          "title": [
+            "محاور المشكلة للتحقق",
+            "Problem areas to investigate"
+          ],
+          "text": [
+            "تكلفة الإجراءات، التأخر، وضوح التفسير وإمكان الاعتراض.",
+            "Procedural costs, delays, clarity and ability to appeal."
+          ]
+        }
+      ],
+      "titles": [
+        "القضاء والعدالة",
+        "Justice & legal systems"
+      ]
+    }
   },
   "hsl-health.html": {
     "id": "hsl-health.html",
@@ -6195,7 +7718,7 @@
     "source_class_suggestions": {
       "institutional reference": 1
     },
-    "internal_connections": 6,
+    "internal_connections": 7,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6226,11 +7749,45 @@
         "id": "human-systems-simulation.html",
         "title": "مختبر الحلول والمحاكاة · LuxDot",
         "relationship": "illustrative-simulation"
+      },
+      {
+        "id": "human-systems-field-lab.html",
+        "title": "مختبر التجارب الميدانية · LuxDot",
+        "relationship": "draft-pilot-protocol"
       }
     ],
     "lki": "MG01",
     "cluster": "SS00",
-    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings."
+    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "المرجع المؤسسي",
+            "Institutional reference"
+          ],
+          "text": [
+            "تربط منظمة الصحة العالمية التغطية الصحية الشاملة بخدمات صحية ضرورية دون مشقة مالية.\n\nWHO · Universal health coverage\n\nهذا مرجع تأسيسي لموضوع الدراسة، وليس إثباتاً لفعالية الحل المقترح أو حكماً على مؤسسة بعينها.",
+            "WHO links universal health coverage to needed health services without financial hardship.\n\nThis is a foundational reference, not evidence that the proposed response works or a judgement of any institution."
+          ]
+        },
+        {
+          "title": [
+            "محاور المشكلة للتحقق",
+            "Problem areas to investigate"
+          ],
+          "text": [
+            "تكلفة الرعاية، أوقات الانتظار، الاستمرارية والحواجز اللغوية.",
+            "Care costs, waiting times, continuity and language barriers."
+          ]
+        }
+      ],
+      "titles": [
+        "الصحة الجسدية والنفسية",
+        "Physical & mental health"
+      ]
+    }
   },
   "hsl-economy.html": {
     "id": "hsl-economy.html",
@@ -6242,7 +7799,7 @@
     "source_class_suggestions": {
       "institutional reference": 1
     },
-    "internal_connections": 6,
+    "internal_connections": 7,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6273,11 +7830,45 @@
         "id": "human-systems-simulation.html",
         "title": "مختبر الحلول والمحاكاة · LuxDot",
         "relationship": "illustrative-simulation"
+      },
+      {
+        "id": "human-systems-field-lab.html",
+        "title": "مختبر التجارب الميدانية · LuxDot",
+        "relationship": "draft-pilot-protocol"
       }
     ],
     "lki": "EG01",
     "cluster": "SS00",
-    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings."
+    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "المرجع المؤسسي",
+            "Institutional reference"
+          ],
+          "text": [
+            "يجمع الهدف الثامن بين النمو الشامل والعمل اللائق والحماية في بيئة العمل.\n\nUnited Nations · SDG 8\n\nهذا مرجع تأسيسي لموضوع الدراسة، وليس إثباتاً لفعالية الحل المقترح أو حكماً على مؤسسة بعينها.",
+            "SDG 8 addresses inclusive growth and decent work.\n\nThis is a foundational reference, not evidence that the proposed response works or a judgement of any institution."
+          ]
+        },
+        {
+          "title": [
+            "محاور المشكلة للتحقق",
+            "Problem areas to investigate"
+          ],
+          "text": [
+            "الفقر، فرص العمل، القدرة على تحمّل التكاليف والهدر.",
+            "Poverty, employment opportunities, affordability and waste."
+          ]
+        }
+      ],
+      "titles": [
+        "الاقتصاد وتوزيع الموارد",
+        "Economy & resource distribution"
+      ]
+    }
   },
   "hsl-family.html": {
     "id": "hsl-family.html",
@@ -6289,7 +7880,7 @@
     "source_class_suggestions": {
       "institutional reference": 1
     },
-    "internal_connections": 6,
+    "internal_connections": 7,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6320,11 +7911,45 @@
         "id": "human-systems-simulation.html",
         "title": "مختبر الحلول والمحاكاة · LuxDot",
         "relationship": "illustrative-simulation"
+      },
+      {
+        "id": "human-systems-field-lab.html",
+        "title": "مختبر التجارب الميدانية · LuxDot",
+        "relationship": "draft-pilot-protocol"
       }
     ],
     "lki": "SS01",
     "cluster": "SS00",
-    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings."
+    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "المرجع المؤسسي",
+            "Institutional reference"
+          ],
+          "text": [
+            "تؤكد اتفاقية حقوق الطفل عدم التمييز وأولوية مصالح الطفل الفضلى في القرارات المتعلقة به.\n\nUNICEF · Convention on the Rights of the Child\n\nهذا مرجع تأسيسي لموضوع الدراسة، وليس إثباتاً لفعالية الحل المقترح أو حكماً على مؤسسة بعينها.",
+            "The Convention on the Rights of the Child emphasizes non-discrimination and the best interests of children.\n\nThis is a foundational reference, not evidence that the proposed response works or a judgement of any institution."
+          ]
+        },
+        {
+          "title": [
+            "محاور المشكلة للتحقق",
+            "Problem areas to investigate"
+          ],
+          "text": [
+            "السلامة والاستقرار، دعم مقدمي الرعاية، وإتاحة الاستماع إلى الطفل دون ضغط.",
+            "Safety, stability, caregiver support and pressure-free listening to children."
+          ]
+        }
+      ],
+      "titles": [
+        "الأسرة وحماية الأطفال",
+        "Family & child protection"
+      ]
+    }
   },
   "hsl-belief.html": {
     "id": "hsl-belief.html",
@@ -6336,7 +7961,7 @@
     "source_class_suggestions": {
       "institutional reference": 1
     },
-    "internal_connections": 6,
+    "internal_connections": 7,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6367,11 +7992,45 @@
         "id": "human-systems-simulation.html",
         "title": "مختبر الحلول والمحاكاة · LuxDot",
         "relationship": "illustrative-simulation"
+      },
+      {
+        "id": "human-systems-field-lab.html",
+        "title": "مختبر التجارب الميدانية · LuxDot",
+        "relationship": "draft-pilot-protocol"
       }
     ],
     "lki": "DC02",
     "cluster": "SS00",
-    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings."
+    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "المرجع المؤسسي",
+            "Institutional reference"
+          ],
+          "text": [
+            "يتناول العهد الدولي الخاص بالحقوق المدنية والسياسية في المادة 18 حرية الفكر والضمير والدين.\n\nOHCHR · ICCPR, Article 18\n\nهذا مرجع تأسيسي لموضوع الدراسة، وليس إثباتاً لفعالية الحل المقترح أو حكماً على مؤسسة بعينها.",
+            "Article 18 of the ICCPR addresses freedom of thought, conscience and religion.\n\nThis is a foundational reference, not evidence that the proposed response works or a judgement of any institution."
+          ]
+        },
+        {
+          "title": [
+            "محاور المشكلة للتحقق",
+            "Problem areas to investigate"
+          ],
+          "text": [
+            "الإقصاء، سوء الفهم، وحدود الحوار بين المعتقدات المختلفة وغير المؤمنين.",
+            "Exclusion, misunderstanding and barriers to dialogue across beliefs and non-belief."
+          ]
+        }
+      ],
+      "titles": [
+        "الأديان والمؤسسات الدينية",
+        "Religions & religious institutions"
+      ]
+    }
   },
   "hsl-media.html": {
     "id": "hsl-media.html",
@@ -6383,7 +8042,7 @@
     "source_class_suggestions": {
       "institutional reference": 1
     },
-    "internal_connections": 6,
+    "internal_connections": 7,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6414,11 +8073,45 @@
         "id": "human-systems-simulation.html",
         "title": "مختبر الحلول والمحاكاة · LuxDot",
         "relationship": "illustrative-simulation"
+      },
+      {
+        "id": "human-systems-field-lab.html",
+        "title": "مختبر التجارب الميدانية · LuxDot",
+        "relationship": "draft-pilot-protocol"
       }
     ],
     "lki": "VM05",
     "cluster": "SS00",
-    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings."
+    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "المرجع المؤسسي",
+            "Institutional reference"
+          ],
+          "text": [
+            "يوفر منهج اليونسكو لمحو الأمية الإعلامية والمعلوماتية إطاراً للتعلم حول التعامل النقدي مع المعلومات.\n\nUNESCO · Media and Information Literacy curriculum\n\nهذا مرجع تأسيسي لموضوع الدراسة، وليس إثباتاً لفعالية الحل المقترح أو حكماً على مؤسسة بعينها.",
+            "UNESCO’s media and information literacy curriculum provides a framework for critical engagement with information.\n\nThis is a foundational reference, not evidence that the proposed response works or a judgement of any institution."
+          ]
+        },
+        {
+          "title": [
+            "محاور المشكلة للتحقق",
+            "Problem areas to investigate"
+          ],
+          "text": [
+            "المعلومات المضللة، غموض المصادر، الخلط بين الخبر والرأي.",
+            "Misinformation, unclear provenance and confusion between reporting and opinion."
+          ]
+        }
+      ],
+      "titles": [
+        "الإعلام وتأثيره على الوعي",
+        "Media & public awareness"
+      ]
+    }
   },
   "hsl-governance.html": {
     "id": "hsl-governance.html",
@@ -6430,7 +8123,7 @@
     "source_class_suggestions": {
       "institutional reference": 1
     },
-    "internal_connections": 6,
+    "internal_connections": 7,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6461,11 +8154,45 @@
         "id": "human-systems-simulation.html",
         "title": "مختبر الحلول والمحاكاة · LuxDot",
         "relationship": "illustrative-simulation"
+      },
+      {
+        "id": "human-systems-field-lab.html",
+        "title": "مختبر التجارب الميدانية · LuxDot",
+        "relationship": "draft-pilot-protocol"
       }
     ],
     "lki": "IG01",
     "cluster": "SS00",
-    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings."
+    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "المرجع المؤسسي",
+            "Institutional reference"
+          ],
+          "text": [
+            "يتضمن الهدف 16 غايات لمؤسسات فعالة وشفافة وقرارات شاملة وتشاركية.\n\nUnited Nations · SDG 16, targets 16.6–16.7\n\nهذا مرجع تأسيسي لموضوع الدراسة، وليس إثباتاً لفعالية الحل المقترح أو حكماً على مؤسسة بعينها.",
+            "SDG 16 includes effective and transparent institutions and inclusive participatory decisions.\n\nThis is a foundational reference, not evidence that the proposed response works or a judgement of any institution."
+          ]
+        },
+        {
+          "title": [
+            "محاور المشكلة للتحقق",
+            "Problem areas to investigate"
+          ],
+          "text": [
+            "صعوبة الوصول للمعلومات، تفاوت المشاركة، ومتابعة أثر القرار.",
+            "Information access, participation gaps and tracking decision impacts."
+          ]
+        }
+      ],
+      "titles": [
+        "السياسة والحوكمة",
+        "Politics & governance"
+      ]
+    }
   },
   "hsl-ai.html": {
     "id": "hsl-ai.html",
@@ -6477,7 +8204,7 @@
     "source_class_suggestions": {
       "institutional reference": 1
     },
-    "internal_connections": 6,
+    "internal_connections": 7,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6508,11 +8235,45 @@
         "id": "human-systems-simulation.html",
         "title": "مختبر الحلول والمحاكاة · LuxDot",
         "relationship": "illustrative-simulation"
+      },
+      {
+        "id": "human-systems-field-lab.html",
+        "title": "مختبر التجارب الميدانية · LuxDot",
+        "relationship": "draft-pilot-protocol"
       }
     ],
     "lki": "TG01",
     "cluster": "SS00",
-    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings."
+    "epistemic_scope": "Foundational research design and institutional references; proposals and indicators are untested, no field data or causal findings.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "sections": [
+        {
+          "title": [
+            "المرجع المؤسسي",
+            "Institutional reference"
+          ],
+          "text": [
+            "تضع توصية اليونسكو بشأن أخلاقيات الذكاء الاصطناعي حقوق الإنسان والشفافية والإنصاف والإشراف البشري في مركزها.\n\nUNESCO · Recommendation on the Ethics of AI\n\nهذا مرجع تأسيسي لموضوع الدراسة، وليس إثباتاً لفعالية الحل المقترح أو حكماً على مؤسسة بعينها.",
+            "UNESCO’s AI ethics recommendation emphasizes human rights, transparency, fairness and human oversight.\n\nThis is a foundational reference, not evidence that the proposed response works or a judgement of any institution."
+          ]
+        },
+        {
+          "title": [
+            "محاور المشكلة للتحقق",
+            "Problem areas to investigate"
+          ],
+          "text": [
+            "الأخطاء والتحيز، الخصوصية، والاعتماد المفرط على النماذج.",
+            "Errors, bias, privacy and excessive reliance on models."
+          ]
+        }
+      ],
+      "titles": [
+        "الذكاء الاصطناعي ومستقبل الإنسان",
+        "AI & humanity’s future"
+      ]
+    }
   },
   "human-systems-observatory.html": {
     "id": "human-systems-observatory.html",
@@ -6524,7 +8285,7 @@
     "source_class_suggestions": {
       "published indicator providers": 6
     },
-    "internal_connections": 11,
+    "internal_connections": 12,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6580,11 +8341,35 @@
         "id": "human-systems-simulation.html",
         "title": "مختبر الحلول والمحاكاة · LuxDot",
         "relationship": "illustrative-simulation"
+      },
+      {
+        "id": "human-systems-field-lab.html",
+        "title": "مختبر التجارب الميدانية · LuxDot",
+        "relationship": "draft-pilot-protocol"
       }
     ],
     "lki": "SS02",
     "cluster": "SS00",
-    "epistemic_scope": "Transcribed historical indicators (2023 or most recent, 2025 editions), with per-value sources, missing values, no composite ranking or causal claim."
+    "epistemic_scope": "Transcribed historical indicators (2023 or most recent, 2025 editions), with per-value sources, missing values, no composite ranking or causal claim.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "مرصد النظم الإنسانية",
+        "Human Systems Observatory"
+      ],
+      "sections": [
+        {
+          "title": [
+            "نطاق الملف",
+            "Scope"
+          ],
+          "text": [
+            "لقطة تاريخية لعشرة مؤشرات في ست دول، مع 58 قيمة موثقة وقيمتين غير متاحتين. المؤشرات ليست ترتيباً مركباً أو دليلاً سببياً.",
+            "Historical snapshot of ten indicators in six countries: 58 documented values and two unavailable. No composite ranking or causal claim."
+          ]
+        }
+      ]
+    }
   },
   "human-systems-simulation.html": {
     "id": "human-systems-simulation.html",
@@ -6596,7 +8381,7 @@
     "source_class_suggestions": {
       "methodological references": 2
     },
-    "internal_connections": 11,
+    "internal_connections": 12,
     "related": [
       {
         "id": "human-systems-lab.html",
@@ -6652,10 +8437,130 @@
         "id": "hsl-ai.html",
         "title": "الذكاء الاصطناعي ومستقبل الإنسان · LuxDot",
         "relationship": "illustrative-scenario-for"
+      },
+      {
+        "id": "human-systems-field-lab.html",
+        "title": "مختبر التجارب الميدانية · LuxDot",
+        "relationship": "draft-pilot-protocol"
       }
     ],
     "lki": "SS03",
     "cluster": "SS00",
-    "epistemic_scope": "Illustrative deterministic capacity/budget arithmetic using hypothetical editable inputs; not empirical outcomes, forecasting or country scores."
+    "epistemic_scope": "Illustrative deterministic capacity/budget arithmetic using hypothetical editable inputs; not empirical outcomes, forecasting or country scores.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "مختبر الحلول والمحاكاة",
+        "Solutions & Simulation Lab"
+      ],
+      "sections": [
+        {
+          "title": [
+            "نطاق الملف",
+            "Scope"
+          ],
+          "text": [
+            "تسعة سيناريوهات افتراضية، مقارنة ثلاثة بدائل واختبار الحساسية والميزانية. المدخلات اصطناعية غير معايرة.",
+            "Nine synthetic scenarios, three options, demand sensitivity and budget constraints. Inputs are fictional and uncalibrated."
+          ]
+        }
+      ]
+    }
+  },
+  "human-systems-field-lab.html": {
+    "id": "human-systems-field-lab.html",
+    "title": "مختبر التجارب الميدانية · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "draft-study-protocols",
+    "confidence": "C",
+    "external_sources": 1,
+    "source_class_suggestions": {
+      "methodological guidance": 1
+    },
+    "internal_connections": 12,
+    "related": [
+      {
+        "id": "human-systems-lab.html",
+        "title": "مختبر النظم الإنسانية · LuxDot",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "human-systems-observatory.html",
+        "title": "مرصد النظم الإنسانية المقارن · LuxDot",
+        "relationship": "research-context"
+      },
+      {
+        "id": "human-systems-simulation.html",
+        "title": "مختبر الحلول والمحاكاة · LuxDot",
+        "relationship": "pilot-protocol-for"
+      },
+      {
+        "id": "hsl-education.html",
+        "title": "التعليم والتربية · LuxDot",
+        "relationship": "pilot-protocol-for"
+      },
+      {
+        "id": "hsl-justice.html",
+        "title": "القضاء والعدالة · LuxDot",
+        "relationship": "pilot-protocol-for"
+      },
+      {
+        "id": "hsl-health.html",
+        "title": "الصحة الجسدية والنفسية · LuxDot",
+        "relationship": "pilot-protocol-for"
+      },
+      {
+        "id": "hsl-economy.html",
+        "title": "الاقتصاد وتوزيع الموارد · LuxDot",
+        "relationship": "pilot-protocol-for"
+      },
+      {
+        "id": "hsl-family.html",
+        "title": "الأسرة وحماية الأطفال · LuxDot",
+        "relationship": "pilot-protocol-for"
+      },
+      {
+        "id": "hsl-belief.html",
+        "title": "الأديان والمؤسسات الدينية · LuxDot",
+        "relationship": "pilot-protocol-for"
+      },
+      {
+        "id": "hsl-media.html",
+        "title": "الإعلام وتأثيره على الوعي · LuxDot",
+        "relationship": "pilot-protocol-for"
+      },
+      {
+        "id": "hsl-governance.html",
+        "title": "السياسة والحوكمة · LuxDot",
+        "relationship": "pilot-protocol-for"
+      },
+      {
+        "id": "hsl-ai.html",
+        "title": "الذكاء الاصطناعي ومستقبل الإنسان · LuxDot",
+        "relationship": "pilot-protocol-for"
+      }
+    ],
+    "lki": "SS04",
+    "cluster": "SS00",
+    "epistemic_scope": "Draft candidate protocols for fictional adult-facing materials; no recruitment, collection, authorization, field findings or partnership.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "مختبر التجارب الميدانية",
+        "Human Systems Field Lab"
+      ],
+      "sections": [
+        {
+          "title": [
+            "نطاق الملف",
+            "Scope"
+          ],
+          "text": [
+            "تسع مسودات منخفضة المخاطر لاختبار مواد خيالية مع بالغين متطوعين. التجربة الأولى المقترحة في شام عن وضوح المعلومات العامة، بلا تسجيل مشاركين أو جمع بيانات الآن.",
+            "Nine low-risk draft tests of fictional materials with adult volunteers. The proposed first Chaam pilot concerns public information clarity; no active enrolment or data collection."
+          ]
+        }
+      ]
+    }
   }
 }

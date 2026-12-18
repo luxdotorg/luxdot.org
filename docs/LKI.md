@@ -33,3 +33,7 @@ The Human Systems Comparative Observatory is a linked reference dossier within S
 ### SS03 — Human Systems Solutions & Simulation
 
 SS03 expands SS00 without renumbering existing research. Nine illustrative operational scenarios use editable synthetic assumptions, a baseline and two alternatives. SS02 and the nine dossiers are linked context, not calibration. Native Arabic and English; no empirical outcome or policy recommendation.
+
+### SS04 — Human Systems Field Lab
+
+SS04 expands SS00 with draft, not authorized or launched protocols for the nine systems. Proposed first local pilot in Chaam: fictional public notice comprehension, adults only. No recruitment or data collection. Research enrichment keeps existing IDs stable, with a reading brief and a separate expanded dossier.
