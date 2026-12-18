@@ -1,0 +1,1 @@
+(()=>{const h=document.getElementById('gkb-height'),u=document.getElementById('gkb-unit'),o=document.getElementById('gkb-result');if(!h||!u||!o)return;function update(){const x=Number(h.value),v=Number(u.value);o.textContent=h.value&&Number.isFinite(x)&&x>=1&&x<=200?(x/v).toFixed(3):'—'}h.addEventListener('input',update);u.addEventListener('change',update);update()})();
