@@ -10521,23 +10521,49 @@
     "id": "praxis-pdca.html",
     "title": "بي دي سي إيه — خطط، نفّذ، تحقق، صحح · PDCA",
     "standard": "LuxDot Research Standard v0.2 PREVIEW",
-    "review_status": "foundational-practice-record",
-    "confidence": "D",
-    "external_sources": 0,
-    "source_class_suggestions": {},
-    "internal_connections": 1,
+    "review_status": "expanded-source-review",
+    "confidence": "B",
+    "external_sources": 7,
+    "source_class_suggestions": {
+      "Professional guide": 2,
+      "Institutional historical account": 1,
+      "Institutional methodology": 3,
+      "Institutional worksheet": 1
+    },
+    "internal_connections": 5,
     "related": [
       {
         "id": "praxis.html",
         "title": "المناهج والممارسات",
         "relationship": "cluster-parent"
+      },
+      {
+        "id": "praxis-kaizen.html",
+        "title": "كايزن · Kaizen",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-five-s.html",
+        "title": "فايف إس — 5S · 5S",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-kanban.html",
+        "title": "كانبان · Kanban",
+        "relationship": "methodological"
+      },
+      {
+        "id": "values.html",
+        "title": "شجرة القيم",
+        "relationship": "ethical-context"
       }
     ],
     "lki": "SM04",
     "cluster": "SP01",
-    "epistemic_scope": "Foundation only; prior atlas content, no new verification or claim of established effects.",
+    "epistemic_scope": "Iterative operational learning method; outcomes depend on test and measurement quality.",
     "preview": {
-      "status": "foundational-excerpt",
+      "status": "expanded-reading",
+      "updated": "2026-12-18",
       "titles": [
         "بي دي سي إيه — خطط، نفّذ، تحقق، صحح",
         "PDCA"
@@ -10545,50 +10571,153 @@
       "sections": [
         {
           "title": [
-            "الفكرة من الفهرس السابق",
-            "Idea from previous atlas"
+            "الأصل والتطور",
+            "Origins and evolution"
           ],
           "text": [
-            "دورة تكرارية لاختبار وتحسين العمليات.",
-            "Iterative cycle for testing and improving processes."
+            "PDCA دورة لإحداث تغيير قابل للاختبار، وليست خطة ثابتة تفرض تنفيذ قرار مسبق. تنسب مؤسسة ديمنغ جذور دورة التعلم إلى والتر شيوهارت وتشير إلى أن ديمنغ فضّل صيغة PDSA التي تركز على دراسة النتائج والتعلم. تعرض الجمعية الأمريكية للجودة PDCA كأداة لتحسين العمليات وإدارة التغيير. تختلف الأسماء التاريخية والممارسات الحديثة، لذا لا ننسب جميع الصيغ إلى مخترع منفرد. [1–3]",
+            "PDCA is a cycle for testable change rather than a fixed plan enforcing a preselected decision. The Deming Institute traces the learning cycle to Walter Shewhart and emphasizes Deming's preference for PDSA, which stresses studying outcomes and learning. ASQ presents PDCA as a process improvement and change-management tool. Historical names and present-day implementations differ, so no single individual should be credited with every variant. [1–3]"
           ]
         },
         {
           "title": [
-            "سياق الدراسة",
-            "Study scope"
+            "خطط ونفذ وتحقق وصحح",
+            "Plan, Do, Check, Act"
           ],
           "text": [
-            "تجعل التحسين فرضية قابلة للمراجعة بدلاً من قرار نهائي غير مقاس.",
-            "The foundational atlas classifies this as Practical. Its history, applications, evidence and limitations are pending independent editorial review."
+            "حدد غاية قابلة للفحص، واستخرج خط أساس للمشكلة وتوقعاً مسبقاً. نفّذ تغييراً صغيراً قابلاً للتراجع، وسجّل ما حدث فعلاً لا ما ينبغي أن يحدث. قارن النتائج بالتوقع ومعايير النجاح؛ ثم اعتمد التغيير أو عدّله أو اتركه وأعد الدورة. يضيف نموذج IHI ثلاثة أسئلة عن الهدف ومقياس التحسين والتغيير المقترح ويشجع الاختبار في السياق المحلي قبل التعميم. [1,4–6]",
+            "Define a testable aim, establish a baseline and record a prediction. Try a small reversible change and document what actually happens. Compare outcomes with prediction and success criteria, then adopt, adapt or abandon and iterate. IHI's model asks about the aim, how improvement will be recognized and which change might produce it, and encourages local tests before wider use. [1,4–6]"
+          ]
+        },
+        {
+          "title": [
+            "علاقة PDCA بالكايزن و5S",
+            "Relationship to Kaizen and 5S"
+          ],
+          "text": [
+            "الكايزن ثقافة تحسين تشاركية مستمرة، و5S ينظم البيئة المادية والرقمية، وPDCA أو PDSA يوفر طريقة لتعلم ما إذا كان التغيير نافعاً. مثال: ترتيب أسماء ملفات الأبحاث بمعرف LKI وفق 5S هو التغيير المقترح؛ اختبار زمن إيجاد مصدر قبل وبعد الترتيب هو دورة PDCA؛ تكرار التحسينات بناء على الملاحظات هو كايزن. ولا يلزم أن تستخدم كل منظمة هذه المصطلحات لتحقيق الهدف نفسه.",
+            "Kaizen is a participatory improvement culture, 5S organizes physical or digital environments, and PDCA or PDSA tests whether a change is useful. For example, sorting research source files by LKI within 5S is the proposed change; comparing retrieval before and after the change is PDCA; repeated improvement guided by observations is kaizen. Organizations need not use the same terminology to pursue similar aims."
+          ]
+        },
+        {
+          "title": [
+            "الدليل وحدود التعميم",
+            "Evidence and scope"
+          ],
+          "text": [
+            "دورة PDCA إطار منهجي واسع الاستخدام في الجودة، وIHI يشرح اختبار التغييرات والتوسع بها في السياق الصحي. وجود إطار أو دليل مؤسسي لا يثبت أن تطبيقاً بعينه ينجح؛ تحتاج النتائج إلى قياس محلي ووصف دقيق للتغيير والسياق. الانخفاض بعد تغيير واحد قد يعكس اختلاف حجم العمل أو نوعه أو الصدفة. تكرار التجربة تحت ظروف مختلفة وتسجيل النتائج غير الملائمة أقوى من انتقاء قصة نجاح. [4–7]",
+            "PDCA is a widely used quality-improvement framework; IHI describes testing and spreading changes in healthcare settings. Institutional endorsement does not establish that a specific intervention succeeds: local measurements and clear descriptions of change and context are needed. A decrease after a change may reflect workload mix, volume or chance. Repeated tests under differing conditions and recording unfavorable outcomes are stronger than a selected success story. [4–7]"
+          ]
+        },
+        {
+          "title": [
+            "النتيجة العملية في LuxDot",
+            "Conclusion and LuxDot application"
+          ],
+          "text": [
+            "سنستخدم معرفاً ثابتاً لكل ملف، ومعياراً موحداً لمراجعة الادعاءات، ومساراً قابلاً للتراجع عبر الفروع ومراجعات الشفرة وفحوصات النشر. مثال: اختبار أن الخرطوش لا يفتح إلا بالنقر وأن الدراسة الموسعة تظل منفصلة. لا نعلن نجاحاً من عدد الملفات وحده: نتحقق من المصادر وتطابق القراءة مع البحث وإتاحة الأزرار. هذا بروتوكول تحسين؛ نتائج أي تجربة فعلية تحتاج إلى سجل مستقل.",
+            "Use stable identifiers, consistent claim-review criteria and a reversible workflow through branches, review and publishing checks. For example, test that cartouches open only on activation and that expanded dossiers remain separate. File count alone does not establish success: verify sources, preview parity and control accessibility. This is an improvement protocol; actual experimental results require a separate log."
           ]
         }
       ],
+      "sources": [
+        {
+          "label": "ASQ — PDCA cycle",
+          "url": "https://asq.org/quality-resources/pdca-cycle/"
+        },
+        {
+          "label": "Deming Institute — PDSA",
+          "url": "https://deming.org/explore/pdsa/"
+        },
+        {
+          "label": "ASQ — Continuous improvement",
+          "url": "https://asq.org/quality-resources/continuous-improvement/"
+        },
+        {
+          "label": "IHI — Model for Improvement",
+          "url": "https://www.ihi.org/library/model-for-improvement"
+        },
+        {
+          "label": "IHI — Testing changes",
+          "url": "https://www.ihi.org/library/model-for-improvement/testing-changes"
+        },
+        {
+          "label": "IHI — Worksheet",
+          "url": "https://www.ihi.org/library/tools/plan-do-study-act-pdsa-worksheet"
+        },
+        {
+          "label": "IHI — Spreading Changes",
+          "url": "https://www.ihi.org/library/model-for-improvement/spreading-changes"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/PDCA-Loop.png",
+        "page": "https://commons.wikimedia.org/wiki/File:PDCA-Loop.png",
+        "title": [
+          "رسم لدورة PDCA المتكررة (2016)",
+          "The repeating PDCA loop (2016)"
+        ],
+        "credit": "Christoph Roser at AllAboutLean.com",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "media_count": {
+        "images": 1,
+        "videos": 2
+      },
       "full": "praxis-pdca.html"
     },
-    "enrichment_status": "foundational-excerpt"
+    "enrichment_status": "expanded-v1"
   },
   "praxis-kanban.html": {
     "id": "praxis-kanban.html",
     "title": "كانبان · Kanban",
     "standard": "LuxDot Research Standard v0.2 PREVIEW",
-    "review_status": "foundational-practice-record",
-    "confidence": "D",
-    "external_sources": 0,
-    "source_class_suggestions": {},
-    "internal_connections": 1,
+    "review_status": "expanded-source-review",
+    "confidence": "B",
+    "external_sources": 7,
+    "source_class_suggestions": {
+      "Institutional description": 1,
+      "Professional lexicon": 2,
+      "Method guide": 1,
+      "Professional explanation": 1,
+      "Professional guide": 1,
+      "Institutional visual resource": 1
+    },
+    "internal_connections": 5,
     "related": [
       {
         "id": "praxis.html",
         "title": "المناهج والممارسات",
         "relationship": "cluster-parent"
+      },
+      {
+        "id": "praxis-kaizen.html",
+        "title": "كايزن · Kaizen",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-five-s.html",
+        "title": "فايف إس — 5S · 5S",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-pdca.html",
+        "title": "بي دي سي إيه — خطط، نفّذ، تحقق، صحح · PDCA",
+        "relationship": "methodological"
+      },
+      {
+        "id": "values.html",
+        "title": "شجرة القيم",
+        "relationship": "ethical-context"
       }
     ],
     "lki": "SM05",
     "cluster": "SP01",
-    "epistemic_scope": "Foundation only; prior atlas content, no new verification or claim of established effects.",
+    "epistemic_scope": "Flow management and work-in-progress control; no automatic guarantee of speed or quality.",
     "preview": {
-      "status": "foundational-excerpt",
+      "status": "expanded-reading",
+      "updated": "2026-12-18",
       "titles": [
         "كانبان",
         "Kanban"
@@ -10596,27 +10725,2653 @@
       "sections": [
         {
           "title": [
-            "الفكرة من الفهرس السابق",
-            "Idea from previous atlas"
+            "الأصل الصناعي",
+            "Industrial origin"
           ],
           "text": [
-            "نظام إشارات بصرية لتنظيم التدفق والحد من العمل الجاري.",
-            "Visual signaling and workflow control developed in production systems and widely adapted to knowledge work."
+            "كانبان كلمة يابانية (看板) تعني لوحة أو علامة. في نظام السحب الصناعي تكون إشارة تخوّل إنتاج كمية أو نقلها استجابة لحاجة العملية اللاحقة، بدلاً من دفع المخزون إلى الأمام دون طلب. تشير معاجم Lean إلى أن الإشارة قد تكون بطاقة أو علامة أو رسالة إلكترونية، لا شكلاً بصرياً واحداً. نشأ هذا الاستخدام في سياق أنظمة الإنتاج اليابانية ومنها تويوتا. [1–3]",
+            "Kanban (看板) is a Japanese term for a sign or signboard. In industrial pull production it is a signal authorizing production or transfer in response to downstream need rather than pushing inventory without demand. Lean lexicons note that signals may be cards, physical markers or digital messages, not one visual format. This use developed within Japanese production systems including Toyota. [1–3]"
           ]
         },
         {
           "title": [
-            "سياق الدراسة",
-            "Study scope"
+            "من المصنع إلى العمل المعرفي",
+            "From manufacturing to knowledge work"
           ],
           "text": [
-            "نشأ في بيئات الإنتاج وانتقل إلى إدارة العمل المعرفي والبرمجي.",
-            "The foundational atlas classifies this as Practical. Its history, applications, evidence and limitations are pending independent editorial review."
+            "في الأبحاث والبرمجيات، تمثل البطاقة مهمة أو ملفاً ومراحل انتقاله؛ لكن اللوحة وحدها ليست نظام كانبان. نعرّف متى يبدأ العمل ومتى ينتهي، وما السعة المتاحة في كل مرحلة، وكيف تُدار المهام المتعثرة، وكيف ننتقل عند وجود قدرة على الاستقبال. تسمح رؤية الطابور والمراحل بفهم التأخير دون اختزال أداء الأفراد في عدد البطاقات. [4–5]",
+            "In research and software, a card can represent a task or dossier and its workflow states; a board alone is not a Kanban system. Define start and finish, available capacity, handling of blocked items, and how work moves when downstream capacity exists. Visible queues and stages help understand delays without reducing individual performance to card counts. [4–5]"
+          ]
+        },
+        {
+          "title": [
+            "الحد من العمل الجاري",
+            "Work-in-progress control"
+          ],
+          "text": [
+            "إذا كان المراجع يستطيع فحص بحثين بالتزامن، فإن بدء عشرة ملفات إضافية قد يزيد الانتظار ويسبب تشتيتاً. حد العمل الجاري WIP هو قاعدة لإبقاء المهمة الجديدة في الطابور حتى تتوفر القدرة، لا عقوبة للباحث. لا يتجاهل الملف المتعثر ولا يُخفى من الحساب؛ يُسجل السبب والقرار المطلوب، وقد تُخصّص قاعدة واضحة للحالات العاجلة. [4]",
+            "If a reviewer can check two dossiers concurrently, starting ten more may increase waiting and context switching. A WIP limit keeps new work queued until capacity becomes available; it is not punishment. Blocked work is neither ignored nor hidden from counting: record why it is blocked and what decision is needed, with a transparent exception policy for urgent cases. [4]"
+          ]
+        },
+        {
+          "title": [
+            "كيف نعرف أن التدفق تحسن؟",
+            "How do we know flow improved?"
+          ],
+          "text": [
+            "يحدد دليل كانبان أربعة قياسات مهمة: العمل الجاري، وعدد البنود المنتهية خلال الزمن، وعمر العمل الذي لم ينته، وزمن الدورة من البدء إلى الإنهاء. تلك مقاييس للتدفق لا لصحة الادعاءات. إذا قل زمن المراجعة لكن زادت الأخطاء، فلا نعد النظام أفضل. قارن الملفات من نوع متقارب وأضف مؤشرات الجودة والخصوصية والإتاحة. [4,6]",
+            "The Kanban Guide identifies four important measures: work in progress, finished items per unit of time, age of unfinished work, and cycle time from start to finish. These describe flow, not factual accuracy. If review time falls while errors rise, the system is not necessarily better. Compare similar dossiers and add quality, privacy and accessibility checks. [4,6]"
+          ]
+        },
+        {
+          "title": [
+            "تطبيق LuxDot وأثره المتوقع",
+            "LuxDot application and expected effect"
+          ],
+          "text": [
+            "نبدأ بطابور معرفات ثابتة، ثم البحث والتحقق، ثم صياغة القراءة والدراسة، ففحص المراجع والميديا، فالاختبارات والنشر. حد أولي مقترح هو بحثان كبيران قيد المراجعة، مع مراعاة الملفات القصيرة والحالات العاجلة. حين نقول إن ملفاً منتهٍ نحتاج إلى تحقق من المسار والروابط والمصادر والإفصاح عن النواقص؛ لا يكفي فتح الصفحة. المقاييس الفعلية لا تُنشر قبل جمعها.",
+            "Start with a queue of stable IDs, then research and verification, drafting brief and dossier, source and media review, testing and publication. An initial proposed limit is two substantial dossiers in review, allowing distinct rules for small or urgent items. Done requires path, links, sources and disclosures to be checked; opening a page is insufficient. Real metrics must not be published before collection."
           ]
         }
       ],
+      "sources": [
+        {
+          "label": "Toyota — Toyota Production System",
+          "url": "https://global.toyota/en/company/vision-and-philosophy/production-system/"
+        },
+        {
+          "label": "Lean Enterprise Institute — Kanban",
+          "url": "https://www.lean.org/lexicon-terms/kanban/"
+        },
+        {
+          "label": "Lean Enterprise Institute — Pull production",
+          "url": "https://www.lean.org/lexicon-terms/pull-production/"
+        },
+        {
+          "label": "The Kanban Guide — May 2025",
+          "url": "https://kanbanguides.org/the-kanban-guide/"
+        },
+        {
+          "label": "Lean Enterprise Institute — Lean at Heart: Kanban",
+          "url": "https://www.lean.org/the-lean-post/articles/lean-at-heart-kanban/"
+        },
+        {
+          "label": "ASQ — Continuous Improvement",
+          "url": "https://asq.org/quality-resources/continuous-improvement/"
+        },
+        {
+          "label": "Toyota — Virtual plant tour",
+          "url": "https://global.toyota/en/company/plant-tours/"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Kanban-board.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Kanban-board.png",
+        "title": [
+          "مثال على لوحة كانبان رقمية (2013)",
+          "An example of a digital Kanban board (2013)"
+        ],
+        "credit": "BradBradleySecond",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "media_count": {
+        "images": 1,
+        "videos": 1
+      },
       "full": "praxis-kanban.html"
     },
-    "enrichment_status": "foundational-excerpt"
+    "enrichment_status": "expanded-v1"
+  },
+  "value-dignity.html": {
+    "id": "value-dignity.html",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "title": "الكرامة · Dignity",
+    "review_status": "conceptual-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "Normative primary document": 2
+    },
+    "internal_connections": 6,
+    "related": [
+      {
+        "id": "values.html",
+        "title": "شجرة القيم الحيّة · Living Values",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "praxis-five-s.html",
+        "title": "فايف إس — 5S · 5S",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-karma.html",
+        "title": "كارما · Karma",
+        "relationship": "methodological"
+      },
+      {
+        "id": "value-freedom.html",
+        "title": "الحرية · Freedom",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-justice.html",
+        "title": "العدل · Justice",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-care.html",
+        "title": "الرعاية · Care",
+        "relationship": "value-tension-or-support"
+      }
+    ],
+    "lki": "FV01",
+    "cluster": "FM09",
+    "epistemic_scope": "Normative conceptual review; no empirical outcome or universal ranking implied.",
+    "preview": {
+      "status": "concept-reading",
+      "updated": "2026-12-18",
+      "titles": [
+        "الكرامة",
+        "Dignity"
+      ],
+      "sections": [
+        {
+          "title": [
+            "التعريف",
+            "Definition"
+          ],
+          "text": [
+            "إنسان يستحق الاحترام لكونه إنساناً، لا على أساس مرتبته أو إنتاجيته أو رأيه. يشمل ذلك من نختلف معه ومن لا يستطيع الدفاع عن نفسه.",
+            "Every person merits respect irrespective of rank, productivity or opinion. This includes people who disagree with us and those unable to defend themselves."
+          ]
+        },
+        {
+          "title": [
+            "الجذور المرجعية",
+            "Reference context"
+          ],
+          "text": [
+            "الإعلان العالمي لحقوق الإنسان (1948)، ولا سيما المادتان 1 و5، يجعل الكرامة المتساوية أساساً للحقوق؛ ولا يشترط استحقاقها بإنجاز.",
+            "The 1948 Universal Declaration, especially Articles 1 and 5, grounds rights in equal dignity, not achievement."
+          ]
+        },
+        {
+          "title": [
+            "السلوك القابل للملاحظة",
+            "Observable practice"
+          ],
+          "text": [
+            "استخدم لغة تصف السلوك المشكل دون سلب إنسانية صاحبه، واطلب الموافقة قبل نشر معلومات شخصية.",
+            "Describe problematic conduct without stripping the person of humanity; seek consent before publishing personal information."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "United Nations — Universal Declaration of Human Rights (1948)",
+          "url": "https://www.un.org/about-us/universal-declaration-of-human-rights"
+        },
+        {
+          "label": "UNESCO — Recommendation on the Ethics of AI (2021)",
+          "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence"
+        }
+      ],
+      "full": "value-dignity.html"
+    },
+    "enrichment_status": "concept-reviewed-v1"
+  },
+  "value-truth.html": {
+    "id": "value-truth.html",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "title": "الحقيقة · Truth",
+    "review_status": "conceptual-source-review",
+    "confidence": "B",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "Scholarly overview": 2,
+      "Normative primary document": 1
+    },
+    "internal_connections": 6,
+    "related": [
+      {
+        "id": "values.html",
+        "title": "شجرة القيم الحيّة · Living Values",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "praxis-pdca.html",
+        "title": "بي دي سي إيه — خطط، نفّذ، تحقق، صحح · PDCA",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-kaizen.html",
+        "title": "كايزن · Kaizen",
+        "relationship": "methodological"
+      },
+      {
+        "id": "value-precision.html",
+        "title": "الدقة · Precision",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-integrity.html",
+        "title": "الأمانة · Integrity",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-humility.html",
+        "title": "التواضع · Humility",
+        "relationship": "value-tension-or-support"
+      }
+    ],
+    "lki": "FV02",
+    "cluster": "FM09",
+    "epistemic_scope": "Normative conceptual review; no empirical outcome or universal ranking implied.",
+    "preview": {
+      "status": "concept-reading",
+      "updated": "2026-12-18",
+      "titles": [
+        "الحقيقة",
+        "Truth"
+      ],
+      "sections": [
+        {
+          "title": [
+            "التعريف",
+            "Definition"
+          ],
+          "text": [
+            "الحقيقة تتعلق بما هو واقع، أما الاعتقاد فحالة معرفية قد تصيب وقد تخطئ. نحتاج إلى الدليل والمراجعة لا إلى قوة الاقتناع وحدها.",
+            "Truth concerns what is the case; belief may be right or mistaken. Evidence and revision matter more than intensity of conviction."
+          ]
+        },
+        {
+          "title": [
+            "الجذور المرجعية",
+            "Reference context"
+          ],
+          "text": [
+            "تناقش نظرية المعرفة شروط المعرفة والتبرير، وتدرس إبستمولوجيا الفضائل قابلية التصحيح والانفتاح. لا تختزل هذه المناقشات في نظرية واحدة للحقيقة.",
+            "Epistemology examines knowledge and justification; virtue epistemology studies habits conducive to inquiry. Neither settles all theories of truth."
+          ]
+        },
+        {
+          "title": [
+            "السلوك القابل للملاحظة",
+            "Observable practice"
+          ],
+          "text": [
+            "ميّز المصدر الأصلي والاستنتاج ونقطة الشك. إذا تبدلت الأدلة، عدّل العبارة والسجل ولا تمحُ تاريخ التصحيح.",
+            "Distinguish source, inference and uncertainty. If evidence changes, revise the claim and log the correction."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Epistemology",
+          "url": "https://plato.stanford.edu/entries/epistemology/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Virtue Epistemology",
+          "url": "https://plato.stanford.edu/entries/epistemology-virtue/"
+        },
+        {
+          "label": "UNESCO — Recommendation on the Ethics of AI (2021)",
+          "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence"
+        }
+      ],
+      "full": "value-truth.html"
+    },
+    "enrichment_status": "concept-reviewed-v1"
+  },
+  "value-compassion.html": {
+    "id": "value-compassion.html",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "title": "الرحمة · Compassion",
+    "review_status": "conceptual-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "Institutional principles": 1,
+      "Scholarly overview": 1
+    },
+    "internal_connections": 6,
+    "related": [
+      {
+        "id": "values.html",
+        "title": "شجرة القيم الحيّة · Living Values",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "praxis-dhikr.html",
+        "title": "الذِكر · Dhikr",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-ubuntu.html",
+        "title": "أوبونتو · Ubuntu",
+        "relationship": "methodological"
+      },
+      {
+        "id": "value-care.html",
+        "title": "الرعاية · Care",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-beneficence.html",
+        "title": "الإحسان · Beneficence",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-peace.html",
+        "title": "السلام · Peace",
+        "relationship": "value-tension-or-support"
+      }
+    ],
+    "lki": "FV03",
+    "cluster": "FM09",
+    "epistemic_scope": "Normative conceptual review; no empirical outcome or universal ranking implied.",
+    "preview": {
+      "status": "concept-reading",
+      "updated": "2026-12-18",
+      "titles": [
+        "الرحمة",
+        "Compassion"
+      ],
+      "sections": [
+        {
+          "title": [
+            "التعريف",
+            "Definition"
+          ],
+          "text": [
+            "الرحمة استجابة لانزعاج الآخر وحاجته، لا مجرد شعور بالعطف ولا فرض ما نراه نافعاً عليه.",
+            "Compassion is a response to others' suffering and needs, not merely sympathy or imposing our preferred solution."
+          ]
+        },
+        {
+          "title": [
+            "الجذور المرجعية",
+            "Reference context"
+          ],
+          "text": [
+            "مبدأ الإنسانية لدى الحركة الدولية للصليب الأحمر والهلال الأحمر يربط الوقاية من المعاناة وتخفيفها باحترام الإنسان؛ وتناقش أخلاق الفضيلة الإحسان كصفة في الفاعل.",
+            "The Red Cross and Red Crescent principle of humanity links alleviating suffering to respect for persons; virtue ethics examines benevolent dispositions."
+          ]
+        },
+        {
+          "title": [
+            "السلوك القابل للملاحظة",
+            "Observable practice"
+          ],
+          "text": [
+            "اسأل المحتاج ماذا يريد وما لا يريد، ثم قدّم دعماً قابلاً للرفض ودون تصوير أو استعراض.",
+            "Ask what help is wanted or unwanted, then offer support that can be declined without publicity."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "ICRC — Fundamental Principles",
+          "url": "https://www.icrc.org/en/fundamental-principles"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Virtue Ethics",
+          "url": "https://plato.stanford.edu/entries/ethics-virtue/"
+        }
+      ],
+      "full": "value-compassion.html"
+    },
+    "enrichment_status": "concept-reviewed-v1"
+  },
+  "value-justice.html": {
+    "id": "value-justice.html",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "title": "العدل · Justice",
+    "review_status": "conceptual-source-review",
+    "confidence": "B",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "Scholarly overview": 1,
+      "Normative primary document": 2
+    },
+    "internal_connections": 6,
+    "related": [
+      {
+        "id": "values.html",
+        "title": "شجرة القيم الحيّة · Living Values",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "praxis-pdca.html",
+        "title": "بي دي سي إيه — خطط، نفّذ، تحقق، صحح · PDCA",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-ubuntu.html",
+        "title": "أوبونتو · Ubuntu",
+        "relationship": "methodological"
+      },
+      {
+        "id": "value-dignity.html",
+        "title": "الكرامة · Dignity",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-responsibility.html",
+        "title": "المسؤولية · Responsibility",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-freedom.html",
+        "title": "الحرية · Freedom",
+        "relationship": "value-tension-or-support"
+      }
+    ],
+    "lki": "FV04",
+    "cluster": "FM09",
+    "epistemic_scope": "Normative conceptual review; no empirical outcome or universal ranking implied.",
+    "preview": {
+      "status": "concept-reading",
+      "updated": "2026-12-18",
+      "titles": [
+        "العدل",
+        "Justice"
+      ],
+      "sections": [
+        {
+          "title": [
+            "التعريف",
+            "Definition"
+          ],
+          "text": [
+            "العدل يختبر توزيع المنافع والأعباء وطرق القرار ومعالجة الضرر وفق أسباب يمكن للمتأثرين مناقشتها.",
+            "Justice examines distribution, decision procedures and remedies through reasons affected people can contest."
+          ]
+        },
+        {
+          "title": [
+            "الجذور المرجعية",
+            "Reference context"
+          ],
+          "text": [
+            "تفرق الفلسفة السياسية بين العدالة التوزيعية والتصحيحية وغيرها؛ والإعلان العالمي يضع المساواة أمام القانون والحماية من التمييز ضمن مرجعيته.",
+            "Political philosophy distinguishes distributive, corrective and other aspects of justice; the Declaration addresses equality before law and nondiscrimination."
+          ]
+        },
+        {
+          "title": [
+            "السلوك القابل للملاحظة",
+            "Observable practice"
+          ],
+          "text": [
+            "أعلن المعيار مسبقاً، طبقه باتساق وسجّل الحالات التي تحتاج تكييفاً بسبب اختلاف الظروف.",
+            "Publish criteria beforehand, apply them consistently and explain adjustments for differing circumstances."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Justice",
+          "url": "https://plato.stanford.edu/entries/justice/"
+        },
+        {
+          "label": "United Nations — Universal Declaration of Human Rights (1948)",
+          "url": "https://www.un.org/about-us/universal-declaration-of-human-rights"
+        },
+        {
+          "label": "United Nations — 2030 Agenda for Sustainable Development",
+          "url": "https://sdgs.un.org/2030agenda"
+        }
+      ],
+      "full": "value-justice.html"
+    },
+    "enrichment_status": "concept-reviewed-v1"
+  },
+  "value-freedom.html": {
+    "id": "value-freedom.html",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "title": "الحرية · Freedom",
+    "review_status": "conceptual-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "Normative primary document": 2
+    },
+    "internal_connections": 6,
+    "related": [
+      {
+        "id": "values.html",
+        "title": "شجرة القيم الحيّة · Living Values",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "praxis-five-s.html",
+        "title": "فايف إس — 5S · 5S",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-stoic-practice.html",
+        "title": "الممارسة الرواقية · Stoic Practice",
+        "relationship": "methodological"
+      },
+      {
+        "id": "value-dignity.html",
+        "title": "الكرامة · Dignity",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-responsibility.html",
+        "title": "المسؤولية · Responsibility",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-tolerance.html",
+        "title": "التسامح · Tolerance",
+        "relationship": "value-tension-or-support"
+      }
+    ],
+    "lki": "FV05",
+    "cluster": "FM09",
+    "epistemic_scope": "Normative conceptual review; no empirical outcome or universal ranking implied.",
+    "preview": {
+      "status": "concept-reading",
+      "updated": "2026-12-18",
+      "titles": [
+        "الحرية",
+        "Freedom"
+      ],
+      "sections": [
+        {
+          "title": [
+            "التعريف",
+            "Definition"
+          ],
+          "text": [
+            "الحرية تشمل قدرة الشخص على الاختيار وتكوين رأيه ورفض ما لا يوافق عليه ضمن احترام حقوق الآخرين.",
+            "Freedom includes choosing, forming opinions and refusing unwanted participation while respecting others' rights."
+          ]
+        },
+        {
+          "title": [
+            "الجذور المرجعية",
+            "Reference context"
+          ],
+          "text": [
+            "المواد 18–20 من الإعلان العالمي تتناول الفكر والضمير والتعبير والتجمع. وتربط اليونسكو التسامح باحترام الاختلاف لا بالتخلي عن المعتقد.",
+            "Articles 18–20 of the Declaration address conscience, expression and assembly. UNESCO connects tolerance to respect for difference, not abandoning beliefs."
+          ]
+        },
+        {
+          "title": [
+            "السلوك القابل للملاحظة",
+            "Observable practice"
+          ],
+          "text": [
+            "أتح خيار الرفض أو الخروج، وبيّن ما سيترتب على الاختيار دون تهديد أو تلاعب.",
+            "Allow refusal or exit and explain consequences without threats or manipulation."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "United Nations — Universal Declaration of Human Rights (1948)",
+          "url": "https://www.un.org/about-us/universal-declaration-of-human-rights"
+        },
+        {
+          "label": "UNESCO — Declaration of Principles on Tolerance (1995)",
+          "url": "https://www.unesco.org/en/legal-affairs/declaration-principles-tolerance"
+        }
+      ],
+      "full": "value-freedom.html"
+    },
+    "enrichment_status": "concept-reviewed-v1"
+  },
+  "value-responsibility.html": {
+    "id": "value-responsibility.html",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "title": "المسؤولية · Responsibility",
+    "review_status": "conceptual-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "Scholarly overview": 1,
+      "Normative primary document": 1
+    },
+    "internal_connections": 6,
+    "related": [
+      {
+        "id": "values.html",
+        "title": "شجرة القيم الحيّة · Living Values",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "praxis-pdca.html",
+        "title": "بي دي سي إيه — خطط، نفّذ، تحقق، صحح · PDCA",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-kanban.html",
+        "title": "كانبان · Kanban",
+        "relationship": "methodological"
+      },
+      {
+        "id": "value-justice.html",
+        "title": "العدل · Justice",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-integrity.html",
+        "title": "الأمانة · Integrity",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-repair.html",
+        "title": "الإصلاح · Repair",
+        "relationship": "value-tension-or-support"
+      }
+    ],
+    "lki": "FV06",
+    "cluster": "FM09",
+    "epistemic_scope": "Normative conceptual review; no empirical outcome or universal ranking implied.",
+    "preview": {
+      "status": "concept-reading",
+      "updated": "2026-12-18",
+      "titles": [
+        "المسؤولية",
+        "Responsibility"
+      ],
+      "sections": [
+        {
+          "title": [
+            "التعريف",
+            "Definition"
+          ],
+          "text": [
+            "المسؤولية تعني تحمل تبعات الفعل والقدرة على تفسير القرار واتخاذ خطوات إصلاحية مناسبة.",
+            "Responsibility means answering for actions, explaining decisions and taking appropriate remedial steps."
+          ]
+        },
+        {
+          "title": [
+            "الجذور المرجعية",
+            "Reference context"
+          ],
+          "text": [
+            "تناقش فلسفة المسؤولية الأخلاقية صلة الفعل بقدرات الفاعل وحريته؛ وتؤكد توصية اليونسكو بشأن الذكاء الاصطناعي أهمية المسؤولية والإشراف البشري.",
+            "Moral philosophy examines agency and control; UNESCO AI ethics emphasizes accountability and human oversight."
+          ]
+        },
+        {
+          "title": [
+            "السلوك القابل للملاحظة",
+            "Observable practice"
+          ],
+          "text": [
+            "حدد صاحب القرار، ومن يفحصه، وموعد المراجعة، وكيف يعترض المتأثرون عليه.",
+            "Identify the decision owner, reviewer, review date and route for affected people to challenge it."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Moral Responsibility",
+          "url": "https://plato.stanford.edu/entries/moral-responsibility/"
+        },
+        {
+          "label": "UNESCO — Recommendation on the Ethics of AI (2021)",
+          "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence"
+        }
+      ],
+      "full": "value-responsibility.html"
+    },
+    "enrichment_status": "concept-reviewed-v1"
+  },
+  "value-courage.html": {
+    "id": "value-courage.html",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "title": "الشجاعة · Courage",
+    "review_status": "conceptual-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "Scholarly overview": 2
+    },
+    "internal_connections": 6,
+    "related": [
+      {
+        "id": "values.html",
+        "title": "شجرة القيم الحيّة · Living Values",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "praxis-pdca.html",
+        "title": "بي دي سي إيه — خطط، نفّذ، تحقق، صحح · PDCA",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-stoic-practice.html",
+        "title": "الممارسة الرواقية · Stoic Practice",
+        "relationship": "methodological"
+      },
+      {
+        "id": "value-truth.html",
+        "title": "الحقيقة · Truth",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-responsibility.html",
+        "title": "المسؤولية · Responsibility",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-hope.html",
+        "title": "الأمل · Hope",
+        "relationship": "value-tension-or-support"
+      }
+    ],
+    "lki": "FV07",
+    "cluster": "FM09",
+    "epistemic_scope": "Normative conceptual review; no empirical outcome or universal ranking implied.",
+    "preview": {
+      "status": "concept-reading",
+      "updated": "2026-12-18",
+      "titles": [
+        "الشجاعة",
+        "Courage"
+      ],
+      "sections": [
+        {
+          "title": [
+            "التعريف",
+            "Definition"
+          ],
+          "text": [
+            "الشجاعة هي الفعل عند وجود خوف أو كلفة محتملة من أجل غاية مبررة، لا حب الخطر أو الانتصار على الآخرين.",
+            "Courage is action despite fear or cost for a defensible goal, not love of danger or domination."
+          ]
+        },
+        {
+          "title": [
+            "الجذور المرجعية",
+            "Reference context"
+          ],
+          "text": [
+            "تدرس أخلاق الفضيلة الشجاعة ضمن صفات تتطلب حكمة عملية. وإبستمولوجيا الفضائل تميّز مهارات الكلام والنقد بحسب الظروف.",
+            "Virtue ethics considers courage alongside practical judgment; virtue epistemology considers when speaking up advances inquiry."
+          ]
+        },
+        {
+          "title": [
+            "السلوك القابل للملاحظة",
+            "Observable practice"
+          ],
+          "text": [
+            "اطلب المساعدة عند الخطر، واستخدم وسائل آمنة لعرض النقد؛ ابدأ بأقل إجراء كافٍ.",
+            "Seek assistance when risk is present; choose safe ways to communicate criticism and the least sufficient action."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Virtue Ethics",
+          "url": "https://plato.stanford.edu/entries/ethics-virtue/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Virtue Epistemology",
+          "url": "https://plato.stanford.edu/entries/epistemology-virtue/"
+        }
+      ],
+      "full": "value-courage.html"
+    },
+    "enrichment_status": "concept-reviewed-v1"
+  },
+  "value-wisdom.html": {
+    "id": "value-wisdom.html",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "title": "الحكمة · Wisdom",
+    "review_status": "conceptual-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "Scholarly overview": 2
+    },
+    "internal_connections": 6,
+    "related": [
+      {
+        "id": "values.html",
+        "title": "شجرة القيم الحيّة · Living Values",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "praxis-pdca.html",
+        "title": "بي دي سي إيه — خطط، نفّذ، تحقق، صحح · PDCA",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-kaizen.html",
+        "title": "كايزن · Kaizen",
+        "relationship": "methodological"
+      },
+      {
+        "id": "value-humility.html",
+        "title": "التواضع · Humility",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-precision.html",
+        "title": "الدقة · Precision",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-compassion.html",
+        "title": "الرحمة · Compassion",
+        "relationship": "value-tension-or-support"
+      }
+    ],
+    "lki": "FV08",
+    "cluster": "FM09",
+    "epistemic_scope": "Normative conceptual review; no empirical outcome or universal ranking implied.",
+    "preview": {
+      "status": "concept-reading",
+      "updated": "2026-12-18",
+      "titles": [
+        "الحكمة",
+        "Wisdom"
+      ],
+      "sections": [
+        {
+          "title": [
+            "التعريف",
+            "Definition"
+          ],
+          "text": [
+            "الحكمة ليست كثرة المعلومات؛ هي استخدام المعرفة والحكم المتزن لفهم السياق ومآلات القرارات.",
+            "Wisdom is not knowing many facts; it is using knowledge and judgment to understand context and consequences."
+          ]
+        },
+        {
+          "title": [
+            "الجذور المرجعية",
+            "Reference context"
+          ],
+          "text": [
+            "في أخلاق الفضيلة تؤدي الحكمة العملية دوراً في تطبيق الفضائل على المواقف التي لا تكفي فيها قاعدة آلية.",
+            "In virtue ethics, practical wisdom guides the application of virtues where mechanical rules are insufficient."
+          ]
+        },
+        {
+          "title": [
+            "السلوك القابل للملاحظة",
+            "Observable practice"
+          ],
+          "text": [
+            "قارن خياراتك وأثرها القصير والطويل، واستشر الخبرات المناسبة قبل قرار يصعب الرجوع عنه.",
+            "Compare options and their near- and long-term effects; consult expertise before irreversible decisions."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Virtue Ethics",
+          "url": "https://plato.stanford.edu/entries/ethics-virtue/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Epistemology",
+          "url": "https://plato.stanford.edu/entries/epistemology/"
+        }
+      ],
+      "full": "value-wisdom.html"
+    },
+    "enrichment_status": "concept-reviewed-v1"
+  },
+  "value-integrity.html": {
+    "id": "value-integrity.html",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "title": "الأمانة · Integrity",
+    "review_status": "conceptual-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "Scholarly overview": 1,
+      "Normative primary document": 1
+    },
+    "internal_connections": 6,
+    "related": [
+      {
+        "id": "values.html",
+        "title": "شجرة القيم الحيّة · Living Values",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "praxis-five-s.html",
+        "title": "فايف إس — 5S · 5S",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-pdca.html",
+        "title": "بي دي سي إيه — خطط، نفّذ، تحقق، صحح · PDCA",
+        "relationship": "methodological"
+      },
+      {
+        "id": "value-truth.html",
+        "title": "الحقيقة · Truth",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-responsibility.html",
+        "title": "المسؤولية · Responsibility",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-loyalty.html",
+        "title": "الوفاء · Loyalty",
+        "relationship": "value-tension-or-support"
+      }
+    ],
+    "lki": "FV09",
+    "cluster": "FM09",
+    "epistemic_scope": "Normative conceptual review; no empirical outcome or universal ranking implied.",
+    "preview": {
+      "status": "concept-reading",
+      "updated": "2026-12-18",
+      "titles": [
+        "الأمانة",
+        "Integrity"
+      ],
+      "sections": [
+        {
+          "title": [
+            "التعريف",
+            "Definition"
+          ],
+          "text": [
+            "الأمانة اتساق بين التعهدات والفعل والإفصاح الصادق؛ لا تعني الجمود على موقف خاطئ.",
+            "Integrity is consistency between commitments, action and honest disclosure, not stubborn adherence to error."
+          ]
+        },
+        {
+          "title": [
+            "الجذور المرجعية",
+            "Reference context"
+          ],
+          "text": [
+            "تفرق المناقشة الفلسفية بين الاتساق الشخصي والصواب الأخلاقي؛ قد يكون المرء ثابتاً على التزام خاطئ. معيارنا يتطلب أيضاً قابلية النقد.",
+            "Philosophical accounts distinguish integrity and moral correctness; one may be consistent in mistaken commitments. Our standard also demands criticism."
+          ]
+        },
+        {
+          "title": [
+            "السلوك القابل للملاحظة",
+            "Observable practice"
+          ],
+          "text": [
+            "أفصح عن تضارب المصالح ومصدر الاقتباس والتغيير، ولا تدّع أن مادة راجعتها إن لم تفعل.",
+            "Disclose conflicts, attribution and changes; never claim to have reviewed material that was not reviewed."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Integrity",
+          "url": "https://plato.stanford.edu/entries/integrity/"
+        },
+        {
+          "label": "UNESCO — Recommendation on the Ethics of AI (2021)",
+          "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence"
+        }
+      ],
+      "full": "value-integrity.html"
+    },
+    "enrichment_status": "concept-reviewed-v1"
+  },
+  "value-humility.html": {
+    "id": "value-humility.html",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "title": "التواضع · Humility",
+    "review_status": "conceptual-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "Scholarly overview": 2
+    },
+    "internal_connections": 6,
+    "related": [
+      {
+        "id": "values.html",
+        "title": "شجرة القيم الحيّة · Living Values",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "praxis-pdca.html",
+        "title": "بي دي سي إيه — خطط، نفّذ، تحقق، صحح · PDCA",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-kaizen.html",
+        "title": "كايزن · Kaizen",
+        "relationship": "methodological"
+      },
+      {
+        "id": "value-wisdom.html",
+        "title": "الحكمة · Wisdom",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-truth.html",
+        "title": "الحقيقة · Truth",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-curiosity.html",
+        "title": "الفضول · Curiosity",
+        "relationship": "value-tension-or-support"
+      }
+    ],
+    "lki": "FV10",
+    "cluster": "FM09",
+    "epistemic_scope": "Normative conceptual review; no empirical outcome or universal ranking implied.",
+    "preview": {
+      "status": "concept-reading",
+      "updated": "2026-12-18",
+      "titles": [
+        "التواضع",
+        "Humility"
+      ],
+      "sections": [
+        {
+          "title": [
+            "التعريف",
+            "Definition"
+          ],
+          "text": [
+            "التواضع المعرفي هو الاعتراف بأن معرفة الفرد محدودة، وأن الأدلة قد تستدعي تعديل رأيه؛ وليس إنكاراً للكفاءة أو الكرامة.",
+            "Intellectual humility recognizes limits to one's knowledge and openness to revision, not denial of competence or dignity."
+          ]
+        },
+        {
+          "title": [
+            "الجذور المرجعية",
+            "Reference context"
+          ],
+          "text": [
+            "تتناول إبستمولوجيا الفضائل التواضع والانفتاح على التصحيح بوصفهما جزءاً من السلوك المعرفي؛ لا يتطلبان تساوي جميع الآراء.",
+            "Virtue epistemology examines humility and openness to correction; they do not imply that all opinions are equally justified."
+          ]
+        },
+        {
+          "title": [
+            "السلوك القابل للملاحظة",
+            "Observable practice"
+          ],
+          "text": [
+            "اكتب حدود معرفتك وأقوى اعتراض، واطلب مراجعة متخصصة لما يتجاوز خبرتك.",
+            "Write your uncertainty and strongest objection; seek specialist review outside your expertise."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Virtue Epistemology",
+          "url": "https://plato.stanford.edu/entries/epistemology-virtue/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Epistemology",
+          "url": "https://plato.stanford.edu/entries/epistemology/"
+        }
+      ],
+      "full": "value-humility.html"
+    },
+    "enrichment_status": "concept-reviewed-v1"
+  },
+  "value-solidarity.html": {
+    "id": "value-solidarity.html",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "title": "التضامن · Solidarity",
+    "review_status": "conceptual-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "Institutional principles": 1,
+      "Normative primary document": 1
+    },
+    "internal_connections": 6,
+    "related": [
+      {
+        "id": "values.html",
+        "title": "شجرة القيم الحيّة · Living Values",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "praxis-ubuntu.html",
+        "title": "أوبونتو · Ubuntu",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-kanban.html",
+        "title": "كانبان · Kanban",
+        "relationship": "methodological"
+      },
+      {
+        "id": "value-beneficence.html",
+        "title": "الإحسان · Beneficence",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-justice.html",
+        "title": "العدل · Justice",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-hospitality.html",
+        "title": "الضيافة · Hospitality",
+        "relationship": "value-tension-or-support"
+      }
+    ],
+    "lki": "FV11",
+    "cluster": "FM09",
+    "epistemic_scope": "Normative conceptual review; no empirical outcome or universal ranking implied.",
+    "preview": {
+      "status": "concept-reading",
+      "updated": "2026-12-18",
+      "titles": [
+        "التضامن",
+        "Solidarity"
+      ],
+      "sections": [
+        {
+          "title": [
+            "التعريف",
+            "Definition"
+          ],
+          "text": [
+            "التضامن مشاركة في حمل أعباء الآخرين وبناء قدرة جماعية دون إلغاء الاختلاف أو استقلالهم.",
+            "Solidarity means sharing burdens and building collective capacity without erasing difference or autonomy."
+          ]
+        },
+        {
+          "title": [
+            "الجذور المرجعية",
+            "Reference context"
+          ],
+          "text": [
+            "تعبّر مبادئ الإنسانية والوحدة والعالمية للحركة الدولية للصليب الأحمر عن أطر مؤسسية للمساعدة؛ وتقر أجندة 2030 بالحاجة إلى الشراكة.",
+            "The Red Cross movement's humanity, unity and universality provide institutional frames for aid; Agenda 2030 emphasizes partnership."
+          ]
+        },
+        {
+          "title": [
+            "السلوك القابل للملاحظة",
+            "Observable practice"
+          ],
+          "text": [
+            "نظم مشاركة الموارد وفق حاجة معلنة، واحفظ موافقة من تُساعده وخصوصيته.",
+            "Organize resource sharing around stated needs; retain beneficiaries' consent and privacy."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "ICRC — Fundamental Principles",
+          "url": "https://www.icrc.org/en/fundamental-principles"
+        },
+        {
+          "label": "United Nations — 2030 Agenda for Sustainable Development",
+          "url": "https://sdgs.un.org/2030agenda"
+        }
+      ],
+      "full": "value-solidarity.html"
+    },
+    "enrichment_status": "concept-reviewed-v1"
+  },
+  "value-hospitality.html": {
+    "id": "value-hospitality.html",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "title": "الضيافة · Hospitality",
+    "review_status": "conceptual-source-review",
+    "confidence": "B",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "Normative primary document": 2,
+      "Institutional glossary": 1
+    },
+    "internal_connections": 6,
+    "related": [
+      {
+        "id": "values.html",
+        "title": "شجرة القيم الحيّة · Living Values",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "praxis-five-s.html",
+        "title": "فايف إس — 5S · 5S",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-ubuntu.html",
+        "title": "أوبونتو · Ubuntu",
+        "relationship": "methodological"
+      },
+      {
+        "id": "value-tolerance.html",
+        "title": "التسامح · Tolerance",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-dignity.html",
+        "title": "الكرامة · Dignity",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-solidarity.html",
+        "title": "التضامن · Solidarity",
+        "relationship": "value-tension-or-support"
+      }
+    ],
+    "lki": "FV12",
+    "cluster": "FM09",
+    "epistemic_scope": "Normative conceptual review; no empirical outcome or universal ranking implied.",
+    "preview": {
+      "status": "concept-reading",
+      "updated": "2026-12-18",
+      "titles": [
+        "الضيافة",
+        "Hospitality"
+      ],
+      "sections": [
+        {
+          "title": [
+            "التعريف",
+            "Definition"
+          ],
+          "text": [
+            "الضيافة إتاحة مكان للغريب مع الحفاظ على استقلاله وهويته، وعلى حدود المضيف المشروعة.",
+            "Hospitality makes room for newcomers while preserving their identity and autonomy and the host's legitimate boundaries."
+          ]
+        },
+        {
+          "title": [
+            "الجذور المرجعية",
+            "Reference context"
+          ],
+          "text": [
+            "تقدم اليونسكو إطار الحوار بين الثقافات وفهم الاختلاف، وتؤسس مبادئ التسامح لحرية الاعتقاد والتعبير.",
+            "UNESCO's intercultural dialogue and tolerance frameworks support understanding difference and freedom of belief and expression."
+          ]
+        },
+        {
+          "title": [
+            "السلوك القابل للملاحظة",
+            "Observable practice"
+          ],
+          "text": [
+            "وفّر معلومات بلغة يفهمها الزائر ووسيلة اختيار وتواصل واضحة. لا تطلب كشفاً شخصياً لا يلزم.",
+            "Offer understandable information and clear choices and contact; avoid unnecessary personal disclosures."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO — Declaration of Principles on Tolerance (1995)",
+          "url": "https://www.unesco.org/en/legal-affairs/declaration-principles-tolerance"
+        },
+        {
+          "label": "UNESCO — Intercultural Dialogue Concepts Glossary",
+          "url": "https://www.unesco.org/interculturaldialogue/en/concept-glossary"
+        },
+        {
+          "label": "United Nations — Universal Declaration of Human Rights (1948)",
+          "url": "https://www.un.org/about-us/universal-declaration-of-human-rights"
+        }
+      ],
+      "full": "value-hospitality.html"
+    },
+    "enrichment_status": "concept-reviewed-v1"
+  },
+  "value-beneficence.html": {
+    "id": "value-beneficence.html",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "title": "الإحسان · Beneficence",
+    "review_status": "conceptual-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "Scholarly overview": 1,
+      "Institutional principles": 1
+    },
+    "internal_connections": 6,
+    "related": [
+      {
+        "id": "values.html",
+        "title": "شجرة القيم الحيّة · Living Values",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "praxis-kaizen.html",
+        "title": "كايزن · Kaizen",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-ubuntu.html",
+        "title": "أوبونتو · Ubuntu",
+        "relationship": "methodological"
+      },
+      {
+        "id": "value-compassion.html",
+        "title": "الرحمة · Compassion",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-solidarity.html",
+        "title": "التضامن · Solidarity",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-care.html",
+        "title": "الرعاية · Care",
+        "relationship": "value-tension-or-support"
+      }
+    ],
+    "lki": "FV13",
+    "cluster": "FM09",
+    "epistemic_scope": "Normative conceptual review; no empirical outcome or universal ranking implied.",
+    "preview": {
+      "status": "concept-reading",
+      "updated": "2026-12-18",
+      "titles": [
+        "الإحسان",
+        "Beneficence"
+      ],
+      "sections": [
+        {
+          "title": [
+            "التعريف",
+            "Definition"
+          ],
+          "text": [
+            "الإحسان تحويل قصد الخير إلى فعل ينفع الآخر فعلاً، مع مراعاة اختياره وعدم الإضرار به.",
+            "Beneficence turns good intent into useful action, respecting choice and avoiding harm."
+          ]
+        },
+        {
+          "title": [
+            "الجذور المرجعية",
+            "Reference context"
+          ],
+          "text": [
+            "تميز أخلاق الفضيلة بين صفات الفاعل ومبررات الأفعال، فيما يجعل مبدأ الإنسانية تخفيف المعاناة هدفاً عملياً للمساعدة.",
+            "Virtue ethics examines benevolent character; the principle of humanity directs humanitarian action toward alleviating suffering."
+          ]
+        },
+        {
+          "title": [
+            "السلوك القابل للملاحظة",
+            "Observable practice"
+          ],
+          "text": [
+            "اتفق على نتيجة يريدها المستفيد وحدود المساعدة، ثم استمع إلى أثرها بدلاً من افتراض النجاح.",
+            "Agree on an outcome the recipient wants and limits of help; listen to its effects rather than assume success."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Virtue Ethics",
+          "url": "https://plato.stanford.edu/entries/ethics-virtue/"
+        },
+        {
+          "label": "ICRC — Fundamental Principles",
+          "url": "https://www.icrc.org/en/fundamental-principles"
+        }
+      ],
+      "full": "value-beneficence.html"
+    },
+    "enrichment_status": "concept-reviewed-v1"
+  },
+  "value-loyalty.html": {
+    "id": "value-loyalty.html",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "title": "الوفاء · Loyalty",
+    "review_status": "conceptual-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "Scholarly overview": 2
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "values.html",
+        "title": "شجرة القيم الحيّة · Living Values",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "praxis-pdca.html",
+        "title": "بي دي سي إيه — خطط، نفّذ، تحقق، صحح · PDCA",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-stoic-practice.html",
+        "title": "الممارسة الرواقية · Stoic Practice",
+        "relationship": "methodological"
+      },
+      {
+        "id": "value-integrity.html",
+        "title": "الأمانة · Integrity",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-responsibility.html",
+        "title": "المسؤولية · Responsibility",
+        "relationship": "value-tension-or-support"
+      }
+    ],
+    "lki": "FV14",
+    "cluster": "FM09",
+    "epistemic_scope": "Normative conceptual review; no empirical outcome or universal ranking implied.",
+    "preview": {
+      "status": "concept-reading",
+      "updated": "2026-12-18",
+      "titles": [
+        "الوفاء",
+        "Loyalty"
+      ],
+      "sections": [
+        {
+          "title": [
+            "التعريف",
+            "Definition"
+          ],
+          "text": [
+            "الوفاء التزام نزيه تجاه شخص أو عهد أو جماعة، مع بقاء الضمير والحق في الانسحاب من التزام مؤذٍ.",
+            "Loyalty is faithful commitment to a person, promise or group while preserving conscience and the right to leave harmful commitments."
+          ]
+        },
+        {
+          "title": [
+            "الجذور المرجعية",
+            "Reference context"
+          ],
+          "text": [
+            "تناقش فلسفة الوفاء الأواصر الخاصة وأسباب تعارضها مع التزامات أخلاقية أوسع. ليست كل مطالبة بالوفاء مشروعة.",
+            "The philosophy of loyalty examines special attachments and conflicts with wider moral commitments. Not every demand for loyalty is legitimate."
+          ]
+        },
+        {
+          "title": [
+            "السلوك القابل للملاحظة",
+            "Observable practice"
+          ],
+          "text": [
+            "احفظ العهد الممكن، وصارح الطرف الآخر مبكراً إذا تعذر الوفاء به أو تغيرت الظروف.",
+            "Honor achievable commitments and communicate early if circumstances prevent fulfillment."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Loyalty",
+          "url": "https://plato.stanford.edu/entries/loyalty/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Integrity",
+          "url": "https://plato.stanford.edu/entries/integrity/"
+        }
+      ],
+      "full": "value-loyalty.html"
+    },
+    "enrichment_status": "concept-reviewed-v1"
+  },
+  "value-tolerance.html": {
+    "id": "value-tolerance.html",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "title": "التسامح · Tolerance",
+    "review_status": "conceptual-source-review",
+    "confidence": "B",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "Normative primary document": 2,
+      "Institutional glossary": 1
+    },
+    "internal_connections": 6,
+    "related": [
+      {
+        "id": "values.html",
+        "title": "شجرة القيم الحيّة · Living Values",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "praxis-feng-shui.html",
+        "title": "فنغ شوي · Feng Shui",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-ubuntu.html",
+        "title": "أوبونتو · Ubuntu",
+        "relationship": "methodological"
+      },
+      {
+        "id": "value-freedom.html",
+        "title": "الحرية · Freedom",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-hospitality.html",
+        "title": "الضيافة · Hospitality",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-peace.html",
+        "title": "السلام · Peace",
+        "relationship": "value-tension-or-support"
+      }
+    ],
+    "lki": "FV15",
+    "cluster": "FM09",
+    "epistemic_scope": "Normative conceptual review; no empirical outcome or universal ranking implied.",
+    "preview": {
+      "status": "concept-reading",
+      "updated": "2026-12-18",
+      "titles": [
+        "التسامح",
+        "Tolerance"
+      ],
+      "sections": [
+        {
+          "title": [
+            "التعريف",
+            "Definition"
+          ],
+          "text": [
+            "التسامح احترام حق الاختلاف حتى عندما لا نتفق، وليس اعتبار كل فكرة صحيحة أو كل ممارسة مقبولة.",
+            "Tolerance respects the right to differ even when we disagree; it is not acceptance of every claim or act."
+          ]
+        },
+        {
+          "title": [
+            "الجذور المرجعية",
+            "Reference context"
+          ],
+          "text": [
+            "إعلان اليونسكو لمبادئ التسامح (1995) يربط التسامح باحترام التنوع وحقوق الإنسان، ويميّزه من اللامبالاة أو القبول بالظلم.",
+            "UNESCO's 1995 declaration connects tolerance with diversity and human rights, distinct from indifference or accepting injustice."
+          ]
+        },
+        {
+          "title": [
+            "السلوك القابل للملاحظة",
+            "Observable practice"
+          ],
+          "text": [
+            "دع الآراء المختلفة تُعرض بإنصاف، واستخدم معياراً واحداً للنقد دون تحقير الهوية.",
+            "Represent differing views fairly and critique by consistent standards without degrading identity."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO — Declaration of Principles on Tolerance (1995)",
+          "url": "https://www.unesco.org/en/legal-affairs/declaration-principles-tolerance"
+        },
+        {
+          "label": "United Nations — Universal Declaration of Human Rights (1948)",
+          "url": "https://www.un.org/about-us/universal-declaration-of-human-rights"
+        },
+        {
+          "label": "UNESCO — Intercultural Dialogue Concepts Glossary",
+          "url": "https://www.unesco.org/interculturaldialogue/en/concept-glossary"
+        }
+      ],
+      "full": "value-tolerance.html"
+    },
+    "enrichment_status": "concept-reviewed-v1"
+  },
+  "value-peace.html": {
+    "id": "value-peace.html",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "title": "السلام · Peace",
+    "review_status": "conceptual-source-review",
+    "confidence": "B",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "Normative primary document": 2,
+      "Institutional principles": 1
+    },
+    "internal_connections": 6,
+    "related": [
+      {
+        "id": "values.html",
+        "title": "شجرة القيم الحيّة · Living Values",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "praxis-pdca.html",
+        "title": "بي دي سي إيه — خطط، نفّذ، تحقق، صحح · PDCA",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-stoic-practice.html",
+        "title": "الممارسة الرواقية · Stoic Practice",
+        "relationship": "methodological"
+      },
+      {
+        "id": "value-justice.html",
+        "title": "العدل · Justice",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-compassion.html",
+        "title": "الرحمة · Compassion",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-repair.html",
+        "title": "الإصلاح · Repair",
+        "relationship": "value-tension-or-support"
+      }
+    ],
+    "lki": "FV16",
+    "cluster": "FM09",
+    "epistemic_scope": "Normative conceptual review; no empirical outcome or universal ranking implied.",
+    "preview": {
+      "status": "concept-reading",
+      "updated": "2026-12-18",
+      "titles": [
+        "السلام",
+        "Peace"
+      ],
+      "sections": [
+        {
+          "title": [
+            "التعريف",
+            "Definition"
+          ],
+          "text": [
+            "السلام أكثر من غياب الصراع الظاهر؛ يشمل تقليل العنف وإيجاد طرق عادلة لمعالجة النزاع والحاجات.",
+            "Peace is more than absence of visible conflict; it includes reducing violence and fair ways of addressing disputes and needs."
+          ]
+        },
+        {
+          "title": [
+            "الجذور المرجعية",
+            "Reference context"
+          ],
+          "text": [
+            "تجمع أهداف التنمية المستدامة، خصوصاً الهدف 16، بين السلام والعدالة والمؤسسات الشاملة. ويجعل مبدأ الإنسانية تخفيف المعاناة محوراً للمساعدة.",
+            "SDG 16 connects peace, justice and inclusive institutions. Humanity places alleviation of suffering at the center of humanitarian action."
+          ]
+        },
+        {
+          "title": [
+            "السلوك القابل للملاحظة",
+            "Observable practice"
+          ],
+          "text": [
+            "اختَر قناة حوار آمنة، وثق نقطة الخلاف، واطلب وسيطاً مناسباً عندما يفيد ذلك.",
+            "Choose a safe dialogue channel, document the issue and seek appropriate mediation where useful."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "United Nations — 2030 Agenda for Sustainable Development",
+          "url": "https://sdgs.un.org/2030agenda"
+        },
+        {
+          "label": "ICRC — Fundamental Principles",
+          "url": "https://www.icrc.org/en/fundamental-principles"
+        },
+        {
+          "label": "UNESCO — Declaration of Principles on Tolerance (1995)",
+          "url": "https://www.unesco.org/en/legal-affairs/declaration-principles-tolerance"
+        }
+      ],
+      "full": "value-peace.html"
+    },
+    "enrichment_status": "concept-reviewed-v1"
+  },
+  "value-repair.html": {
+    "id": "value-repair.html",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "title": "الإصلاح · Repair",
+    "review_status": "conceptual-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "Scholarly overview": 1,
+      "Professional guide": 1
+    },
+    "internal_connections": 7,
+    "related": [
+      {
+        "id": "values.html",
+        "title": "شجرة القيم الحيّة · Living Values",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "praxis-kintsugi.html",
+        "title": "كينتسوغي · Kintsugi",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-pdca.html",
+        "title": "بي دي سي إيه — خطط، نفّذ، تحقق، صحح · PDCA",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-kaizen.html",
+        "title": "كايزن · Kaizen",
+        "relationship": "methodological"
+      },
+      {
+        "id": "value-responsibility.html",
+        "title": "المسؤولية · Responsibility",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-peace.html",
+        "title": "السلام · Peace",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-care.html",
+        "title": "الرعاية · Care",
+        "relationship": "value-tension-or-support"
+      }
+    ],
+    "lki": "FV17",
+    "cluster": "FM09",
+    "epistemic_scope": "Normative conceptual review; no empirical outcome or universal ranking implied.",
+    "preview": {
+      "status": "concept-reading",
+      "updated": "2026-12-18",
+      "titles": [
+        "الإصلاح",
+        "Repair"
+      ],
+      "sections": [
+        {
+          "title": [
+            "التعريف",
+            "Definition"
+          ],
+          "text": [
+            "الإصلاح يبدأ بفهم الضرر، ويشمل إيقافه وتصحيح نتائجه الممكنة ومنع تكراره، لا مجرد إخفاء أثره.",
+            "Repair begins with understanding harm, stopping it, remedying feasible consequences and preventing recurrence, rather than hiding traces."
+          ]
+        },
+        {
+          "title": [
+            "الجذور المرجعية",
+            "Reference context"
+          ],
+          "text": [
+            "تتناول العدالة التصحيحية معالجة الاختلال، بينما توفر دورة التحسين PDCA إطاراً لاختبار تغييرات قابلة للمراجعة؛ الأولى أخلاقية والثانية إجرائية.",
+            "Corrective justice concerns rectifying wrongs; PDCA provides a method for testing revisable changes. One is normative, the other procedural."
+          ]
+        },
+        {
+          "title": [
+            "السلوك القابل للملاحظة",
+            "Observable practice"
+          ],
+          "text": [
+            "اسأل المتضرر عما يمكن إصلاحه وأوقف سبب الضرر قبل إعادة طلاء المشكلة.",
+            "Ask affected people what repair is possible; stop the cause before cosmetically covering the problem."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Justice",
+          "url": "https://plato.stanford.edu/entries/justice/"
+        },
+        {
+          "label": "ASQ — Plan-Do-Check-Act",
+          "url": "https://asq.org/quality-resources/pdca-cycle/"
+        }
+      ],
+      "full": "value-repair.html"
+    },
+    "enrichment_status": "concept-reviewed-v1"
+  },
+  "value-curiosity.html": {
+    "id": "value-curiosity.html",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "title": "الفضول · Curiosity",
+    "review_status": "conceptual-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "Scholarly overview": 2
+    },
+    "internal_connections": 6,
+    "related": [
+      {
+        "id": "values.html",
+        "title": "شجرة القيم الحيّة · Living Values",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "praxis-pdca.html",
+        "title": "بي دي سي إيه — خطط، نفّذ، تحقق، صحح · PDCA",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-kanban.html",
+        "title": "كانبان · Kanban",
+        "relationship": "methodological"
+      },
+      {
+        "id": "value-creativity.html",
+        "title": "الإبداع · Creativity",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-humility.html",
+        "title": "التواضع · Humility",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-truth.html",
+        "title": "الحقيقة · Truth",
+        "relationship": "value-tension-or-support"
+      }
+    ],
+    "lki": "FV18",
+    "cluster": "FM09",
+    "epistemic_scope": "Normative conceptual review; no empirical outcome or universal ranking implied.",
+    "preview": {
+      "status": "concept-reading",
+      "updated": "2026-12-18",
+      "titles": [
+        "الفضول",
+        "Curiosity"
+      ],
+      "sections": [
+        {
+          "title": [
+            "التعريف",
+            "Definition"
+          ],
+          "text": [
+            "الفضول ميل إلى السؤال والبحث عن الفهم، لا جمع التفاصيل لمجرد أنها مثيرة أو خاصة.",
+            "Curiosity seeks questions and understanding, rather than collecting details merely because they are striking or private."
+          ]
+        },
+        {
+          "title": [
+            "الجذور المرجعية",
+            "Reference context"
+          ],
+          "text": [
+            "تدرس إبستمولوجيا الفضائل حب المعرفة والانفتاح والانتباه؛ السؤال النافع يتصل بطريقة موثوقة لا بالغرابة وحدها.",
+            "Virtue epistemology examines intellectual motivation, openness and attentiveness; useful questions need reliable inquiry, not novelty alone."
+          ]
+        },
+        {
+          "title": [
+            "السلوك القابل للملاحظة",
+            "Observable practice"
+          ],
+          "text": [
+            "صغ سؤالاً محدداً وحدد جواباً محتملاً ودليلًا قد يعارضه قبل بدء البحث.",
+            "Form a specific question and identify a possible answer and contrary evidence before research."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Virtue Epistemology",
+          "url": "https://plato.stanford.edu/entries/epistemology-virtue/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Epistemology",
+          "url": "https://plato.stanford.edu/entries/epistemology/"
+        }
+      ],
+      "full": "value-curiosity.html"
+    },
+    "enrichment_status": "concept-reviewed-v1"
+  },
+  "value-creativity.html": {
+    "id": "value-creativity.html",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "title": "الإبداع · Creativity",
+    "review_status": "conceptual-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "Scholarly overview": 1,
+      "Institutional overview": 1
+    },
+    "internal_connections": 6,
+    "related": [
+      {
+        "id": "values.html",
+        "title": "شجرة القيم الحيّة · Living Values",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "praxis-kaizen.html",
+        "title": "كايزن · Kaizen",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-pdca.html",
+        "title": "بي دي سي إيه — خطط، نفّذ، تحقق، صحح · PDCA",
+        "relationship": "methodological"
+      },
+      {
+        "id": "value-curiosity.html",
+        "title": "الفضول · Curiosity",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-beauty.html",
+        "title": "الجمال · Beauty",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-hope.html",
+        "title": "الأمل · Hope",
+        "relationship": "value-tension-or-support"
+      }
+    ],
+    "lki": "FV19",
+    "cluster": "FM09",
+    "epistemic_scope": "Normative conceptual review; no empirical outcome or universal ranking implied.",
+    "preview": {
+      "status": "concept-reading",
+      "updated": "2026-12-18",
+      "titles": [
+        "الإبداع",
+        "Creativity"
+      ],
+      "sections": [
+        {
+          "title": [
+            "التعريف",
+            "Definition"
+          ],
+          "text": [
+            "الإبداع ابتكار بدائل أو طرق فهم جديدة ذات قيمة محتملة؛ الجِدة وحدها ليست كافية.",
+            "Creativity means generating new alternatives or insights with potential value; novelty alone is not enough."
+          ]
+        },
+        {
+          "title": [
+            "الجذور المرجعية",
+            "Reference context"
+          ],
+          "text": [
+            "تبحث فلسفة الإبداع في الشخص والعملية والنتاج، وتؤكد اليونسكو دور التنوع الثقافي في إتاحة أشكال متعددة للتعبير.",
+            "Philosophy of creativity examines person, process and product; UNESCO highlights diverse forms of cultural expression."
+          ]
+        },
+        {
+          "title": [
+            "السلوك القابل للملاحظة",
+            "Observable practice"
+          ],
+          "text": [
+            "ولّد بدائل مختلفة، ثم اختبرها بمعيار واضح واحترم مصدر الأفكار والصور.",
+            "Generate distinct alternatives, test them by clear criteria and respect attribution for ideas and images."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Creativity",
+          "url": "https://plato.stanford.edu/entries/creativity/"
+        },
+        {
+          "label": "UNESCO — Diversity of Cultural Expression",
+          "url": "https://www.unesco.org/en/diversity-cultural-expression"
+        }
+      ],
+      "full": "value-creativity.html"
+    },
+    "enrichment_status": "concept-reviewed-v1"
+  },
+  "value-precision.html": {
+    "id": "value-precision.html",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "title": "الدقة · Precision",
+    "review_status": "conceptual-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "Scholarly overview": 1,
+      "Professional guide": 1
+    },
+    "internal_connections": 6,
+    "related": [
+      {
+        "id": "values.html",
+        "title": "شجرة القيم الحيّة · Living Values",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "praxis-five-s.html",
+        "title": "فايف إس — 5S · 5S",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-pdca.html",
+        "title": "بي دي سي إيه — خطط، نفّذ، تحقق، صحح · PDCA",
+        "relationship": "methodological"
+      },
+      {
+        "id": "value-truth.html",
+        "title": "الحقيقة · Truth",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-wisdom.html",
+        "title": "الحكمة · Wisdom",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-integrity.html",
+        "title": "الأمانة · Integrity",
+        "relationship": "value-tension-or-support"
+      }
+    ],
+    "lki": "FV20",
+    "cluster": "FM09",
+    "epistemic_scope": "Normative conceptual review; no empirical outcome or universal ranking implied.",
+    "preview": {
+      "status": "concept-reading",
+      "updated": "2026-12-18",
+      "titles": [
+        "الدقة",
+        "Precision"
+      ],
+      "sections": [
+        {
+          "title": [
+            "التعريف",
+            "Definition"
+          ],
+          "text": [
+            "الدقة تحديد المقصود والقياس والمدى ومقدار عدم اليقين. الأرقام الكثيرة لا تزيد الموثوقية تلقائياً.",
+            "Precision defines terms, measures, scope and uncertainty. Extra digits do not automatically improve reliability."
+          ]
+        },
+        {
+          "title": [
+            "الجذور المرجعية",
+            "Reference context"
+          ],
+          "text": [
+            "تتناول نظرية المعرفة التبرير، وتوضح أدوات تحسين الجودة ضرورة اختيار بيانات مرتبطة بهدف التجربة. الدقة غير الصدق وحده.",
+            "Epistemology addresses justification; quality-improvement tools require data relevant to the test's purpose. Precision is not truth by itself."
+          ]
+        },
+        {
+          "title": [
+            "السلوك القابل للملاحظة",
+            "Observable practice"
+          ],
+          "text": [
+            "سجل تعريف المقياس ووحدته وتاريخه ومصدره، وبيّن الحالات التي لا نملك لها بيانات.",
+            "Record a metric's definition, unit, date and source, and disclose missing data."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Epistemology",
+          "url": "https://plato.stanford.edu/entries/epistemology/"
+        },
+        {
+          "label": "ASQ — Plan-Do-Check-Act",
+          "url": "https://asq.org/quality-resources/pdca-cycle/"
+        }
+      ],
+      "full": "value-precision.html"
+    },
+    "enrichment_status": "concept-reviewed-v1"
+  },
+  "value-care.html": {
+    "id": "value-care.html",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "title": "الرعاية · Care",
+    "review_status": "conceptual-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "Institutional principles": 1,
+      "Normative primary document": 1
+    },
+    "internal_connections": 6,
+    "related": [
+      {
+        "id": "values.html",
+        "title": "شجرة القيم الحيّة · Living Values",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "praxis-five-s.html",
+        "title": "فايف إس — 5S · 5S",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-kaizen.html",
+        "title": "كايزن · Kaizen",
+        "relationship": "methodological"
+      },
+      {
+        "id": "value-compassion.html",
+        "title": "الرحمة · Compassion",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-sustainability.html",
+        "title": "الاستدامة · Sustainability",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-repair.html",
+        "title": "الإصلاح · Repair",
+        "relationship": "value-tension-or-support"
+      }
+    ],
+    "lki": "FV21",
+    "cluster": "FM09",
+    "epistemic_scope": "Normative conceptual review; no empirical outcome or universal ranking implied.",
+    "preview": {
+      "status": "concept-reading",
+      "updated": "2026-12-18",
+      "titles": [
+        "الرعاية",
+        "Care"
+      ],
+      "sections": [
+        {
+          "title": [
+            "التعريف",
+            "Definition"
+          ],
+          "text": [
+            "الرعاية ممارسة الانتباه المستمر إلى احتياجات البشر والكائنات والمكان، لا مبادرة عابرة فقط.",
+            "Care sustains attention to the needs of people, other beings and places, beyond isolated gestures."
+          ]
+        },
+        {
+          "title": [
+            "الجذور المرجعية",
+            "Reference context"
+          ],
+          "text": [
+            "يضع العمل الإنساني تخفيف المعاناة في مركزه، وتربط أجندة 2030 رفاه البشر بحماية الموارد والأنظمة البيئية.",
+            "Humanitarian principles center relief of suffering; Agenda 2030 connects human well-being with resource and ecosystem protection."
+          ]
+        },
+        {
+          "title": [
+            "السلوك القابل للملاحظة",
+            "Observable practice"
+          ],
+          "text": [
+            "احفظ خطة متابعة واقعية، واطلب موافقة المعني وأحترم حدود مقدم الرعاية.",
+            "Maintain a realistic follow-up plan, seek consent and respect the caregiver's limits."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "ICRC — Fundamental Principles",
+          "url": "https://www.icrc.org/en/fundamental-principles"
+        },
+        {
+          "label": "United Nations — 2030 Agenda for Sustainable Development",
+          "url": "https://sdgs.un.org/2030agenda"
+        }
+      ],
+      "full": "value-care.html"
+    },
+    "enrichment_status": "concept-reviewed-v1"
+  },
+  "value-sustainability.html": {
+    "id": "value-sustainability.html",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "title": "الاستدامة · Sustainability",
+    "review_status": "conceptual-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "Normative primary document": 1,
+      "Professional guide": 1
+    },
+    "internal_connections": 5,
+    "related": [
+      {
+        "id": "values.html",
+        "title": "شجرة القيم الحيّة · Living Values",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "praxis-mottainai.html",
+        "title": "موتّاي ناي · Mottainai",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-five-s.html",
+        "title": "فايف إس — 5S · 5S",
+        "relationship": "methodological"
+      },
+      {
+        "id": "value-care.html",
+        "title": "الرعاية · Care",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-responsibility.html",
+        "title": "المسؤولية · Responsibility",
+        "relationship": "value-tension-or-support"
+      }
+    ],
+    "lki": "FV22",
+    "cluster": "FM09",
+    "epistemic_scope": "Normative conceptual review; no empirical outcome or universal ranking implied.",
+    "preview": {
+      "status": "concept-reading",
+      "updated": "2026-12-18",
+      "titles": [
+        "الاستدامة",
+        "Sustainability"
+      ],
+      "sections": [
+        {
+          "title": [
+            "التعريف",
+            "Definition"
+          ],
+          "text": [
+            "الاستدامة صيانة قدرة الأنظمة الطبيعية والاجتماعية على تلبية الحاجات عبر الزمن مع الانتباه إلى توزيع الأعباء.",
+            "Sustainability preserves the capacity of natural and social systems to meet needs over time, including who bears costs."
+          ]
+        },
+        {
+          "title": [
+            "الجذور المرجعية",
+            "Reference context"
+          ],
+          "text": [
+            "تجمع أجندة 2030 بين الأبعاد الاجتماعية والاقتصادية والبيئية، ويستهدف الهدف 12 أنماط إنتاج واستهلاك مسؤولة.",
+            "Agenda 2030 integrates social, economic and environmental dimensions; Goal 12 addresses responsible production and consumption."
+          ]
+        },
+        {
+          "title": [
+            "السلوك القابل للملاحظة",
+            "Observable practice"
+          ],
+          "text": [
+            "قلّل الهدر من المصدر، ثم أعد الاستخدام أو الإصلاح عندما يكون آمناً، وقارن الأثر الكلي لا شعاراً واحداً.",
+            "Prevent waste first, then reuse or repair where safe; consider overall impact rather than one label."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "United Nations — 2030 Agenda for Sustainable Development",
+          "url": "https://sdgs.un.org/2030agenda"
+        },
+        {
+          "label": "ASQ — Plan-Do-Check-Act",
+          "url": "https://asq.org/quality-resources/pdca-cycle/"
+        }
+      ],
+      "full": "value-sustainability.html"
+    },
+    "enrichment_status": "concept-reviewed-v1"
+  },
+  "value-beauty.html": {
+    "id": "value-beauty.html",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "title": "الجمال · Beauty",
+    "review_status": "conceptual-source-review",
+    "confidence": "B",
+    "external_sources": 3,
+    "source_class_suggestions": {
+      "Scholarly overview": 2,
+      "Institutional overview": 1
+    },
+    "internal_connections": 6,
+    "related": [
+      {
+        "id": "values.html",
+        "title": "شجرة القيم الحيّة · Living Values",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "praxis-wabi-sabi.html",
+        "title": "وابي-سابي · Wabi-sabi",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-kintsugi.html",
+        "title": "كينتسوغي · Kintsugi",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-feng-shui.html",
+        "title": "فنغ شوي · Feng Shui",
+        "relationship": "methodological"
+      },
+      {
+        "id": "value-creativity.html",
+        "title": "الإبداع · Creativity",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-truth.html",
+        "title": "الحقيقة · Truth",
+        "relationship": "value-tension-or-support"
+      }
+    ],
+    "lki": "FV23",
+    "cluster": "FM09",
+    "epistemic_scope": "Normative conceptual review; no empirical outcome or universal ranking implied.",
+    "preview": {
+      "status": "concept-reading",
+      "updated": "2026-12-18",
+      "titles": [
+        "الجمال",
+        "Beauty"
+      ],
+      "sections": [
+        {
+          "title": [
+            "التعريف",
+            "Definition"
+          ],
+          "text": [
+            "الجمال مجال خبرة وتقييم يشمل الشكل والتناسق والأثر والمعنى، وتختلف فيه الأذواق والتقاليد.",
+            "Beauty is a field of experience and judgment embracing form, harmony, effect and meaning, with diverse tastes and traditions."
+          ]
+        },
+        {
+          "title": [
+            "الجذور المرجعية",
+            "Reference context"
+          ],
+          "text": [
+            "تناقش فلسفة الجمال الموضوعية والذاتية والحكم الجمالي؛ وتُظهر الجماليات اليابانية مفاهيم مختلفة مثل الوابي والسابي.",
+            "Philosophy of beauty debates objectivity, subjectivity and aesthetic judgment; Japanese aesthetics offers distinct ideas such as wabi and sabi."
+          ]
+        },
+        {
+          "title": [
+            "السلوك القابل للملاحظة",
+            "Observable practice"
+          ],
+          "text": [
+            "راعِ التباين والقراءة والوظيفة قبل الزخرفة، واحفظ تنوع الأساليب الفنية دون ادعاء معيار عالمي واحد.",
+            "Consider contrast, readability and purpose before ornament; preserve artistic variety rather than insist on one universal standard."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Beauty",
+          "url": "https://plato.stanford.edu/entries/beauty/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Japanese Aesthetics",
+          "url": "https://plato.stanford.edu/entries/japanese-aesthetics/"
+        },
+        {
+          "label": "UNESCO — Diversity of Cultural Expression",
+          "url": "https://www.unesco.org/en/diversity-cultural-expression"
+        }
+      ],
+      "full": "value-beauty.html"
+    },
+    "enrichment_status": "concept-reviewed-v1"
+  },
+  "value-hope.html": {
+    "id": "value-hope.html",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "title": "الأمل · Hope",
+    "review_status": "conceptual-source-review",
+    "confidence": "B",
+    "external_sources": 2,
+    "source_class_suggestions": {
+      "Scholarly overview": 2
+    },
+    "internal_connections": 7,
+    "related": [
+      {
+        "id": "values.html",
+        "title": "شجرة القيم الحيّة · Living Values",
+        "relationship": "cluster-parent"
+      },
+      {
+        "id": "praxis-kaizen.html",
+        "title": "كايزن · Kaizen",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-ikigai.html",
+        "title": "إيكيغاي · Ikigai",
+        "relationship": "methodological"
+      },
+      {
+        "id": "praxis-stoic-practice.html",
+        "title": "الممارسة الرواقية · Stoic Practice",
+        "relationship": "methodological"
+      },
+      {
+        "id": "value-courage.html",
+        "title": "الشجاعة · Courage",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-repair.html",
+        "title": "الإصلاح · Repair",
+        "relationship": "value-tension-or-support"
+      },
+      {
+        "id": "value-creativity.html",
+        "title": "الإبداع · Creativity",
+        "relationship": "value-tension-or-support"
+      }
+    ],
+    "lki": "FV24",
+    "cluster": "FM09",
+    "epistemic_scope": "Normative conceptual review; no empirical outcome or universal ranking implied.",
+    "preview": {
+      "status": "concept-reading",
+      "updated": "2026-12-18",
+      "titles": [
+        "الأمل",
+        "Hope"
+      ],
+      "sections": [
+        {
+          "title": [
+            "التعريف",
+            "Definition"
+          ],
+          "text": [
+            "الأمل توجه نحو مستقبل ممكن ومرغوب، يقبل عدم اليقين ويترك مجالاً للفعل دون وعد بالنتيجة.",
+            "Hope is orientation toward a desirable possible future, accepting uncertainty and allowing action without guaranteeing outcomes."
+          ]
+        },
+        {
+          "title": [
+            "الجذور المرجعية",
+            "Reference context"
+          ],
+          "text": [
+            "تختلف التقاليد الفلسفية في الأمل؛ تناول بعض المفكرين دوره في الدافعية، وحذر آخرون من التعلق بنتائج غير مضمونة.",
+            "Philosophical traditions differ about hope: some stress its motivational role, others caution against attachment to uncertain outcomes."
+          ]
+        },
+        {
+          "title": [
+            "السلوك القابل للملاحظة",
+            "Observable practice"
+          ],
+          "text": [
+            "حدد خطوة صغيرة واقعية وخطة بديلة، واحتفظ بتوقعات قابلة للتعديل عند ظهور معلومات جديدة.",
+            "Identify a small achievable step and a fallback; revise expectations as information changes."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Hope",
+          "url": "https://plato.stanford.edu/entries/hope/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy — Virtue Ethics",
+          "url": "https://plato.stanford.edu/entries/ethics-virtue/"
+        }
+      ],
+      "full": "value-hope.html"
+    },
+    "enrichment_status": "concept-reviewed-v1"
+  },
+  "values.html": {
+    "id": "values.html",
+    "title": "شجرة القيم الحيّة · Living Values",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "conceptual-index-v1",
+    "confidence": "B",
+    "external_sources": 0,
+    "source_class_suggestions": {},
+    "internal_connections": 24,
+    "related": [
+      {
+        "id": "value-dignity.html",
+        "title": "الكرامة · Dignity",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "value-truth.html",
+        "title": "الحقيقة · Truth",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "value-compassion.html",
+        "title": "الرحمة · Compassion",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "value-justice.html",
+        "title": "العدل · Justice",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "value-freedom.html",
+        "title": "الحرية · Freedom",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "value-responsibility.html",
+        "title": "المسؤولية · Responsibility",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "value-courage.html",
+        "title": "الشجاعة · Courage",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "value-wisdom.html",
+        "title": "الحكمة · Wisdom",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "value-integrity.html",
+        "title": "الأمانة · Integrity",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "value-humility.html",
+        "title": "التواضع · Humility",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "value-solidarity.html",
+        "title": "التضامن · Solidarity",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "value-hospitality.html",
+        "title": "الضيافة · Hospitality",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "value-beneficence.html",
+        "title": "الإحسان · Beneficence",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "value-loyalty.html",
+        "title": "الوفاء · Loyalty",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "value-tolerance.html",
+        "title": "التسامح · Tolerance",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "value-peace.html",
+        "title": "السلام · Peace",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "value-repair.html",
+        "title": "الإصلاح · Repair",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "value-curiosity.html",
+        "title": "الفضول · Curiosity",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "value-creativity.html",
+        "title": "الإبداع · Creativity",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "value-precision.html",
+        "title": "الدقة · Precision",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "value-care.html",
+        "title": "الرعاية · Care",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "value-sustainability.html",
+        "title": "الاستدامة · Sustainability",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "value-beauty.html",
+        "title": "الجمال · Beauty",
+        "relationship": "cluster-child"
+      },
+      {
+        "id": "value-hope.html",
+        "title": "الأمل · Hope",
+        "relationship": "cluster-child"
+      }
+    ],
+    "lki": "FM09",
+    "cluster": "FM09",
+    "epistemic_scope": "Comparative normative framework; not a rating system."
   }
 }

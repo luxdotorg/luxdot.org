@@ -4307,6 +4307,328 @@
   "praxis-reiki.html": [],
   "praxis-pyramid-power.html": [],
   "praxis-sacred-geometry.html": [],
-  "praxis-pdca.html": [],
-  "praxis-kanban.html": []
+  "praxis-pdca.html": [
+    {
+      "url": "https://asq.org/quality-resources/pdca-cycle/",
+      "class_suggestion": "Professional guide"
+    },
+    {
+      "url": "https://deming.org/explore/pdsa/",
+      "class_suggestion": "Institutional historical account"
+    },
+    {
+      "url": "https://asq.org/quality-resources/continuous-improvement/",
+      "class_suggestion": "Professional guide"
+    },
+    {
+      "url": "https://www.ihi.org/library/model-for-improvement",
+      "class_suggestion": "Institutional methodology"
+    },
+    {
+      "url": "https://www.ihi.org/library/model-for-improvement/testing-changes",
+      "class_suggestion": "Institutional methodology"
+    },
+    {
+      "url": "https://www.ihi.org/library/tools/plan-do-study-act-pdsa-worksheet",
+      "class_suggestion": "Institutional worksheet"
+    },
+    {
+      "url": "https://www.ihi.org/library/model-for-improvement/spreading-changes",
+      "class_suggestion": "Institutional methodology"
+    }
+  ],
+  "praxis-kanban.html": [
+    {
+      "url": "https://global.toyota/en/company/vision-and-philosophy/production-system/",
+      "class_suggestion": "Institutional description"
+    },
+    {
+      "url": "https://www.lean.org/lexicon-terms/kanban/",
+      "class_suggestion": "Professional lexicon"
+    },
+    {
+      "url": "https://www.lean.org/lexicon-terms/pull-production/",
+      "class_suggestion": "Professional lexicon"
+    },
+    {
+      "url": "https://kanbanguides.org/the-kanban-guide/",
+      "class_suggestion": "Method guide"
+    },
+    {
+      "url": "https://www.lean.org/the-lean-post/articles/lean-at-heart-kanban/",
+      "class_suggestion": "Professional explanation"
+    },
+    {
+      "url": "https://asq.org/quality-resources/continuous-improvement/",
+      "class_suggestion": "Professional guide"
+    },
+    {
+      "url": "https://global.toyota/en/company/plant-tours/",
+      "class_suggestion": "Institutional visual resource"
+    }
+  ],
+  "value-dignity.html": [
+    {
+      "url": "https://www.un.org/about-us/universal-declaration-of-human-rights",
+      "class_suggestion": "Normative primary document"
+    },
+    {
+      "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
+      "class_suggestion": "Normative primary document"
+    }
+  ],
+  "value-truth.html": [
+    {
+      "url": "https://plato.stanford.edu/entries/epistemology/",
+      "class_suggestion": "Scholarly overview"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/epistemology-virtue/",
+      "class_suggestion": "Scholarly overview"
+    },
+    {
+      "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
+      "class_suggestion": "Normative primary document"
+    }
+  ],
+  "value-compassion.html": [
+    {
+      "url": "https://www.icrc.org/en/fundamental-principles",
+      "class_suggestion": "Institutional principles"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/ethics-virtue/",
+      "class_suggestion": "Scholarly overview"
+    }
+  ],
+  "value-justice.html": [
+    {
+      "url": "https://plato.stanford.edu/entries/justice/",
+      "class_suggestion": "Scholarly overview"
+    },
+    {
+      "url": "https://www.un.org/about-us/universal-declaration-of-human-rights",
+      "class_suggestion": "Normative primary document"
+    },
+    {
+      "url": "https://sdgs.un.org/2030agenda",
+      "class_suggestion": "Normative primary document"
+    }
+  ],
+  "value-freedom.html": [
+    {
+      "url": "https://www.un.org/about-us/universal-declaration-of-human-rights",
+      "class_suggestion": "Normative primary document"
+    },
+    {
+      "url": "https://www.unesco.org/en/legal-affairs/declaration-principles-tolerance",
+      "class_suggestion": "Normative primary document"
+    }
+  ],
+  "value-responsibility.html": [
+    {
+      "url": "https://plato.stanford.edu/entries/moral-responsibility/",
+      "class_suggestion": "Scholarly overview"
+    },
+    {
+      "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
+      "class_suggestion": "Normative primary document"
+    }
+  ],
+  "value-courage.html": [
+    {
+      "url": "https://plato.stanford.edu/entries/ethics-virtue/",
+      "class_suggestion": "Scholarly overview"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/epistemology-virtue/",
+      "class_suggestion": "Scholarly overview"
+    }
+  ],
+  "value-wisdom.html": [
+    {
+      "url": "https://plato.stanford.edu/entries/ethics-virtue/",
+      "class_suggestion": "Scholarly overview"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/epistemology/",
+      "class_suggestion": "Scholarly overview"
+    }
+  ],
+  "value-integrity.html": [
+    {
+      "url": "https://plato.stanford.edu/entries/integrity/",
+      "class_suggestion": "Scholarly overview"
+    },
+    {
+      "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
+      "class_suggestion": "Normative primary document"
+    }
+  ],
+  "value-humility.html": [
+    {
+      "url": "https://plato.stanford.edu/entries/epistemology-virtue/",
+      "class_suggestion": "Scholarly overview"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/epistemology/",
+      "class_suggestion": "Scholarly overview"
+    }
+  ],
+  "value-solidarity.html": [
+    {
+      "url": "https://www.icrc.org/en/fundamental-principles",
+      "class_suggestion": "Institutional principles"
+    },
+    {
+      "url": "https://sdgs.un.org/2030agenda",
+      "class_suggestion": "Normative primary document"
+    }
+  ],
+  "value-hospitality.html": [
+    {
+      "url": "https://www.unesco.org/en/legal-affairs/declaration-principles-tolerance",
+      "class_suggestion": "Normative primary document"
+    },
+    {
+      "url": "https://www.unesco.org/interculturaldialogue/en/concept-glossary",
+      "class_suggestion": "Institutional glossary"
+    },
+    {
+      "url": "https://www.un.org/about-us/universal-declaration-of-human-rights",
+      "class_suggestion": "Normative primary document"
+    }
+  ],
+  "value-beneficence.html": [
+    {
+      "url": "https://plato.stanford.edu/entries/ethics-virtue/",
+      "class_suggestion": "Scholarly overview"
+    },
+    {
+      "url": "https://www.icrc.org/en/fundamental-principles",
+      "class_suggestion": "Institutional principles"
+    }
+  ],
+  "value-loyalty.html": [
+    {
+      "url": "https://plato.stanford.edu/entries/loyalty/",
+      "class_suggestion": "Scholarly overview"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/integrity/",
+      "class_suggestion": "Scholarly overview"
+    }
+  ],
+  "value-tolerance.html": [
+    {
+      "url": "https://www.unesco.org/en/legal-affairs/declaration-principles-tolerance",
+      "class_suggestion": "Normative primary document"
+    },
+    {
+      "url": "https://www.un.org/about-us/universal-declaration-of-human-rights",
+      "class_suggestion": "Normative primary document"
+    },
+    {
+      "url": "https://www.unesco.org/interculturaldialogue/en/concept-glossary",
+      "class_suggestion": "Institutional glossary"
+    }
+  ],
+  "value-peace.html": [
+    {
+      "url": "https://sdgs.un.org/2030agenda",
+      "class_suggestion": "Normative primary document"
+    },
+    {
+      "url": "https://www.icrc.org/en/fundamental-principles",
+      "class_suggestion": "Institutional principles"
+    },
+    {
+      "url": "https://www.unesco.org/en/legal-affairs/declaration-principles-tolerance",
+      "class_suggestion": "Normative primary document"
+    }
+  ],
+  "value-repair.html": [
+    {
+      "url": "https://plato.stanford.edu/entries/justice/",
+      "class_suggestion": "Scholarly overview"
+    },
+    {
+      "url": "https://asq.org/quality-resources/pdca-cycle/",
+      "class_suggestion": "Professional guide"
+    }
+  ],
+  "value-curiosity.html": [
+    {
+      "url": "https://plato.stanford.edu/entries/epistemology-virtue/",
+      "class_suggestion": "Scholarly overview"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/epistemology/",
+      "class_suggestion": "Scholarly overview"
+    }
+  ],
+  "value-creativity.html": [
+    {
+      "url": "https://plato.stanford.edu/entries/creativity/",
+      "class_suggestion": "Scholarly overview"
+    },
+    {
+      "url": "https://www.unesco.org/en/diversity-cultural-expression",
+      "class_suggestion": "Institutional overview"
+    }
+  ],
+  "value-precision.html": [
+    {
+      "url": "https://plato.stanford.edu/entries/epistemology/",
+      "class_suggestion": "Scholarly overview"
+    },
+    {
+      "url": "https://asq.org/quality-resources/pdca-cycle/",
+      "class_suggestion": "Professional guide"
+    }
+  ],
+  "value-care.html": [
+    {
+      "url": "https://www.icrc.org/en/fundamental-principles",
+      "class_suggestion": "Institutional principles"
+    },
+    {
+      "url": "https://sdgs.un.org/2030agenda",
+      "class_suggestion": "Normative primary document"
+    }
+  ],
+  "value-sustainability.html": [
+    {
+      "url": "https://sdgs.un.org/2030agenda",
+      "class_suggestion": "Normative primary document"
+    },
+    {
+      "url": "https://asq.org/quality-resources/pdca-cycle/",
+      "class_suggestion": "Professional guide"
+    }
+  ],
+  "value-beauty.html": [
+    {
+      "url": "https://plato.stanford.edu/entries/beauty/",
+      "class_suggestion": "Scholarly overview"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/japanese-aesthetics/",
+      "class_suggestion": "Scholarly overview"
+    },
+    {
+      "url": "https://www.unesco.org/en/diversity-cultural-expression",
+      "class_suggestion": "Institutional overview"
+    }
+  ],
+  "value-hope.html": [
+    {
+      "url": "https://plato.stanford.edu/entries/hope/",
+      "class_suggestion": "Scholarly overview"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/ethics-virtue/",
+      "class_suggestion": "Scholarly overview"
+    }
+  ]
 }

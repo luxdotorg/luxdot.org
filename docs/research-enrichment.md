@@ -13,3 +13,12 @@ GI01 (Socotra), second expanded-v1: source-checked geography, historical biodive
 
 ## Praxis editorial queue: 2026-12-18
 The 31 existing practice cartouches now have stable codes and independent URLs. Publish Kaizen, 5S and Feng Shui first as expanded bilingual studies; other pages are labelled foundational and require independent source-review, evidence/claim separation, contextual media and a new reading brief. Priority next: PDCA and Kanban; follow with craft/cultural practices, religious/contemplative practices, and extraordinary claims with domain-appropriate sources. Previously approved cross-domain research queue (Nikola Tesla, Karahan Tepe, Rapa Nui and Agartha) remains open. No automatic publication of unverified claims as facts.
+
+## Kaizen / 5S editorial cycle — 2026-12-18
+- Sort: separate verified, pending, normative, and empirical claims. Preserve original notes and uncertainties; never erase source history.
+- Set in order: stable LKI, canonical URLs, preview/full parity, source register, explicit queue (data/editorial-queue.json).
+- Shine: remove duplicate or irrelevant material; check source relevance, licenses, bidi text, accessibility, link targets and regression tests.
+- Standardize: one editorial checklist and consistent review statuses; first value conceptual reviews explicitly differ from full practice expansions.
+- Sustain: source-review batches, compare counts against the actual index, log corrective changes, run checks before publication. Use PDCA to plan a small change, test, study both benefits and failures, adopt/adapt/undo. Kanban is a proposed work-in-progress constraint: at most two substantial dossiers in review at once; no actual cycle-time or field outcome measurements yet.
+
+SM04 PDCA and SM05 Kanban join SM01–03 as expanded source-reviewed methods; 26 are foundational and queued. FM09 now has 24 first conceptual revisions FV01–FV24; deeper cross-cultural and media research is still queued. If the evidence is conceptual or normative, do not report empirical outcomes. No claim that all research is complete.
