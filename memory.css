@@ -58,17 +58,39 @@
 .time-row>.tragedy-mark,.time-row>.chemical-mark,.node-panel>.tragedy-mark,.node-panel>.chemical-mark,.map-card>.tragedy-mark,.map-card>.chemical-mark{display:none!important}
 .node-panel .sls-memory-cartouche,.map-card .sls-memory-cartouche{top:12px}
 @media(max-width:560px){.time-row{padding-top:40px!important}.sls-memory-cartouche{inset-inline-end:9px}.sls-symbol{width:20px;height:20px;font-size:14px}}
-.living-mind{position:relative;min-height:690px;border:1px solid rgba(99,255,155,.16);border-radius:28px;overflow:hidden;background:radial-gradient(circle at 50% 45%,rgba(32,104,62,.13),transparent 42%),#020604}.mind-symbolism{position:absolute;z-index:8;top:14px;left:50%;transform:translateX(-50%);width:min(760px,calc(100% - 34px));padding:10px 13px;border:1px solid rgba(210,177,91,.25);border-radius:14px;background:rgba(2,7,4,.78);text-align:center}.mind-symbolism b{display:block;color:#edd47e;font-size:10px}.mind-symbolism span{display:block;color:#9fb4a7;font-size:9px;line-height:1.7;margin-top:4px}.brain-map{position:absolute;inset:58px 1% 22px;width:98%;height:calc(100% - 80px)}.brain-outline{fill:rgba(9,30,17,.55);stroke:rgba(126,250,166,.32);stroke-width:2.2}.brain-midline{fill:none;stroke:rgba(210,177,91,.18);stroke-width:1.5;stroke-dasharray:5 7}.brain-zone{fill:rgba(99,255,155,.012);stroke:rgba(99,255,155,.10);stroke-dasharray:3 8}.brain-zone-label{fill:rgba(175,213,187,.42);font:800 13px Arial;text-anchor:middle}.brain-synapse,.brain-impulse{fill:none;stroke:rgba(114,180,136,.17);stroke-width:1.2}.brain-impulse{stroke:#63ff9b;stroke-width:2;stroke-dasharray:2 42;opacity:.26;animation:brainFlow 4.8s linear infinite}.brain-synapse.active{stroke:#63ff9b;stroke-width:2.4}@keyframes brainFlow{to{stroke-dashoffset:-88}}.brain-nodes{position:absolute;inset:58px 1% 22px}.brain-memory{position:absolute;transform:translate(-50%,-50%);border:0;background:transparent;color:#dcecdf;cursor:pointer}.neuron-core{display:block;width:10px;height:10px;border:1px solid #63ff9b;border-radius:50%;background:#07140c;box-shadow:0 0 8px rgba(99,255,155,.45);animation:neuronBeat 4.2s ease-in-out infinite;animation-delay:var(--delay)}.brain-memory.has-tragedy .neuron-core{border-color:#a94343}@keyframes neuronBeat{0%,88%,100%{transform:scale(.8);opacity:.5}92%{transform:scale(1.5);opacity:1}}.neuron-copy{position:absolute;display:none;min-width:180px;inset-inline-start:15px;top:-15px;padding:8px 9px;border:1px solid #31513a;border-radius:10px;background:rgba(2,8,5,.96);text-align:start;z-index:12}.neuron-copy b{display:block;font-size:10px}.neuron-copy small{font-size:8px;color:#86a08f}.brain-memory:hover .neuron-copy,.brain-memory:focus .neuron-copy,.brain-memory.active .neuron-copy{display:block}.brain-memory.related .neuron-core{background:#63ff9b}.brain-memory.dim{opacity:.15}.brain-legend{position:absolute;bottom:10px;inset-inline-start:14px;display:flex;gap:5px}.brain-legend span{font:800 7px Arial;color:#708779;border:1px solid rgba(99,255,155,.12);border-radius:999px;padding:4px 7px}@media(prefers-reduced-motion:reduce){.brain-impulse,.neuron-core{animation:none!important}}
-/* v4.12.0 · Living Memory / action-potential visual language */
-.brain-synapse{stroke:rgba(104,151,119,.16)!important;stroke-width:1.1!important}
-.brain-impulse{
- stroke:#b9ffd0!important;stroke-width:3!important;stroke-linecap:round!important;
- stroke-dasharray:5 195!important;opacity:.82!important;
- filter:drop-shadow(0 0 3px #63ff9b) drop-shadow(0 0 8px rgba(99,255,155,.72));
- animation:axonAction var(--axon-speed,2.5s) linear infinite!important;
- animation-delay:var(--axon-delay,0s)!important
-}
-.brain-impulse.cross{stroke:#f1d978!important;filter:drop-shadow(0 0 3px #d2b15b) drop-shadow(0 0 8px rgba(210,177,91,.62))}
-@keyframes axonAction{0%{stroke-dashoffset:205;opacity:.05}8%{opacity:.96}65%{opacity:.86}100%{stroke-dashoffset:0;opacity:.05}}
-.neuron-core:after{content:"";position:absolute;width:3px;height:3px;border-radius:50%;background:#e8fff0;box-shadow:0 0 7px #63ff9b;inset:50% auto auto 50%;transform:translate(-50%,-50%)}
-html[lang="ar"] .mind-symbolism,html[lang="ar"] .neuron-copy,html[lang="ar"] .memory-controls{font-family:"Noto Kufi Arabic",Tahoma,Arial,sans-serif!important}
+
+/* Living Memory — animated neural tissue, accessible memory selection. */
+.living-mind.neural-memory{position:relative;isolation:isolate;border:1px solid rgba(117,184,140,.25);border-radius:24px;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#102219 0%,#070d0a 65%,#030805 100%);box-shadow:0 12px 64px rgba(0,0,0,.24)}
+.neural-heading{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:24px 26px 8px}
+.neural-heading h2{color:#e4f2e7;font-size:clamp(17px,2.4vw,25px);font-weight:600;line-height:1.55;margin:0}
+.neural-heading p{margin:5px 0 0;color:#a7bba9;font-size:12px;line-height:1.9}
+.neural-motion{white-space:nowrap;min-height:42px;padding:9px 16px!important;background:#102019!important;border:1px solid #395c44!important;border-radius:999px!important;color:#cbe9d1!important;font:inherit;font-size:12px!important;cursor:pointer}
+.neural-motion:hover,.neural-motion:focus-visible{border-color:#90cfa6!important;background:#1a3525!important;outline-offset:3px}
+.neural-stage{position:relative;width:100%;aspect-ratio:1000/620;direction:ltr;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at center,rgba(29,66,45,.11),transparent 72%)}
+.neural-stage canvas,.neural-cells{position:absolute;inset:0;width:100%;height:100%}
+.neural-stage canvas{display:block;pointer-events:none}
+.neural-tissue{z-index:0}.neural-signals{z-index:1}.neural-cells{z-index:2;pointer-events:none}
+.neural-cell{position:absolute;display:grid;place-items:center;box-sizing:border-box;transform:translate(-50%,-50%);width:clamp(24px,3.8vw,42px);height:clamp(24px,3.8vw,42px);margin:0;padding:0!important;border:0!important;outline:0;background:transparent!important;box-shadow:none!important;border-radius:50%;cursor:pointer;pointer-events:auto;-webkit-tap-highlight-color:transparent}
+.neural-cell span{width:44%;height:44%;display:block;border-radius:44% 56% 65% 35%;background:#76b78c;box-shadow:0 0 14px #76b78c}
+.canvas-ready .neural-cell span{background:transparent;box-shadow:none}
+.neural-cell::after{content:"";position:absolute;inset:3px;border:1px solid transparent;border-radius:50%;pointer-events:none;transition:border-color .15s,box-shadow .15s}
+.neural-cell:hover,.neural-cell.is-focused,.neural-cell:focus-visible{z-index:4}
+.neural-cell:is(:hover,:focus-visible,.is-focused)::after{border-color:#d6ffdf;box-shadow:0 0 14px rgba(131,252,174,.6)}
+.neural-cell.is-related:not(.is-focused)::after{border-color:rgba(167,237,182,.42)}
+.neural-readout{position:relative;text-align:center;padding:11px 20px;min-height:58px;margin:-4px 24px 0;border:1px solid rgba(131,183,146,.16);border-radius:12px;background:rgba(15,35,23,.66);display:flex;flex-direction:column;justify-content:center;gap:4px;color:#d6ebda}
+.neural-readout strong{font-size:13px;font-weight:600;line-height:1.6}.neural-readout small{color:#a7bea9;font-size:11px;line-height:1.6}.neural-readout small:empty{display:none}
+.neural-footer{display:flex;align-items:flex-start;gap:16px;justify-content:space-between;padding:15px 26px 17px;font-size:11px;color:#a2b3a5;line-height:1.8}
+.neural-footer p{margin:0;max-width:65ch}
+.neural-key{display:flex;gap:16px;flex-shrink:0;flex-wrap:wrap}
+.neural-key span{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.neural-key i{display:inline-block;width:25px;height:2px;border-radius:99px;background:#a5ffd1;box-shadow:0 0 8px #64da9c}
+.neural-key .link-key{background:#a79662;box-shadow:none}
+.neural-directory{border-top:1px solid rgba(117,184,140,.17);padding:17px 26px 22px;background:#080e0b}
+.neural-directory summary{color:#d8e9dc;cursor:pointer;font-size:13px;line-height:1.8;padding:4px 0;min-height:30px}
+.neural-directory>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:7px;margin-top:12px}
+.neural-directory button{display:block;text-align:start;padding:12px!important;min-height:54px;background:#101b14!important;color:#d8eadc!important;border:1px solid #284634!important;border-radius:9px!important;cursor:pointer}
+.neural-directory button:hover,.neural-directory button:focus-visible{border-color:#83c998!important}
+.neural-directory b,.neural-directory small{display:block;line-height:1.6}.neural-directory b{font-size:12px}.neural-directory small{font-size:10px;color:#a7bea9;margin-top:4px}
+html[lang="ar"] .neural-memory,html[lang="ar"] .memory-controls{font-family:"Noto Kufi Arabic",Tahoma,Arial,sans-serif!important}
+@media(max-width:720px){.neural-heading{padding:18px 15px 8px;align-items:flex-start;flex-wrap:wrap}.neural-heading p{font-size:11px}.neural-footer{flex-direction:column;padding:14px 15px;gap:7px}.neural-readout{margin:0 12px}.neural-directory{padding:15px}.neural-directory>div{grid-template-columns:1fr}.neural-motion{min-height:44px}}
+@media(prefers-reduced-motion:reduce){.neural-cell::after{transition:none}}
