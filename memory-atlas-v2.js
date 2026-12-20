@@ -2,30 +2,30 @@
 'use strict';
 const IDX=window.LuxDotMemoryIndex,DB=window.LUXDOT_MEMORY_DB,V=document.getElementById('memoryView'),D=document.getElementById('nodeDialog'),main=document.querySelector('.memory-shell');
 if(!IDX||!DB||!V||!D||!main)return;
-const langs=Object.keys(IDX.labels),categories=['people','heritage','care','rights','local','knowledge','earth'],views=['brain','catalog','timeline','map','field','sources'];
+const langs=Object.keys(IDX.labels),categories=['people','heritage','care','rights','local','knowledge','earth','other'],views=['brain','catalog','timeline','map','field','sources'];
 const getLang=()=>{const l=String(window.LuxLang?.get?.()||new URLSearchParams(location.search).get('lang')||document.documentElement.lang||'ar').split('-')[0];return langs.includes(l)?l:'en'};
 let lang=getLang(),view=new URLSearchParams(location.search).get('view')||'brain',query='',category='all',refState='all',state='all',year='all',sort='newest',paused=null,dispose=()=>{},priorFocus=null,currentNode=null;
 if(!views.includes(view))view='brain';
 const t=k=>IDX.labels[lang][k]||IDX.labels.en[k]||k, esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const unique=[...new Map(DB.nodes.filter(n=>n&&typeof n.id==='string'&&IDX.records[n.id]).map(n=>[n.id,n])).values()];
+const unique=[...new Map(DB.nodes.filter(n=>n&&typeof n.id==='string'&&n.id).map(n=>[n.id,n])).values()];
 function httpUrl(value){try{const u=new URL(String(value));return ['https:','http:'].includes(u.protocol)&&!u.username&&!u.password?u:null}catch{return null}}
 function safeRefs(n){return [...new Map((Array.isArray(n.sources)?n.sources:[]).map(s=>httpUrl(s?.url)).filter(Boolean).map(u=>[u.href,u])).values()]}
 function mediaRefs(n){return [...new Map((Array.isArray(n.media)?n.media:[]).map(s=>httpUrl(s?.url)).filter(Boolean).map(u=>[u.href,u])).values()].filter(u=>!safeRefs(n).some(r=>r.href===u.href))}
 function route(path,params={}){try{const u=new URL(path,location.href);if(u.origin!==location.origin||!['https:','http:'].includes(u.protocol))return '';u.searchParams.set('lang',lang);Object.entries(params).forEach(([k,v])=>u.searchParams.set(k,String(v)));return u.pathname+u.search+u.hash}catch{return ''}}
-function record(n){const k=IDX.records[n.id];return {...n,title:k.titles[lang],summary:k.summaries[lang]||'',category:k.category,refs:safeRefs(n),status:['documented','documented-tradition','missing'].includes(n.status)?n.status:'other'}}
+function record(n){const k=IDX.records[n.id];return {...n,indexed:!!k,title:k?.titles?.[lang]||(lang==='ar'&&n.title?String(n.title):t('records')+' · '+n.id),summary:k?.summaries?.[lang]||'',category:k?.category||'other',refs:safeRefs(n),status:['documented','documented-tradition','missing'].includes(n.status)?n.status:'other'}}
 const statusKey=s=>s==='documented-tradition'?'tradition':s;
 const fmt=date=>{if(!date)return '—';try{const d=new Date(date+'T12:00:00Z');if(!Number.isFinite(d.getTime()))return '—';return new Intl.DateTimeFormat(lang,{year:'numeric',month:'short',day:'numeric',timeZone:'UTC'}).format(d)}catch{return date}};
 const num=n=>new Intl.NumberFormat(lang,{maximumFractionDigits:0}).format(n);
 const normalized=v=>String(v??'').normalize('NFKD').replace(/\p{M}/gu,'').replace(/[أإآ]/g,'ا').toLocaleLowerCase().trim();
 function filter(){const q=normalized(query).split(/\s+/).filter(Boolean);return unique.map(record).filter(n=>{
-  const meta=IDX.records[n.id],hay=normalized([n.title,n.summary,n.id,n.date,t(n.category),t(statusKey(n.status)),...Object.values(meta.titles),n.place].join(' '));
+  const meta=IDX.records[n.id],hay=normalized([n.title,n.summary,n.id,n.date,t(n.category),t(statusKey(n.status)),...Object.values(meta?.titles||{}),byId(n.id)?.title,n.place].join(' '));
   return (!q.length||q.every(x=>hay.includes(x)))&&(category==='all'||category===n.category)&&(refState==='all'||(refState==='withRefs'?n.refs.length>0:n.refs.length===0))&&(state==='all'||state===n.status)&&(year==='all'||String(n.date).slice(0,4)===year);
 }).sort((a,b)=>(sort==='oldest'?1:-1)*String(a.date).localeCompare(String(b.date))||a.id.localeCompare(b.id))}
 const byId=id=>unique.find(n=>n.id===id);
 const allRefs=()=>unique.reduce((n,x)=>n+safeRefs(x).length,0);
 const e=id=>document.getElementById(id);
 function opt(v,txt){return '<option value="'+esc(v)+'">'+esc(txt)+'</option>'}
-const categoryColor={people:'#c7b079',heritage:'#bda2df',care:'#7fcfa2',rights:'#d9a392',local:'#76c9cb',knowledge:'#8eb7f3',earth:'#a9c77a'};
+const categoryColor={people:'#c7b079',heritage:'#bda2df',care:'#7fcfa2',rights:'#d9a392',local:'#76c9cb',knowledge:'#8eb7f3',earth:'#a9c77a',other:'#c4c6bc'};
 function badge(n){return '<span class="lm-theme" style="--lm-theme:'+categoryColor[n.category]+'">'+esc(t(n.category))+'</span>'}
 function stats(){e('lmTotal').textContent=num(unique.length);e('lmRefs').textContent=num(allRefs());e('lmShown').textContent=num(filter().length)+' / '+num(unique.length)}
 function localize(){lang=getLang();main.lang=lang;main.querySelector('.memory-controls').setAttribute('aria-label',t('catalog'));V.setAttribute('aria-label',t('records'));main.dir=['ar','he','fa'].includes(lang)?'rtl':'ltr';main.querySelectorAll('[data-lm]').forEach(x=>{x.textContent=t(x.dataset.lm)});e('lmSearch').placeholder=t('searchHint');e('lmSearch').setAttribute('aria-label',t('search'));e('lmCategory').innerHTML=opt('all',t('all'))+categories.map(x=>opt(x,t(x))).join('');e('lmCategory').value=category;e('lmReference').innerHTML=['all','withRefs','withoutRefs'].map(x=>opt(x,t(x))).join('');e('lmReference').value=refState;e('lmState').innerHTML=opt('all',t('all'))+['documented','documented-tradition','missing','other'].map(x=>opt(x,t(statusKey(x)))).join('');e('lmState').value=state;e('lmYear').innerHTML=opt('all',t('all'))+[...new Set(unique.map(n=>String(n.date||'').slice(0,4)).filter(x=>/^\d{4}$/.test(x)))].sort().reverse().map(x=>opt(x,x)).join('');e('lmYear').value=year;e('lmSort').innerHTML=['newest','oldest'].map(x=>opt(x,t(x))).join('');e('lmSort').value=sort;e('lmVault').href=route('witness-vault.html',{mode:'create'});e('lmVault').setAttribute('target','_blank');e('lmVault').setAttribute('rel','noopener noreferrer');}
@@ -144,7 +144,7 @@ function neuralNetwork(stage,positions,links,labels){
 }
 
 function brain(nodes){
- const W=1000,H=620,groups=[['people','care'],['rights'],['local','heritage'],['knowledge','earth']],zones=[[285,190,152,108],[710,192,160,110],[285,415,150,100],[710,410,154,103]];
+ const W=1000,H=620,groups=[['people','care'],['rights'],['local','heritage'],['knowledge','earth','other']],zones=[[285,190,152,108],[710,192,160,110],[285,415,150,100],[710,410,154,103]];
  const positions={},marks={},links=[],sets=groups.map(g=>nodes.filter(n=>g.includes(n.category)));
  sets.forEach((g,i)=>{const [cx,cy,rx,ry]=zones[i];g.forEach((n,j)=>{const a=j*2.399963+(i%2?.35:0),r=Math.sqrt((j+.5)/g.length);positions[n.id]=[cx+Math.cos(a)*rx*r,cy+Math.sin(a)*ry*r];marks[n.id]={tragedy:false};if(j>0)links.push([g[j-1].id,n.id,'local'])})});
  const seen=new Set(links.map(x=>[x[0],x[1]].sort().join('|')));
@@ -160,7 +160,7 @@ function brain(nodes){
 function openNode(id,remember=true){
  const raw=byId(id);if(!raw)return;
  if(remember)priorFocus=document.activeElement;currentNode=id;const n=record(raw),page=n.page?route(n.page):'',refs=n.refs,media=mediaRefs(n);
- D.innerHTML='<article class="node-panel lm-dialog-panel" role="dialog" aria-modal="true" aria-labelledby="lmDialogTitle" tabindex="-1"><button class="closex" type="button" aria-label="'+esc(t('close'))+'">×</button>'+badge(n)+'<h2 id="lmDialogTitle">'+esc(n.title)+'</h2><div class="lm-card-meta"><span>'+esc(t('archiveDate')+': '+fmt(n.date))+'</span><span>'+esc(t(statusKey(n.status)))+'</span></div><p class="lm-note">'+esc(t('dateNote'))+'</p><p>'+esc(n.summary||t('summaryUnavailable'))+'</p><section class="lm-dialog-sources"><h3>'+esc(t('sources')+' · '+num(refs.length))+'</h3><p class="lm-note">'+esc(t('sourceNote'))+'</p>'+refs.map((u,i)=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(u.href)+'">'+esc(t('sources')+' '+num(i+1)+' · '+u.hostname)+' ↗</a>').join('')+(media.length?'<hr>'+media.map(u=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(u.href)+'">'+esc(u.hostname)+' ↗</a>').join(''):'')+'</section><div class="lm-dialog-actions">'+(page?'<a class="lm-action" href="'+esc(page)+'">'+esc(t('dossier'))+'</a>':'')+'<a class="lm-action" target="_blank" rel="noopener noreferrer" href="'+esc(route('witness-vault.html',{mode:'create',event_id:n.id}))+'">'+esc(t('create'))+'</a></div><p class="lm-note">'+esc(t('localNote'))+'</p></article>';
+ D.innerHTML='<article class="node-panel lm-dialog-panel" role="dialog" aria-modal="true" aria-labelledby="lmDialogTitle" tabindex="-1"><button class="closex" type="button" aria-label="'+esc(t('close'))+'">×</button>'+badge(n)+'<h2 id="lmDialogTitle">'+esc(n.title)+'</h2><div class="lm-card-meta"><span>'+esc(t('archiveDate')+': '+fmt(n.date))+'</span><span>'+esc(t(statusKey(n.status)))+'</span></div><p class="lm-note">'+esc(t('dateNote'))+'</p><p>'+esc(n.summary||(n.indexed?t('summaryUnavailable'):t('other')+' · '+t('sourceNote')))+'</p><section class="lm-dialog-sources"><h3>'+esc(t('sources')+' · '+num(refs.length))+'</h3><p class="lm-note">'+esc(t('sourceNote'))+'</p>'+refs.map((u,i)=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(u.href)+'">'+esc(t('sources')+' '+num(i+1)+' · '+u.hostname)+' ↗</a>').join('')+(media.length?'<hr>'+media.map(u=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(u.href)+'">'+esc(u.hostname)+' ↗</a>').join(''):'')+'</section><div class="lm-dialog-actions">'+(page?'<a class="lm-action" href="'+esc(page)+'">'+esc(t('dossier'))+'</a>':'')+'<a class="lm-action" target="_blank" rel="noopener noreferrer" href="'+esc(route('witness-vault.html',{mode:'create',event_id:n.id}))+'">'+esc(t('create'))+'</a></div><p class="lm-note">'+esc(t('localNote'))+'</p></article>';
  D.classList.add('on');D.setAttribute('aria-hidden','false');D.dir=main.dir;D.lang=lang;D.querySelector('.closex').addEventListener('click',close);D.querySelector('.node-panel').focus()
 }
 function close(){D.classList.remove('on');D.setAttribute('aria-hidden','true');D.replaceChildren();currentNode=null;if(priorFocus?.isConnected)priorFocus.focus();else e('lmSearch').focus()}
