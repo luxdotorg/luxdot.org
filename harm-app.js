@@ -4,7 +4,8 @@ const raw=window.LUXDOT_SUPABASE||{};
 const base=String(raw.url||'').trim().replace(/\/+$/,'').replace(/\/rest\/v1$/i,'');
 const key=String(raw.anonKey||'').trim();
 const ok=/^https:\/\/[^/]+\.supabase\.co$/i.test(base)&&!!key&&!key.includes('PASTE_');
-const headers=(extra={})=>({apikey:key,Authorization:'Bearer '+key,...extra});
+// Publishable API keys are not JWTs: anonymous requests use apikey only.
+const headers=(extra={})=>({apikey:key,...(key.startsWith('eyJ')?{Authorization:'Bearer '+key}:{}),...extra});
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const CAT=['waste','traffic','road','lighting','nature','accessibility','other'];
 const MIME=['image/jpeg','image/png','image/webp'];
