@@ -17,7 +17,7 @@ const lang=()=>new URLSearchParams(location.search).get('lang')||document.docume
 const preserve=e=>e.closest('main,article,.content,.page-content,[data-locale],code,pre,kbd,samp,[translate="no"],.notranslate,.native,.original-script,.transliteration,.formula') || /^(https?:|www\.|[\w.+-]+@)/i.test((e.nodeValue||'').trim());
 function translateExact(text,l){const d=L[l]||{},t=text.trim();if(d[t])return text.replace(t,d[t]);const m=t.match(/^(.*?)(?:\s*·\s*v[\d.]+)$/i);if(m&&d[m[1]])return text.replace(t,d[m[1]]);return text}
 function polish(){
- const l=lang();document.documentElement.lang=l;document.documentElement.dir=(l==='ar'||l==='he')?'rtl':'ltr';if(document.body)document.body.dir=document.documentElement.dir;
+ const l=lang();document.documentElement.lang=l;document.documentElement.dir=(['ar','he','fa'].includes(l))?'rtl':'ltr';if(document.body)document.body.dir=document.documentElement.dir;
  // Never rewrite editorial prose here. Only chrome outside content containers is eligible.
  const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){if(!n.nodeValue.trim()||preserve(n))continue;const x=translateExact(n.nodeValue,l);if(x!==n.nodeValue)n.nodeValue=x}
  document.querySelectorAll('header button,header a,nav button,nav a,[role="navigation"] [role="button"]').forEach(e=>{const ar=e.getAttribute('aria-label'),title=e.getAttribute('title');if(ar){const x=translateExact(ar,l);if(x!==ar)e.setAttribute('aria-label',x)}if(title){const x=translateExact(title,l);if(x!==title)e.setAttribute('title',x)}});
