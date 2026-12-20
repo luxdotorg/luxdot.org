@@ -114,3 +114,11 @@
   X-Frame-Options: DENY
   Cache-Control: no-store, max-age=0
   Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# Living Memory v2 atlas assets
+/memory-atlas-index-v2.js
+  Cache-Control: no-cache, must-revalidate
+/memory-atlas-v2.js
+  Cache-Control: no-cache, must-revalidate
+/memory-atlas-v2.css
+  Cache-Control: no-cache, must-revalidate
