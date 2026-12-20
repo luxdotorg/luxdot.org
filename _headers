@@ -94,3 +94,8 @@
   Cache-Control: no-cache, must-revalidate
 /data/kids-galaxy-atlas.json
   Cache-Control: no-cache, must-revalidate
+
+/pet-galaxy.js
+  Cache-Control: no-cache, must-revalidate
+/pet-galaxy.css
+  Cache-Control: no-cache, must-revalidate
