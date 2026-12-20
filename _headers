@@ -30,3 +30,10 @@
 /harm-map.html
   Content-Security-Policy: connect-src 'self' https://zcjzhiyogexmbcsgbcwk.supabase.co
   Cache-Control: no-cache, must-revalidate, max-age=0
+
+/site-shell.js
+  Cache-Control: no-cache, must-revalidate
+/luxdot-challenge.js
+  Cache-Control: no-cache, must-revalidate
+/luxdot-symbol-ui.js
+  Cache-Control: no-cache, must-revalidate

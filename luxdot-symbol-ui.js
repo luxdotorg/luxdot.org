@@ -1,7 +1,7 @@
 
 (()=>{
 'use strict';
-const BASE='assets/icons/luxdot-symbols/';
+const BASE='/assets/icons/luxdot-symbols/';
 const I={
  home:'home.svg',
  library:'library.svg',
@@ -31,9 +31,9 @@ const A={
  ar:{
   home:['الرئيسية','العودة إلى الصفحة الرئيسية'],library:['المكتبة','المكتبة والكتب'],
   faith:['التقاليد والأديان','التقاليد والأديان والمعتقدات'],memory:['الذاكرة','الذاكرة الحية'],
-  research:['الأبحاث الحية','البحث العلمي وسماء المعرفة'],signal:['الإشارة','المرصد والإشارة'],
+  research:['الأبحاث الحية','البحث العلمي وسماء المعرفة'],signal:['المرصد','مرصد لوكسدوت'],
   radio:['إذاعة نقطة نور','البث الصوتي من الشام'],tv:['نقطة نور المرئية','البث المرئي'],
-  media:['الإشارة','المرصد والإشارة والوسائط'],projects:['المشاريع','مشاريع LuxDot والبناء'],
+  media:['المرصد','مرصد لوكسدوت الإعلامي والمعرفي'],projects:['المشاريع والأنظمة','المشاريع والأنظمة'],
   engineering:['الهندسة','المشاريع والهندسة'],language:['اللغة','تغيير اللغة'],
   info:['التعريف','تعريف LuxDot'],correct:['تصحيح','تصحيح معلومة أو مصدر'],
   challenge:['اعتراض','اعتراض منهجي على استنتاج أو فرضية'],report:['تبليغ','إبلاغ عن خلل أو رابط أو مشكلة'],
@@ -44,9 +44,9 @@ const A={
  },
  en:{
   home:['Home','Home'],library:['Library','Library and books'],faith:['Traditions & Faiths','Faiths and traditions'],
-  memory:['Memory','Living memory'],research:['Live Research','Science and research observatory'],signal:['Signal','Observatory and signal'],
-  radio:['LuxDot Radio','Live audio from Chaam'],tv:['LuxDot TV','Visual channel'],media:['Signal','Signal and media'],
-  projects:['Projects','LuxDot projects'],engineering:['Engineering','Engineering projects'],language:['Language','Change language'],
+  memory:['Memory','Living memory'],research:['Live Research','Science and research observatory'],signal:['Observatory','LuxDot Observatory'],
+  radio:['LuxDot Radio','Live audio from Chaam'],tv:['LuxDot TV','Visual channel'],media:['Observatory','LuxDot Media Observatory'],
+  projects:['Projects & Systems','LuxDot projects and systems'],engineering:['Engineering','Engineering projects'],language:['Language','Change language'],
   info:['About','About LuxDot'],correct:['Correct','Correct a claim or source'],challenge:['Challenge','Challenge an inference'],
   report:['Report','Report a bug or broken link'],certificate:['Certificate','Certificate or report'],atlas:['Atlas','Maps and atlases'],
   knowledge:['Knowledge Network','Connected knowledge'],investigation:['Research','Evidence investigation'],
@@ -82,8 +82,9 @@ function addUtilityStrip(){
  if(document.querySelector('.lux-symbol-utility-strip'))return;
  const host=document.querySelector('header,.lux-header,.site-header')||document.body;
  const strip=document.createElement('div');strip.className='lux-symbol-utility-strip';
- const items=[['info','what-is-luxdot.html'],['challenge','corrections.html#challenge'],['correct','corrections.html#correct'],['report','corrections.html#report']];
- strip.innerHTML=items.map(([k,href])=>{const [label,desc]=tx(k);return `<a class="lux-symbol-nav lux-color-nav" href="${href}" aria-label="${label}" title="${label}">${iconHTML(k,label,desc)}</a>`}).join('');
+ const [label,desc]=tx('info');const reviewTitle=lang()==='ar'?'مراجعة المحتوى':lang()==='nl'?'Inhoud controleren':'Review content';
+ strip.innerHTML='<a class="lux-symbol-nav lux-color-nav" href="/what-is-luxdot.html" aria-label="'+label+'" title="'+label+'">'+iconHTML('info',label,desc)+'</a><details class="lx-header-review"><summary aria-label="'+reviewTitle+'" title="'+reviewTitle+'"><img src="/assets/icons/lx-review.svg" alt=""></summary><div class="lx-header-review-menu">'+[['challenge','challenge'],['correct','correct'],['report','report']].map(([k,hash])=>{const [label,desc]=tx(k);return '<a href="/corrections.html?lang='+encodeURIComponent(lang())+'#'+hash+'"><img src="'+BASE+I[k]+'" alt=""><span>'+label+'</span></a>'}).join('')+'</div></details>';
+ document.addEventListener('click',e=>{const d=strip.querySelector('details');if(!d.contains(e.target))d.open=false});document.addEventListener('keydown',e=>{if(e.key==='Escape')strip.querySelector('details').open=false});
  host.appendChild(strip);
 }
 function boot(){decorateHeader();addUtilityStrip()}
