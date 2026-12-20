@@ -35,4 +35,5 @@ for(const [p,entry] of Object.entries(cov)){assert.ok(Array.isArray(entry.native
 for(const f of ['NotoKufiArabic-Regular.ttf','NotoKufiArabic-Bold.ttf']){const b=fs.readFileSync(path.join(root,'assets/fonts',f));assert.equal(b.readUInt32BE(0),0x00010000);assert.ok(b.length>10000)}
 assert.match(read('assets/fonts/NotoKufiArabic-LICENSE.txt'),/SIL Open Font License/);
 assert.match(read('luxdot-language-foundation.css'),/LuxDot Kufi/);
+assert.match(read('luxdot-language-foundation.css'),/@layer lx-language-fonts/);
 console.log('LX-QA-LANG-001: 18 locale registries, 5 route lookups, '+Object.keys(cov).length+' inventory records and local font files passed.');

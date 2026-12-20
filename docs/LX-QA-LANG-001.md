@@ -1,6 +1,6 @@
 # LX-QA-LANG-001 — Arabic typography and language remediation
 
-Arabic remains the source language. Use the same Noto Kufi Arabic typography in all Arabic UI surfaces; explicit source scripts, quotations and code remain distinguishable. Font assets are the original unmodified Noto Kufi Arabic v2.102 Regular/Bold TTF files distributed by Debian fonts-noto-core under the SIL Open Font License 1.1. CSS uses the local family alias LuxDot Kufi. No external Arabic WebFont is required by the foundation.
+Arabic remains the source language. Use the same Noto Kufi Arabic typography in all Arabic UI surfaces; explicit source scripts, quotations and code remain distinguishable. Font assets are the original unmodified Noto Kufi Arabic v2.102 Regular/Bold TTF files distributed by Debian fonts-noto-core under the SIL Open Font License 1.1. CSS uses the local family alias LuxDot Kufi. No external Arabic WebFont is required by the foundation. The preview revealed that platform-v43.css used a highly specific legacy font selector; a dedicated cascade layer and the source selector were corrected to resolve that conflict.
 
 ## Phase 1 — shared foundation
 - Use the existing language-core registry for navigation, labels, language direction and visible choices. All 18 codes retain their existing core/beta classifications. Shared shell bridge recovers the language core on pages without a direct import after parsing; older pages without the bridge are intentionally not migrated en masse in this phase.
