@@ -64,7 +64,7 @@ function keyFromHref(href){
  return m[f]||null;
 }
 function iconHTML(key,label,desc){
- const src=BASE+(I[key]||I.info);
+ const src=BASE+(I[key]||I.info)+'?v=stone2';
  return `<img class="lux-color-icon" src="${src}" alt="" aria-hidden="true"><span class="lux-symbol-tooltip" role="tooltip"><b>${label}</b><small>${desc}</small></span>`;
 }
 function decorateHeader(){
@@ -83,7 +83,7 @@ function addUtilityStrip(){
  const host=document.querySelector('header,.lux-header,.site-header')||document.body;
  const strip=document.createElement('div');strip.className='lux-symbol-utility-strip';
  const [label,desc]=tx('info');const reviewTitle=lang()==='ar'?'مراجعة المحتوى':lang()==='nl'?'Inhoud controleren':'Review content';
- strip.innerHTML='<a class="lux-symbol-nav lux-color-nav" href="/what-is-luxdot.html" aria-label="'+label+'" title="'+label+'">'+iconHTML('info',label,desc)+'</a><details class="lx-header-review"><summary aria-label="'+reviewTitle+'" title="'+reviewTitle+'"><img src="/assets/icons/lx-review.svg" alt=""></summary><div class="lx-header-review-menu">'+[['challenge','challenge'],['correct','correct'],['report','report']].map(([k,hash])=>{const [label,desc]=tx(k);return '<a href="/corrections.html?lang='+encodeURIComponent(lang())+'#'+hash+'"><img src="'+BASE+I[k]+'" alt=""><span>'+label+'</span></a>'}).join('')+'</div></details>';
+ strip.innerHTML='<a class="lux-symbol-nav lux-color-nav" href="/what-is-luxdot.html" aria-label="'+label+'" title="'+label+'">'+iconHTML('info',label,desc)+'</a><details class="lx-header-review"><summary aria-label="'+reviewTitle+'" title="'+reviewTitle+'"><img src="/assets/icons/lx-review.svg?v=stone2" alt=""></summary><div class="lx-header-review-menu">'+[['challenge','challenge'],['correct','correct'],['report','report']].map(([k,hash])=>{const [label,desc]=tx(k);return '<a href="/corrections.html?lang='+encodeURIComponent(lang())+'#'+hash+'"><img src="'+BASE+I[k]+'?v=stone2" alt=""><span>'+label+'</span></a>'}).join('')+'</div></details>';
  document.addEventListener('click',e=>{const d=strip.querySelector('details');if(!d.contains(e.target))d.open=false});document.addEventListener('keydown',e=>{if(e.key==='Escape')strip.querySelector('details').open=false});
  host.appendChild(strip);
 }

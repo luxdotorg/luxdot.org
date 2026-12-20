@@ -1,0 +1,62 @@
+/* LX-STONE-002 · LuxDot architectural identity
+   Material surfaces are ornamental; semantic colours, images and live states stay intact. */
+:root{
+ --lx-basalt:url('/assets/stone/basalt.webp');--lx-marble:url('/assets/stone/marble.webp');--lx-sandstone:url('/assets/stone/sandstone.webp');
+ --lx-relief-ink:#f0ede0;--lx-relief-muted:#c6c7b9;--lx-stone-edge:#a9aa9560;--lx-stone-top:#fff2cf35;--lx-stone-depth:#020604b8;
+ --lx-carved:0 1px 0 #111b15,0 -1px 0 #f1ead52b;
+}
+/* Only semantic cards and cartouches; no layout grids or media components. */
+/* No descendant-based painting: keep every photo, diagram and content element intact. */
+html body :is(.lux-cartouche,.sls-cartouche,.sls-page-cartouche,.lx-research-stone,.px-seed,.cartouche,.card,.r-card,.research-card,.memory-card,.library-card,.book-card,.map-card,.faith-card,.faith-tradition,.sacred-card,.rg-system-card,.e-card,.field-card,.source-card,.radio-card,.broadcast-card,.knowledge-card,.case-card,.hl-book,.lux-home-native,.lx-review-tile,.lx-media-entry,.lux-sense-card,.sls-state-card,.sls-domain,.lx-stone-sample,
+ [class$="-cartouche"],[class*="-cartouche "],[class$="-card"],[class*="-card "],[class$="-tile"],[class*="-tile "],[data-lx-stone="slab"]):not(:is(.gw-station,.px-project,.lx-system-station,.lx-system-link,.human-book,.human-book-object,.shelf-book,.sacred-book-tile,.leaflet-tile,.leaflet-marker-icon,.mapboxgl-marker,.chart-card,.video-card,.photo-card,.image-card,.gallery-card,.lx-photo,[style*="url("],.sls-mini,.sls-chip,.sls-role,.sls-cartouche-state,.sls-page-state,.sls-status,.sls-status-symbol,.sls-page-domains,.sls-cartouche-symbols,#lx-blank-book-dialog,.lx-open-book,.lx-paper,[data-lx-material="photo"])) {
+ --lx-surface:var(--lx-basalt);
+ --lx-surface-shade:linear-gradient(145deg,#141b1740 0%,#17201b57 38%,#1016108a 100%);
+ color:var(--lx-relief-ink)!important;
+ background-color:#202824!important;background-image:var(--lx-surface-shade),var(--lx-surface)!important;
+ background-size:cover,420px auto!important;background-position:center!important;background-repeat:no-repeat,repeat!important;
+ border:1px solid var(--lx-stone-edge)!important;border-radius:8px!important;
+ box-shadow:inset 1px 1px 1px var(--lx-stone-top),inset -2px -3px 3px var(--lx-stone-depth),0 4px 11px #0005!important;
+ text-shadow:var(--lx-carved);
+}
+html body :is(.faith-tradition,.faith-card,.sacred-card,.library-card,.book-card,.hl-book,.sls-cartouche,.sls-page-cartouche,.sls-domain,.lux-sense-card,.memory-card,.lx-stone-marble){--lx-surface:var(--lx-marble)!important;--lx-surface-shade:linear-gradient(140deg,#14251c35,#14221a47 43%,#0b150f8a)!important}
+html body :is(.px-seed,.lx-research-stone,.lx-review-tile,.lx-stone-sand,.source-card,.field-card){--lx-surface:var(--lx-sandstone)!important;--lx-surface-shade:linear-gradient(135deg,#2c261b59,#29261c70 60%,#15140f99)!important}
+html body .px-seed:nth-child(3n+2){--lx-surface:var(--lx-marble)!important;--lx-surface-shade:linear-gradient(135deg,#172e2044,#15211980)!important}
+html body .px-seed:nth-child(3n+3){--lx-surface:var(--lx-basalt)!important;--lx-surface-shade:linear-gradient(135deg,#1e262344,#141b1780)!important}
+html body :is(.lux-cartouche,.cartouche,.sls-cartouche,.sls-page-cartouche,.px-seed,.lx-review-tile,.card,.r-card,.memory-card,.hl-book,.lux-sense-card,[data-lx-stone="slab"]) :is(h2,h3,h4,b,strong){text-shadow:0 1px 1px #000,0 -1px 0 #d9dcc72e}
+html body :is(.lux-cartouche,.cartouche,.sls-cartouche,.px-seed,.lx-review-tile,.card,.r-card,.memory-card,.hl-book,.lux-sense-card,[data-lx-stone="slab"]):is(a,button,[role="link"],[role="button"]):is(:hover,:focus-visible){border-color:#d6c9a7ba!important;box-shadow:inset 1px 2px 2px #e9e4c145,inset -2px -3px 3px #0009,0 6px 15px #0007!important}
+html body :is(.lux-cartouche,.cartouche,.sls-cartouche,.px-seed,.lx-review-tile,.card,.r-card,.memory-card,.hl-book,[data-lx-stone="slab"]):focus-visible{outline:2px solid #d5cba7!important;outline-offset:3px}
+/* Short carved navigation cartouches; do not resize the navigation. */
+html body :is(.lux-start-path,.lux-home-principles a,.humanity-first a,.px-connected nav a,.hl-path-grid button,.hl-controls button,.gw-filters button,.lux-main-nav>a:not(.lux-sig32),.sls-pilot-tags a,[data-lx-stone="control"]):not(.sls-chip):not(.sls-mini):not(.lx-system-link){
+ background-color:#26352c!important;background-image:linear-gradient(135deg,#14251c48,#15201986),var(--lx-marble)!important;background-size:cover,300px auto!important;
+ border:1px solid #8e9d8266!important;border-radius:7px!important;box-shadow:inset 1px 1px 1px #e6e9cf25,inset -1px -2px 2px #030604b5!important;text-shadow:var(--lx-carved)
+}
+html body :is(.lux-start-path,.lux-home-principles a,.humanity-first a,.px-connected nav a,.hl-path-grid button,.hl-controls button,.gw-filters button,.lux-main-nav>a:not(.lux-sig32),[data-lx-stone="control"]):is(.active,[aria-pressed="true"],[aria-current="page"],:hover,:focus-visible){border-color:#ccb989!important}
+html body :is(.lux-symbol-nav.lux-color-nav,.lux-signal-strip-41832 .lux-sig32,.lx-header-review summary){background:transparent!important;box-shadow:none!important;border-color:transparent!important}
+html body :is(.lux-color-icon,img[src*="/assets/icons/luxdot-symbols/"],img[src*="/assets/icons/lx-review.svg"]){object-fit:contain;filter:drop-shadow(0 1px 2px #0009)!important}
+html body :is(.lux-symbol-nav,.lux-sig32):hover :is(img.lux-color-icon,img[src*="luxdot-symbols/"]){filter:drop-shadow(0 2px 3px #000a) brightness(1.09)!important}
+html body :is(.sig32-char,.lux-tradition-icon,.lux-semantic-icon,.gw-art-missing .gw-symbol,[data-lx-stone="glyph"],.lx-stone-glyph):not(.sls-symbol):not(.sls-mini){
+ background-color:#344138!important;background-image:linear-gradient(150deg,#233e2d54,#16251e94),var(--lx-marble)!important;background-size:cover,200px auto!important;border:1px solid #aeb9a06b!important;border-radius:6px!important;
+ box-shadow:inset 1px 1px 2px #e5e6d24a,inset -1px -2px 3px #080c09d9,0 2px 4px #0008!important;color:#e3ddc9!important;text-shadow:0 1px 1px #000,0 -1px 0 #f0dfc351;
+}
+html body :is(.lux-semantic-icon,.lux-tradition-icon,[data-lx-stone="glyph"],.lx-stone-glyph)>svg:not([data-sls-domain]){filter:grayscale(.85) sepia(.2) drop-shadow(0 1px 1px #0008)!important}
+html body :is(.lux-thumb img[src*="thumbs-png/"],img[data-lx-stone="legacy-icon"]){filter:grayscale(.88) sepia(.22) contrast(1.09) drop-shadow(0 1px 1px #0008)!important}
+html body :is(.lux-thumb:has(img[src*="thumbs-png/"]),[data-lx-stone="legacy-icon"]){border-radius:5px!important;border-color:#a9b49a65!important}
+html body :is(.faith-symbol,.shelf-sigil,.cover-symbol){text-shadow:0 2px 1px #000a,0 -1px 0 #e7e5d042}
+html body :is(.lx-header-review summary,.lx-review-toggle){opacity:.58!important}
+html body :is(.lx-header-review[open] summary,.lx-header-review summary:hover,.lx-header-review summary:focus-visible,.lx-review-toggle:hover,.lx-review-toggle:focus-visible,.lx-review-toggle[aria-expanded="true"]){opacity:1!important}
+/* The spectrum is the exception: its colour is data. Inlay those colours into the stone rather than desaturating them. */
+html body :is(.sls-symbol,.sls-mini,.sls-chip,.sls-status-symbol,.lx-spectrum-bands button,.sls-guide-orbit){box-shadow:inset 1px 1px 1px #fff5,inset -1px -2px 2px #0008,0 1px 2px #0006!important}
+html body :is(.sls-guide-orbit,.lx-spectrum-bands button){border-radius:4px!important;border:1px solid #d2d3bb6a!important}
+html body .sls-global-guide{background-image:none!important}
+html body :is(.sls-status,.px-status,[role="status"],.lx-live-dot,.px-live-dot){text-shadow:none!important}
+/* The site's video canvases, maps, covers, and free photographic stations keep their original colour and silhouette. */
+html body #projectList.visual .gw-station,
+html body #projectList.visual .gw-station .px-project,
+html body .lx-system-station,html body .lx-system-link{background:none!important;border:0!important;box-shadow:none!important}
+html body .lx-blank-book-dialog{background:transparent!important}
+@media print{html body :is(.lux-cartouche,.cartouche,.sls-cartouche,.sls-page-cartouche,.px-seed,.card,.r-card,.hl-book,[data-lx-stone="slab"]){background:#fff!important;color:#111!important;border:1px solid #aaa!important;box-shadow:none!important;text-shadow:none!important}}
+@media(prefers-reduced-motion:reduce){html body :is(.lux-color-icon,img[data-lx-stone="legacy-icon"]){transition:none!important}}
+
+/* Other icon sets: material backing for symbolic SVGs/glyphs without altering meaning. */
+html body svg[data-lx-stone="glyph"]{filter:grayscale(.85) sepia(.18) contrast(1.09)!important}
+html body img[data-lx-stone="legacy-icon"]{background-image:linear-gradient(145deg,#17261c44,#101a1477),var(--lx-marble)!important;background-size:cover!important;box-shadow:inset 1px 1px 1px #fff3,0 1px 3px #0007!important}
