@@ -45,7 +45,7 @@ html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#050706}
    }catch(e){return 'index.html'}
  };
  const pagePath=(raw)=>{try{return new URL('/'+safePage(raw),root).pathname.replace(/^\//,'')}catch(e){return 'index.html'}};
- const isDirectNative=(raw)=>directNative.has(pagePath(raw));
+ const isDirectNative=(raw)=>directNative.has(pagePath(raw))||pagePath(raw)==='kids-galaxy';
  const publicUrl=(raw)=>{
    const u=new URL('/'+safePage(raw),root);u.searchParams.delete('luxembed');
    if(!u.searchParams.has('lang'))u.searchParams.set('lang',shellLang(raw));

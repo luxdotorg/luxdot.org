@@ -22,6 +22,7 @@ const DIRECT_NATIVE=new Set([
 const normalizedPath=()=>{
   let p=location.pathname||'/';
   if(p==='/'||p==='') p='/index.html';
+  if(p==='/kids-galaxy'||p==='/kids-galaxy/')p='/kids-galaxy.html';
   return p;
 };
 
@@ -84,10 +85,10 @@ try{
 })();
 
 /* SLS v0.2 – shared site-wide loading, guarded against duplicate inclusion. */
-(()=>{const p=location.pathname.replace(/\/+$/,"");if(!p||/\/(?:index|player-shell)(?:\.html)?$/i.test(p)||window.__luxdotSLSLoader)return;window.__luxdotSLSLoader=true;const s=document.createElement("script");s.src="/luxdot-sls-spectrum.js?v=20261218cmp1";s.defer=true;s.dataset.luxSls="1";document.head.append(s)})();
+(()=>{const p=location.pathname.replace(/\/+$/,"");if(!p||/\/(?:index|player-shell|kids-galaxy)(?:\.html)?$/i.test(p)||window.__luxdotSLSLoader)return;window.__luxdotSLSLoader=true;const s=document.createElement("script");s.src="/luxdot-sls-spectrum.js?v=20261218cmp1";s.defer=true;s.dataset.luxSls="1";document.head.append(s)})();
 
 /* LX-STONE-002 shared materials and engraved symbols. */
-(()=>{const d=document;if(!d.head)return;let l=d.getElementById('lx-stone-v2-style');if(!l){l=d.createElement('link');l.id='lx-stone-v2-style';l.rel='stylesheet';l.href='/luxdot-stone-v2.css?v=20261220stone2';d.head.appendChild(l)}if(!d.querySelector('script[data-lx-stone-loader]')){const s=d.createElement('script');s.src='/luxdot-stone-v2.js?v=20261220stone2';s.defer=true;s.dataset.lxStoneLoader='1';d.head.appendChild(s)}})();
+(()=>{const d=document;if(!d.head||/\/kids-galaxy(?:\.html)?\/?$/i.test(location.pathname))return;let l=d.getElementById('lx-stone-v2-style');if(!l){l=d.createElement('link');l.id='lx-stone-v2-style';l.rel='stylesheet';l.href='/luxdot-stone-v2.css?v=20261220stone2';d.head.appendChild(l)}if(!d.querySelector('script[data-lx-stone-loader]')){const s=d.createElement('script');s.src='/luxdot-stone-v2.js?v=20261220stone2';s.defer=true;s.dataset.lxStoneLoader='1';d.head.appendChild(s)}})();
 
 /* LX-QA-LANG-001: one typography foundation; recover missing core only on embedded/direct pages after the parser has seen their script tags. */
 (()=>{const d=document;if(!d.head)return;if(!d.getElementById('lx-qa-lang-typography')){const l=d.createElement('link');l.id='lx-qa-lang-typography';l.rel='stylesheet';l.href='/luxdot-language-foundation.css?v=20261220lang1';d.head.appendChild(l)}function recover(){if(window.LuxLang||d.querySelector('script[src*="/language-core.js"],script[src^="language-core.js"],script[src^="../language-core.js"]'))return;const s=d.createElement('script');s.src='/language-core.js?v=20261220lang1';s.async=false;d.head.append(s)}if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',recover,{once:true});else recover()})();
