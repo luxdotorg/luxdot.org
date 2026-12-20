@@ -1,5 +1,5 @@
 /* SLS v0.2 – shared site-wide loading, guarded against duplicate inclusion. */
-(()=>{const p=location.pathname.replace(/\/+$/,"");if(!p||/\/(?:index|player-shell)(?:\.html)?$/i.test(p)||window.__luxdotSLSLoader)return;window.__luxdotSLSLoader=true;const s=document.createElement("script");s.src="/luxdot-sls-spectrum.js?v=20261218num1";s.defer=true;s.dataset.luxSls="1";document.head.append(s)})();
+(()=>{const p=location.pathname.replace(/\/+$/,"");if(!p||/\/(?:index|player-shell)(?:\.html)?$/i.test(p)||window.__luxdotSLSLoader)return;window.__luxdotSLSLoader=true;const s=document.createElement("script");s.src="/luxdot-sls-spectrum.js?v=20261220lx9";s.defer=true;s.dataset.luxSls="1";document.head.append(s)})();
 (()=>{if(!document.querySelector('link[data-lux-cleanup]')){const l=document.createElement('link');l.rel='stylesheet';l.href=(location.pathname.includes('/prophets/')?'../':'')+'luxdot-cleanup-v41814.css?v=41814';l.dataset.luxCleanup='1';document.head.appendChild(l)}})();
 /* LuxDot v4.3.113 — unified ten-language header + Media/News */
 (function(){
@@ -13,9 +13,9 @@ const SUP=['ar','en','nl','he','jv','id','fr','es','de','tr'];
 const NAMES={ar:'AR',en:'EN',nl:'NL',he:'HE',jv:'JV',id:'ID',fr:'FR',es:'ES',de:'DE',tr:'TR'};
 const FULL={ar:'العربية',en:'English',nl:'Nederlands',he:'עברית',jv:'Basa Jawa',id:'Bahasa Indonesia',fr:'Français',es:'Español',de:'Deutsch',tr:'Türkçe'};
 const T={
- ar:{home:'الرئيسية',library:'المكتبة',faith:'التقاليد والأديان',memory:'الذاكرة',research:'الأبحاث الحيّة',media:'الإشارة',projects:'المشاريع',hypotheses:'فرضيات لوكسدوت',calendar:'الرزنامة العالمية',inquiry:'استعلام / اعتراض',help:'مساعدة / تعريف'},
- en:{home:'Home',library:'Library',faith:'Faith & Wisdom',memory:'Memory',research:'Live Research',media:'Signal',projects:'Projects',hypotheses:'LuxDot Hypotheses',calendar:'Global Calendar',inquiry:'Inquiry / Challenge',help:'Help / About'},
- nl:{home:'Home',library:'Bibliotheek',faith:'Geloof & wijsheid',memory:'Geheugen',research:'Onderzoek',media:'Media / Nieuws',projects:'Projecten',hypotheses:'LuxDot-hypothesen',calendar:'Wereldkalender',inquiry:'Vraag / bezwaar',help:'Hulp / uitleg'},
+ ar:{home:'الرئيسية',library:'المكتبة',faith:'التقاليد والأديان',memory:'الذاكرة',research:'الأبحاث الحيّة',media:'المرصد',projects:'المشاريع والأنظمة',hypotheses:'فرضيات لوكسدوت',calendar:'الرزنامة العالمية',inquiry:'استعلام / اعتراض',help:'مساعدة / تعريف'},
+ en:{home:'Home',library:'Library',faith:'Faith & Wisdom',memory:'Memory',research:'Live Research',media:'Observatory',projects:'Projects & Systems',hypotheses:'LuxDot Hypotheses',calendar:'Global Calendar',inquiry:'Inquiry / Challenge',help:'Help / About'},
+ nl:{home:'Home',library:'Bibliotheek',faith:'Geloof & wijsheid',memory:'Geheugen',research:'Onderzoek',media:'Observatorium',projects:'Projecten & Systemen',hypotheses:'LuxDot-hypothesen',calendar:'Wereldkalender',inquiry:'Vraag / bezwaar',help:'Hulp / uitleg'},
  he:{home:'ראשי',library:'ספרייה',faith:'אמונה וחכמה',memory:'זיכרון',research:'מחקר',media:'מדיה / חדשות',projects:'פרויקטים',hypotheses:'השערות LuxDot',calendar:'לוח שנה עולמי',inquiry:'בירור / השגה',help:'עזרה / אודות'},
  jv:{home:'Ngarep',library:'Pustaka',faith:'Iman & Kawicaksanan',memory:'Pangeling',research:'Panaliten',media:'Media / Pawarta',projects:'Proyèk'},
  id:{home:'Beranda',library:'Perpustakaan',faith:'Iman & Kebijaksanaan',memory:'Memori',research:'Riset',media:'Media / Berita',projects:'Proyek'},
@@ -37,7 +37,7 @@ d.querySelectorAll('body > .langbar,body > .language-bar,body > .lang-switcher')
    tv:({ar:'● نقطة نور المرئية',en:'● LuxDot TV',nl:'● LuxDot TV',he:'● LuxDot TV',jv:'● LuxDot TV',id:'● LuxDot TV',fr:'● LuxDot TV',es:'● LuxDot TV',de:'● LuxDot TV',tr:'● LuxDot TV'}[lang()]||'● LuxDot TV')
  });[['home.html','home'],['library.html','library'],['faith.html','faith'],['memory.html','memory'],['research.html','research'],['luxdot-hypotheses.html','hypotheses'],['projects.html','projects']].forEach(([href,k])=>{let a=d.createElement('a');a.href=withLang(href);a.textContent=tx[k]||T.en[k];a.dataset.biKey=k;a.dataset.luxNavLabel=a.textContent;a.setAttribute('aria-label',a.textContent);a.setAttribute('translate','no');if(k==='hypotheses')a.dataset.luxHypotheses='1';if(FILE()===href)a.classList.add('active');nav.appendChild(a)});
  let strip=d.createElement('div');strip.className='lux-signal-strip-41832';
- [['media.html','media','signal.svg'],['radio.html','radio','radio.svg'],['tv.html','tv','tv.svg'],['world-calendar.html','calendar','calendar.svg'],['corrections.html#challenge','inquiry',null],['what-is-luxdot.html','help',null]].forEach(([href,k,icon])=>{let a=d.createElement('a');a.className='lux-sig32';a.href=withLang(href);a.title=tx[k]||T.en[k];a.setAttribute('aria-label',a.title);a.dataset.sig32=k;if(FILE()===href)a.classList.add('active');a.innerHTML=icon?'<img src="'+rootHref('assets/icons/luxdot-symbols/'+icon)+'" alt=""><span class="lux-sig32-tip">'+a.title+'</span>':'<span class="sig32-char">'+(k==='inquiry'?'?':'i')+'</span><span class="lux-sig32-tip">'+a.title+'</span>';strip.appendChild(a)});
+ [['media.html','media','signal.svg'],['radio.html','radio','radio.svg'],['tv.html','tv','tv.svg'],['world-calendar.html','calendar','calendar.svg'],['what-is-luxdot.html','help',null]].forEach(([href,k,icon])=>{let a=d.createElement('a');a.className='lux-sig32';a.href=withLang(href);a.title=tx[k]||T.en[k];a.setAttribute('aria-label',a.title);a.dataset.sig32=k;if(FILE()===href)a.classList.add('active');a.innerHTML=icon?'<img src="'+rootHref('assets/icons/luxdot-symbols/'+icon+'?v=lx9')+'" alt=""><span class="lux-sig32-tip">'+a.title+'</span>':'<span class="sig32-char">'+(k==='inquiry'?'?':'i')+'</span><span class="lux-sig32-tip">'+a.title+'</span>';strip.appendChild(a)});
  h.querySelector('.lux-language').before(strip);
  let menu=h.querySelector('.lux-lang-menu');SUP.forEach(l=>{let b=d.createElement('button');b.type='button';b.dataset.lang=l;b.textContent=FULL[l];if(l===lang())b.classList.add('active');b.onclick=()=>go(l);menu.appendChild(b)});
  let lb=h.querySelector('.lux-lang-btn');lb.onclick=e=>{e.stopPropagation();let on=menu.classList.toggle('open');lb.setAttribute('aria-expanded',String(on))};
@@ -49,7 +49,7 @@ if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',build);else bu
 window.addEventListener('resize',()=>{let h=d.querySelector('.lux-header-43108');if(h)d.documentElement.style.setProperty('--lux-header-h',Math.ceil(h.getBoundingClientRect().height)+'px')},{passive:true});
 })();
 
-(()=>{if(document.querySelector('script[data-lux-bilingual]'))return;const here=document.currentScript&&document.currentScript.src;const s=document.createElement('script');s.src=new URL('luxdot-bilingual-v41840.js?v=20261217compact1',here||location.href).href;s.defer=true;s.dataset.luxBilingual='1';document.head.appendChild(s)})();
+(()=>{if(document.querySelector('script[data-lux-bilingual]'))return;const here=document.currentScript&&document.currentScript.src;const s=document.createElement('script');s.src=new URL('luxdot-bilingual-v41840.js?v=20261220lx9',here||location.href).href;s.defer=true;s.dataset.luxBilingual='1';document.head.appendChild(s)})();
 
 
 
@@ -151,7 +151,7 @@ window.addEventListener('resize',()=>{let h=d.querySelector('.lux-header-43108')
 (()=>{const c=document.createElement('link');c.rel='stylesheet';c.href='/research-report.css?v=4140';document.head.appendChild(c);const s=document.createElement('script');s.src='/research-report.js?v=4140';s.defer=true;document.head.appendChild(s)})();
 
 // v4.17.4 universal falsification/correction layer
-(function(){try{if(!document.querySelector('link[href*="luxdot-challenge.css"]')){const l=document.createElement('link');l.rel='stylesheet';l.href='/luxdot-challenge.css?v=4174';document.head.appendChild(l)}if(!document.querySelector('script[src*="luxdot-challenge.js"]')){const s=document.createElement('script');s.src='/luxdot-challenge.js?v=4174';s.defer=true;document.head.appendChild(s)}}catch(e){console.warn('challenge layer',e)}})();
+(function(){try{if(!document.querySelector('link[href*="luxdot-challenge.css"]')){const l=document.createElement('link');l.rel='stylesheet';l.href='/luxdot-challenge.css?v=20261220lx9';document.head.appendChild(l)}if(!document.querySelector('script[src*="luxdot-challenge.js"]')){const s=document.createElement('script');s.src='/luxdot-challenge.js?v=20261220lx9';s.defer=true;document.head.appendChild(s)}}catch(e){console.warn('challenge layer',e)}})();
 
 
 (function(){
@@ -169,10 +169,13 @@ window.addEventListener('resize',()=>{let h=d.querySelector('.lux-header-43108')
 (function(){
  try{
   if(!document.querySelector('link[href*="luxdot-symbol-ui.css"]')){
-   const l=document.createElement('link');l.rel='stylesheet';l.href='luxdot-symbol-ui.css?v=4184';document.head.appendChild(l);
+   const l=document.createElement('link');l.rel='stylesheet';l.href='/luxdot-symbol-ui.css?v=20261220lx9';document.head.appendChild(l);
   }
   if(!document.querySelector('script[src*="luxdot-symbol-ui.js"]')){
-   const sc=document.createElement('script');sc.src='luxdot-symbol-ui.js?v=4184';sc.defer=true;document.head.appendChild(sc);
+   const sc=document.createElement('script');sc.src='/luxdot-symbol-ui.js?v=20261220lx9';sc.defer=true;document.head.appendChild(sc);
   }
  }catch(e){console.warn('symbol-ui',e)}
 })();
+
+/* LX9: shared carved surfaces and compact interface accents. */
+(()=>{if(document.querySelector('link[data-lx9]'))return;const l=document.createElement('link');l.rel='stylesheet';l.href='/luxdot-lx9.css?v=20261220';l.dataset.lx9='1';document.head.append(l)})();

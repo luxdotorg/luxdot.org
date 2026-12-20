@@ -1,0 +1,10 @@
+
+.human-books .human-book-label{display:none!important}.human-books .human-book{min-height:248px!important;cursor:pointer!important;position:relative}.human-books .human-book:focus-visible{outline:2px solid #ccb77d;outline-offset:7px}
+.human-books .human-book-object.real-cover{box-shadow:9px 16px 22px #0009;border-radius:5px 8px 8px 4px!important}.human-books .human-book-object.real-cover img{border-radius:4px 7px 7px 4px}
+.human-books .human-book:has(.cover-missing) .human-book-label{display:grid!important;position:absolute;inset:auto 10% 27%;padding:5px;color:#201c16!important;pointer-events:none;z-index:3}.human-books .human-book:has(.cover-missing) .human-book-label strong,.human-books .human-book:has(.cover-missing) .human-book-label small{color:#201c16!important}
+.human-books .human-book-object::before,.human-books .human-book-object::after{content:none!important}
+.lx-blank-animated .lux-future-note{color:#473b2c!important;opacity:1;transition:opacity 1.8s ease;line-height:1.9;max-width:90%;font-size:clamp(13px,1.65vw,22px);padding:clamp(8px,2vw,24px)}
+.lx-blank-animated .lux-future-note.lx-note-fade{opacity:0}
+.lx-sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:650px){.lx-blank-animated .lux-blank-spread{width:96vw;height:min(570px,72vh)}.lx-blank-animated .lux-future-note{font-size:12px;line-height:1.65}}
+@media(prefers-reduced-motion:reduce){.lx-blank-animated .lux-future-note{transition:none}}

@@ -8,6 +8,7 @@ const SEC=REPO+'/security/advisories/new';
 function q(s){return encodeURIComponent(String(s||''))}
 function lang(){return (new URLSearchParams(location.search).get('lang')||document.documentElement.lang||'ar').toLowerCase()}
 const T={
+ nl:{btn:'Controleer · corrigeer',title:'Corrigeer of betwist deze bewering',type:'Type melding',evidence:'Bewijs / tegenbron',note:'Uw opmerking',send:'Openbare beoordeling indienen',security:'Privé beveiligingsmelding',close:'Sluiten',types:['Feitelijke correctie','Betwist gevolgtrekking','Onvoldoende bron','Gebroken link','Softwarefout','Vertaling / toegankelijkheid','Tegenstrijdigheid','Verbetering']},
  ar:{btn:'اعترض · صحّح',title:'صحّحنا أو انقض هذه المعلومة',type:'نوع الملاحظة',evidence:'دليل / مصدر مضاد',note:'ملاحظتك',send:'إرسال كمراجعة علنية',security:'إبلاغ أمني خاص',close:'إغلاق',
  types:['تصحيح معلومة','اعتراض على الاستنتاج','مصدر غير كافٍ أو خاطئ','رابط لا يعمل','خلل برمجي','ترجمة / وصول','تعارض أو تكرار','اقتراح تحسين']},
  en:{btn:'Challenge · Correct',title:'Challenge or correct this claim',type:'Issue type',evidence:'Evidence / counter-source',note:'Your note',send:'Submit public review',security:'Private security report',close:'Close',
@@ -15,14 +16,14 @@ const T={
 };
 function tx(){return T[lang()]||T.en}
 function cleanText(el){
- const c=el.cloneNode(true); c.querySelectorAll('.lux-challenge-btn,.lux-challenge-anchor').forEach(x=>x.remove());
+ const c=el.cloneNode(true); c.querySelectorAll('.lux-claim-actions,.lux-challenge-btn,.lux-challenge-anchor').forEach(x=>x.remove());
  return (c.innerText||c.textContent||'').replace(/\s+/g,' ').trim().slice(0,900);
 }
 function hash(s){
  let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return (h>>>0).toString(16)
 }
 function eligible(el){
- if(el.closest('nav,header,footer,.lux-challenge-modal,.lux-main-nav,.rg-detail,.tv-controls,.radio-card button'))return false;
+ if(el.closest('nav,header,footer,.lux-challenge-modal,.lux-main-nav,.rg-detail,.tv-controls,.radio-card button,.lux-blank-overlay,[data-lx-media-film]'))return false;
  if(el.matches('script,style,code,pre,a,button,input,textarea,select'))return false;
  const txt=cleanText(el);
  return txt.length>=35;
@@ -37,16 +38,16 @@ function addButtons(){
    if(el.querySelector(':scope > .lux-claim-actions'))return;
    const text=cleanText(el),id='claim-'+hash(location.pathname+'|'+text);if(!el.id)el.id=id;
    const wrap=document.createElement('span');wrap.className='lux-claim-actions';
-   const defs=[
+   const toggle=document.createElement('button');toggle.type='button';toggle.className='lx-review-toggle';toggle.setAttribute('aria-label',t.btn);toggle.title=t.btn;toggle.setAttribute('aria-expanded','false');toggle.innerHTML='<img src="/assets/icons/lx-review.svg" alt="">';const menu=document.createElement('span');menu.className='lx-review-menu';menu.hidden=true;wrap.append(toggle,menu);const setOpen=on=>{menu.hidden=!on;toggle.setAttribute('aria-expanded',String(on));};toggle.addEventListener('click',e=>{e.stopPropagation();document.querySelectorAll('.lx-review-toggle[aria-expanded=true]').forEach(x=>{if(x!==toggle)x.click()});setOpen(menu.hidden)});wrap.addEventListener('keydown',e=>{if(e.key==='Escape'){setOpen(false);toggle.focus()}});const defs=[
     ['correct','assets/icons/luxdot-symbols/correct.svg',t.types[0]||'تصحيح معلومة'],
     ['challenge','assets/icons/luxdot-symbols/challenge.svg',t.types[1]||'اعتراض على الاستنتاج'],
     ['report','assets/icons/luxdot-symbols/report.svg',t.types[3]||'رابط لا يعمل']
    ];
    defs.forEach(([mode,src,label])=>{
      const b=document.createElement('button');b.type='button';b.className='lux-challenge-btn lux-'+mode;
-     b.innerHTML=`<img src="${src}" alt="">`;b.setAttribute('aria-label',label);b.setAttribute('title',label);
-     b.addEventListener('click',e=>{e.stopPropagation();openModal(text,el.id,mode)});
-     wrap.appendChild(b);
+     b.innerHTML=`<img src="/${src}" alt="">`;b.setAttribute('aria-label',label);b.setAttribute('title',label);
+     b.addEventListener('click',e=>{e.stopPropagation();setOpen(false);openModal(text,el.id,mode)});
+     menu.appendChild(b);
    });
    el.appendChild(wrap);
  });
@@ -95,6 +96,6 @@ function addGlobal(){
  a.textContent=lang()==='ar'?'⚑ صحّح LuxDot':'⚑ Correct LuxDot';
  document.body.appendChild(a);
 }
-function boot(){addButtons();addGlobal();brokenLinkWatcher()}
+function boot(){addButtons();addGlobal();brokenLinkWatcher();document.addEventListener('click',e=>{document.querySelectorAll('.lx-review-toggle[aria-expanded=true]').forEach(b=>{if(!b.closest('.lux-claim-actions').contains(e.target)){b.setAttribute('aria-expanded','false');b.nextElementSibling.hidden=true}})});document.addEventListener('keydown',e=>{if(e.key==='Escape')document.getElementById('luxChallengeModal')?.classList.remove('open')})}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
 })();

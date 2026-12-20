@@ -24,3 +24,14 @@
  background:transparent!important;border-radius:7px!important;overflow:hidden!important}
 .lux-claim-actions .lux-challenge-btn img{width:25px;height:25px;display:block}
 .lux-claim-actions .lux-challenge-btn:hover img{transform:scale(1.1)}
+
+/* LX9: one quiet affordance; the three original actions open on demand. */
+.lux-claim-actions{position:relative;display:inline-flex!important;width:26px;height:24px;align-items:center;justify-content:center;vertical-align:middle;margin-inline-start:5px!important;z-index:2}
+.lx-review-toggle{width:26px;height:26px;min-width:26px;display:inline-grid;place-items:center;opacity:.40;border:0!important;background:transparent!important;padding:2px!important;cursor:pointer;border-radius:6px;transition:opacity .15s}
+.lx-review-toggle img{width:20px;height:20px;display:block}
+.lux-claim-actions:hover .lx-review-toggle,.lx-review-toggle:focus-visible,.lx-review-toggle[aria-expanded=true]{opacity:1}
+.lx-review-toggle:focus-visible{outline:2px solid #d5c58d;outline-offset:2px}
+.lx-review-menu{position:absolute;inset-inline-end:0;top:calc(100% + 3px);display:flex;gap:4px;padding:5px;min-width:98px;background:#0b1c12;border:1px solid #42644e;border-radius:9px;box-shadow:0 10px 24px #000b;z-index:10001}
+.lx-review-menu[hidden]{display:none!important}.lux-claim-actions:has(.lx-review-toggle[aria-expanded=true]){z-index:10002}
+.lx-review-menu .lux-challenge-btn{margin:0!important}
+@media (hover:none){.lx-review-toggle{opacity:.63}}@media print{.lux-claim-actions{display:none!important}}

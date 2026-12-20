@@ -1,0 +1,27 @@
+
+/* LX9 review branch — shared carved stone identity */
+:root{--lx-stone-dark:#29332e;--lx-stone-light:#b3ada0}
+.lux-cartouche,.sls-cartouche,.sls-page-cartouche,.px-seed,.lx-research-stone{
+  --lx-stone:#344039;--lx-vein:#d1d6bb18;
+  background-color:var(--lx-stone)!important;
+  background-image:linear-gradient(142deg,#f0e2bc21 0%,transparent 23%,#0007 95%),repeating-linear-gradient(123deg,transparent 0 19px,var(--lx-vein) 20px,transparent 21px 55px),repeating-linear-gradient(19deg,#f6f5e609 0 1px,transparent 2px 6px)!important;
+  border:1px solid #b5c3a43e!important;border-radius:9px!important;box-shadow:inset 1px 2px 3px #eee7cb29,inset -2px -3px 4px #0009,0 6px 12px #0005!important;
+  color:#e7e5d7!important;text-shadow:0 1px 0 #000b,0 -1px 0 #e7e7c214;
+}
+.px-seed{--lx-stone:#3f4035;--lx-vein:#ccba8a20}
+.px-seed:nth-child(3n+2){--lx-stone:#293d35;--lx-vein:#c6dab01d}
+.px-seed:nth-child(3n+3){--lx-stone:#3d3932;--lx-vein:#e0cba920}
+.px-seed p,.px-seed h3{color:#e4e6d9!important}
+.lux-cartouche:hover,.sls-cartouche:hover,.px-seed:hover{box-shadow:inset 1px 2px 3px #f4edce50,inset -2px -3px 4px #0008,0 6px 15px #0008!important}
+.lux-cartouche :is(h2,h3,b,strong),.px-seed h3,.sls-cartouche :is(b,strong){text-shadow:0 1px 0 #000c,0 -1px 0 #f1e7c44d}
+.lx-header-review{position:relative;z-index:10041}.lx-header-review summary{list-style:none;display:grid;place-items:center;width:34px;height:34px;cursor:pointer;opacity:.57}.lx-header-review summary::-webkit-details-marker{display:none}.lx-header-review summary:hover,.lx-header-review[open] summary,.lx-header-review summary:focus-visible{opacity:1}.lx-header-review summary img{width:28px;height:28px}
+.lx-header-review-menu{position:absolute;inset-inline-end:0;top:100%;min-width:145px;background:#091710;border:1px solid #3c6347;border-radius:10px;padding:5px;box-shadow:0 15px 32px #000a}.lx-header-review-menu a{display:flex!important;align-items:center;gap:9px;padding:8px;color:#dce7dc!important;text-decoration:none}.lx-header-review-menu img{width:25px;height:25px}
+.lux-signal-strip-41832 .lux-sig32 img{object-fit:contain;filter:none!important}.lux-signal-strip-41832 .lux-sig32 img[src*="signal.svg"],.lux-signal-strip-41832 .lux-sig32 img[src*="radio.svg"],.lux-signal-strip-41832 .lux-sig32 img[src*="calendar.svg"]{width:29px;height:29px}
+.sls-guide-orbit{border-radius:3px!important;width:29px!important;height:12px!important;background:linear-gradient(90deg,#c85c64,#d3a454,#63965d,#389dab,#527ec8,#9467bd)!important;box-shadow:0 0 8px #c5e2c32b!important;transform:none!important;animation:none!important}
+.sls-guide-orbit:before,.sls-guide-orbit:after{display:none!important}
+
+/* Photo-real material texture; the typography remains live and selectable. */
+.lux-cartouche,.sls-cartouche,.sls-page-cartouche,.px-seed,.lx-research-stone{--lx-stone-image:url('/assets/stone/basalt.webp');background-image:linear-gradient(148deg,#e0e0cb16,transparent 35%,#0007),var(--lx-stone-image)!important;background-size:cover,420px auto!important;background-position:center!important}
+.sls-cartouche,.sls-page-cartouche,.px-seed:nth-child(3n+2){--lx-stone-image:url('/assets/stone/marble.webp')}
+.px-seed:nth-child(3n),.lx-research-stone{--lx-stone-image:url('/assets/stone/sandstone.webp')}
+.lx-media-entry{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:24px;margin:12px 0 24px;border:1px solid #536a4c;border-radius:12px;background:linear-gradient(115deg,#20372b,#0a1510);color:#e4eadc}.lx-media-entry p{margin:5px 0;color:#b5c5b6}.lx-media-entry h2{margin:5px 0}.lx-media-entry a{color:#e5c986;border:1px solid #a48d55;padding:10px 15px;border-radius:7px;text-decoration:none;flex-shrink:0}@media(max-width:600px){.lx-media-entry{flex-direction:column;align-items:start}}
