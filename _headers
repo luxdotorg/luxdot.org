@@ -50,3 +50,14 @@
   Cache-Control: no-cache, must-revalidate
 /styles.css
   Cache-Control: no-cache, must-revalidate
+
+/language-core.js
+  Cache-Control: no-cache, must-revalidate
+/content-language-core.js
+  Cache-Control: no-cache, must-revalidate
+/luxdot-language-foundation.css
+  Cache-Control: no-cache, must-revalidate
+/data/i18n-coverage.json
+  Cache-Control: no-cache, must-revalidate
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable

@@ -14,3 +14,7 @@ if missing:
 if "page='+encodeURIComponent" in shell:
     raise SystemExit('Shell must not expose nested player-shell URLs after startup.')
 print('Shell navigation contract passed.')
+
+# Shared language foundation regression tests run under existing Static QA.
+import subprocess
+subprocess.run(['node', 'tools/test_language_foundation.js'], check=True)
