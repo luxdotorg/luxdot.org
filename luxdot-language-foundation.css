@@ -1,0 +1,12 @@
+/* LX-QA-LANG-001 — locally hosted Noto Kufi Arabic, original unmodified OFL fonts. */
+@font-face{font-family:"LuxDot Kufi";src:url("/assets/fonts/NotoKufiArabic-Regular.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:"LuxDot Kufi";src:url("/assets/fonts/NotoKufiArabic-Bold.ttf") format("truetype");font-style:normal;font-weight:700;font-display:swap}
+:root{--lux-kufi:"LuxDot Kufi","Noto Kufi Arabic",Tahoma,Arial,sans-serif;--lux-font-arabic:"LuxDot Kufi","Noto Kufi Arabic";--lux-font-ar:var(--lux-kufi)}
+/* Specificity is deliberately higher than the legacy global font locks. Explicit original-script and code elements are exempt. */
+html[lang="ar"]:root body,html[lang="ar"]:root body :where(h1,h2,h3,h4,h5,h6,div,section,article,aside,p,li,dt,dd,td,th,blockquote,figcaption,span,strong,em,b,small,summary,label,input,select,option,button,textarea,a,header,nav,footer,.cartouche,.card,.panel,.chip,.tag,.badge,.book-title):lang(ar):not(:where(code,pre,kbd,samp,code *,pre *,kbd *,samp *,[data-lux-original],[data-lux-original] *,[data-lux-script-font],[data-lux-script-font] *,[translate="no"].original-script,[translate="no"].original-script *,svg *,[class*="icon-font"],[class*="icon-font"] *)){font-family:var(--lux-kufi)!important;letter-spacing:normal}
+html:root body :where([lang="ar"],[data-locale="ar"],.lux-ar,.ar-text):not(:where([data-lux-original],[data-lux-original] *)){font-family:var(--lux-kufi)!important}
+html[lang="ar"]:root body :where(code,pre,kbd,samp,code *,pre *,kbd *,samp *){font-family:ui-monospace,"Cascadia Mono",Consolas,monospace!important}
+html[lang="ar"]:root body :where([lang="en"],[lang="en"] *,[lang="nl"],[lang="nl"] *,[lang="fr"],[lang="fr"] *,[lang="de"],[lang="de"] *,[lang="es"],[lang="es"] *,[lang="tr"],[lang="tr"] *){font-family:var(--lux-font-ui,Arial,sans-serif)!important;unicode-bidi:isolate}
+html[lang="ar"]:root body :where([lang="he"],[lang="he"] *){font-family:"Noto Sans Hebrew",Arial,sans-serif!important}
+.lux-lang-menu{max-height:min(65vh,460px)!important;overflow-y:auto!important;overscroll-behavior:contain}
+.lux-lang-menu button[lang="ar"],.lux-lang-menu button[lang="fa"]{font-family:var(--lux-kufi)!important}

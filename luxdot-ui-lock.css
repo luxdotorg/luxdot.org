@@ -1,6 +1,6 @@
-@import url('https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@100..900&display=swap');
+@import url("/luxdot-language-foundation.css?v=20261220lang1");
 /* LuxDot v4.3.44 — final typography/navigation lock. Loaded LAST on every page. */
-:root{--lux-kufi:"Noto Kufi Arabic",Tahoma,Arial,sans-serif}
+:root{--lux-kufi:"LuxDot Kufi","Noto Kufi Arabic",Tahoma,Arial,sans-serif}
 /* Header identity is intentionally stable in every language/page. */
 header.top,header.top *, .topin,.topin *, .nav,.nav *, .logo,.brand-luxdot,.r-logo,
 .luxdot-breadcrumb,.luxdot-breadcrumb *, .luxdot-page-actions,.luxdot-page-actions *{
