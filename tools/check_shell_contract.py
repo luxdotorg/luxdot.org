@@ -18,3 +18,6 @@ print('Shell navigation contract passed.')
 # Shared language foundation regression tests run under existing Static QA.
 import subprocess
 subprocess.run(['node', 'tools/test_language_foundation.js'], check=True)
+
+
+subprocess.run(['node', 'tools/test_language_round2.js'], check=True)

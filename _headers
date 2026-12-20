@@ -61,3 +61,15 @@
   Cache-Control: no-cache, must-revalidate
 /assets/fonts/*
   Cache-Control: public, max-age=31536000, immutable
+
+
+/app.js
+  Cache-Control: no-cache, must-revalidate
+/luxdot-bilingual-v41840.js
+  Cache-Control: no-cache, must-revalidate
+/luxdot-language-polish.js
+  Cache-Control: no-cache, must-revalidate
+/luxdot-projects-v5.js
+  Cache-Control: no-cache, must-revalidate
+/nabd.js
+  Cache-Control: no-cache, must-revalidate
