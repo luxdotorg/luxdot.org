@@ -8,3 +8,24 @@
 .lx-sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-width:650px){.lx-blank-animated .lux-blank-spread{width:96vw;height:min(570px,72vh)}.lx-blank-animated .lux-future-note{font-size:12px;line-height:1.65}}
 @media(prefers-reduced-motion:reduce){.lx-blank-animated .lux-future-note{transition:none}}
+
+/* Native top-layer dialog, independent of the legacy overlay and its keyframes. */
+#lx-blank-book-dialog{position:fixed;inset:0;margin:auto!important;padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important;overflow:visible!important;width:min(1010px,94vw);max-width:94vw;height:min(690px,76vh);max-height:76vh;color:#493b2c;z-index:2147483647}
+#lx-blank-book-dialog:not([open]){display:none!important}
+#lx-blank-book-dialog[open]{display:block!important;animation:lxBlankOpen .38s ease-out}
+#lx-blank-book-dialog::backdrop{background:rgba(0,0,0,.84);backdrop-filter:blur(7px)}
+#lx-blank-book-dialog .lx-open-book{width:100%;height:100%;display:grid;grid-template-columns:1fr 1fr;position:relative;direction:ltr;filter:drop-shadow(0 26px 35px #000b);border-radius:16px;box-shadow:0 12px 0 #846f4f,0 16px 0 #493726}
+#lx-blank-book-dialog .lx-paper{min-width:0;background:radial-gradient(ellipse at 47% 25%,#fffef9,#f2ecdc 80%,#e0d5bd);border:1px solid #d5c9ad;box-shadow:inset 0 0 26px #745b2e14;border-radius:12px 2px 2px 12px}
+#lx-blank-book-dialog .lx-paper:last-child{border-radius:2px 12px 12px 2px;box-shadow:inset 10px 0 22px #674d231b}
+#lx-blank-book-dialog .lx-open-book::after{content:"";position:absolute;inset:5px auto 5px 50%;width:18px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,#624e2e33,#fff9,transparent);pointer-events:none}
+#lx-blank-book-dialog .lx-paper-message{display:grid;place-items:center;overflow:auto}
+#lx-blank-book-dialog .lx-blank-message{display:grid;gap:clamp(7px,1.3vw,16px);width:84%;padding:12px;text-align:center;direction:inherit;line-height:1.75;color:#493b2c!important;font-size:clamp(12px,1.55vw,21px);opacity:1;transition:opacity 1.8s ease;animation:none!important}
+#lx-blank-book-dialog[dir="rtl"] .lx-blank-message{direction:rtl}
+#lx-blank-book-dialog .lx-blank-message strong{font-size:1.12em;color:#3c2d20!important}#lx-blank-book-dialog .lx-blank-message em{font-style:normal}
+#lx-blank-book-dialog .lx-blank-message.fade{opacity:0}
+#lx-blank-book-dialog .lx-blank-close{position:absolute;z-index:2;right:0;top:-44px;width:38px;height:38px;display:grid;place-items:center;border:1px solid #c9b99188;border-radius:50%;background:#162019;color:#f6ebcf;font-size:27px;line-height:1;cursor:pointer}
+#lx-blank-book-dialog .lx-blank-close:focus-visible{outline:2px solid #f0d99c;outline-offset:3px}
+@keyframes lxBlankOpen{from{opacity:0;transform:scale(.88) rotateY(-12deg)}to{opacity:1;transform:scale(1) rotateY(0)}}
+@media(max-width:600px){#lx-blank-book-dialog{width:96vw;max-width:96vw;height:min(570px,72vh)}#lx-blank-book-dialog .lx-blank-message{width:94%;font-size:clamp(11px,3vw,15px);padding:5px;line-height:1.55}}
+@media(prefers-reduced-motion:reduce){#lx-blank-book-dialog[open]{animation:none}#lx-blank-book-dialog .lx-blank-message{transition:none}}
+.lx-harari-entry .lx-harari-cover{display:block;width:70px;height:105px;object-fit:cover;float:inline-end;margin:12px 0 10px 12px;border-radius:3px 5px 5px 3px;box-shadow:4px 5px 10px #0008}.lx-harari-entry .lx-harari-cover[hidden]{display:none!important}.lx-harari-entry .lx-harari-read{display:inline-block;margin-top:8px;color:#a6f1bc;text-decoration:underline;text-underline-offset:3px}.lx-harari-entry{min-height:230px}
