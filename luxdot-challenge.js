@@ -14,7 +14,7 @@ const T={
  en:{btn:'Challenge · Correct',title:'Challenge or correct this claim',type:'Issue type',evidence:'Evidence / counter-source',note:'Your note',send:'Submit public review',security:'Private security report',close:'Close',
  types:['Factual correction','Challenge inference','Weak/wrong source','Broken link','Software bug','Translation/accessibility','Conflict/duplicate','Improvement']}
 };
-function tx(){return T[lang()]||T.en}
+function tx(){return {...(T[lang()]||T.en),btn:window.LuxDotUI?.t(7)||(T[lang()]||T.en).btn}}
 function cleanText(el){
  const c=el.cloneNode(true); c.querySelectorAll('.lux-claim-actions,.lux-challenge-btn,.lux-challenge-anchor').forEach(x=>x.remove());
  return (c.innerText||c.textContent||'').replace(/\s+/g,' ').trim().slice(0,900);
@@ -92,8 +92,8 @@ function brokenLinkWatcher(){
 }
 function addGlobal(){
  if(document.getElementById('luxCorrectionHub'))return;
- const a=document.createElement('a');a.id='luxCorrectionHub';a.href='corrections.html';a.className='lux-correction-hub';
- a.textContent=lang()==='ar'?'⚑ صحّح LuxDot':'⚑ Correct LuxDot';
+ const a=document.createElement('a');a.id='luxCorrectionHub';a.href='corrections.html?lang='+encodeURIComponent(lang());a.className='lux-correction-hub';
+ a.textContent='⚑ '+(window.LuxDotUI?.t(8)||(lang()==='ar'?'صحّح LuxDot':'Correct LuxDot'));
  document.body.appendChild(a);
 }
 function boot(){addButtons();addGlobal();brokenLinkWatcher();document.addEventListener('click',e=>{document.querySelectorAll('.lx-review-toggle[aria-expanded=true]').forEach(b=>{if(!b.closest('.lux-claim-actions').contains(e.target)){b.setAttribute('aria-expanded','false');b.nextElementSibling.hidden=true}})});document.addEventListener('keydown',e=>{if(e.key==='Escape')document.getElementById('luxChallengeModal')?.classList.remove('open')})}

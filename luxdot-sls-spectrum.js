@@ -21,7 +21,7 @@ const siteLanguage=()=>{let saved;try{saved=localStorage.getItem("luxdot.lang")}
 const language=()=>["ar","nl","en"].includes(siteLanguage())?siteLanguage():"en";
 const loc=(a,en,nl)=>({ar:a,en,nl})[language()];
 const langIndex=()=>({ar:2,en:3,nl:4})[language()];
-const label=x=>x[langIndex()];
+const label=x=>window.LuxDotUI?.domain(x[0])||x[langIndex()];
 const description=x=>x[langIndex()+3];
 const statusLabel=x=>x[langIndex()-1];
 const statusDesc=x=>x[langIndex()+2];
@@ -39,7 +39,7 @@ const tagsFor=raw=>lookup(raw)?.[3]||[];
 const recordTitle=r=>language()==="ar"?r[1]:r[2]||r[1];
 const domainDisplay=ids=>ids.filter(domainBy).map(x=>label(domainBy(x))).join(" · ");
 const stateDisplay=id=>id?statusLabel(statusBy(id)):loc("الحالة غير مقيّمة","Status not assessed","Status niet beoordeeld");
-const guideLabel=()=>loc("دليل الطيف المعرفي","Knowledge Spectrum guide","Gids kennisspectrum");
+const guideLabel=()=>window.LuxDotUI?.t(6)||loc("دليل الطيف المعرفي","Knowledge Spectrum guide","Gids kennisspectrum");
 const inlineIcons=(ids,state=null,max=3)=>{const shown=ids.slice(0,max),n=ids.length-shown.length;return shown.map((id,i)=>{const d=domainBy(id);return d?'<span class="sls-mini '+(i===0?"sls-mini-primary":"")+'" title="'+esc(label(d)+(i===0?" · "+loc("رئيسي","Primary","Primair"):""))+'" style="--sls-color:'+d[1]+'">'+svg(d[8],d[1])+'</span>':""}).join("")+(n?'<span class="sls-mini-extra" dir="ltr">+'+n+'</span>':"")+(state&&statusBy(state)?'<span class="sls-mini sls-mini-state" title="'+esc(stateDisplay(state))+'">'+svg(statusBy(state)[7])+'</span>':"")};
 window.LuxDotSLS=Object.freeze({
  version:"0.2", count:catalog.length,

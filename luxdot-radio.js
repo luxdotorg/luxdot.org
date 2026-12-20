@@ -350,14 +350,15 @@ function live(){
 function setStatus(s){statusMessage=s;document.dispatchEvent(new CustomEvent('luxdotradio-status',{detail:s}))}
 function ensureDock(){
  if(document.getElementById('luxdot-radio-dock'))return;
+ const lang=new URLSearchParams(location.search).get('lang')||document.documentElement.lang||localStorage.getItem('luxdot.lang')||'ar',radioLabels={"ar":["إذاعة نقطة نور من شام","افتح الإذاعة","من شام إلى العالم"],"en":["LuxDot Radio from Chaam","Open radio","From Chaam to the world"],"nl":["LuxDot-radio uit Chaam","Open radio","Vanuit Chaam naar de wereld"],"de":["LuxDot-Radio aus Chaam","Radio öffnen","Von Chaam in die Welt"],"fr":["Radio LuxDot de Chaam","Ouvrir la radio","De Chaam vers le monde"],"es":["Radio LuxDot desde Chaam","Abrir radio","De Chaam al mundo"],"tr":["Chaam’dan LuxDot radyosu","Radyoyu aç","Chaam’dan dünyaya"],"uk":["Радіо LuxDot із Шама","Відкрити радіо","З Шама до світу"],"pl":["Radio LuxDot z Chaam","Otwórz radio","Z Chaam w świat"],"he":["רדיו LuxDot משאם","פתיחת הרדיו","משאם אל העולם"],"fa":["رادیو لوکس‌دات از شام","باز کردن رادیو","از شام تا جهان"],"hi":["शाम से लक्सडॉट रेडियो","रेडियो खोलें","शाम से दुनिया तक"],"id":["Radio LuxDot dari Chaam","Buka radio","Dari Chaam ke dunia"],"zh":["来自 Chaam 的 LuxDot 广播","打开广播","从 Chaam 走向世界"],"pt":["Rádio LuxDot de Chaam","Abrir rádio","De Chaam para o mundo"],"sw":["Redio LuxDot kutoka Chaam","Fungua redio","Kutoka Chaam hadi duniani"],"ku":["Radyoya LuxDot ji Chaam","Radyoyê veke","Ji Chaam ji bo cîhanê"],"jv":["Radio LuxDot saka Chaam","Bukak radio","Saka Chaam menyang jagad"]},tx=radioLabels[lang]||radioLabels.ar;
  const d=document.createElement('div');d.id='luxdot-radio-dock';
- d.innerHTML=`<div class="lrd-main"><button id="luxdot-radio-play">▶</button><div><div class="lrd-title"><span class="lrd-pulse"></span>إذاعة نقطة نور · LuxDot من الشام</div><div class="lrd-track" id="luxdot-radio-track">من الشام… نقطة نور إلى العالم</div></div><span class="lrd-live">RADIO</span></div><div class="lrd-sub"><span>Chaam · الشام · 24/7</span><a href="${asset('radio.html')}">OPEN ↗</a></div>`;
+ d.innerHTML=`<div class="lrd-main"><button id="luxdot-radio-play">▶</button><div><div class="lrd-title"><span class="lrd-pulse"></span>${tx[0]}</div><div class="lrd-track" id="luxdot-radio-track">${tx[2]}</div></div><span class="lrd-live"></span></div><div class="lrd-sub"><span>Chaam · 24/7</span><a href="${asset('radio.html')}?lang=${encodeURIComponent(lang)}">${tx[1]} ↗</a></div>`;
  document.body.appendChild(d);
  d.querySelector('#luxdot-radio-play').onclick=toggle;
 }
 function updateDock(){
  ensureDock();const t=document.getElementById('luxdot-radio-track'),b=document.getElementById('luxdot-radio-play');
- if(t)t.textContent=current?`${current.title} · ${current.artist}`:'من الشام… نقطة نور إلى العالم';
+ if(t&&current)t.textContent=`${current.title} · ${current.artist}`;
  if(b)b.textContent=userOn&&!audio.paused?'❚❚':'▶';
 }
 function load(t,play=true,seek=0){

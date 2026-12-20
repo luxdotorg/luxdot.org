@@ -1,0 +1,1261 @@
+{
+  "groups": [
+    [
+      "animals",
+      "الحيوانات",
+      "Animals",
+      "Dieren",
+      "בעלי חיים",
+      "من الكائنات الصغيرة إلى الحيوانات العملاقة؛ كيف تعيش وتتكيف؟",
+      "From tiny creatures to giants: how do animals live and adapt?",
+      "Van kleine dieren tot reuzen: hoe leven ze?",
+      "כיצד בעלי חיים חיים ומסתגלים?",
+      "🌿",
+      "#357155"
+    ],
+    [
+      "nature",
+      "الطبيعة والبيئات",
+      "Nature & habitats",
+      "Natuur en leefgebieden",
+      "טבע ובתי גידול",
+      "الماء والنباتات والغابات والطقس والبيئات الحية.",
+      "Water, plants, forests, weather and living habitats.",
+      "Water, planten, bossen en weer.",
+      "מים, צמחים, יערות ומזג אוויר.",
+      "🌱",
+      "#3c8b73"
+    ],
+    [
+      "survival",
+      "السلامة والنجاة",
+      "Safety & survival",
+      "Veiligheid en overleven",
+      "בטיחות והישרדות",
+      "اعرف الخطر، ابتعد عنه، واطلب مساعدة شخص بالغ موثوق.",
+      "Recognise danger, move to safety and ask a trusted adult for help.",
+      "Herken gevaar, ga naar veiligheid en vraag hulp.",
+      "זהו סכנה, התרחקו ובקשו עזרה ממבוגר מהימן.",
+      "✚",
+      "#c16c32"
+    ],
+    [
+      "body",
+      "جسمي وصحتي",
+      "My body & health",
+      "Mijn lichaam en gezondheid",
+      "הגוף והבריאות שלי",
+      "كيف يعمل الجسم، النظافة والحركة والراحة.",
+      "How the body works, hygiene, movement and rest.",
+      "Het lichaam, hygiëne, bewegen en rust.",
+      "כיצד הגוף עובד, היגיינה, תנועה ומנוחה.",
+      "🫀",
+      "#bd6262"
+    ],
+    [
+      "self",
+      "أنا ومشاعري",
+      "Me & my feelings",
+      "Ik en mijn gevoelens",
+      "אני והרגשות שלי",
+      "افهم مشاعرك وحدودك وكيف تطلب المساعدة.",
+      "Understand emotions, boundaries and asking for help.",
+      "Begrijp emoties, grenzen en hulp vragen.",
+      "הבינו רגשות, גבולות ובקשת עזרה.",
+      "♥",
+      "#8b72b1"
+    ],
+    [
+      "life",
+      "مهارات الحياة",
+      "Life skills",
+      "Levensvaardigheden",
+      "כישורי חיים",
+      "نظم وقتك وأشياءك، تعاون، تعلم اتخاذ القرار.",
+      "Organise your time and things, cooperate and make decisions.",
+      "Organiseer, werk samen en neem beslissingen.",
+      "ארגנו, שתפו פעולה וקבלו החלטות.",
+      "⌂",
+      "#a87d45"
+    ],
+    [
+      "space",
+      "الأرض والفضاء",
+      "Earth & space",
+      "Aarde en ruimte",
+      "כדור הארץ והחלל",
+      "الكواكب والشمس والقمر والسماء والكوكب الذي نعيش عليه.",
+      "Planets, Sun, Moon, sky and our home planet.",
+      "Planeten, zon, maan en onze aarde.",
+      "כוכבי לכת, שמש, ירח וכדור הארץ.",
+      "✦",
+      "#415f9b"
+    ],
+    [
+      "society",
+      "العالم والآخرون",
+      "People & the world",
+      "Mensen en de wereld",
+      "אנשים והעולם",
+      "الصداقة والاختلاف والثقافات والتعاون ورعاية الآخرين.",
+      "Friendship, differences, cultures and care for others.",
+      "Vriendschap, verschillen, culturen en zorg.",
+      "חברות, הבדלים, תרבויות ודאגה לאחרים.",
+      "◎",
+      "#587f87"
+    ]
+  ],
+  "records": [
+    {
+      "id": "elephant",
+      "group": "animals",
+      "cat": "mammals",
+      "age": 0,
+      "ar": "الفيل الأفريقي",
+      "en": "African elephant",
+      "nl": "Afrikaanse olifant",
+      "he": "פיל אפריקאי",
+      "learn": "الفيل ثديي يعيش في جماعات، ويستخدم خرطومه للشرب والتقاط الطعام والتواصل.",
+      "learnEn": "Elephants are social mammals; their trunks help them drink, grasp food and communicate.",
+      "act": "ارسم فيلاً وحدد الخرطوم والأذنين. تأمل لماذا يحتاج إلى مساحة وبيئة آمنة.",
+      "actEn": "Draw an elephant and label its trunk and ears.",
+      "question": "إلى أي مجموعة ينتمي الفيل؟",
+      "options": [
+        "الثدييات",
+        "الأسماك",
+        "الحشرات"
+      ],
+      "answer": 0,
+      "source": "National Geographic Kids",
+      "url": "https://www.youtube.com/watch?v=Fk3VdpuFx0Q",
+      "sourceLang": "en",
+      "questionEn": "Which group does the elephant belong to?",
+      "optionsEn": [
+        "Mammals",
+        "Fish",
+        "Insects"
+      ],
+      "kind": "video"
+    },
+    {
+      "id": "whale",
+      "group": "animals",
+      "cat": "mammals",
+      "age": 1,
+      "ar": "الحوت الأزرق",
+      "en": "Blue whale",
+      "nl": "Blauwe vinvis",
+      "he": "לווייתן כחול",
+      "learn": "الحوت الأزرق ثديي بحري يتنفس الهواء ولا يتنفس بالخياشيم.",
+      "learnEn": "The blue whale is a marine mammal that breathes air, not with gills.",
+      "act": "قارن الحوت بسمكة وفرّق بينهما من طريقة التنفس.",
+      "actEn": "Compare a whale and a fish by how they breathe.",
+      "question": "هل الحوت سمكة؟",
+      "options": [
+        "نعم",
+        "لا، ثديي"
+      ],
+      "answer": 1,
+      "source": "National Geographic Kids",
+      "url": "https://www.youtube.com/watch?v=eUunYTYia3I&t=75s",
+      "sourceLang": "en",
+      "questionEn": "Is a whale a fish?",
+      "optionsEn": [
+        "Yes",
+        "No, a mammal"
+      ],
+      "kind": "segment"
+    },
+    {
+      "id": "dolphin",
+      "group": "animals",
+      "cat": "mammals",
+      "age": 0,
+      "ar": "الدلفين",
+      "en": "Bottlenose dolphin",
+      "nl": "Tuimelaar",
+      "he": "דולפין",
+      "learn": "الدلافين ثدييات بحرية تتواصل بأصوات، وتحتاج إلى الصعود إلى سطح الماء للتنفس.",
+      "learnEn": "Dolphins communicate with sounds and surface to breathe.",
+      "act": "استمع إلى تسجيل للدلافين مع بالغ، وارسم بيئتها البحرية.",
+      "actEn": "Listen with an adult and draw its habitat.",
+      "question": "كيف يتنفس الدلفين؟",
+      "options": [
+        "بالخياشيم",
+        "بالرئتين"
+      ],
+      "answer": 1,
+      "source": "National Geographic Kids",
+      "url": "https://www.youtube.com/watch?v=eUunYTYia3I&t=225s",
+      "sourceLang": "en",
+      "questionEn": "How does a dolphin breathe?",
+      "optionsEn": [
+        "Through gills",
+        "Through lungs"
+      ],
+      "kind": "segment"
+    },
+    {
+      "id": "penguin",
+      "group": "animals",
+      "cat": "birds",
+      "age": 0,
+      "ar": "بطريق جنتو",
+      "en": "Gentoo penguin",
+      "nl": "Ezelspinguïn",
+      "he": "פינגווין גנטו",
+      "learn": "البطريق طائر له ريش، لكن أجنحته متكيفة للسباحة بدلاً من الطيران.",
+      "learnEn": "Penguins are birds with feathers and wings adapted for swimming.",
+      "act": "لاحظ كيف يختلف جسم البطريق عن عصفور يعيش في الحديقة.",
+      "actEn": "Compare the penguin to a garden bird.",
+      "question": "لماذا البطريق طائر؟",
+      "options": [
+        "لأن له ريشاً",
+        "لأنه يعيش في البحر"
+      ],
+      "answer": 0,
+      "source": "National Geographic Kids",
+      "url": "https://www.youtube.com/watch?v=eUunYTYia3I&t=2604s",
+      "sourceLang": "en",
+      "questionEn": "Why is a penguin a bird?",
+      "optionsEn": [
+        "It has feathers",
+        "It lives in the sea"
+      ],
+      "kind": "segment"
+    },
+    {
+      "id": "owl",
+      "group": "animals",
+      "cat": "birds",
+      "age": 1,
+      "ar": "البومة",
+      "en": "Spotted owl",
+      "nl": "Gevlekte uil",
+      "he": "ינשוף מנוקד",
+      "learn": "تملك البوم حواساً تساعدها على العثور على الغذاء، وكثير منها نشط في الليل.",
+      "learnEn": "Owls have senses adapted to finding food; many are active at night.",
+      "act": "راقب الطيور من نافذة أو مكان آمن مع بالغ، دون الاقتراب من أعشاشها.",
+      "actEn": "Observe birds safely with an adult; leave nests alone.",
+      "question": "هل علينا لمس عش الطائر؟",
+      "options": [
+        "نعم",
+        "لا"
+      ],
+      "answer": 1,
+      "source": "National Geographic Kids",
+      "url": "https://www.youtube.com/watch?v=eUunYTYia3I&t=1603s",
+      "sourceLang": "en",
+      "questionEn": "Should we touch a bird's nest?",
+      "optionsEn": [
+        "Yes",
+        "No"
+      ],
+      "kind": "segment"
+    },
+    {
+      "id": "crocodile",
+      "group": "animals",
+      "cat": "reptiles",
+      "age": 1,
+      "ar": "التمساح",
+      "en": "Crocodile",
+      "nl": "Krokodil",
+      "he": "תנין",
+      "learn": "التمساح من الزواحف وله جلد حرشفي، وهو حيوان بري يجب مراقبته من مسافة آمنة.",
+      "learnEn": "A crocodile is a reptile with scaly skin; observe wildlife from a safe distance.",
+      "act": "ارسم التمساح وقارن جلده بجلد الضفدع.",
+      "actEn": "Draw a crocodile and compare skin with a frog.",
+      "question": "كيف نتعامل مع الحيوانات البرية؟",
+      "options": [
+        "نقترب لنلمسها",
+        "نراقبها من مسافة آمنة"
+      ],
+      "answer": 1,
+      "source": "National Geographic Kids",
+      "url": "https://www.youtube.com/watch?v=qyTNzTYFqlw",
+      "sourceLang": "en",
+      "questionEn": "How should we treat wild animals?",
+      "optionsEn": [
+        "Get close and touch them",
+        "Watch from a safe distance"
+      ],
+      "kind": "video"
+    },
+    {
+      "id": "cobra",
+      "group": "animals",
+      "cat": "reptiles",
+      "age": 2,
+      "ar": "الكوبرا",
+      "en": "Cobra",
+      "nl": "Cobra",
+      "he": "קוברה",
+      "learn": "الكوبرا أفعى من الزواحف. لا تقترب من أي أفعى برية ولا تحاول لمسها.",
+      "learnEn": "A cobra is a snake and a reptile. Never approach or handle wild snakes.",
+      "act": "صنّف الأفعى بين الزواحف من خلال مشاهدة الفيديو مع بالغ.",
+      "actEn": "Classify the snake as a reptile with an adult.",
+      "question": "ماذا نفعل عند رؤية أفعى برية؟",
+      "options": [
+        "نبتعد ونخبر بالغاً",
+        "نحاول الإمساك بها"
+      ],
+      "answer": 0,
+      "source": "National Geographic Kids",
+      "url": "https://www.youtube.com/watch?v=eUunYTYia3I&t=2905s",
+      "sourceLang": "en",
+      "questionEn": "What should we do if we see a wild snake?",
+      "optionsEn": [
+        "Move away and tell an adult",
+        "Try to catch it"
+      ],
+      "kind": "segment"
+    },
+    {
+      "id": "frog",
+      "group": "animals",
+      "cat": "amphibians",
+      "age": 0,
+      "ar": "ضفدع الشجر أحمر العينين",
+      "en": "Red-eyed tree frog",
+      "nl": "Roodoogboomkikker",
+      "he": "צפרדע עצים אדומת עיניים",
+      "learn": "الضفادع برمائيات؛ تمر أنواع كثيرة بمراحل نمو تبدأ في الماء ثم تتغير تدريجياً.",
+      "learnEn": "Frogs are amphibians; many begin life in water and change as they grow.",
+      "act": "ارسم مراحل حياة الضفدع: بيضة، شرغوف، ضفدع.",
+      "actEn": "Draw egg, tadpole and frog.",
+      "question": "إلى أي مجموعة ينتمي الضفدع؟",
+      "options": [
+        "البرمائيات",
+        "الطيور"
+      ],
+      "answer": 0,
+      "source": "National Geographic Kids",
+      "url": "https://www.youtube.com/watch?v=eUunYTYia3I&t=300s",
+      "sourceLang": "en",
+      "questionEn": "Which group do frogs belong to?",
+      "optionsEn": [
+        "Amphibians",
+        "Birds"
+      ],
+      "kind": "segment"
+    },
+    {
+      "id": "seahorse",
+      "group": "animals",
+      "cat": "fish",
+      "age": 0,
+      "ar": "فرس البحر",
+      "en": "Seahorse",
+      "nl": "Zeepaardje",
+      "he": "סוסון ים",
+      "learn": "فرس البحر سمكة ذات شكل مميز؛ يعيش في الماء ويتنفس بالخياشيم.",
+      "learnEn": "A seahorse is an unusual fish that lives in water and breathes with gills.",
+      "act": "ارسم فرس البحر وسمكة أخرى وضعهما ضمن المجموعة نفسها.",
+      "actEn": "Draw a seahorse and another fish.",
+      "question": "كيف يتنفس فرس البحر؟",
+      "options": [
+        "بالرئتين",
+        "بالخياشيم"
+      ],
+      "answer": 1,
+      "source": "National Geographic Kids",
+      "url": "https://www.youtube.com/watch?v=XqP0xqbnAMU",
+      "sourceLang": "en",
+      "questionEn": "How does a seahorse breathe?",
+      "optionsEn": [
+        "Through lungs",
+        "Through gills"
+      ],
+      "kind": "video"
+    },
+    {
+      "id": "piranha",
+      "group": "animals",
+      "cat": "fish",
+      "age": 2,
+      "ar": "البيرانا",
+      "en": "Piranha",
+      "nl": "Piranha",
+      "he": "פיראנה",
+      "learn": "البيرانا سمكة من المياه العذبة؛ تختلف الأسماك في غذائها وسلوكها.",
+      "learnEn": "Piranhas are freshwater fish; fish differ in diets and behaviour.",
+      "act": "اكتب فرقاً بين الماء العذب وماء البحر.",
+      "actEn": "Name one difference between freshwater and seawater.",
+      "question": "هل كل الأسماك تعيش في البحر؟",
+      "options": [
+        "نعم",
+        "لا"
+      ],
+      "answer": 1,
+      "source": "National Geographic Kids",
+      "url": "https://www.youtube.com/watch?v=eUunYTYia3I&t=826s",
+      "sourceLang": "en",
+      "questionEn": "Do all fish live in the sea?",
+      "optionsEn": [
+        "Yes",
+        "No"
+      ],
+      "kind": "segment"
+    },
+    {
+      "id": "butterfly",
+      "group": "animals",
+      "cat": "insects",
+      "age": 0,
+      "ar": "فراشة الملك",
+      "en": "Monarch butterfly",
+      "nl": "Monarchvlinder",
+      "he": "פרפר דנאית מלכותית",
+      "learn": "الفراشات حشرات تمر بتحول من بيضة إلى يرقة ثم عذراء وفراشة.",
+      "learnEn": "Butterflies are insects that develop through egg, caterpillar, pupa and adult stages.",
+      "act": "ارسم دورة حياة الفراشة بالألوان.",
+      "actEn": "Draw the butterfly life cycle.",
+      "question": "كم عدد أرجل الحشرة البالغة؟",
+      "options": [
+        "ست",
+        "ثمان"
+      ],
+      "answer": 0,
+      "source": "National Geographic Kids",
+      "url": "https://www.youtube.com/watch?v=1b87rwtXGzA",
+      "sourceLang": "en",
+      "questionEn": "How many legs does an adult insect have?",
+      "optionsEn": [
+        "Six",
+        "Eight"
+      ],
+      "kind": "video"
+    },
+    {
+      "id": "ant",
+      "group": "animals",
+      "cat": "insects",
+      "age": 0,
+      "ar": "النمل",
+      "en": "Ants",
+      "nl": "Mieren",
+      "he": "נמלים",
+      "learn": "النمل حشرات تعيش أنواع كثيرة منها في مستعمرات وتتعاون.",
+      "learnEn": "Many ant species live in colonies and cooperate.",
+      "act": "راقب النمل من بعيد ولا تزعج عشه.",
+      "actEn": "Watch ants from a distance without disturbing their nest.",
+      "question": "هل نكسر عش النمل لكي نراه؟",
+      "options": [
+        "نعم",
+        "لا"
+      ],
+      "answer": 1,
+      "source": "National Geographic Kids",
+      "url": "https://www.youtube.com/watch?v=eUunYTYia3I&t=2404s",
+      "sourceLang": "en",
+      "questionEn": "Should we break an ant nest to look inside?",
+      "optionsEn": [
+        "Yes",
+        "No"
+      ],
+      "kind": "segment"
+    },
+    {
+      "id": "octopus",
+      "group": "animals",
+      "cat": "other-invertebrates",
+      "age": 1,
+      "ar": "الأخطبوط",
+      "en": "Octopus",
+      "nl": "Octopus",
+      "he": "תמנון",
+      "learn": "الأخطبوط من الرخويات اللافقارية، وله ثمانية أذرع.",
+      "learnEn": "Octopuses are invertebrate molluscs with eight arms.",
+      "act": "عدّ الأذرع في الرسم وقارن الأخطبوط بسمكة.",
+      "actEn": "Count its arms and compare it with a fish.",
+      "question": "هل للأخطبوط عمود فقري؟",
+      "options": [
+        "لا",
+        "نعم"
+      ],
+      "answer": 0,
+      "source": "National Geographic Kids",
+      "url": "https://www.youtube.com/watch?v=eUunYTYia3I&t=1503s",
+      "sourceLang": "en",
+      "questionEn": "Does an octopus have a backbone?",
+      "optionsEn": [
+        "No",
+        "Yes"
+      ],
+      "kind": "segment"
+    },
+    {
+      "id": "crab",
+      "group": "animals",
+      "cat": "other-invertebrates",
+      "age": 1,
+      "ar": "سرطان البحر",
+      "en": "Crab",
+      "nl": "Krab",
+      "he": "סרטן",
+      "learn": "السرطانات قشريات لا فقارية، ولها هيكل خارجي.",
+      "learnEn": "Crabs are invertebrate crustaceans with outer skeletons.",
+      "act": "راقب الصور وحدد أجزاء الهيكل الخارجي.",
+      "actEn": "Identify the shell in pictures.",
+      "question": "من أي مجموعة سرطان البحر؟",
+      "options": [
+        "ثدييات",
+        "لافقاريات"
+      ],
+      "answer": 1,
+      "source": "National Geographic Kids",
+      "url": "https://www.youtube.com/watch?v=eUunYTYia3I&t=3206s",
+      "sourceLang": "en",
+      "questionEn": "Which group does a crab belong to?",
+      "optionsEn": [
+        "Mammals",
+        "Invertebrates"
+      ],
+      "kind": "segment"
+    },
+    {
+      "id": "garden",
+      "group": "nature",
+      "cat": "plants",
+      "age": 0,
+      "ar": "من البذرة إلى النبات",
+      "en": "From seed to plant",
+      "nl": "Van zaad tot plant",
+      "he": "מזרע לצמח",
+      "learn": "تحتاج النباتات إلى ظروف مناسبة للنمو، ومنها الماء والضوء.",
+      "learnEn": "Plants need suitable growing conditions, including water and light.",
+      "act": "ازرع بذرة مع بالغ وارسم تغيرها أسبوعياً.",
+      "actEn": "Plant a seed with an adult and draw the changes.",
+      "question": "ماذا يحتاج النبات؟",
+      "options": [
+        "ماء وضوء",
+        "بلاستيك"
+      ],
+      "answer": 0,
+      "source": "SciShow Kids",
+      "url": "https://www.youtube.com/watch?v=0TJuJTFEBbs",
+      "sourceLang": "en",
+      "questionEn": "What does a plant need?",
+      "optionsEn": [
+        "Water and light",
+        "Plastic"
+      ],
+      "kind": "video"
+    },
+    {
+      "id": "forest",
+      "group": "nature",
+      "cat": "habitats",
+      "age": 1,
+      "ar": "الغابات",
+      "en": "Forests",
+      "nl": "Bossen",
+      "he": "יערות",
+      "learn": "الغابة موطن لمجموعة من الكائنات، والأشجار جزء من نظام بيئي حي.",
+      "learnEn": "A forest is habitat for many organisms; trees are part of an ecosystem.",
+      "act": "في نزهة مع بالغ، صوّر أوراقاً دون اقتلاعها.",
+      "actEn": "On an adult-supervised walk, observe leaves without picking them.",
+      "question": "هل نترك النفايات في الغابة؟",
+      "options": [
+        "نعم",
+        "لا"
+      ],
+      "answer": 1,
+      "source": "SciShow Kids",
+      "url": "https://www.youtube.com/watch?v=g2M-VcgBqXE",
+      "sourceLang": "en",
+      "questionEn": "Should we leave litter in a forest?",
+      "optionsEn": [
+        "Yes",
+        "No"
+      ],
+      "kind": "video"
+    },
+    {
+      "id": "water-cycle",
+      "group": "nature",
+      "cat": "water",
+      "age": 1,
+      "ar": "دورة الماء",
+      "en": "Water cycle",
+      "nl": "Waterkringloop",
+      "he": "מחזור המים",
+      "learn": "ينتقل الماء بين السطح والهواء عبر التبخر والتكاثف والهطول.",
+      "learnEn": "Water moves through evaporation, condensation and precipitation.",
+      "act": "ارسم سحابة ومطراً ونهراً وشمساً واربط بينها.",
+      "actEn": "Draw the water cycle with arrows.",
+      "question": "ماذا نسمي تحول الماء إلى بخار؟",
+      "options": [
+        "التبخر",
+        "التجمد"
+      ],
+      "answer": 0,
+      "source": "SciShow Kids",
+      "url": "https://www.youtube.com/watch?v=vD-ZwMjRDPU",
+      "sourceLang": "en",
+      "questionEn": "What is water turning into vapour called?",
+      "optionsEn": [
+        "Evaporation",
+        "Freezing"
+      ],
+      "kind": "video"
+    },
+    {
+      "id": "oceans",
+      "group": "nature",
+      "cat": "habitats",
+      "age": 1,
+      "ar": "البحار والمحيطات",
+      "en": "Oceans",
+      "nl": "Oceanen",
+      "he": "אוקיינוסים",
+      "learn": "المحيطات موطن لكائنات كثيرة، من العوالق إلى الحيتان.",
+      "learnEn": "Oceans are habitats for organisms from plankton to whales.",
+      "act": "صنّف ثلاثة حيوانات بحرية من الأطلس.",
+      "actEn": "Classify three marine animals from the atlas.",
+      "question": "هل جميع الكائنات البحرية أسماك؟",
+      "options": [
+        "نعم",
+        "لا"
+      ],
+      "answer": 1,
+      "source": "National Geographic Kids",
+      "url": "https://kids.nationalgeographic.com/videos/topic/everything-oceans",
+      "sourceLang": "en",
+      "questionEn": "Are all ocean creatures fish?",
+      "optionsEn": [
+        "Yes",
+        "No"
+      ],
+      "kind": "collection"
+    },
+    {
+      "id": "weather",
+      "group": "nature",
+      "cat": "weather",
+      "age": 1,
+      "ar": "الطقس والفصول",
+      "en": "Weather & seasons",
+      "nl": "Weer en seizoenen",
+      "he": "מזג אוויר ועונות",
+      "learn": "يتغير الطقس من يوم لآخر، وتساعدنا التوقعات في اختيار الملابس والنشاط الآمن.",
+      "learnEn": "Weather changes day to day; forecasts help us choose clothing and safe activities.",
+      "act": "لاحظ السماء يومياً من مكان آمن وسجل الطقس.",
+      "actEn": "Observe the sky safely and keep a weather diary.",
+      "question": "عند العاصفة، نختار ماذا؟",
+      "options": [
+        "الخروج قرب الأشجار",
+        "مكاناً آمناً مع بالغ"
+      ],
+      "answer": 1,
+      "source": "National Geographic Kids",
+      "url": "https://kids.nationalgeographic.com/videos/topic/spectacular-science",
+      "sourceLang": "en",
+      "questionEn": "Where should we go during a storm?",
+      "optionsEn": [
+        "Near trees outside",
+        "A safe place with an adult"
+      ],
+      "kind": "collection"
+    },
+    {
+      "id": "emergency",
+      "group": "survival",
+      "cat": "emergency",
+      "age": 1,
+      "ar": "كيف أطلب المساعدة؟",
+      "en": "How to call for help",
+      "nl": "Hoe vraag ik hulp?",
+      "he": "איך מבקשים עזרה?",
+      "learn": "في خطر عاجل في هولندا والاتحاد الأوروبي، اتصل بـ112 أو اطلب من بالغ أن يتصل. اشرح ما حدث وأين أنت. لا تتصل للتجربة.",
+      "learnEn": "In an immediate emergency in the Netherlands/EU, call 112 or ask an adult. Explain what happened and where you are. Never call for practice.",
+      "act": "مثّل مكالمة مع بالغ باستخدام هاتف غير متصل، دون ذكر أي بيانات شخصية للموقع.",
+      "actEn": "Role-play with an adult using a disconnected phone, never share data here.",
+      "question": "متى نتصل بـ112؟",
+      "options": [
+        "للتسلية",
+        "في طارئ حقيقي"
+      ],
+      "answer": 1,
+      "source": "Schooltv",
+      "url": "https://schooltv.nl/thema/ehbo",
+      "sourceLang": "nl",
+      "questionEn": "When should you call 112?",
+      "optionsEn": [
+        "For fun",
+        "In a real emergency"
+      ],
+      "kind": "collection"
+    },
+    {
+      "id": "fire",
+      "group": "survival",
+      "cat": "home",
+      "age": 1,
+      "ar": "السلامة من الحريق",
+      "en": "Fire safety",
+      "nl": "Brandveiligheid",
+      "he": "בטיחות אש",
+      "learn": "عند وجود حريق أو دخان، أخبر من حولك، اخرج إلى مكان آمن ولا تعد إلى الداخل. اطلب المساعدة واتصل بـ112 عند الخطر.",
+      "learnEn": "If there is fire or smoke, alert others, get out to safety and never go back inside. Ask for help and call 112 in an emergency.",
+      "act": "اتفق مع بالغ على مكان اجتماع آمن خارج المنزل ومخارج آمنة.",
+      "actEn": "Make an escape plan and meeting point with an adult.",
+      "question": "هل نعود لجلب لعبة أثناء الحريق؟",
+      "options": [
+        "لا",
+        "نعم"
+      ],
+      "answer": 0,
+      "source": "Brandweer Nederland",
+      "url": "https://www.brandweer.nl/onderwerpen/vlucht-met-je-vluchtplan/",
+      "sourceLang": "nl",
+      "questionEn": "Should you go back for a toy during a fire?",
+      "optionsEn": [
+        "No",
+        "Yes"
+      ],
+      "kind": "video"
+    },
+    {
+      "id": "water-safe",
+      "group": "survival",
+      "cat": "outdoors",
+      "age": 0,
+      "ar": "الأمان قرب الماء",
+      "en": "Safety near water",
+      "nl": "Veilig bij water",
+      "he": "בטיחות ליד מים",
+      "learn": "لا تقترب من المياه أو تسبح وحدك. إذا سقط شخص بالماء، نادِ بالغاً واطلب النجدة؛ لا تقفز خلفه.",
+      "learnEn": "Never approach or swim in water alone. If someone falls in, call an adult and emergency help; do not jump in.",
+      "act": "حدد مع بالغ الأماكن التي يمكن اللعب فيها بأمان.",
+      "actEn": "Identify safe play areas with an adult.",
+      "question": "إذا سقط صديق في الماء؟",
+      "options": [
+        "أقفز خلفه",
+        "أنادي بالغاً وأطلب النجدة"
+      ],
+      "answer": 1,
+      "source": "Rode Kruis",
+      "url": "https://www.rodekruis.nl/ehbo/ehbo-tips/verdrinking/",
+      "sourceLang": "nl",
+      "questionEn": "What if a friend falls into water?",
+      "optionsEn": [
+        "Jump in after them",
+        "Call an adult and emergency help"
+      ],
+      "kind": "guide"
+    },
+    {
+      "id": "lost",
+      "group": "survival",
+      "cat": "outdoors",
+      "age": 0,
+      "ar": "إذا تهت عن أهلي",
+      "en": "If I get separated",
+      "nl": "Als ik mijn familie kwijtraak",
+      "he": "אם הלכתי לאיבוד",
+      "learn": "ابق في مكان آمن وواضح، واطلب مساعدة موظف أو شرطي أو بالغ موثوق؛ لا تذهب مع شخص لا تعرفه إلى مكان منعزل.",
+      "learnEn": "Stay in a safe visible place and ask a staff member, police officer or trusted adult for help. Do not follow strangers into isolated places.",
+      "act": "مع بالغ، حدد نقطة لقاء في مكان عام قبل الزيارة.",
+      "actEn": "Choose a meeting point with an adult before visiting a public place.",
+      "question": "إذا تهت، أذهب مع غريب؟",
+      "options": [
+        "لا",
+        "نعم"
+      ],
+      "answer": 0,
+      "source": "Government.nl",
+      "url": "https://www.government.nl/themes/justice-security-and-defence/emergency-number-112",
+      "sourceLang": "en",
+      "questionEn": "If you get lost, should you follow a stranger?",
+      "optionsEn": [
+        "No",
+        "Yes"
+      ],
+      "kind": "guide"
+    },
+    {
+      "id": "body",
+      "group": "body",
+      "cat": "anatomy",
+      "age": 1,
+      "ar": "كيف يعمل جسمي؟",
+      "en": "How my body works",
+      "nl": "Hoe werkt mijn lichaam?",
+      "he": "כיצד הגוף שלי עובד?",
+      "learn": "تعمل أعضاء الجسم معاً: القلب يضخ الدم، والرئتان تساعدان في التنفس، والدماغ ينسق كثيراً من الوظائف.",
+      "learnEn": "The heart pumps blood, lungs help us breathe and the brain coordinates many functions.",
+      "act": "ارسم جسماً مبسطاً وحدد القلب والرئتين والدماغ.",
+      "actEn": "Draw and label heart, lungs and brain.",
+      "question": "أي عضو يضخ الدم؟",
+      "options": [
+        "القلب",
+        "الأذن"
+      ],
+      "answer": 0,
+      "source": "SciShow Kids",
+      "url": "https://www.youtube.com/watch?v=WwapH400lrE",
+      "sourceLang": "en",
+      "questionEn": "Which organ pumps blood?",
+      "optionsEn": [
+        "Heart",
+        "Ear"
+      ],
+      "kind": "video"
+    },
+    {
+      "id": "illness",
+      "group": "body",
+      "cat": "health",
+      "age": 2,
+      "ar": "لماذا نمرض أحياناً؟",
+      "en": "Why do we get sick?",
+      "nl": "Waarom worden we ziek?",
+      "he": "למה אנחנו חולים לפעמים?",
+      "learn": "قد تسبب الجراثيم بعض الأمراض. النظافة والراحة وطلب مساعدة بالغ عند المرض تساعد في الرعاية.",
+      "learnEn": "Some germs cause illness. Hygiene, rest and asking an adult for help are helpful.",
+      "act": "درّب على غسل اليدين بالماء والصابون مع بالغ.",
+      "actEn": "Practise handwashing with soap and water.",
+      "question": "إذا شعرت بالمرض ماذا أفعل؟",
+      "options": [
+        "أخبر بالغاً موثوقاً",
+        "آخذ دواء وحدي"
+      ],
+      "answer": 0,
+      "source": "Operation Ouch",
+      "url": "https://www.youtube.com/watch?v=KJXKJjvl0E8",
+      "sourceLang": "en",
+      "questionEn": "What should you do when you are ill?",
+      "optionsEn": [
+        "Tell a trusted adult",
+        "Take medicine by yourself"
+      ],
+      "kind": "video"
+    },
+    {
+      "id": "boundaries",
+      "group": "self",
+      "cat": "boundaries",
+      "age": 0,
+      "ar": "جسمي وحدودي",
+      "en": "My body and boundaries",
+      "nl": "Mijn lichaam en grenzen",
+      "he": "הגוף והגבולות שלי",
+      "learn": "من حقك أن تقول لا وأن تطلب المساعدة إذا شعرت بعدم الأمان. لا يلزمك حفظ سر يجعلك خائفاً أو غير مرتاح.",
+      "learnEn": "You can say no and ask for help if you feel unsafe. You do not have to keep a secret that makes you scared or uncomfortable.",
+      "act": "تدرّب على قول «لا، لا أرتاح لهذا» واختيار بالغ تثق به.",
+      "actEn": "Practise saying no and naming a trusted adult.",
+      "question": "إذا أخافني سر، ماذا أفعل؟",
+      "options": [
+        "أخبر بالغاً موثوقاً",
+        "أحتفظ به وحدي"
+      ],
+      "answer": 0,
+      "source": "NSPCC",
+      "url": "https://www.youtube.com/watch?v=-lL07JOGU5o",
+      "sourceLang": "en",
+      "questionEn": "What if a secret makes you scared?",
+      "optionsEn": [
+        "Tell a trusted adult",
+        "Keep it to yourself"
+      ],
+      "kind": "video"
+    },
+    {
+      "id": "feelings",
+      "group": "self",
+      "cat": "emotions",
+      "age": 0,
+      "ar": "أتعرف على مشاعري",
+      "en": "Recognising my feelings",
+      "nl": "Mijn gevoelens herkennen",
+      "he": "להכיר את הרגשות שלי",
+      "learn": "المشاعر مثل الفرح والحزن والخوف والغضب طبيعية؛ يمكن التعبير عنها دون إيذاء الآخرين.",
+      "learnEn": "Joy, sadness, fear and anger are normal feelings. We can express them without hurting others.",
+      "act": "ارسم وجهين مختلفين وتحدث مع بالغ عن شعورك.",
+      "actEn": "Draw two faces and discuss emotions with an adult.",
+      "question": "عندما أغضب، ما الاختيار الآمن؟",
+      "options": [
+        "أؤذي الآخرين",
+        "أتوقف وأطلب المساعدة"
+      ],
+      "answer": 1,
+      "source": "Sesame Workshop",
+      "url": "https://www.youtube.com/watch?v=cHdNB6zqewU",
+      "sourceLang": "en",
+      "questionEn": "What is a safe choice when angry?",
+      "optionsEn": [
+        "Hurt other people",
+        "Pause and ask for help"
+      ],
+      "kind": "video"
+    },
+    {
+      "id": "bag",
+      "group": "life",
+      "cat": "organisation",
+      "age": 0,
+      "ar": "أرتب حقيبتي",
+      "en": "Organising my bag",
+      "nl": "Mijn tas organiseren",
+      "he": "לסדר את התיק שלי",
+      "learn": "نستطيع تنظيم الأشياء بخطوات صغيرة: نفرزها، نضعها في مكانها، ونراجع ما نحتاجه.",
+      "learnEn": "We can organise in small steps: sort, put things in place and check what we need.",
+      "act": "رتّب حقيبتك مع أحد الكبار، واختر ما تحتاجه ليومك.",
+      "actEn": "Organise your bag with an adult.",
+      "question": "ماذا نفعل بالأشياء التي نحتاجها؟",
+      "options": [
+        "نضعها في مكان يسهل إيجاده",
+        "نرميها عشوائياً"
+      ],
+      "answer": 0,
+      "source": "Sesame Workshop",
+      "url": "https://sesameworkshop.org/resources/school-routines-home-routines/",
+      "sourceLang": "en",
+      "questionEn": "What do we do with things we need?",
+      "optionsEn": [
+        "Put them where we can find them",
+        "Throw them around"
+      ],
+      "kind": "video"
+    },
+    {
+      "id": "food",
+      "group": "life",
+      "cat": "daily",
+      "age": 1,
+      "ar": "أساعد في إعداد الطعام",
+      "en": "Helping with food",
+      "nl": "Helpen met eten",
+      "he": "לעזור בהכנת אוכל",
+      "learn": "اغسل يديك واختر مهمة بسيطة وآمنة مع بالغ، مثل غسل الخضار. لا تستخدم أدوات حادة أو حرارة دون إشراف.",
+      "learnEn": "Wash hands and choose a safe task with an adult, such as rinsing vegetables. Avoid sharp tools and heat without supervision.",
+      "act": "ساعد في غسل الخضار. دع البالغ يتعامل مع السكاكين والحرارة.",
+      "actEn": "Help rinse vegetables; leave cutting and heat to an adult.",
+      "question": "هل أستخدم سكيناً حاداً وحدي؟",
+      "options": [
+        "لا",
+        "نعم"
+      ],
+      "answer": 0,
+      "source": "Sesame Workshop",
+      "url": "https://sesameworkshop.org/resources/healthy-food-can-be-fun-the-tran-family/",
+      "sourceLang": "en",
+      "questionEn": "Should I use a sharp knife alone?",
+      "optionsEn": [
+        "No",
+        "Yes"
+      ],
+      "kind": "video"
+    },
+    {
+      "id": "solar",
+      "group": "space",
+      "cat": "solar",
+      "age": 1,
+      "ar": "النظام الشمسي",
+      "en": "Solar system",
+      "nl": "Zonnestelsel",
+      "he": "מערכת השמש",
+      "learn": "الشمس نجم، وتدور حولها كواكب منها الأرض. تشكل النظام الشمسي منذ زمن بعيد جداً.",
+      "learnEn": "The Sun is a star orbited by planets including Earth; the solar system formed long ago.",
+      "act": "ارسم الشمس والأرض والقمر مع تمييز أنها ليست على مقياس حقيقي.",
+      "actEn": "Draw Sun, Earth and Moon not to scale.",
+      "question": "هل الشمس كوكب؟",
+      "options": [
+        "لا، نجم",
+        "نعم"
+      ],
+      "answer": 0,
+      "source": "NASA Space Place",
+      "url": "https://spaceplace.nasa.gov/solar-system-formation/en/",
+      "sourceLang": "en",
+      "questionEn": "Is the Sun a planet?",
+      "optionsEn": [
+        "No, a star",
+        "Yes"
+      ],
+      "kind": "video"
+    },
+    {
+      "id": "sun",
+      "group": "space",
+      "cat": "solar",
+      "age": 1,
+      "ar": "لماذا تضيء الشمس؟",
+      "en": "The Sun's energy",
+      "nl": "De energie van de zon",
+      "he": "אנרגיית השמש",
+      "learn": "توفر الشمس الضوء والدفء لكوكبنا. لا تنظر إليها مباشرة.",
+      "learnEn": "The Sun provides light and warmth. Never look directly at it.",
+      "act": "راقب الظلال من مكان آمن من دون النظر إلى الشمس.",
+      "actEn": "Observe shadows safely without looking at the Sun.",
+      "question": "هل ننظر مباشرة إلى الشمس؟",
+      "options": [
+        "نعم",
+        "لا"
+      ],
+      "answer": 1,
+      "source": "NASA Space Place",
+      "url": "https://spaceplace.nasa.gov/sun-heat/en/",
+      "sourceLang": "en",
+      "questionEn": "Should you look directly at the Sun?",
+      "optionsEn": [
+        "Yes",
+        "No"
+      ],
+      "kind": "video"
+    },
+    {
+      "id": "kindness",
+      "group": "society",
+      "cat": "care",
+      "age": 0,
+      "ar": "الرفق بالناس والحيوانات",
+      "en": "Kindness to people and animals",
+      "nl": "Aardig voor mensen en dieren",
+      "he": "חמלה לאנשים ולבעלי חיים",
+      "learn": "يمكننا مساعدة الآخرين بطرق صغيرة آمنة، واحترام احتياجات الإنسان والحيوان وحدوده.",
+      "learnEn": "We can help others in small safe ways and respect people's and animals' needs and boundaries.",
+      "act": "مع بالغ، ضع ماءً نظيفاً لحيوان أليف مسؤول عنه، أو ساعد في ترتيب مكان مشترك.",
+      "actEn": "With an adult, help care for a pet or tidy a shared space.",
+      "question": "هل نجبر حيواناً على الاقتراب منا؟",
+      "options": [
+        "نعم",
+        "لا"
+      ],
+      "answer": 1,
+      "source": "National Geographic Kids",
+      "url": "https://kids.nationalgeographic.com/videos/topic/cute-animals",
+      "sourceLang": "en",
+      "questionEn": "Should we force an animal to come closer?",
+      "optionsEn": [
+        "Yes",
+        "No"
+      ],
+      "kind": "collection"
+    },
+    {
+      "id": "cooperation",
+      "group": "society",
+      "cat": "care",
+      "age": 1,
+      "ar": "نختلف ونتعاون",
+      "en": "Differences & cooperation",
+      "nl": "Verschillen en samenwerken",
+      "he": "שונות ושיתוף פעולה",
+      "learn": "يتحدث الناس لغات مختلفة ولديهم عادات مختلفة. نستمع باحترام ونبحث عن طريقة للتعاون.",
+      "learnEn": "People speak different languages and have different customs. Listen respectfully and find ways to cooperate.",
+      "act": "شارك في لعبة ترتيب أدوار مع صديق أو بالغ.",
+      "actEn": "Take turns in a game with a friend or adult.",
+      "question": "عندما يختلف شخص معي؟",
+      "options": [
+        "أستمع باحترام",
+        "أسخر منه"
+      ],
+      "answer": 0,
+      "source": "Sesame Workshop",
+      "url": "https://sesameworkshop.org/resources/sharing-cookies/",
+      "sourceLang": "en",
+      "questionEn": "What if someone is different from me?",
+      "optionsEn": [
+        "Listen respectfully",
+        "Make fun of them"
+      ],
+      "kind": "video"
+    },
+    {
+      "id": "evidence",
+      "group": "life",
+      "cat": "organisation",
+      "age": 3,
+      "ar": "كيف أتحقق من معلومة؟",
+      "en": "How do I check a claim?",
+      "nl": "Hoe controleer ik een bewering?",
+      "he": "איך בודקים טענה?",
+      "learn": "قبل مشاركة فيديو، اسأل: من الناشر؟ ما مصدر المعلومة؟ هل يوافق عليه مصدر مستقل؟ قد تكون المعلومة ناقصة أو خاطئة.",
+      "learnEn": "Before sharing a video, ask who published it, what evidence it uses and whether an independent source agrees.",
+      "act": "قارن معلومة عن حيوان من ناشيونال جيوغرافيك مع موسوعة أو جهة علمية مستقلة.",
+      "actEn": "Compare an animal fact from Nat Geo with an independent scientific source.",
+      "question": "هل عدد المشاهدات دليل على صحة المعلومة؟",
+      "options": [
+        "لا",
+        "نعم"
+      ],
+      "questionEn": "Does a view count prove a claim is true?",
+      "optionsEn": [
+        "No",
+        "Yes"
+      ],
+      "answer": 0,
+      "source": "National Geographic Kids",
+      "url": "https://kids.nationalgeographic.com/videos/topic/things-you-wanna-know",
+      "sourceLang": "en",
+      "kind": "collection"
+    },
+    {
+      "id": "space-research",
+      "group": "space",
+      "cat": "solar",
+      "age": 3,
+      "ar": "البحث عن عوالم أخرى",
+      "en": "Exploring other worlds",
+      "nl": "Andere werelden onderzoeken",
+      "he": "חקר עולמות אחרים",
+      "learn": "يبحث العلماء عن كواكب تدور حول نجوم أخرى باستخدام الأدلة والرصد. وجود كوكب لا يثبت وجود حياة عليه.",
+      "learnEn": "Scientists use observations and evidence to search for planets around other stars. Finding a planet does not prove life exists there.",
+      "act": "اكتب الفرق بين سؤال مفتوح ودليل وفرضية.",
+      "actEn": "Write the difference between an open question, evidence and a hypothesis.",
+      "question": "هل اكتشاف كوكب يثبت وجود حياة؟",
+      "options": [
+        "نعم",
+        "لا"
+      ],
+      "questionEn": "Does finding a planet prove there is life?",
+      "optionsEn": [
+        "Yes",
+        "No"
+      ],
+      "answer": 1,
+      "source": "NASA Space Place",
+      "url": "https://spaceplace.nasa.gov/search/video/",
+      "sourceLang": "en",
+      "kind": "collection"
+    }
+  ],
+  "categories": {
+    "mammals": [
+      "الثدييات",
+      "Mammals",
+      "Zoogdieren",
+      "יונקים"
+    ],
+    "birds": [
+      "الطيور",
+      "Birds",
+      "Vogels",
+      "עופות"
+    ],
+    "reptiles": [
+      "الزواحف",
+      "Reptiles",
+      "Reptielen",
+      "זוחלים"
+    ],
+    "amphibians": [
+      "البرمائيات",
+      "Amphibians",
+      "Amfibieën",
+      "דו־חיים"
+    ],
+    "fish": [
+      "الأسماك",
+      "Fish",
+      "Vissen",
+      "דגים"
+    ],
+    "insects": [
+      "الحشرات · لا فقاريات",
+      "Insects · invertebrates",
+      "Insecten · ongewervelden",
+      "חרקים · חסרי חוליות"
+    ],
+    "other-invertebrates": [
+      "لافقاريات أخرى",
+      "Other invertebrates",
+      "Overige ongewervelden",
+      "חסרי חוליות אחרים"
+    ],
+    "plants": [
+      "النباتات",
+      "Plants",
+      "Planten",
+      "צמחים"
+    ],
+    "habitats": [
+      "البيئات الطبيعية",
+      "Habitats",
+      "Leefgebieden",
+      "בתי גידול"
+    ],
+    "water": [
+      "الماء",
+      "Water",
+      "Water",
+      "מים"
+    ],
+    "weather": [
+      "الطقس والفصول",
+      "Weather & seasons",
+      "Weer en seizoenen",
+      "מזג אוויר ועונות"
+    ],
+    "emergency": [
+      "طلب النجدة",
+      "Getting help",
+      "Hulp vragen",
+      "בקשת עזרה"
+    ],
+    "home": [
+      "السلامة في المنزل",
+      "Home safety",
+      "Veilig thuis",
+      "בטיחות בבית"
+    ],
+    "outdoors": [
+      "السلامة خارج المنزل",
+      "Outdoor safety",
+      "Buiten veilig",
+      "בטיחות בחוץ"
+    ],
+    "anatomy": [
+      "أعضاء الجسم",
+      "Body systems",
+      "Lichaamsstelsels",
+      "מערכות הגוף"
+    ],
+    "health": [
+      "النظافة والصحة",
+      "Hygiene & health",
+      "Hygiëne en gezondheid",
+      "היגיינה ובריאות"
+    ],
+    "boundaries": [
+      "الحدود الشخصية",
+      "Personal boundaries",
+      "Persoonlijke grenzen",
+      "גבולות אישיים"
+    ],
+    "emotions": [
+      "المشاعر",
+      "Emotions",
+      "Gevoelens",
+      "רגשות"
+    ],
+    "organisation": [
+      "التنظيم والترتيب",
+      "Organisation",
+      "Organiseren",
+      "ארגון"
+    ],
+    "daily": [
+      "المهارات اليومية",
+      "Daily skills",
+      "Dagelijkse vaardigheden",
+      "מיומנויות יומיומיות"
+    ],
+    "solar": [
+      "النظام الشمسي",
+      "Solar system",
+      "Zonnestelsel",
+      "מערכת השמש"
+    ],
+    "care": [
+      "العلاقات والرعاية",
+      "Relationships & care",
+      "Relaties en zorg",
+      "יחסים ודאגה"
+    ]
+  }
+}
