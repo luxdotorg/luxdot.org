@@ -3433,7 +3433,7 @@
       "B? · scholarly/heritage": 5,
       "C? · documented tradition": 4
     },
-    "internal_connections": 8,
+    "internal_connections": 9,
     "related": [
       {
         "id": "research.html",
@@ -3468,6 +3468,11 @@
       {
         "id": "grote-kerk-breda.html",
         "title": "كنيسة بريدا الكبرى – إرث ناساو · Grote Kerk · 97 — Nassau heritage",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "waalse-kerk-breda.html",
+        "title": "كنيسة فندلينوس — الدير المفقود والذاكرة الدينية لبريدا · Wendelinus Chapel — The lost monastery and religious memory of Breda · LuxDot",
         "relationship": "thematic-or-methodological"
       }
     ],
@@ -16989,7 +16994,7 @@
     "source_class_suggestions": {
       "documented reference sources": 6
     },
-    "internal_connections": 12,
+    "internal_connections": 13,
     "related": [
       {
         "id": "grote-kerk-breda-history.html",
@@ -17049,6 +17054,11 @@
       {
         "id": "shaam-breda-comparative-study.html",
         "title": "الشام وشام وبريدا — الدراسة المقارنة · Bilad al-Sham, Chaam & Breda — Comparative Study",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "waalse-kerk-breda.html",
+        "title": "كنيسة فندلينوس — الدير المفقود والذاكرة الدينية لبريدا · Wendelinus Chapel — The lost monastery and religious memory of Breda · LuxDot",
         "relationship": "thematic-or-methodological"
       }
     ],
@@ -17577,6 +17587,138 @@
         }
       ],
       "full": "num-606.html"
+    }
+  },
+  "waalse-kerk-breda.html": {
+    "id": "waalse-kerk-breda.html",
+    "title": "كنيسة فندلينوس — الدير المفقود والذاكرة الدينية لبريدا · Wendelinus Chapel — The lost monastery and religious memory of Breda · LuxDot",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "source-based-foundational-review",
+    "confidence": "B",
+    "external_sources": 15,
+    "source_class_suggestions": {
+      "documented and attributed sources": 15
+    },
+    "internal_connections": 7,
+    "related": [
+      {
+        "id": "grote-kerk-breda.html",
+        "title": "كنيسة بريدا الكبرى – إرث ناساو · Grote Kerk · 97 — Nassau heritage · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "grote-kerk-breda-nassau.html",
+        "title": "ناساو والمدافن الملكية · Nassau & dynastic burials · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "grote-kerk-breda-symbols.html",
+        "title": "الرموز والتوثيق الميداني · Symbols & field documentation · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "brabant-sacred-memory-atlas.html",
+        "title": "أطلس الذاكرة المقدسة لبرابانت · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "gothic-architecture.html",
+        "title": "القوطية — عمارة الضوء والحجر · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "shaam-breda.html",
+        "title": "الأبحاث الحية · Live research",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "research.html",
+        "title": "الأبحاث الحية · Live research",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "HA10",
+    "cluster": "HA10",
+    "epistemic_scope": "Documented local history, archaeological evidence and explicitly labelled traditions; no proof of prophecy or personal religious identity. Programme is not a record of attendance.",
+    "preview": {
+      "status": "source-based-reading-brief",
+      "titles": [
+        "كنيسة فندلينوس — الدير المفقود والذاكرة الدينية لبريدا",
+        "Wendelinus Chapel — The lost monastery and religious memory of Breda"
+      ],
+      "sections": [
+        {
+          "title": [
+            "القديس فندلينوس وتطور الرواية",
+            "Wendelinus and the evolution of legend"
+          ],
+          "text": [
+            "ترتبط عبادة فندلينوس بمنطقة سارلاند الألمانية، ويرجح أن آل ناسو نقلوا تبجيله إلى بريدا. تُظهر دراسة الروايات انتقالها من ناسك في نص لاتيني نحو 1300 إلى راعٍ في رواية مطبوعة عام 1471–1472، ثم روايات محلية موسعة نحو 1700. روايات نسبه الملكي والمعجزات تنتمي إلى السير الدينية المتأخرة، ولا تُعامل كسيرة مثبتة من عصره.",
+            "Wendelin's veneration is associated with the Saarland region and likely reached Breda with the Nassaus. A Latin legend around 1300 portrayed a hermit; a printed 1471–1472 version emphasized shepherding, and narratives expanded around 1700. Royal descent and miracles are later hagiography, not independently established contemporary biography."
+          ]
+        },
+        {
+          "title": [
+            "يوهانا فان بولانن وآل ناسو",
+            "Johanna van Polanen and Nassau"
+          ],
+          "text": [
+            "يوهانا (1392–1445)، سيدة بريدا وزوجة إنغلبرت الأول، اشترت عقارات في المنطقة، وتثبت وثيقة 1440 مقصد تأسيس دير للرجال. توفيت في 15 مايو 1445؛ وكرّس ابنها يان الرابع المصلى في 9 سبتمبر 1446. اختلاف تواريخ 1429 و1440 و1446 يعكس مراحل شراء الأرض والتأسيس والتكريس، لا تناقضاً بالضرورة.",
+            "Johanna (1392–1445), Lady of Breda and wife of Engelbert I, assembled properties; a 1440 charter documents her plan for a men's monastery. She died on 15 May 1445; Jan IV dedicated the chapel on 9 September 1446. The dates 1429, 1440 and 1446 represent different phases rather than necessarily contradictory chronologies."
+          ]
+        },
+        {
+          "title": [
+            "الدير المفقود والكنيسة فوق المجرى المائي",
+            "Lost monastery and the church on the creek"
+          ],
+          "text": [
+            "عثر التنقيب في 1978–1982 على بقايا مساكن ومواقد وأرضيات ترابية ومجرى مائي أقدم من الكنيسة. بعد حريق العقار المجاور رقم 87 سنة 1990 كُشف قوسان قوطيان مسدودان؛ أُضيف اكتشاف قوس ثالث لاحقاً. تثبت البقايا أن بناء أجزاء من الدير بدأ، لكن اكتماله أو استخدامه الرهباني غير محسوم. تُحفظ المخططات والأرقام في تقارير التنقيب، ولا يُستنتج ممر سري أو وظيفة مجهولة دون قرينة مادية.",
+            "Excavations in 1978–1982 identified earlier houses, hearths, earthen floors and a creek. After a fire at neighbouring number 87 in 1990, two blocked Gothic arches were exposed; a third was found later. The evidence supports partial construction but not completion or monastic occupancy. Excavation reports preserve the plans; no secret passage or unknown function is inferred without evidence."
+          ]
+        },
+        {
+          "title": [
+            "الباب القوطي والقديسة كاترينا",
+            "Gothic door and Saint Catherine"
+          ],
+          "text": [
+            "وجد المرممون باباً خشبياً قوطياً في ممر كان مسدوداً بالطوب بين الكنيسة ومجمع البيغينات. في وسطه منحوتة للقديسة كاترينا. يوثق سجل الآثار الأحجار الختامية المنحوتة والقبو والمنبر الخشبي من نحو 1600 والمقاعد من 1682 والأرغن من 1761–1763. ينبغي جرد كل نقش وتصويره ومقارنته بفهرس الترميم قبل تفسيره.",
+            "Restoration uncovered a Gothic wooden door in a blocked passage towards the Beguinage, with Saint Catherine carved on its central stile. The monument register records carved vault bosses, the vault, an oak pulpit circa 1600, pews from 1682 and the organ of 1761–1763. Inventory and comparison with restoration records should precede interpretation of individual motifs."
+          ]
+        },
+        {
+          "title": [
+            "أجراس الكنيسة ونقوشها",
+            "Bells and inscriptions"
+          ],
+          "text": [
+            "تذكر نقابة قارعي الأجراس جرس كاترينا في 1444. جرس 1724 صُنع في أنتويرب، وهو من أجراس الكنيسة الكبرى السابقة وأُعير للكنيسة في 1950. تعرّض لضرر يمنع استخدامه للقرع. صُب بديله عام 1983 بوزن 23 كغ وعليه العبارة الفرنسية J’affirme la vie، وسُمّي عام 2019 على اسم رينيه دي شالون. الأرقام هنا بيانات تاريخية ومادية وليست دليلاً على ترميز خفي.",
+            "The bell guild records a Katherina bell in 1444. The 1724 Antwerp bell came from the Grote Kerk carillon and was loaned in 1950; damage left it unusable for ringing. Its 23 kg replacement was cast in 1983 with the inscription J’affirme la vie, and named after René de Châlon in 2019. These dates and measurements are historical data, not evidence of hidden coding."
+          ]
+        },
+        {
+          "title": [
+            "البيغينات والرعاية والذاكرة الشعبية",
+            "Beguines, care and folk memory"
+          ],
+          "text": [
+            "تعود جماعة البيغينات إلى القرن الثالث عشر؛ انتقلت إلى موقعها الحالي في 1534–1535. كانت نساء يعشن في مجتمع كاثوليكي دون نذور رهبانية أبدية مع الاحتفاظ بأموالهن. بعد فقدان المصلى، أقمن مكان عبادة بديل وبنين كنيسة جديدة في 1836–1838. وتوثق بلدية بريدا تقليد الكرة العاكسة المعروف باسم Heksenbol باعتباره معتقداً شعبياً لدرء الأذى؛ وليس له أثر وقائي مثبت.",
+            "The Beguine community dates to the thirteenth century and moved to this site in 1534–1535. Women lived in a Catholic community without perpetual vows and retained personal property. After losing the chapel they used alternative worship space, building a new church in 1836–1838. Breda records the reflective Heksenbol as a folk practice intended to avert harm, not an empirically demonstrated protection."
+          ]
+        },
+        {
+          "title": [
+            "التحولات الدينية والحوار المعاصر",
+            "Religious transitions and contemporary dialogue"
+          ],
+          "text": [
+            "أصبحت الكنيسة مقر الجماعة الوالونية البروتستانتية في 1590، وعادت إلى البيغينات سنة 1625، ثم استقر استخدامها الوالوني بعد صلح مونستر 1648–1649. تصف جمعية أورانج ناسو صليب الهوغونوت ومرآة تُنسب إلى تقليد إخفاء الكتاب المقدس؛ تاريخ المرآة الفردية يحتاج إلى سجل مقتنيات. في 20 ديسمبر 2026 أعلن مركز الحركة الصوفية في بريدا عن لقاء تأملي 10:30–10:50 وعبادة عالمية واحتفال بالنور 11:00–12:00. الإعلان يثبت الجدول المعلن فقط، وليس وقوع المراسم أو حضور أفراد بعينهم.",
+            "The Walloon Protestant congregation acquired the chapel in 1590; it returned to the Beguines in 1625 and reverted permanently after the 1648–1649 settlement. The Oranje-Nassau historical society describes a Huguenot cross and a mirror associated with concealing a Bible; the individual mirror's provenance remains unverified. For 20 December 2026 the Breda Sufi centre advertised meditation at 10:30–10:50 and universal worship with a light service from 11:00–12:00. A programme establishes the advertised plan, not actual attendance or performance."
+          ]
+        }
+      ],
+      "full": "waalse-kerk-breda.html"
     }
   }
 }
