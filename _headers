@@ -37,3 +37,16 @@
   Cache-Control: no-cache, must-revalidate
 /luxdot-symbol-ui.js
   Cache-Control: no-cache, must-revalidate
+
+/luxdot-shell-bridge.js
+  Cache-Control: no-cache, must-revalidate
+/luxdot-stone-v2.css
+  Cache-Control: no-cache, must-revalidate
+/luxdot-stone-v2.js
+  Cache-Control: no-cache, must-revalidate
+/assets/icons/luxdot-symbols/*
+  Cache-Control: no-cache, must-revalidate
+/assets/icons/lx-review.svg
+  Cache-Control: no-cache, must-revalidate
+/styles.css
+  Cache-Control: no-cache, must-revalidate
