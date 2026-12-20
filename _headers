@@ -73,3 +73,24 @@
   Cache-Control: no-cache, must-revalidate
 /nabd.js
   Cache-Control: no-cache, must-revalidate
+/luxdot-signal-header-v41832.js
+  Cache-Control: no-cache, must-revalidate
+/luxdot-challenge.js
+  Cache-Control: no-cache, must-revalidate
+/live-development.js
+  Cache-Control: no-cache, must-revalidate
+/adhan-clock.js
+  Cache-Control: no-cache, must-revalidate
+/luxdot-radio.js
+  Cache-Control: no-cache, must-revalidate
+/luxdot-sls-spectrum.js
+  Cache-Control: no-cache, must-revalidate
+/daily-identity.js
+  Cache-Control: no-cache, must-revalidate
+
+/kids-galaxy-atlas.js
+  Cache-Control: no-cache, must-revalidate
+/kids-galaxy-atlas.css
+  Cache-Control: no-cache, must-revalidate
+/data/kids-galaxy-atlas.json
+  Cache-Control: no-cache, must-revalidate

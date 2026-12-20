@@ -36,11 +36,11 @@
     const a=document.createElement('a');
     a.id='luxdotKidsGalaxyCard';
     a.className='card lux-home-native';
-    a.href='kids-galaxy.html';
-    a.setAttribute('aria-label','مجرة الأطفال · Kids Galaxy');
+    const lang=window.LuxLang?.get()||'ar',ui=i=>window.LuxDotUI?.t(i)||({4:'مجرة الأطفال',5:'أغانٍ وقصص واكتشاف'})[i];a.href='kids-galaxy.html?lang='+lang;
+    a.setAttribute('aria-label',ui(4));a.dataset.luxLocalized=lang;
     a.style.cssText='position:relative;overflow:hidden;border:1px solid rgba(255,216,120,.55);background:linear-gradient(135deg,rgba(255,232,244,.96),rgba(225,245,255,.96) 52%,rgba(238,230,255,.96));color:#21313e;box-shadow:0 14px 34px rgba(46,73,95,.12)';
     a.innerHTML='<span aria-hidden="true" style="position:absolute;inset:auto -22px -28px auto;width:110px;height:110px;border-radius:50%;background:rgba(180,245,171,.55)"></span><small style="position:relative;color:#7a4db5;letter-spacing:.1em;font-weight:800">NEW · KIDS GALAXY 🌟</small><h2 style="position:relative;margin:.38em 0;color:#263746">مجرة الأطفال · Kids Galaxy</h2><p style="position:relative;color:#526673">🎵 أغاني · 🎬 كرتون · 🌱 أخلاق ومشاعر · 🌍 اكتشاف · 📚 قصص</p>';
-    cards.prepend(a);
+    a.querySelector('small')?.remove();a.querySelector('h2').textContent=ui(4);a.querySelector('p').textContent=ui(5);cards.prepend(a);
   }
 
   async function run(){
