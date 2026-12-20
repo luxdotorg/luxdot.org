@@ -1,0 +1,58 @@
+(()=>{
+'use strict';
+const $=id=>document.getElementById(id),root=$('witnessVault'),A=window.LuxWitnessCrypto,L=window.LuxWitnessLabels,notices=window.LuxWitnessNotices;
+if(!root||!A||!L)return;
+if(window.top!==window.self){root.replaceChildren();return;}
+const requested=new URLSearchParams(location.search).get('lang')||'ar';
+let lang=L[requested]?requested:'en',mode=new URLSearchParams(location.search).get('mode')==='open'?'open':'create',record=null,encryptedText=null,working=false,dirty=false,downloadRequested=false;
+const t=k=>L[lang][k]||L.en[k]||k;
+const form=$('witForm'),files=$('wFiles'),createStatus=$('witStatus'),openStatus=$('witOpenStatus'),result=$('witResult');
+let messages=new Map(),resultMode='ready',currentFiles=[];
+function message(el,key,state='',suffix=''){messages.set(el,{key,state,suffix});el.textContent=t(key)+suffix;el.dataset.state=state}
+function clearMessage(el){messages.delete(el);el.textContent='';el.dataset.state=''}
+function togglePublic(){let on=$('witPublicConsent').checked;$('witPublicFields').hidden=!on;for(let el of [$('wPublicTitle'),$('wPublicSummary')]){el.disabled=!on;el.required=on;if(!on)el.value=''}}
+function row(label,value){if(value==null||value==='')return null;const el=document.createElement('div');el.className='wit-read-block';const h=document.createElement('strong');h.textContent=label;const p=document.createElement('div');p.className='wit-read-text';p.dir='auto';p.textContent=String(value);el.append(h,p);return el}
+function fileRow(name,size,hash,index=null){const el=document.createElement('div');el.className='wit-file-row';const info=document.createElement('div'),b=document.createElement('bdi');b.textContent=name;const s=document.createElement('small');s.textContent=' · '+(size/1048576).toFixed(2)+' MB';info.append(b,s);if(hash){const hashEl=document.createElement('code');hashEl.textContent=t('attachmentOk')+' · '+hash;info.append(hashEl)}
+ if(index!==null){const btn=document.createElement('button');btn.type='button';btn.textContent=t('extract');btn.dataset.attachment=String(index);el.append(info,btn)}else el.append(info);return el
+}
+function drawFiles(){const list=$('wFileList');list.replaceChildren();if(!currentFiles.length){list.textContent=t('noFiles');return}const intro=document.createElement('p');intro.textContent=t('fileReady')+' · '+currentFiles.length+' / '+A.MAX_FILES;list.append(intro);for(const f of currentFiles)list.append(fileRow(f.name,f.size,null))}
+const basis={unknown:'basisUnknown',direct:'basisDirect',experienced:'basisExperienced',relayed:'basisRelayed',document:'basisDocument',mixed:'basisMixed'},roles={witness:'roleWitness',survivor:'roleSurvivor',relative:'roleRelative',friend:'roleFriend',humanitarian:'roleHumanitarian',researcher:'roleResearcher',other:'roleOther',unspecified:'optional'},precision={unknown:'dateUnknown',exact:'dateExact',approximate:'dateApprox'};
+function drawRecord(){
+ if(!record)return;const s=record.story,c=record.consent,i=record.identity;
+ $('witResultTitle').textContent=t(resultMode==='ready'?'readyTitle':'openedTitle');$('witResultExplain').textContent=t(resultMode==='ready'?'readyExplain':'openedExplain');$('witReference').textContent=record.id;$('witDigest').textContent=record.integrity_sha256;$('witCreated').textContent=record.created_at_local||'';
+ const view=$('witReadOnly');view.replaceChildren();let fields=[[t('title'),s.title],[t('basisLabel'),t(basis[s.source_basis]||'basisUnknown')],[t('narrative'),s.narrative],[t('date'),[s.date_label,t(precision[s.date_precision]||'dateUnknown')].filter(Boolean).join(' · ')],[t('place'),[s.place_general,s.country].filter(Boolean).join(' · ')],[t('relation'),t(roles[s.relationship]||'optional')],[t('eventLabel'),s.public_event_context],[t('observations'),s.direct_observations],[t('reported'),s.reported_by_others],[t('uncertainties'),s.uncertainties],[t('pseudonym'),i.pseudonym],[t('contact'),i.contact],[t('consents'),[t('consentLocal')+' — '+t('yes'),t('consentContact')+' — '+t(c.contact_for_review?'yes':'no'),t('consentResearch')+' — '+t(c.research_redacted_only?'yes':'no'),t('consentPublic')+' — '+t(c.public_redacted_excerpt?'yes':'no')].join('\n')]];
+ for(const [label,value] of fields){const block=row(label,value);if(block)view.append(block)}
+ const attach=$('witAttachments');attach.replaceChildren();if(!record.evidence.length)attach.textContent=t('noFiles');else for(let j=0;j<record.evidence.length;j++){let e=record.evidence[j];attach.append(fileRow(e.name,e.size,e.sha256,j))}
+ $('witExcerpt').hidden=c.public_redacted_excerpt!==true||!record.public_excerpt;$('witExcerptPreview').textContent=$('witExcerpt').hidden?'':record.public_excerpt.title+'\n\n'+record.public_excerpt.summary+'\n\n'+t('unreviewedLabel');
+}
+function translate(){root.dir=lang==='ar'?'rtl':'ltr';root.lang=lang;document.documentElement.dir=root.dir;document.documentElement.lang=lang;document.title=t('vaultTitle')+' · LuxDot';$('witLang').value=lang;$('witBack').href='witness.html?lang='+encodeURIComponent(lang);root.querySelectorAll('[data-w]').forEach(x=>x.textContent=t(x.dataset.w));root.querySelector('.wit-toolbar').setAttribute('aria-label',t('vaultTitle'));const notice=$('witLangNotice');notice.hidden=!notices[requested];notice.textContent=notices[requested]||'';notice.lang=requested;notice.dir=['he','fa'].includes(requested)?'rtl':'ltr';for(const [el,m] of messages)message(el,m.key,m.state,m.suffix);drawFiles();drawRecord()}
+function showMode(newMode){mode=newMode;$('witCreate').hidden=mode!=='create';$('witOpen').hidden=mode!=='open';$('witNewTab').setAttribute('aria-pressed',String(mode==='create'));$('witOpenTab').setAttribute('aria-pressed',String(mode==='open'))}
+function disable(v){working=v;$('witSeal').disabled=v;$('witOpenForm').querySelector('button').disabled=v;$('witClear').disabled=v;$('witNewTab').disabled=v;$('witOpenTab').disabled=v;$('witLang').disabled=v}
+function saveBlob(blob,filename){const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=filename;a.rel='noopener';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000)}
+function closeRecord(ask=true){if(record&&ask&&!confirm(t('closeConfirm')))return false;record=null;encryptedText=null;downloadRequested=false;result.hidden=true;$('witReference').textContent='';$('witDigest').textContent='';$('witCreated').textContent='';$('witReadOnly').replaceChildren();$('witAttachments').replaceChildren();$('witExcerptPreview').textContent='';$('witExcerpt').hidden=true;$('witExcerptConfirm').checked=false;$('witExcerptSave').disabled=true;$('witRecordDetails').open=false;clearMessage($('witDownloadStatus'));return true}
+function resetForm(){form.reset();$('wPass').value='';$('wPass2').value='';files.value='';currentFiles=[];togglePublic();drawFiles();dirty=false}
+function present(newRecord,serialized,kind){record=newRecord;encryptedText=serialized;resultMode=kind;downloadRequested=kind==='opened';result.hidden=false;$('witRecordDetails').open=false;$('witExcerptConfirm').checked=false;$('witExcerptSave').disabled=true;drawRecord();result.focus({preventScroll:true});result.scrollIntoView({block:'start',behavior:'smooth'})}
+$('witLang').addEventListener('change',()=>{lang=$('witLang').value;translate()});
+$('witNewTab').addEventListener('click',()=>showMode('create'));$('witOpenTab').addEventListener('click',()=>showMode('open'));
+form.addEventListener('input',()=>{dirty=true});$('witPublicConsent').addEventListener('change',togglePublic);
+files.addEventListener('change',()=>{try{currentFiles=[...files.files];A.validateFiles(currentFiles);drawFiles();clearMessage(createStatus)}catch(e){files.value='';currentFiles=[];drawFiles();message(createStatus,e.code||'fileType','error')}});
+$('witClear').addEventListener('click',()=>{if(confirm(t('clearConfirm'))){resetForm();closeRecord(false);clearMessage(createStatus)}});
+form.addEventListener('submit',async e=>{e.preventDefault();if(working)return;if(record&&!closeRecord(true))return;
+ let p=$('wPass').value,p2=$('wPass2').value;if(p!==p2){message(createStatus,'passwordMismatch','error');return}
+ disable(true);try{A.validatePassphrase(p);const fd=new FormData(form),value=k=>String(fd.get(k)||''),bool=k=>fd.get(k)==='on';
+ let fields={};for(const k of ['title','narrative','basis','relation','dateLabel','datePrecision','place','country','context','observations','reported','uncertainties','pseudonym','contact','publicTitle','publicSummary'])fields[k]=value(k);
+ for(const k of ['localConsent','contactConsent','researchConsent','publicConsent'])fields[k]=bool(k);
+ const payload=await A.createRecord(fields,[...files.files],(i,n)=>message(createStatus,'preparing','',' '+i+'/'+n));message(createStatus,'encrypting');let sealed=await A.seal(payload,p);await A.verify(payload);
+ resetForm();clearMessage(createStatus);present(payload,sealed,'ready');
+ }catch(e){message(createStatus,e.code||'genericError','error')}finally{p='';p2='';$('wPass').value='';$('wPass2').value='';disable(false)}
+});
+$('witOpenForm').addEventListener('submit',async e=>{e.preventDefault();if(working)return;if(record&&!closeRecord(true))return;let pass=$('wOpenPass').value;const file=$('wPackage').files[0];if(!file||file.size>A.MAX_PACKAGE||!file.name.toLowerCase().endsWith('.lxwitness')){message(openStatus,'fileLimitPackage','error');return}disable(true);message(openStatus,'decrypting');try{let serialized=await file.text();let payload=await A.openPackage(serialized,pass);$('witOpenForm').reset();clearMessage(openStatus);present(payload,serialized,'opened')}catch(e){message(openStatus,e.code||'genericError','error')}finally{pass='';$('wOpenPass').value='';disable(false)}});
+$('witDownload').addEventListener('click',()=>{if(!record||!encryptedText)return;saveBlob(new Blob([encryptedText],{type:'application/octet-stream'}),record.id+'.lxwitness');downloadRequested=true;message($('witDownloadStatus'),'downloadRequested')});
+$('witClose').addEventListener('click',()=>closeRecord(true));$('witAttachments').addEventListener('click',e=>{const b=e.target.closest('button[data-attachment]');if(!b||!record)return;const im=record.evidence[Number(b.dataset.attachment)];if(!im)return;try{const data=A.decode64(im.content,A.MAX_FILE);saveBlob(new Blob([data],{type:'application/octet-stream'}),A.safeName(im.name));data.fill(0)}catch{message($('witDownloadStatus'),'integrity','error')}});
+$('witExcerptConfirm').addEventListener('change',()=>{$('witExcerptSave').disabled=!$('witExcerptConfirm').checked});
+$('witExcerptSave').addEventListener('click',()=>{if(!record||!$('witExcerptConfirm').checked)return;try{const p=A.publicExcerpt(record);saveBlob(new Blob([p.title+'\n\n'+p.summary+'\n\n'+t('unreviewedLabel')],{type:'text/plain;charset=utf-8'}),'luxdot-witness-public-excerpt.txt');$('witExcerptConfirm').checked=false;$('witExcerptSave').disabled=true;message($('witDownloadStatus'),'summaryDownloaded')}catch{message($('witDownloadStatus'),'summaryRequired','error')}});
+window.addEventListener('beforeunload',event=>{if(dirty||(record&&!downloadRequested)){event.preventDefault();event.returnValue=''}});
+const context=new URLSearchParams(location.search).get('event_id')||'';if(/^[a-zA-Z0-9_-]{1,60}$/.test(context))$('wContext').value=context;
+translate();togglePublic();showMode(mode);
+if(!window.crypto?.subtle||!window.isSecureContext){disable(true);message(createStatus,'cryptoUnavailable','error');message(openStatus,'cryptoUnavailable','error')}
+})();
