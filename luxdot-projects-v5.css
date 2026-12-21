@@ -42,3 +42,5 @@
 .lx-system-link b{font-size:clamp(15px,1.3vw,19px);line-height:1.55}.lx-system-link small{font-size:11px;color:#a0b0a2}.lx-system-link .px-status{margin:4px 0}.lx-system-station p{color:#b6c4b8;font-size:12px;line-height:1.7;margin:5px auto;max-width:255px}.lx-system-link:focus-visible{outline:2px solid #d5c58d;outline-offset:5px}
 @media(max-width:620px){.lx-system-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 10px}.lx-system-link .gw-art{height:108px}.lx-system-station p{font-size:11px}.px-milestones{display:none}.lx-project-heading small{font-size:10px}}
 @media(prefers-reduced-motion:reduce){.lx-system-link .gw-art{transition:none}}
+
+#projectList.visual .gw-environment .gw-landscape{width:100%;height:var(--art-size);object-fit:cover;border:1px solid #6c825d;border-radius:12px;max-width:320px}@media(max-width:620px){#projectList.visual .gw-environment .gw-landscape{height:clamp(96px,calc(var(--art-size)*.58),160px)}}
