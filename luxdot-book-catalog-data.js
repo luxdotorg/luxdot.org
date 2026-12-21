@@ -94,7 +94,8 @@ window.LuxDotBookCatalog = [
       "literature"
     ],
     "reader": "karamazov-reader.html",
-    "cover": "/assets/book-covers-png/karamazov.webp"
+    "cover": "https://cdn.penguin.co.uk/dam-assets/books/9780140449242/9780140449242-jacket-large.jpg",
+    "study": true
   },
   {
     "id": 7,
@@ -415,7 +416,8 @@ window.LuxDotBookCatalog = [
       "philosophy"
     ],
     "reader": "republic-reader.html",
-    "cover": "/assets/book-covers-png/republic.webp"
+    "cover": "https://cdn.penguin.co.uk/dam-assets/books/9780140455113/9780140455113-jacket-large.jpg",
+    "study": true
   },
   {
     "id": 27,
@@ -447,7 +449,8 @@ window.LuxDotBookCatalog = [
       "philosophy"
     ],
     "reader": "meditations-reader.html",
-    "cover": "/assets/book-covers-png/meditations.webp"
+    "cover": "https://cdn.penguin.co.uk/dam-assets/books/9780141395869/9780141395869-jacket-large.jpg",
+    "study": true
   },
   {
     "id": 29,
@@ -594,7 +597,8 @@ window.LuxDotBookCatalog = [
       "philosophy"
     ],
     "reader": "fusus-reader.html",
-    "cover": "/assets/book-covers-png/fusus.webp"
+    "cover": "https://ibnularabifoundation.org/wp-content/uploads/2025/07/Dar-kutb-qatari-957-DSC09233.webp",
+    "study": true
   },
   {
     "id": 38,
@@ -679,7 +683,8 @@ window.LuxDotBookCatalog = [
       "nature"
     ],
     "reader": "origin-reader.html",
-    "cover": "/assets/book-covers-png/origin.webp"
+    "cover": "https://cdn.penguin.co.uk/dam-assets/books/9780140439120/9780140439120-jacket-large.jpg",
+    "study": true
   },
   {
     "id": 43,
@@ -746,7 +751,8 @@ window.LuxDotBookCatalog = [
       "science"
     ],
     "reader": "scientific-revolutions-reader.html",
-    "cover": "/assets/book-covers-png/scientific-revolutions.webp"
+    "cover": "https://press.uchicago.edu/dam/ucp/books/jacket/978/02/26/45/9780226458113.jpg",
+    "study": true
   },
   {
     "id": 47,
@@ -865,7 +871,8 @@ window.LuxDotBookCatalog = [
       "society"
     ],
     "reader": "muqaddimah-reader.html",
-    "cover": "/assets/book-covers-png/muqaddimah.webp"
+    "cover": "https://pup-assets.imgix.net/onix/images/9780691281919.jpg?auto=format&w=410",
+    "study": true
   },
   {
     "id": 54,
