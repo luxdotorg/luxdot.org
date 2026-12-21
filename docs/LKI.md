@@ -43,3 +43,7 @@ Preserve the existing SP01 index. Add the SM (Methods & practices) prefix under 
 
 ## FM09 Living Values — 2026-12-18
 Keep FM09 as the existing parent. FV (Philosophy / Human values) assigns FV01–FV24 to the existing 24 values in original atlas order. The first conceptual reviews use source-informed definitions, reference context, observable behavior, boundaries and application examples; they are not complete cross-cultural histories or rankings of people. Links to SM practice dossiers suggest methodological connections, not causal findings. All original assignments remain unchanged.
+
+## BG01 — Environment & Sustainability (2026-12-21)
+
+Allocate previously unused BG01 to `environment-sustainability.html` (LX-ENV-001). Domains: nature, science, economics and society; ongoing pilot design, no verified field results. No existing codes, aliases or reserved IDs changed.
