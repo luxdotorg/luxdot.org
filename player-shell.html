@@ -28,7 +28,7 @@ html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#050706}
  const root=new URL('/',location.origin);
  const initialShellUrl=new URL(location.href);
  const initialQs=initialShellUrl.searchParams;
- const directNative=new Set(['home.html','research.html','projects.html','memory.html','library.html','faith.html','humanity.html','media.html','radio.html','audiovisual.html','praxis.html','kids-galaxy.html','pet-galaxy.html','cos.html','luxicon.html','sls-spectrum.html','sls-system.html','academy.html','living-book.html']);
+ const directNative=new Set(['home.html','research.html','projects.html','memory.html','library.html','faith.html','humanity.html','media.html','radio.html','audiovisual.html','praxis.html','kids-galaxy.html','pet-galaxy.html','cos.html','luxicon.html','sls-spectrum.html','sls-system.html','academy.html','living-book.html','common-ground.html']);
  const validLang=l=>supported.includes(l)?l:null;
  const langFromRaw=raw=>{try{return validLang(new URL('/'+safePage(raw),root).searchParams.get('lang'))}catch(e){return null}};
  const savedLang=()=>{try{return validLang(localStorage.getItem('luxdot.lang'))}catch{return null}};
@@ -45,7 +45,7 @@ html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#050706}
    }catch(e){return 'index.html'}
  };
  const pagePath=(raw)=>{try{return new URL('/'+safePage(raw),root).pathname.replace(/^\//,'')}catch(e){return 'index.html'}};
- const isDirectNative=(raw)=>directNative.has(pagePath(raw))||['kids-galaxy','pet-galaxy','cos','cos/','luxicon','luxicon/','sls-spectrum','sls-spectrum/','sls-system','sls-system/','academy','academy/','living-book','living-book/'].includes(pagePath(raw));
+ const isDirectNative=(raw)=>directNative.has(pagePath(raw))||['kids-galaxy','pet-galaxy','cos','cos/','luxicon','luxicon/','sls-spectrum','sls-spectrum/','sls-system','sls-system/','academy','academy/','living-book','living-book/','common-ground','common-ground/'].includes(pagePath(raw));
  const publicUrl=(raw)=>{
    const u=new URL('/'+safePage(raw),root);u.searchParams.delete('luxembed');
    if(!u.searchParams.has('lang'))u.searchParams.set('lang',shellLang(raw));
@@ -86,5 +86,6 @@ html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#050706}
 <script defer src="luxdot-radio.js?v=20261218d"></script>
 </body>
 </html>
+
 
 
