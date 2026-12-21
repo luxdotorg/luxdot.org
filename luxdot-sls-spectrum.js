@@ -49,6 +49,17 @@ window.LuxDotSLS=Object.freeze({
  primaryColor(raw){return domainBy(tagsFor(raw)[0])?.[1]||null},
  guide:href
 });
+// Read-only export for the native spectrum explorer; canonical LKI assignments remain unchanged.
+if(document.documentElement.dataset.slsExplorer==="v3"){
+window.LuxDotSpectrumRegistry=Object.freeze({
+ version:"1.0",
+ domains:domains.map(d=>({id:d[0],color:d[1],labels:{ar:d[2],en:d[3],nl:d[4]},descriptions:{ar:d[5],en:d[6],nl:d[7]},path:d[8],letter:LKI_DATA.domainLetters[d[0]]})),
+ statuses:statuses.map(s=>({id:s[0],labels:{ar:s[1],en:s[2],nl:s[3]},descriptions:{ar:s[4],en:s[5],nl:s[6]},path:s[7]})),
+ records:[...lkiByCode].map(([lki,path])=>{const r=records.get(path);return r?{lki,path,titles:{ar:r[1],en:r[2]||r[1]},domains:[...r[3]],status:r[4]}:null}).filter(Boolean),
+ prefixes:Object.entries(LKI_DATA.subcategories).map(([id,titles])=>({id,titles:{ar:titles[0],en:titles[1],nl:titles[2]}}))
+});
+return;
+}
 // Capture valid LKI searches before older cached global search handlers can run.
 // Normal text search remains with the shared search implementation.
 document.addEventListener("input",event=>{
