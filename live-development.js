@@ -82,6 +82,7 @@
   async function run(){
     addKidsGalaxyHomeCard();
     addPetGalaxyHomeCard();
+    const phi=document.getElementById("luxdotPhilosophyGalaxyCard"),pet=document.getElementById("luxdotPetGalaxyCard");if(phi&&pet)pet.after(phi);
     const [local,repo,head]=await Promise.all([localMeta(),repoMeta(),githubHead()]);
     const mismatch=!!(local&&repo&&cmp(local.version,repo.version)!==0);
     const newest=!local?repo:(!repo?local:(cmp(repo.version,local.version)>=0?repo:local));
