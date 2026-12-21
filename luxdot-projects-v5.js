@@ -25,7 +25,7 @@ const records=[
 ['book','living-book.html','الكتاب الحي','The Living Book','foundation','الرسائل التأسيسية المنشورة.','Published founding messages.'],
 ['philosophy','philosophy-atlas.html','مجرة الفلسفة',phi(lang)[0],'reference',phi('ar')[2],phi(lang)[2]],
 ['ground','common-ground.html','المشتركات الإنسانية','Common Ground','pilot','أطلس تجريبي للتقاطعات الإنسانية.','Pilot atlas of human commonalities.'],
-['lab','human-systems-lab.html','مختبر النظم الإنسانية','Human Systems Lab','foundation','مسار بحث تأسيسي متعدد التخصصات.','Foundational multidisciplinary research.'],
+['lab','human-systems-lab.html','مختبر النظم الإنسانية','Human Systems Lab','foundation','9 أنظمة، 3 حالات مترابطة ومسودات بحث قابلة للتصميم.','Nine systems, three cross-system cases and research-plan drafts.'],
 ['observatory','human-systems-observatory.html','مرصد النظم الإنسانية','Human Systems Observatory','reference','بيانات ودراسات موثقة للمراجعة.','Documented data and studies for review.'],
 ['simulation','human-systems-simulation.html','مختبر الحلول والمحاكاة','Solutions & Simulation','pilot','نماذج ومحاكاة تجريبية مفتوحة.','Open experimental models and simulation.'],
 ['field','human-systems-field-lab.html','مختبر التجارب الميدانية','Human Systems Field Lab','pilot','بنية للتجارب الميدانية؛ لا تعني اكتمال تنفيذها.','A framework for field experiments; not a claim of completed trials.']];
@@ -37,4 +37,5 @@ for(const [key,label] of [['all',tr('الكل','All','Alles')],['live',tr('يع�
 document.querySelector('.px-toolbar').after(filters);document.querySelector('#projectSummary').textContent=tr('5 مشاريع · '+records.length+' نظاماً متاحاً','5 projects · '+records.length+' available systems','5 projecten · '+records.length+' beschikbare systemen');
 window.addEventListener('pagehide',()=>window.speechSynthesis?.cancel());document.addEventListener('visibilitychange',()=>{if(document.hidden)window.speechSynthesis?.cancel()});
 }if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount,{once:true});else mount()})();
+
 
