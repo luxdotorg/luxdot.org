@@ -2,8 +2,7 @@
 /* LuxDot v4.17.4 — Challenge / correction layer */
 .lux-challenge-btn{margin-inline-start:.55rem;margin-block:.2rem;border:1px solid rgba(216,195,105,.36);background:rgba(4,17,10,.78);color:#d9c86f;border-radius:999px;padding:.18rem .52rem;font:600 .64rem/1.3 "Noto Kufi Arabic","Segoe UI",sans-serif;cursor:pointer;vertical-align:middle;white-space:nowrap}
 .lux-challenge-btn:hover{border-color:#e6d376;color:#fff4b8}
-.lux-correction-hub{position:fixed;right:14px;bottom:74px;z-index:9994;padding:.5rem .75rem;border-radius:999px;border:1px solid #31563e;background:#041008;color:#cfe8d7;text-decoration:none;font:600 .72rem "Noto Kufi Arabic","Segoe UI",sans-serif;box-shadow:0 8px 28px #0008}
-[dir="rtl"] .lux-correction-hub{right:auto;left:14px}
+.lux-correction-hub,#luxCorrectionHub{display:none!important}
 .lux-challenge-modal{position:fixed;inset:0;z-index:10020;display:none;place-items:center;padding:18px;background:rgba(0,0,0,.72);backdrop-filter:blur(5px)}
 .lux-challenge-modal.open{display:grid}.lux-challenge-box{width:min(720px,96vw);max-height:90vh;overflow:auto;background:#06110b;border:1px solid #345b40;border-radius:18px;padding:18px;color:#e7f1ea;box-shadow:0 30px 100px #000}
 .lux-challenge-box h2{color:#e1cc73;margin:.2rem 0 .8rem}.lux-challenge-x{float:inline-end;border:0;background:transparent;color:#ddd;font-size:1.6rem;cursor:pointer}
