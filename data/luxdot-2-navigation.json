@@ -9,6 +9,20 @@
       "items": [
         {
           "name": [
+            "مجرة الحيوانات الأليفة",
+            "Pet Galaxy",
+            "Huisdierenmelkweg"
+          ],
+          "url": "pet-galaxy.html",
+          "desc": [
+            "القطط · الكلاب · الببغاوات",
+            "Cats · dogs · parrots",
+            "Katten · honden · papegaaien"
+          ],
+          "img": "assets/pet-galaxy/animals.webp"
+        },
+        {
+          "name": [
             "المشاريع والأنظمة",
             "Projects & Systems",
             "Projecten en systemen"
@@ -110,20 +124,6 @@
             "Hypothesen"
           ],
           "url": "luxdot-hypotheses.html"
-        },
-        {
-          "name": [
-            "مجرة الحيوانات الأليفة",
-            "Pet Galaxy",
-            "Huisdierenmelkweg"
-          ],
-          "url": "pet-galaxy.html",
-          "desc": [
-            "القطط · الكلاب · الببغاوات",
-            "Cats · dogs · parrots",
-            "Katten · honden · papegaaien"
-          ],
-          "img": "assets/pet-galaxy/animals.webp"
         }
       ]
     }
