@@ -1,0 +1,2546 @@
+{
+  "clusters": [
+    {
+      "id": "human",
+      "name": [
+        "الإنسان والوعي والمعنى",
+        "Humanity, consciousness & meaning",
+        "Mens, bewustzijn en betekenis"
+      ]
+    },
+    {
+      "id": "religion",
+      "name": [
+        "الأديان والنصوص المقدسة",
+        "Religions & sacred texts",
+        "Religies en heilige teksten"
+      ]
+    },
+    {
+      "id": "prophecy",
+      "name": [
+        "النبوءات والمخلّص العالمي",
+        "Prophecy & global savior",
+        "Profetieën en wereldverlosser"
+      ]
+    },
+    {
+      "id": "civilization",
+      "name": [
+        "الحضارات والتاريخ القديم",
+        "Civilizations & ancient history",
+        "Beschavingen en oude geschiedenis"
+      ]
+    },
+    {
+      "id": "symbol",
+      "name": [
+        "الرموز والأعداد واللغات",
+        "Symbols, numbers & languages",
+        "Symbolen, getallen en talen"
+      ]
+    },
+    {
+      "id": "cosmos",
+      "name": [
+        "الكون والحياة خارج الأرض",
+        "Cosmos & extraterrestrial life",
+        "Kosmos en buitenaards leven"
+      ]
+    },
+    {
+      "id": "earth",
+      "name": [
+        "الأرض والعوالم الخفية",
+        "Earth & hidden worlds",
+        "Aarde en verborgen werelden"
+      ]
+    },
+    {
+      "id": "science",
+      "name": [
+        "العلم والتكنولوجيا والظواهر الغامضة",
+        "Science, technology & unusual phenomena",
+        "Wetenschap, technologie en bijzondere fenomenen"
+      ]
+    },
+    {
+      "id": "groups",
+      "name": [
+        "الجماعات والحركات التاريخية",
+        "Historical groups & movements",
+        "Historische groepen en bewegingen"
+      ]
+    },
+    {
+      "id": "places",
+      "name": [
+        "الجغرافيا والرحلات والأماكن",
+        "Geography, journeys & places",
+        "Geografie, reizen en plaatsen"
+      ]
+    },
+    {
+      "id": "systems",
+      "name": [
+        "الأنظمة الإنسانية والمجتمعات",
+        "Human systems & societies",
+        "Menselijke systemen en samenlevingen"
+      ]
+    },
+    {
+      "id": "memory",
+      "name": [
+        "الذاكرة الإنسانية والشهادات",
+        "Human memory & testimony",
+        "Menselijk geheugen en getuigenissen"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "id": "gothic-architecture.html",
+      "primary": "civilization",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "VA01",
+      "aliasOf": ""
+    },
+    {
+      "id": "knowledge-laws-galaxy.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "FM00",
+      "aliasOf": ""
+    },
+    {
+      "id": "van-velthoven-family.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HF06",
+      "aliasOf": ""
+    },
+    {
+      "id": "brother-roger-memory.html",
+      "primary": "memory",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HU02",
+      "aliasOf": ""
+    },
+    {
+      "id": "paulina-withagen-rescue.html",
+      "primary": "memory",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HF05",
+      "aliasOf": ""
+    },
+    {
+      "id": "talmud-messiah.html",
+      "primary": "prophecy",
+      "secondary": [
+        "religion"
+      ],
+      "legacyCluster": "",
+      "lki": "DS29",
+      "aliasOf": ""
+    },
+    {
+      "id": "genetics-memory-hypothesis.html",
+      "primary": "science",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "PB02",
+      "aliasOf": ""
+    },
+    {
+      "id": "jansen-de-koning-network.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HF02",
+      "aliasOf": ""
+    },
+    {
+      "id": "chaam-midwives.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HP05",
+      "aliasOf": ""
+    },
+    {
+      "id": "abulafia-comparative-lab.html",
+      "primary": "religion",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DM02",
+      "aliasOf": ""
+    },
+    {
+      "id": "chaam-sacred-memory.html",
+      "primary": "places",
+      "secondary": [
+        "religion"
+      ],
+      "legacyCluster": "",
+      "lki": "GH04",
+      "aliasOf": ""
+    },
+    {
+      "id": "messianic-method-comparison.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS08",
+      "aliasOf": ""
+    },
+    {
+      "id": "tongerlo-fourteen-churches.html",
+      "primary": "places",
+      "secondary": [
+        "religion"
+      ],
+      "legacyCluster": "",
+      "lki": "GH10",
+      "aliasOf": ""
+    },
+    {
+      "id": "alawi-nusayri-research.html",
+      "primary": "religion",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DF01",
+      "aliasOf": ""
+    },
+    {
+      "id": "history-galaxy.html",
+      "primary": "civilization",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HA00",
+      "aliasOf": ""
+    },
+    {
+      "id": "chosen-hypothesis.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS03",
+      "aliasOf": ""
+    },
+    {
+      "id": "messianic-names-numbers-atlas.html",
+      "primary": "prophecy",
+      "secondary": [
+        "symbol"
+      ],
+      "legacyCluster": "",
+      "lki": "DS09",
+      "aliasOf": ""
+    },
+    {
+      "id": "burial-settlement-layers.html",
+      "primary": "civilization",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "AM01",
+      "aliasOf": ""
+    },
+    {
+      "id": "withagen-chaam-toponym.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HF10",
+      "aliasOf": ""
+    },
+    {
+      "id": "west-brabant-family-memory-network.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HF09",
+      "aliasOf": ""
+    },
+    {
+      "id": "maximilian-kolbe.html",
+      "primary": "memory",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HU10",
+      "aliasOf": ""
+    },
+    {
+      "id": "maimonides.html",
+      "primary": "religion",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DJ04",
+      "aliasOf": ""
+    },
+    {
+      "id": "ghouta-chemical-memory.html",
+      "primary": "memory",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HU06",
+      "aliasOf": ""
+    },
+    {
+      "id": "abulafia-letters-names.html",
+      "primary": "symbol",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DM03",
+      "aliasOf": ""
+    },
+    {
+      "id": "sacred-25km-atlas.html",
+      "primary": "places",
+      "secondary": [
+        "religion"
+      ],
+      "legacyCluster": "",
+      "lki": "GH08",
+      "aliasOf": "sacred-120km-network.html"
+    },
+    {
+      "id": "abraham-maimonides-sufi-bridge.html",
+      "primary": "religion",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DM01",
+      "aliasOf": ""
+    },
+    {
+      "id": "westerweel-memory.html",
+      "primary": "memory",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HU17",
+      "aliasOf": ""
+    },
+    {
+      "id": "brabant-research-architecture.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "GH02",
+      "aliasOf": ""
+    },
+    {
+      "id": "templars-master.html",
+      "primary": "groups",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HM02",
+      "aliasOf": ""
+    },
+    {
+      "id": "druze-hikma.html",
+      "primary": "religion",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DT05",
+      "aliasOf": ""
+    },
+    {
+      "id": "chaam-genealogy.html",
+      "primary": "places",
+      "secondary": [
+        "science"
+      ],
+      "legacyCluster": "",
+      "lki": "HF01",
+      "aliasOf": ""
+    },
+    {
+      "id": "belief-violence-memory.html",
+      "primary": "memory",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HU01",
+      "aliasOf": ""
+    },
+    {
+      "id": "joseph-karo.html",
+      "primary": "religion",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DJ02",
+      "aliasOf": ""
+    },
+    {
+      "id": "historic-brabant-crossborder.html",
+      "primary": "places",
+      "secondary": [
+        "groups"
+      ],
+      "legacyCluster": "",
+      "lki": "GH05",
+      "aliasOf": ""
+    },
+    {
+      "id": "st-bartholomew-memory.html",
+      "primary": "memory",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HU13",
+      "aliasOf": ""
+    },
+    {
+      "id": "name-truth-memory.html",
+      "primary": "memory",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HU11",
+      "aliasOf": ""
+    },
+    {
+      "id": "egyptology.html",
+      "primary": "civilization",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "AG01",
+      "aliasOf": ""
+    },
+    {
+      "id": "reiderland-live.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "VM03",
+      "aliasOf": ""
+    },
+    {
+      "id": "gematria-method-lab.html",
+      "primary": "symbol",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DM05",
+      "aliasOf": ""
+    },
+    {
+      "id": "prewriting-history.html",
+      "primary": "symbol",
+      "secondary": [
+        "civilization"
+      ],
+      "legacyCluster": "",
+      "lki": "HC04",
+      "aliasOf": ""
+    },
+    {
+      "id": "genealogy-reader.html",
+      "primary": "places",
+      "secondary": [
+        "science"
+      ],
+      "legacyCluster": "",
+      "lki": "FT01",
+      "aliasOf": ""
+    },
+    {
+      "id": "laws-principles-atlas.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "FM04",
+      "aliasOf": ""
+    },
+    {
+      "id": "withagen-family.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HF11",
+      "aliasOf": ""
+    },
+    {
+      "id": "saint-genis-memory.html",
+      "primary": "memory",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HU12",
+      "aliasOf": ""
+    },
+    {
+      "id": "denhaag-deportation-memory.html",
+      "primary": "memory",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HU03",
+      "aliasOf": ""
+    },
+    {
+      "id": "stazzema-memory.html",
+      "primary": "memory",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HU14",
+      "aliasOf": ""
+    },
+    {
+      "id": "totalitarianism-reader.html",
+      "primary": "memory",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "IT01",
+      "aliasOf": ""
+    },
+    {
+      "id": "sacred-120km-network.html",
+      "primary": "places",
+      "secondary": [
+        "religion"
+      ],
+      "legacyCluster": "",
+      "lki": "GH08",
+      "aliasOf": ""
+    },
+    {
+      "id": "hank-raamsdonk-war-memory.html",
+      "primary": "memory",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HU07",
+      "aliasOf": ""
+    },
+    {
+      "id": "luria-vital-redemption.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS05",
+      "aliasOf": ""
+    },
+    {
+      "id": "quantum-entanglement.html",
+      "primary": "science",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "PH05",
+      "aliasOf": ""
+    },
+    {
+      "id": "withagen-jansen-dekoning.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HF12",
+      "aliasOf": ""
+    },
+    {
+      "id": "templar-land-chain.html",
+      "primary": "groups",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HM01",
+      "aliasOf": ""
+    },
+    {
+      "id": "mahdi-matrix.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS06",
+      "aliasOf": ""
+    },
+    {
+      "id": "withagen-van-den-boom.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HF13",
+      "aliasOf": ""
+    },
+    {
+      "id": "humanitarian-day-memory.html",
+      "primary": "memory",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HU08",
+      "aliasOf": ""
+    },
+    {
+      "id": "hallaj.html",
+      "primary": "religion",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DM06",
+      "aliasOf": ""
+    },
+    {
+      "id": "science-galaxy.html",
+      "primary": "science",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "PA00",
+      "aliasOf": ""
+    },
+    {
+      "id": "red-heifer.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS10",
+      "aliasOf": ""
+    },
+    {
+      "id": "jan-van-velthoven.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "VP01",
+      "aliasOf": ""
+    },
+    {
+      "id": "name-date-matrix.html",
+      "primary": "symbol",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "LS06",
+      "aliasOf": ""
+    },
+    {
+      "id": "van-velthoven-grote-kerk.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HF07",
+      "aliasOf": ""
+    },
+    {
+      "id": "maimonides-letters-numbers.html",
+      "primary": "religion",
+      "secondary": [
+        "symbol"
+      ],
+      "legacyCluster": "",
+      "lki": "DJ03",
+      "aliasOf": ""
+    },
+    {
+      "id": "number-letter-lab.html",
+      "primary": "symbol",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "LS07",
+      "aliasOf": ""
+    },
+    {
+      "id": "shaam-brabant-network.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "GH09",
+      "aliasOf": ""
+    },
+    {
+      "id": "ismaili-qaim-mahdi.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS04",
+      "aliasOf": ""
+    },
+    {
+      "id": "chaam-deep-history.html",
+      "primary": "civilization",
+      "secondary": [
+        "places"
+      ],
+      "legacyCluster": "",
+      "lki": "HC01",
+      "aliasOf": ""
+    },
+    {
+      "id": "savior-atlas.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS00",
+      "aliasOf": ""
+    },
+    {
+      "id": "prince-claus-bridge.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HP10",
+      "aliasOf": ""
+    },
+    {
+      "id": "jewish-research-center.html",
+      "primary": "religion",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DJ01",
+      "aliasOf": ""
+    },
+    {
+      "id": "jafr-ilm-huruf.html",
+      "primary": "symbol",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DM09",
+      "aliasOf": ""
+    },
+    {
+      "id": "verwithagen-erasmus.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HF08",
+      "aliasOf": ""
+    },
+    {
+      "id": "erasmus.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HP06",
+      "aliasOf": ""
+    },
+    {
+      "id": "indies-memory.html",
+      "primary": "memory",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HU09",
+      "aliasOf": ""
+    },
+    {
+      "id": "willibrord-echternach.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "GH11",
+      "aliasOf": ""
+    },
+    {
+      "id": "deportation-memory.html",
+      "primary": "memory",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HU04",
+      "aliasOf": ""
+    },
+    {
+      "id": "burckhardt.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HP03",
+      "aliasOf": ""
+    },
+    {
+      "id": "hoogstraten.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HP08",
+      "aliasOf": ""
+    },
+    {
+      "id": "ibn-arabi-abulafia-comparison.html",
+      "primary": "religion",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DM08",
+      "aliasOf": ""
+    },
+    {
+      "id": "chosen-balance.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS01",
+      "aliasOf": ""
+    },
+    {
+      "id": "sabbatai-nathan-test.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS26",
+      "aliasOf": ""
+    },
+    {
+      "id": "maimonides-messiah-test.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS07",
+      "aliasOf": ""
+    },
+    {
+      "id": "withagen-wwii.html",
+      "primary": "memory",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HF14",
+      "aliasOf": ""
+    },
+    {
+      "id": "psychoactive-substances.html",
+      "primary": "science",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "PM03",
+      "aliasOf": ""
+    },
+    {
+      "id": "edith-stein.html",
+      "primary": "memory",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HU05",
+      "aliasOf": ""
+    },
+    {
+      "id": "chosen-falsification.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS02",
+      "aliasOf": ""
+    },
+    {
+      "id": "war-reconstruction-memory.html",
+      "primary": "memory",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HU16",
+      "aliasOf": ""
+    },
+    {
+      "id": "karo-decision-method.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "FM02",
+      "aliasOf": ""
+    },
+    {
+      "id": "jochem-van-velthoven.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HF04",
+      "aliasOf": ""
+    },
+    {
+      "id": "hurufism-fazlallah-nasimi.html",
+      "primary": "symbol",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DM07",
+      "aliasOf": ""
+    },
+    {
+      "id": "kevelaer-chaam-timeline.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "GR02",
+      "aliasOf": ""
+    },
+    {
+      "id": "totalitarian-victims-memory.html",
+      "primary": "memory",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "HU15",
+      "aliasOf": ""
+    },
+    {
+      "id": "research/global-savior-atlas.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS00",
+      "aliasOf": "savior-atlas.html"
+    },
+    {
+      "id": "research/circle-of-care-25km-original.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "GH07",
+      "aliasOf": ""
+    },
+    {
+      "id": "research/shaam-breda.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "GH01",
+      "aliasOf": ""
+    },
+    {
+      "id": "research/savior/christianity.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS14",
+      "aliasOf": ""
+    },
+    {
+      "id": "research/savior/zoroastrianism.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS25",
+      "aliasOf": ""
+    },
+    {
+      "id": "research/savior/caodai.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS13",
+      "aliasOf": ""
+    },
+    {
+      "id": "research/savior/sikhism.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS24",
+      "aliasOf": ""
+    },
+    {
+      "id": "research/savior/islam-sunni.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS18",
+      "aliasOf": ""
+    },
+    {
+      "id": "research/savior/hinduism.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS17",
+      "aliasOf": ""
+    },
+    {
+      "id": "research/savior/secular-humanism.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS23",
+      "aliasOf": ""
+    },
+    {
+      "id": "research/savior/confucian-daoist.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS15",
+      "aliasOf": ""
+    },
+    {
+      "id": "research/savior/bahai.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS11",
+      "aliasOf": ""
+    },
+    {
+      "id": "research/savior/daesoon.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS16",
+      "aliasOf": ""
+    },
+    {
+      "id": "research/savior/buddhism.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS12",
+      "aliasOf": ""
+    },
+    {
+      "id": "research/savior/judaism.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS22",
+      "aliasOf": ""
+    },
+    {
+      "id": "research/savior/javanese.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS21",
+      "aliasOf": ""
+    },
+    {
+      "id": "research/savior/islam-twelver.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS19",
+      "aliasOf": ""
+    },
+    {
+      "id": "research/savior/jainism.html",
+      "primary": "prophecy",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "DS20",
+      "aliasOf": ""
+    },
+    {
+      "id": "ancient-megastructures-rockcut-axis.html",
+      "primary": "earth",
+      "secondary": [
+        "civilization"
+      ],
+      "legacyCluster": "",
+      "lki": "AU05",
+      "aliasOf": ""
+    },
+    {
+      "id": "biology-animals-galaxy.html",
+      "primary": "science",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "PB00",
+      "aliasOf": ""
+    },
+    {
+      "id": "universal-signals-atlas.html",
+      "primary": "symbol",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "LC00",
+      "aliasOf": ""
+    },
+    {
+      "id": "psychoactive-evidence-lab.html",
+      "primary": "science",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "PM02",
+      "aliasOf": ""
+    },
+    {
+      "id": "corrections.html",
+      "primary": "systems",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "JG01",
+      "aliasOf": ""
+    },
+    {
+      "id": "open-knowledge-covenant.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "FM07",
+      "aliasOf": ""
+    },
+    {
+      "id": "linguistics-galaxy.html",
+      "primary": "symbol",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "LL00",
+      "aliasOf": ""
+    },
+    {
+      "id": "human-writing-geometry-atlas.html",
+      "primary": "symbol",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "LW00",
+      "aliasOf": ""
+    },
+    {
+      "id": "chomsky-language-mind.html",
+      "primary": "symbol",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "LS05",
+      "aliasOf": ""
+    },
+    {
+      "id": "phonetics-phonology.html",
+      "primary": "symbol",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "LF02",
+      "aliasOf": ""
+    },
+    {
+      "id": "language-structure.html",
+      "primary": "symbol",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "LF01",
+      "aliasOf": ""
+    },
+    {
+      "id": "language-genealogy.html",
+      "primary": "symbol",
+      "secondary": [
+        "science"
+      ],
+      "legacyCluster": "",
+      "lki": "LL01",
+      "aliasOf": ""
+    },
+    {
+      "id": "luxdot-harmonic-typography.html",
+      "primary": "symbol",
+      "secondary": [],
+      "legacyCluster": "",
+      "lki": "LW02",
+      "aliasOf": ""
+    },
+    {
+      "id": "brabant-sacred-memory-atlas.html",
+      "primary": "places",
+      "secondary": [
+        "religion"
+      ],
+      "legacyCluster": "",
+      "lki": "GH03",
+      "aliasOf": ""
+    },
+    {
+      "id": "science-unknown-frontier.html",
+      "primary": "science",
+      "secondary": [],
+      "legacyCluster": "RE00",
+      "lki": "RE00",
+      "aliasOf": ""
+    },
+    {
+      "id": "luxdot-hypothesis-philadelphia.html",
+      "primary": "science",
+      "secondary": [],
+      "legacyCluster": "RE00",
+      "lki": "RE01",
+      "aliasOf": ""
+    },
+    {
+      "id": "nikola-tesla.html",
+      "primary": "science",
+      "secondary": [],
+      "legacyCluster": "RE00",
+      "lki": "PH01",
+      "aliasOf": ""
+    },
+    {
+      "id": "chronovisor.html",
+      "primary": "science",
+      "secondary": [],
+      "legacyCluster": "RE00",
+      "lki": "RE02",
+      "aliasOf": ""
+    },
+    {
+      "id": "project-pegasus-claim.html",
+      "primary": "science",
+      "secondary": [],
+      "legacyCluster": "RE00",
+      "lki": "RE03",
+      "aliasOf": ""
+    },
+    {
+      "id": "majorana-disappearance.html",
+      "primary": "science",
+      "secondary": [],
+      "legacyCluster": "RE00",
+      "lki": "RM01",
+      "aliasOf": ""
+    },
+    {
+      "id": "ettore-majorana.html",
+      "primary": "science",
+      "secondary": [],
+      "legacyCluster": "RE00",
+      "lki": "PH02",
+      "aliasOf": ""
+    },
+    {
+      "id": "neutrino-frontier.html",
+      "primary": "science",
+      "secondary": [],
+      "legacyCluster": "RE00",
+      "lki": "PH03",
+      "aliasOf": ""
+    },
+    {
+      "id": "john-dee-research.html",
+      "primary": "science",
+      "secondary": [],
+      "legacyCluster": "RE00",
+      "lki": "RM02",
+      "aliasOf": ""
+    },
+    {
+      "id": "edgar-cayce-research.html",
+      "primary": "human",
+      "secondary": [
+        "science"
+      ],
+      "legacyCluster": "RE00",
+      "lki": "RP01",
+      "aliasOf": ""
+    },
+    {
+      "id": "wolf-messing-research.html",
+      "primary": "human",
+      "secondary": [
+        "science"
+      ],
+      "legacyCluster": "RE00",
+      "lki": "RP02",
+      "aliasOf": ""
+    },
+    {
+      "id": "telepathy-evidence.html",
+      "primary": "human",
+      "secondary": [
+        "science"
+      ],
+      "legacyCluster": "RE00",
+      "lki": "RP03",
+      "aliasOf": ""
+    },
+    {
+      "id": "clairvoyance-evidence.html",
+      "primary": "human",
+      "secondary": [
+        "science"
+      ],
+      "legacyCluster": "RE00",
+      "lki": "RP04",
+      "aliasOf": ""
+    },
+    {
+      "id": "ningyo-folklore.html",
+      "primary": "science",
+      "secondary": [],
+      "legacyCluster": "RE00",
+      "lki": "DF08",
+      "aliasOf": ""
+    },
+    {
+      "id": "extraordinary-claims-lab.html",
+      "primary": "science",
+      "secondary": [],
+      "legacyCluster": "RE00",
+      "lki": "RC01",
+      "aliasOf": ""
+    },
+    {
+      "id": "mysterious-islands-atlas.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "GI00",
+      "lki": "GI00",
+      "aliasOf": ""
+    },
+    {
+      "id": "island-socotra.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "GI00",
+      "lki": "GI01",
+      "aliasOf": ""
+    },
+    {
+      "id": "island-rapa-nui.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "GI00",
+      "lki": "GI02",
+      "aliasOf": ""
+    },
+    {
+      "id": "island-hashima.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "GI00",
+      "lki": "GI03",
+      "aliasOf": ""
+    },
+    {
+      "id": "island-sable.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "GI00",
+      "lki": "GI04",
+      "aliasOf": ""
+    },
+    {
+      "id": "island-island-of-dolls.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "GI00",
+      "lki": "GI05",
+      "aliasOf": ""
+    },
+    {
+      "id": "island-java.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "GI00",
+      "lki": "GI06",
+      "aliasOf": ""
+    },
+    {
+      "id": "island-bikini-atoll.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "GI00",
+      "lki": "GI07",
+      "aliasOf": ""
+    },
+    {
+      "id": "island-tarawa.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "GI00",
+      "lki": "GI08",
+      "aliasOf": ""
+    },
+    {
+      "id": "island-iwo-to.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "GI00",
+      "lki": "GI09",
+      "aliasOf": ""
+    },
+    {
+      "id": "island-okinawa.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "GI00",
+      "lki": "GI10",
+      "aliasOf": ""
+    },
+    {
+      "id": "island-bla-jungfrun.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "GI00",
+      "lki": "GI11",
+      "aliasOf": ""
+    },
+    {
+      "id": "island-hormuz.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "GI00",
+      "lki": "GI12",
+      "aliasOf": ""
+    },
+    {
+      "id": "island-isle-of-wight.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "GI00",
+      "lki": "GI13",
+      "aliasOf": ""
+    },
+    {
+      "id": "island-hy-brasil.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "GI00",
+      "lki": "GI14",
+      "aliasOf": ""
+    },
+    {
+      "id": "island-daksa.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "GI00",
+      "lki": "GI16",
+      "aliasOf": ""
+    },
+    {
+      "id": "island-mannar.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "GI00",
+      "lki": "GI17",
+      "aliasOf": ""
+    },
+    {
+      "id": "island-pitcairn.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "GI00",
+      "lki": "GI18",
+      "aliasOf": ""
+    },
+    {
+      "id": "island-mangareva.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "GI00",
+      "lki": "GI19",
+      "aliasOf": ""
+    },
+    {
+      "id": "island-borneo.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "GI00",
+      "lki": "GI20",
+      "aliasOf": ""
+    },
+    {
+      "id": "island-euboea.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "GI00",
+      "lki": "GI21",
+      "aliasOf": ""
+    },
+    {
+      "id": "malta-hypogeum.html",
+      "primary": "civilization",
+      "secondary": [
+        "earth"
+      ],
+      "legacyCluster": "AU00",
+      "lki": "AU01",
+      "aliasOf": ""
+    },
+    {
+      "id": "oracle-room-malta.html",
+      "primary": "civilization",
+      "secondary": [
+        "earth"
+      ],
+      "legacyCluster": "AU00",
+      "lki": "AU02",
+      "aliasOf": ""
+    },
+    {
+      "id": "gobekli-tepe.html",
+      "primary": "civilization",
+      "secondary": [
+        "earth"
+      ],
+      "legacyCluster": "AU00",
+      "lki": "AS01",
+      "aliasOf": ""
+    },
+    {
+      "id": "karahan-tepe.html",
+      "primary": "civilization",
+      "secondary": [
+        "earth"
+      ],
+      "legacyCluster": "AU00",
+      "lki": "AS02",
+      "aliasOf": ""
+    },
+    {
+      "id": "panga-ya-saidi.html",
+      "primary": "civilization",
+      "secondary": [
+        "earth"
+      ],
+      "legacyCluster": "AU00",
+      "lki": "AM02",
+      "aliasOf": ""
+    },
+    {
+      "id": "sleeping-lady-malta.html",
+      "primary": "civilization",
+      "secondary": [
+        "earth"
+      ],
+      "legacyCluster": "AU00",
+      "lki": "AO01",
+      "aliasOf": ""
+    },
+    {
+      "id": "roman-london-buried.html",
+      "primary": "civilization",
+      "secondary": [
+        "earth"
+      ],
+      "legacyCluster": "AU00",
+      "lki": "AC03",
+      "aliasOf": ""
+    },
+    {
+      "id": "nuremberg-burials.html",
+      "primary": "civilization",
+      "secondary": [
+        "earth"
+      ],
+      "legacyCluster": "AU00",
+      "lki": "AM03",
+      "aliasOf": ""
+    },
+    {
+      "id": "derinkuyu.html",
+      "primary": "earth",
+      "secondary": [],
+      "legacyCluster": "AU00",
+      "lki": "AU04",
+      "aliasOf": ""
+    },
+    {
+      "id": "ellora-caves.html",
+      "primary": "civilization",
+      "secondary": [
+        "earth"
+      ],
+      "legacyCluster": "AU00",
+      "lki": "AS04",
+      "aliasOf": ""
+    },
+    {
+      "id": "lalibela.html",
+      "primary": "civilization",
+      "secondary": [
+        "earth"
+      ],
+      "legacyCluster": "AU00",
+      "lki": "AS05",
+      "aliasOf": ""
+    },
+    {
+      "id": "abu-simbel.html",
+      "primary": "civilization",
+      "secondary": [
+        "earth"
+      ],
+      "legacyCluster": "AU00",
+      "lki": "AS06",
+      "aliasOf": ""
+    },
+    {
+      "id": "longyou-grottoes.html",
+      "primary": "civilization",
+      "secondary": [
+        "earth"
+      ],
+      "legacyCluster": "AU00",
+      "lki": "AU06",
+      "aliasOf": ""
+    },
+    {
+      "id": "maastricht-underground.html",
+      "primary": "earth",
+      "secondary": [],
+      "legacyCluster": "AU00",
+      "lki": "AU07",
+      "aliasOf": ""
+    },
+    {
+      "id": "valkenburg-underground.html",
+      "primary": "earth",
+      "secondary": [],
+      "legacyCluster": "AU00",
+      "lki": "AU08",
+      "aliasOf": ""
+    },
+    {
+      "id": "archaeoacoustics.html",
+      "primary": "earth",
+      "secondary": [
+        "civilization"
+      ],
+      "legacyCluster": "AU00",
+      "lki": "PH06",
+      "aliasOf": ""
+    },
+    {
+      "id": "earth-interior.html",
+      "primary": "earth",
+      "secondary": [],
+      "legacyCluster": "AU00",
+      "lki": "PG02",
+      "aliasOf": ""
+    },
+    {
+      "id": "kola-superdeep-borehole.html",
+      "primary": "earth",
+      "secondary": [],
+      "legacyCluster": "AU00",
+      "lki": "PG03",
+      "aliasOf": ""
+    },
+    {
+      "id": "hollow-earth-theory.html",
+      "primary": "earth",
+      "secondary": [],
+      "legacyCluster": "AU00",
+      "lki": "RE04",
+      "aliasOf": ""
+    },
+    {
+      "id": "agartha-tradition.html",
+      "primary": "earth",
+      "secondary": [],
+      "legacyCluster": "AU00",
+      "lki": "DF09",
+      "aliasOf": ""
+    },
+    {
+      "id": "shambhala-tradition.html",
+      "primary": "earth",
+      "secondary": [],
+      "legacyCluster": "AU00",
+      "lki": "DF10",
+      "aliasOf": ""
+    },
+    {
+      "id": "underground-world-atlas.html",
+      "primary": "earth",
+      "secondary": [],
+      "legacyCluster": "AU00",
+      "lki": "AU00",
+      "aliasOf": ""
+    },
+    {
+      "id": "human-systems-lab.html",
+      "primary": "systems",
+      "secondary": [],
+      "legacyCluster": "SS00",
+      "lki": "SS00",
+      "aliasOf": ""
+    },
+    {
+      "id": "hsl-education.html",
+      "primary": "systems",
+      "secondary": [],
+      "legacyCluster": "SS00",
+      "lki": "YE02",
+      "aliasOf": ""
+    },
+    {
+      "id": "hsl-justice.html",
+      "primary": "systems",
+      "secondary": [],
+      "legacyCluster": "SS00",
+      "lki": "JG03",
+      "aliasOf": ""
+    },
+    {
+      "id": "hsl-health.html",
+      "primary": "systems",
+      "secondary": [],
+      "legacyCluster": "SS00",
+      "lki": "MG01",
+      "aliasOf": ""
+    },
+    {
+      "id": "hsl-economy.html",
+      "primary": "systems",
+      "secondary": [],
+      "legacyCluster": "SS00",
+      "lki": "EG01",
+      "aliasOf": ""
+    },
+    {
+      "id": "hsl-family.html",
+      "primary": "systems",
+      "secondary": [],
+      "legacyCluster": "SS00",
+      "lki": "SS01",
+      "aliasOf": ""
+    },
+    {
+      "id": "hsl-belief.html",
+      "primary": "systems",
+      "secondary": [],
+      "legacyCluster": "SS00",
+      "lki": "DC02",
+      "aliasOf": ""
+    },
+    {
+      "id": "hsl-media.html",
+      "primary": "systems",
+      "secondary": [],
+      "legacyCluster": "SS00",
+      "lki": "VM05",
+      "aliasOf": ""
+    },
+    {
+      "id": "hsl-governance.html",
+      "primary": "systems",
+      "secondary": [],
+      "legacyCluster": "SS00",
+      "lki": "IG01",
+      "aliasOf": ""
+    },
+    {
+      "id": "hsl-ai.html",
+      "primary": "systems",
+      "secondary": [],
+      "legacyCluster": "SS00",
+      "lki": "TG01",
+      "aliasOf": ""
+    },
+    {
+      "id": "human-systems-observatory.html",
+      "primary": "systems",
+      "secondary": [],
+      "legacyCluster": "SS00",
+      "lki": "SS02",
+      "aliasOf": ""
+    },
+    {
+      "id": "human-systems-simulation.html",
+      "primary": "systems",
+      "secondary": [],
+      "legacyCluster": "SS00",
+      "lki": "SS03",
+      "aliasOf": ""
+    },
+    {
+      "id": "human-systems-field-lab.html",
+      "primary": "systems",
+      "secondary": [],
+      "legacyCluster": "SS00",
+      "lki": "SS04",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SP01",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-kaizen.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM01",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-five-s.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM02",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-kintsugi.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM06",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-wabi-sabi.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM07",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-mottainai.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM08",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-ikigai.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM09",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-feng-shui.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM03",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-qigong.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM10",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-tai-chi.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM11",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-vastu-shastra.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM12",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-yoga.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM13",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-prana-and-chakras.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM14",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-karma.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM15",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-mandala-and-yantra.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM16",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-mindfulness.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM17",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-mantra-chant.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM18",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-dhikr.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM19",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-muraqabah-and-muhasabah.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM20",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-sabbath-shabbat.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM21",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-lectio-divina.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM22",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-stoic-practice.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM23",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-ubuntu.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM24",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-buen-vivir.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM25",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-hygge.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM26",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-lagom.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM27",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-law-of-attraction-the-secret.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM28",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-reiki.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM29",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-pyramid-power.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM30",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-sacred-geometry.html",
+      "primary": "human",
+      "secondary": [
+        "religion"
+      ],
+      "legacyCluster": "SP01",
+      "lki": "SM31",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-pdca.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM04",
+      "aliasOf": ""
+    },
+    {
+      "id": "praxis-kanban.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "SP01",
+      "lki": "SM05",
+      "aliasOf": ""
+    },
+    {
+      "id": "value-dignity.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FM09",
+      "lki": "FV01",
+      "aliasOf": ""
+    },
+    {
+      "id": "value-truth.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FM09",
+      "lki": "FV02",
+      "aliasOf": ""
+    },
+    {
+      "id": "value-compassion.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FM09",
+      "lki": "FV03",
+      "aliasOf": ""
+    },
+    {
+      "id": "value-justice.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FM09",
+      "lki": "FV04",
+      "aliasOf": ""
+    },
+    {
+      "id": "value-freedom.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FM09",
+      "lki": "FV05",
+      "aliasOf": ""
+    },
+    {
+      "id": "value-responsibility.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FM09",
+      "lki": "FV06",
+      "aliasOf": ""
+    },
+    {
+      "id": "value-courage.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FM09",
+      "lki": "FV07",
+      "aliasOf": ""
+    },
+    {
+      "id": "value-wisdom.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FM09",
+      "lki": "FV08",
+      "aliasOf": ""
+    },
+    {
+      "id": "value-integrity.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FM09",
+      "lki": "FV09",
+      "aliasOf": ""
+    },
+    {
+      "id": "value-humility.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FM09",
+      "lki": "FV10",
+      "aliasOf": ""
+    },
+    {
+      "id": "value-solidarity.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FM09",
+      "lki": "FV11",
+      "aliasOf": ""
+    },
+    {
+      "id": "value-hospitality.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FM09",
+      "lki": "FV12",
+      "aliasOf": ""
+    },
+    {
+      "id": "value-beneficence.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FM09",
+      "lki": "FV13",
+      "aliasOf": ""
+    },
+    {
+      "id": "value-loyalty.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FM09",
+      "lki": "FV14",
+      "aliasOf": ""
+    },
+    {
+      "id": "value-tolerance.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FM09",
+      "lki": "FV15",
+      "aliasOf": ""
+    },
+    {
+      "id": "value-peace.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FM09",
+      "lki": "FV16",
+      "aliasOf": ""
+    },
+    {
+      "id": "value-repair.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FM09",
+      "lki": "FV17",
+      "aliasOf": ""
+    },
+    {
+      "id": "value-curiosity.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FM09",
+      "lki": "FV18",
+      "aliasOf": ""
+    },
+    {
+      "id": "value-creativity.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FM09",
+      "lki": "FV19",
+      "aliasOf": ""
+    },
+    {
+      "id": "value-precision.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FM09",
+      "lki": "FV20",
+      "aliasOf": ""
+    },
+    {
+      "id": "value-care.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FM09",
+      "lki": "FV21",
+      "aliasOf": ""
+    },
+    {
+      "id": "value-sustainability.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FM09",
+      "lki": "FV22",
+      "aliasOf": ""
+    },
+    {
+      "id": "value-beauty.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FM09",
+      "lki": "FV23",
+      "aliasOf": ""
+    },
+    {
+      "id": "value-hope.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FM09",
+      "lki": "FV24",
+      "aliasOf": ""
+    },
+    {
+      "id": "values.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FM09",
+      "lki": "FM09",
+      "aliasOf": ""
+    },
+    {
+      "id": "phi-01.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FL00",
+      "lki": "FL01",
+      "aliasOf": ""
+    },
+    {
+      "id": "phi-02.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FL00",
+      "lki": "FL02",
+      "aliasOf": ""
+    },
+    {
+      "id": "phi-03.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FL00",
+      "lki": "FL03",
+      "aliasOf": ""
+    },
+    {
+      "id": "phi-04.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FL00",
+      "lki": "FL04",
+      "aliasOf": ""
+    },
+    {
+      "id": "phi-05.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FL00",
+      "lki": "FL05",
+      "aliasOf": ""
+    },
+    {
+      "id": "phi-06.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FL00",
+      "lki": "FL06",
+      "aliasOf": ""
+    },
+    {
+      "id": "phi-07.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FL00",
+      "lki": "FL07",
+      "aliasOf": ""
+    },
+    {
+      "id": "phi-08.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FL00",
+      "lki": "FL08",
+      "aliasOf": ""
+    },
+    {
+      "id": "phi-09.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FL00",
+      "lki": "FL09",
+      "aliasOf": ""
+    },
+    {
+      "id": "phi-10.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FL00",
+      "lki": "FL10",
+      "aliasOf": ""
+    },
+    {
+      "id": "phi-11.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FL00",
+      "lki": "FL11",
+      "aliasOf": ""
+    },
+    {
+      "id": "phi-12.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FL00",
+      "lki": "FL12",
+      "aliasOf": ""
+    },
+    {
+      "id": "phi-13.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FL00",
+      "lki": "FL13",
+      "aliasOf": ""
+    },
+    {
+      "id": "phi-14.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FL00",
+      "lki": "FL14",
+      "aliasOf": ""
+    },
+    {
+      "id": "phi-15.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FL00",
+      "lki": "FL15",
+      "aliasOf": ""
+    },
+    {
+      "id": "phi-16.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FL00",
+      "lki": "FL16",
+      "aliasOf": ""
+    },
+    {
+      "id": "philosophy-atlas.html",
+      "primary": "human",
+      "secondary": [],
+      "legacyCluster": "FL00",
+      "lki": "FL00",
+      "aliasOf": ""
+    },
+    {
+      "id": "eti-01.html",
+      "primary": "cosmos",
+      "secondary": [],
+      "legacyCluster": "ZX00",
+      "lki": "ZX01",
+      "aliasOf": ""
+    },
+    {
+      "id": "eti-02.html",
+      "primary": "cosmos",
+      "secondary": [],
+      "legacyCluster": "ZX00",
+      "lki": "ZX02",
+      "aliasOf": ""
+    },
+    {
+      "id": "eti-03.html",
+      "primary": "cosmos",
+      "secondary": [],
+      "legacyCluster": "ZX00",
+      "lki": "ZX03",
+      "aliasOf": ""
+    },
+    {
+      "id": "eti-04.html",
+      "primary": "cosmos",
+      "secondary": [],
+      "legacyCluster": "ZX00",
+      "lki": "ZX04",
+      "aliasOf": ""
+    },
+    {
+      "id": "eti-05.html",
+      "primary": "cosmos",
+      "secondary": [],
+      "legacyCluster": "ZX00",
+      "lki": "ZX05",
+      "aliasOf": ""
+    },
+    {
+      "id": "eti-06.html",
+      "primary": "cosmos",
+      "secondary": [],
+      "legacyCluster": "ZX00",
+      "lki": "ZX06",
+      "aliasOf": ""
+    },
+    {
+      "id": "eti-07.html",
+      "primary": "cosmos",
+      "secondary": [],
+      "legacyCluster": "ZX00",
+      "lki": "ZX07",
+      "aliasOf": ""
+    },
+    {
+      "id": "eti-08.html",
+      "primary": "cosmos",
+      "secondary": [],
+      "legacyCluster": "ZX00",
+      "lki": "ZX08",
+      "aliasOf": ""
+    },
+    {
+      "id": "eti-09.html",
+      "primary": "cosmos",
+      "secondary": [],
+      "legacyCluster": "ZX00",
+      "lki": "ZX09",
+      "aliasOf": ""
+    },
+    {
+      "id": "eti-10.html",
+      "primary": "cosmos",
+      "secondary": [],
+      "legacyCluster": "ZX00",
+      "lki": "ZX10",
+      "aliasOf": ""
+    },
+    {
+      "id": "eti-11.html",
+      "primary": "cosmos",
+      "secondary": [],
+      "legacyCluster": "ZX00",
+      "lki": "ZX11",
+      "aliasOf": ""
+    },
+    {
+      "id": "eti-12.html",
+      "primary": "cosmos",
+      "secondary": [],
+      "legacyCluster": "ZX00",
+      "lki": "ZX12",
+      "aliasOf": ""
+    },
+    {
+      "id": "extraterrestrial-intelligence-atlas.html",
+      "primary": "cosmos",
+      "secondary": [],
+      "legacyCluster": "ZX00",
+      "lki": "ZX00",
+      "aliasOf": ""
+    },
+    {
+      "id": "media-observatory.html",
+      "primary": "systems",
+      "secondary": [],
+      "legacyCluster": "UO00",
+      "lki": "UO00",
+      "aliasOf": ""
+    },
+    {
+      "id": "grote-kerk-breda-history.html",
+      "primary": "places",
+      "secondary": [
+        "civilization"
+      ],
+      "legacyCluster": "HA01",
+      "lki": "HA02",
+      "aliasOf": ""
+    },
+    {
+      "id": "grote-kerk-breda-nassau.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "HA01",
+      "lki": "HA03",
+      "aliasOf": ""
+    },
+    {
+      "id": "grote-kerk-breda-97.html",
+      "primary": "symbol",
+      "secondary": [
+        "places"
+      ],
+      "legacyCluster": "HA01",
+      "lki": "HA04",
+      "aliasOf": ""
+    },
+    {
+      "id": "grote-kerk-breda-skyline.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "HA01",
+      "lki": "HA05",
+      "aliasOf": ""
+    },
+    {
+      "id": "sacred-verticality-atlas.html",
+      "primary": "places",
+      "secondary": [
+        "religion"
+      ],
+      "legacyCluster": "HA01",
+      "lki": "HA06",
+      "aliasOf": ""
+    },
+    {
+      "id": "grote-kerk-breda-symbols.html",
+      "primary": "symbol",
+      "secondary": [
+        "places"
+      ],
+      "legacyCluster": "HA01",
+      "lki": "HA07",
+      "aliasOf": ""
+    },
+    {
+      "id": "shaam-chaam-textual-review.html",
+      "primary": "symbol",
+      "secondary": [
+        "places"
+      ],
+      "legacyCluster": "HA01",
+      "lki": "HA08",
+      "aliasOf": ""
+    },
+    {
+      "id": "grote-kerk-breda.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "HA01",
+      "lki": "HA01",
+      "aliasOf": ""
+    },
+    {
+      "id": "shaam-breda-comparative-study.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "HA01",
+      "lki": "HA09",
+      "aliasOf": ""
+    },
+    {
+      "id": "numerical-atlas.html",
+      "primary": "symbol",
+      "secondary": [],
+      "legacyCluster": "NA00",
+      "lki": "NA00",
+      "aliasOf": ""
+    },
+    {
+      "id": "num-19.html",
+      "primary": "symbol",
+      "secondary": [],
+      "legacyCluster": "NA00",
+      "lki": "NG01",
+      "aliasOf": ""
+    },
+    {
+      "id": "num-606.html",
+      "primary": "symbol",
+      "secondary": [],
+      "legacyCluster": "NA00",
+      "lki": "NG02",
+      "aliasOf": ""
+    },
+    {
+      "id": "waalse-kerk-breda.html",
+      "primary": "places",
+      "secondary": [],
+      "legacyCluster": "HA10",
+      "lki": "HA10",
+      "aliasOf": ""
+    }
+  ]
+}
