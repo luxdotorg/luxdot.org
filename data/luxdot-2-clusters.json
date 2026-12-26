@@ -2541,6 +2541,19 @@
       "legacyCluster": "HA10",
       "lki": "HA10",
       "aliasOf": ""
+    },
+    {
+      "id": "christianity-atlas.html",
+      "primary": "religion",
+      "secondary": [
+        "groups",
+        "civilization",
+        "prophecy",
+        "places"
+      ],
+      "legacyCluster": "",
+      "lki": "XC00",
+      "aliasOf": ""
     }
   ]
 }

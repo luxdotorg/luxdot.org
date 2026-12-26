@@ -17720,5 +17720,107 @@
       ],
       "full": "waalse-kerk-breda.html"
     }
+  },
+  "christianity-atlas.html": {
+    "id": "christianity-atlas.html",
+    "title": "أطلس المسيحية العالمي · Global Christianity Atlas · Wereldatlas van het christendom",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 10,
+    "source_class_suggestions": {
+      "institutional and historical reference leads": 10
+    },
+    "internal_connections": 13,
+    "related": [
+      {
+        "id": "faith.html",
+        "title": "faith",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "traditions-religions.html",
+        "title": "traditions-religions",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "new-testament.html",
+        "title": "new-testament",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "research/savior/christianity.html",
+        "title": "Christianity · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "savior-atlas.html",
+        "title": "Savior Atlas · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة العالمية · World Philosophy Atlas · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "prophetic-traditions-atlas.html",
+        "title": "prophetic-traditions-atlas",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "templars-master.html",
+        "title": "فرسان الهيكل · الملف الكبير · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "brabant-sacred-memory-atlas.html",
+        "title": "أطلس الذاكرة المقدسة لبرابانت · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "chaam-sacred-memory.html",
+        "title": "Chaam: Churches & Memory · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "grote-kerk-breda.html",
+        "title": "كنيسة بريدا الكبرى – إرث ناساو · Grote Kerk · 97 — Nassau heritage · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "sls-spectrum.html",
+        "title": "sls-spectrum",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "library.html",
+        "title": "library",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "XC00",
+    "epistemic_scope": "Foundational comparative and historical atlas; summaries are not exhaustive denominational surveys. Institutional sources describe their own traditions; disputed claims require independent evidence.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "أطلس المسيحية العالمي",
+        "Global Christianity Atlas",
+        "Wereldatlas van het christendom"
+      ],
+      "sections": [
+        {
+          "title": [
+            "الهدف",
+            "Purpose"
+          ],
+          "text": [
+            "شجرة تاريخية و17 ملفاً تعريفياً ومقارنة لاهوتية ورهبانيات وطقوس ومراكز تاريخية.",
+            "Historical tree, 17 introductory dossiers, comparative theology, orders, rites and historical centers."
+          ]
+        }
+      ],
+      "full": "christianity-atlas.html"
+    }
   }
 }
