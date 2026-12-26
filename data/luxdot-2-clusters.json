@@ -2554,6 +2554,18 @@
       "legacyCluster": "",
       "lki": "XC00",
       "aliasOf": ""
+    },
+    {
+      "id": "ruth-606.html",
+      "primary": "religion",
+      "secondary": [
+        "symbol",
+        "prophecy",
+        "civilization"
+      ],
+      "legacyCluster": "NA00",
+      "lki": "DT20",
+      "aliasOf": ""
     }
   ]
 }
