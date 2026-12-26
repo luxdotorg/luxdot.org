@@ -122,3 +122,12 @@
   Cache-Control: no-cache, must-revalidate
 /memory-atlas-v2.css
   Cache-Control: no-cache, must-revalidate
+
+/analytics-admin*
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, nofollow
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; connect-src 'self' https://zcjzhiyogexmbcsgbcwk.supabase.co; frame-ancestors 'none'; base-uri 'self'; form-action 'none'; object-src 'none'
+/analytics-collector.js
+  Cache-Control: no-cache, must-revalidate

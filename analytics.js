@@ -42,3 +42,6 @@
     active: (cfg.provider === "cloudflare" && validCf) || (cfg.provider === "ga4" && validGa)
   });
 })();
+
+/* Optional privacy-preserving visitor measurement. */
+(()=>{if(window.__luxdotVisitorMetricsLoader)return;window.__luxdotVisitorMetricsLoader=true;const el=document.createElement('script');el.src='/analytics-collector.js?v=1';el.defer=true;document.head.appendChild(el)})();
