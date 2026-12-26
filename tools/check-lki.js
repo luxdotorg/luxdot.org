@@ -76,3 +76,17 @@ assert(graph.includes("FM09 · Living Values"));assert(graph.includes("concept-r
 
 // LX-WENDEL: a source-based local history dossier with pending field material.
 const wendel=manifest['waalse-kerk-breda.html'];assert.equal(api.resolve('HA10').path,'waalse-kerk-breda.html');assert.equal(wendel.cluster,'HA10');assert.equal(wendel.preview.sections.length,7);assert.equal(inv['waalse-kerk-breda.html'].length,wendel.external_sources);assert(fs.readFileSync('waalse-kerk-breda.html','utf8').includes('id="field"'));assert(fs.readFileSync('research.html','utf8').includes('waalse-kerk-breda.html'));assert(graph.includes('LX-WENDEL'));console.log('LX-WENDEL: 7 bilingual research pathways, 15 sources, registered and linked; field evidence pending.');
+
+// DT20: Ruth dossier, distinct from the numerical study NG02.
+assert.equal(api.resolve('DT20').path,'ruth-606.html');
+assert.equal(api.resolve('NG02').path,'num-606.html');
+const ruth=manifest['ruth-606.html'];
+assert.equal(ruth.cluster,'NA00');
+for(const p of ['numerical-atlas.html','num-606.html','jewish-research-center.html','christianity-atlas.html','messianic-names-numbers-atlas.html']){
+  assert(ruth.related.some(x=>x.id===p),p);
+  assert(manifest[p].related.some(x=>x.id===ruth.id),p);
+  assert(fs.readFileSync(p,'utf8').includes('ruth-606.html'),p);
+  assert(fs.readFileSync(ruth.id,'utf8').includes(p),p);
+}
+assert(JSON.parse(fs.readFileSync('data/luxdot-2-clusters.json','utf8')).records.some(r=>r.id===ruth.id&&r.lki==='DT20'&&!r.aliasOf));
+console.log('DT20: Ruth dossier, atlas links and LKI validated.');

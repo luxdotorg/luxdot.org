@@ -482,7 +482,7 @@
     "confidence": "not-assigned",
     "external_sources": 0,
     "source_class_suggestions": {},
-    "internal_connections": 14,
+    "internal_connections": 15,
     "related": [
       {
         "id": "home.html",
@@ -515,6 +515,11 @@
       {
         "id": "abulafia-comparative-lab.html",
         "title": "أبو العافية: تركيب الحروف والجيماتريا والتجربة النبوية · LuxDot"
+      },
+      {
+        "id": "ruth-606.html",
+        "title": "راعوث — من الغربة إلى العهد · Ruth — From Exile to Covenant",
+        "relationship": "thematic-or-methodological"
       }
     ],
     "lki": "DS09"
@@ -1165,7 +1170,7 @@
     "confidence": "not-assigned",
     "external_sources": 0,
     "source_class_suggestions": {},
-    "internal_connections": 4,
+    "internal_connections": 5,
     "related": [
       {
         "id": "home.html",
@@ -1182,6 +1187,11 @@
       {
         "id": "luria-vital-redemption.html",
         "title": "لوريا وحاييم فيتال · الخلاص وإصلاح العالم"
+      },
+      {
+        "id": "ruth-606.html",
+        "title": "راعوث — من الغربة إلى العهد · Ruth — From Exile to Covenant",
+        "relationship": "thematic-or-methodological"
       }
     ],
     "lki": "DM05"
@@ -2049,7 +2059,7 @@
     "confidence": "not-assigned",
     "external_sources": 0,
     "source_class_suggestions": {},
-    "internal_connections": 11,
+    "internal_connections": 12,
     "related": [
       {
         "id": "home.html",
@@ -2097,6 +2107,11 @@
         "id": "shaam-breda-comparative-study.html",
         "title": "الشام وشام وبريدا — الدراسة المقارنة · Bilad al-Sham, Chaam & Breda — Comparative Study",
         "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "ruth-606.html",
+        "title": "راعوث — من الغربة إلى العهد · Ruth — From Exile to Covenant",
+        "relationship": "thematic-or-methodological"
       }
     ],
     "lki": "DS00"
@@ -2129,7 +2144,7 @@
     "confidence": "not-assigned",
     "external_sources": 0,
     "source_class_suggestions": {},
-    "internal_connections": 3,
+    "internal_connections": 4,
     "related": [
       {
         "id": "home.html",
@@ -2142,6 +2157,11 @@
       {
         "id": "faith.html",
         "title": "Faith · LuxDot"
+      },
+      {
+        "id": "ruth-606.html",
+        "title": "راعوث — من الغربة إلى العهد · Ruth — From Exile to Covenant",
+        "relationship": "thematic-or-methodological"
       }
     ],
     "lki": "DJ01"
@@ -17323,7 +17343,7 @@
     "source_class_suggestions": {
       "reference leads": 0
     },
-    "internal_connections": 7,
+    "internal_connections": 8,
     "related": [
       {
         "id": "num-19.html",
@@ -17359,6 +17379,11 @@
         "id": "savior-atlas.html",
         "title": "Savior Atlas · LuxDot",
         "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "ruth-606.html",
+        "title": "راعوث — من الغربة إلى العهد · Ruth — From Exile to Covenant",
+        "relationship": "cluster-member"
       }
     ],
     "lki": "NA00",
@@ -17497,7 +17522,7 @@
     "source_class_suggestions": {
       "reference leads": 8
     },
-    "internal_connections": 5,
+    "internal_connections": 6,
     "related": [
       {
         "id": "numerical-atlas.html",
@@ -17522,6 +17547,11 @@
       {
         "id": "savior-atlas.html",
         "title": "Savior Atlas · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "ruth-606.html",
+        "title": "راعوث — من الغربة إلى العهد · Ruth — From Exile to Covenant",
         "relationship": "thematic-or-methodological"
       }
     ],
@@ -17731,7 +17761,7 @@
     "source_class_suggestions": {
       "institutional and historical reference leads": 10
     },
-    "internal_connections": 13,
+    "internal_connections": 14,
     "related": [
       {
         "id": "faith.html",
@@ -17797,6 +17827,11 @@
         "id": "library.html",
         "title": "library",
         "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "ruth-606.html",
+        "title": "راعوث — من الغربة إلى العهد · Ruth — From Exile to Covenant",
+        "relationship": "thematic-or-methodological"
       }
     ],
     "lki": "XC00",
@@ -17821,6 +17856,93 @@
         }
       ],
       "full": "christianity-atlas.html"
+    }
+  },
+  "ruth-606.html": {
+    "id": "ruth-606.html",
+    "title": "راعوث — من الغربة إلى العهد · Ruth — From Exile to Covenant",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "foundational-index-and-reading",
+    "confidence": "E",
+    "external_sources": 7,
+    "source_class_suggestions": {
+      "reference leads": 7
+    },
+    "internal_connections": 7,
+    "related": [
+      {
+        "id": "numerical-atlas.html",
+        "title": "أطلس لوكسدوت للأعداد · LuxDot Numerical Atlas · LuxDot",
+        "relationship": "cluster-member"
+      },
+      {
+        "id": "num-606.html",
+        "title": "الرقم 606: راعوث والحرف والعدد · 606: Ruth, letters and number · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "messianic-names-numbers-atlas.html",
+        "title": "LuxDot · Messianic Names & Numbers Atlas",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "jewish-research-center.html",
+        "title": "Jewish Research · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "christianity-atlas.html",
+        "title": "أطلس المسيحية العالمي · Global Christianity Atlas · Wereldatlas van het christendom",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "gematria-method-lab.html",
+        "title": "Jewish Research · LuxDot",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "savior-atlas.html",
+        "title": "Savior Atlas · LuxDot",
+        "relationship": "thematic-or-methodological"
+      }
+    ],
+    "lki": "DT20",
+    "cluster": "NA00",
+    "epistemic_scope": "Foundational dossier on Ruth and reception history; textual genealogy, historical evidence, religious interpretation and calculated gematria are distinct. Numerical matches do not establish ancestry or prophecy.",
+    "preview": {
+      "status": "foundational-excerpt",
+      "titles": [
+        "راعوث — من الغربة إلى العهد",
+        "Ruth — From Exile to Covenant",
+        "Ruth — Van vreemdelingschap naar verbond"
+      ],
+      "sections": [
+        {
+          "title": [
+            "السفر والنسب",
+            "The book and genealogy",
+            "Het boek en de genealogie"
+          ],
+          "text": [
+            "سفر راعوث يروي الوفاء لنعمي والهجرة من مؤاب إلى بيت لحم، ويعرض نسب عوبيد ويسّى وداوود. ويذكر متّى راعوث في سلسلة نسب يسوع.",
+            "The Book of Ruth narrates loyalty to Naomi and migration from Moab to Bethlehem, and names Obed, Jesse and David. Matthew includes Ruth in Jesus' genealogy.",
+            "Het boek Ruth vertelt over trouw aan Naomi, migratie van Moab naar Bethlehem en de genealogie van Obed, Isaï en David. Matteüs noemt Ruth in Jezus' genealogie."
+          ]
+        },
+        {
+          "title": [
+            "الرقم 606",
+            "The number 606",
+            "Het getal 606"
+          ],
+          "text": [
+            "قيمة الاسم العبري רות في الجيماتريا القياسية هي 606. نميّز الحساب والتأويل الحاخامي من الدليل التاريخي؛ التطابق لا يثبت نسباً أو اصطفاءً.",
+            "The standard Hebrew gematria of רות is 606. Calculation and rabbinic interpretation are distinct from historical evidence; a match does not establish ancestry or election.",
+            "De standaard Hebreeuwse gematria van רות is 606. Berekening en rabbijnse interpretatie zijn onderscheiden van historisch bewijs; een overeenkomst bewijst geen afstamming of uitverkiezing."
+          ]
+        }
+      ],
+      "full": "ruth-606.html"
     }
   }
 }

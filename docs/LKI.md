@@ -2,7 +2,7 @@
 
 LKI identifies existing knowledge records in `luxdot-sls-spectrum.js` (`LKI_DATA`). It is a display/index identifier, not a review status or assertion of truth. No existing URL or SLS color/status is changed.
 
-* Format: two uppercase ASCII letters + two decimal digits. The first is a Spectrum domain; the second is a subcategory within that domain. `00` is reserved for an explicitly designated parent collection; use `01–99` for records. R is a cross-domain investigation namespace rather than an extra Spectrum domain. Q, W and X remain unallocated.
+* Format: two uppercase ASCII letters + two decimal digits. The first is a Spectrum domain; the second is a subcategory within that domain. `00` is reserved for an explicitly designated parent collection; use `01–99` for records. R is a cross-domain investigation namespace rather than an extra Spectrum domain. Q and W remain unallocated; X is unallocated except for the already-published Christianity Atlas code XC00, retained for compatibility.
 * The 22 domain letters map directly to the existing Spectrum dictionary. LKI_DATA contains the Arabic, English and Dutch labels of each subcategory. The SLS catalog retains its existing domain and status tags, which need not match cross-domain R classification.
 * The explicit path-to-code assignments are the registry, not a computed sort order. Never regenerate or renumber existing assignments, reuse retired IDs or silently allocate a reserved number. The canonical page path remains the original stable internal identity; known redirect paths and matching profiles share one code via the aliases map. Additional equivalent pages may be identified during editorial review. If recategorized, retain the original alias/code and permanent path, and document the migration.
 * Some reserved codes are held for planned additions; their unpublished content is intentionally absent. Do not expose internal drafts merely because an identifier is reserved.
@@ -47,3 +47,7 @@ Keep FM09 as the existing parent. FV (Philosophy / Human values) assigns FV01–
 ## BG01 — Environment & Sustainability (2026-12-21)
 
 Allocate previously unused BG01 to `environment-sustainability.html` (LX-ENV-001). Domains: nature, science, economics and society; ongoing pilot design, no verified field results. No existing codes, aliases or reserved IDs changed.
+
+## DT20 — 2026-12-26
+
+Register Ruth (DT20) as a sacred-text dossier linked to NA00 and NG02 (the separate numerical study). Preserve XC00, the already-published Christianity Atlas code, by adding its previously missing catalog and registry entries. No existing code is reassigned.
