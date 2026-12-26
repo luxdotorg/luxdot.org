@@ -1,0 +1,906 @@
+{
+  "home": [
+    {
+      "name": [
+        "",
+        "",
+        ""
+      ],
+      "items": [
+        {
+          "name": [
+            "مجرة الحيوانات الأليفة",
+            "Pet Galaxy",
+            "Huisdierenmelkweg"
+          ],
+          "url": "pet-galaxy.html",
+          "desc": [
+            "القطط · الكلاب · الببغاوات",
+            "Cats · dogs · parrots",
+            "Katten · honden · papegaaien"
+          ],
+          "img": "assets/pet-galaxy/animals.webp"
+        },
+        {
+          "name": [
+            "المشاريع والأنظمة",
+            "Projects & Systems",
+            "Projecten en systemen"
+          ],
+          "url": "projects.html"
+        },
+        {
+          "name": [
+            "المجرات",
+            "Galaxies",
+            "Melkwegen"
+          ],
+          "url": "galaxies.html"
+        },
+        {
+          "name": [
+            "المخابر والمراصد",
+            "Labs & Observatories",
+            "Labs en observatoria"
+          ],
+          "url": "labs-observatories.html"
+        },
+        {
+          "name": [
+            "من نحن",
+            "About LuxDot",
+            "Over LuxDot"
+          ],
+          "url": "about-luxdot.html"
+        },
+        {
+          "name": [
+            "حواس المعرفة",
+            "Senses of knowledge",
+            "Zintuigen van kennis"
+          ],
+          "url": "audiovisual.html"
+        },
+        {
+          "name": [
+            "الإيمان والحكمة",
+            "Faith & wisdom",
+            "Geloof en wijsheid"
+          ],
+          "url": "faith.html"
+        },
+        {
+          "name": [
+            "التقاليد والأديان",
+            "Traditions & religions",
+            "Tradities en religies"
+          ],
+          "url": "traditions-religions.html"
+        },
+        {
+          "name": [
+            "الأرخبيل الإندونيسي",
+            "Indonesian archipelago",
+            "Indonesische archipel"
+          ],
+          "url": "nusantara.html"
+        },
+        {
+          "name": [
+            "الإنسان والمعنى",
+            "Humanity & meaning",
+            "Mens en betekenis"
+          ],
+          "url": "humanity.html"
+        },
+        {
+          "name": [
+            "الأبحاث الحية",
+            "Living research",
+            "Levend onderzoek"
+          ],
+          "url": "research.html"
+        },
+        {
+          "name": [
+            "الذاكرة",
+            "Memory",
+            "Geheugen"
+          ],
+          "url": "memory.html"
+        },
+        {
+          "name": [
+            "القيم الحية",
+            "Living values",
+            "Levende waarden"
+          ],
+          "url": "values.html"
+        },
+        {
+          "name": [
+            "الفرضيات",
+            "Hypotheses",
+            "Hypothesen"
+          ],
+          "url": "luxdot-hypotheses.html"
+        }
+      ]
+    }
+  ],
+  "about": [
+    {
+      "name": [
+        "الهوية والأسس الفكرية",
+        "Identity & foundations",
+        "Identiteit en fundamenten"
+      ],
+      "items": [
+        {
+          "name": [
+            "ما هي نقطة نور؟",
+            "What is LuxDot?",
+            "Wat is LuxDot?"
+          ],
+          "url": "what-is-luxdot.html"
+        },
+        {
+          "name": [
+            "الفلسفة",
+            "Philosophy",
+            "Filosofie"
+          ],
+          "url": "luxdot-philosophy.html"
+        },
+        {
+          "name": [
+            "المنهج",
+            "Method",
+            "Methode"
+          ],
+          "url": "luxdot-method.html"
+        },
+        {
+          "name": [
+            "الميثاق",
+            "Charter",
+            "Handvest"
+          ],
+          "url": "luxdot-charter.html"
+        }
+      ]
+    },
+    {
+      "name": [
+        "الإعلام والاتصال",
+        "Media & communication",
+        "Media en communicatie"
+      ],
+      "items": [
+        {
+          "name": [
+            "المركز الإعلامي",
+            "Media center",
+            "Mediacentrum"
+          ],
+          "url": "media-center.html"
+        },
+        {
+          "name": [
+            "نبض لوكسدوت",
+            "LuxDot pulse",
+            "LuxDot-puls"
+          ],
+          "url": "nabd.html"
+        },
+        {
+          "name": [
+            "إذاعة نقطة نور",
+            "LuxDot radio",
+            "LuxDot-radio"
+          ],
+          "url": "radio.html"
+        },
+        {
+          "name": [
+            "قناة لوكسدوت المرئية",
+            "LuxDot TV",
+            "LuxDot TV"
+          ],
+          "url": "tv.html"
+        },
+        {
+          "name": [
+            "المرصد",
+            "Observatory",
+            "Observatorium"
+          ],
+          "url": "media-observatory.html"
+        },
+        {
+          "name": [
+            "الأخبار والمواد الإعلامية",
+            "Media & news",
+            "Media en nieuws"
+          ],
+          "url": "media.html"
+        }
+      ]
+    },
+    {
+      "name": [
+        "الأدلة والأنظمة المرجعية",
+        "Reference guides",
+        "Referentiegidsen"
+      ],
+      "items": [
+        {
+          "name": [
+            "دليل الطيف المعرفي",
+            "Knowledge spectrum guide",
+            "Kennis­spectrumgids"
+          ],
+          "url": "sls-spectrum.html"
+        },
+        {
+          "name": [
+            "الرزنامة العالمية",
+            "World calendar",
+            "Wereldkalender"
+          ],
+          "url": "world-calendar.html"
+        }
+      ]
+    }
+  ],
+  "galaxies": [
+    {
+      "name": [
+        "",
+        "",
+        ""
+      ],
+      "items": [
+        {
+          "name": [
+            "مجرة العلوم",
+            "Science Galaxy",
+            "Wetenschapsmelkweg"
+          ],
+          "url": "science-galaxy.html"
+        },
+        {
+          "name": [
+            "مجرة الفلسفة",
+            "Philosophy Galaxy",
+            "Filosofiemelkweg"
+          ],
+          "url": "philosophy-atlas.html",
+          "img": "assets/system-art/philosophy.webp"
+        },
+        {
+          "name": [
+            "مجرة المعرفة والقرار",
+            "Knowledge & decision Galaxy",
+            "Kennis- en beslissingsmelkweg"
+          ],
+          "url": "knowledge-laws-galaxy.html"
+        },
+        {
+          "name": [
+            "مجرة التاريخ",
+            "History Galaxy",
+            "Geschiedenismelkweg"
+          ],
+          "url": "history-galaxy.html"
+        },
+        {
+          "name": [
+            "الحروف والأعداد والرموز",
+            "Letters, numbers & symbols",
+            "Letters, getallen en symbolen"
+          ],
+          "url": "letter-number-symbol-galaxy.html"
+        },
+        {
+          "name": [
+            "مجرة الأطفال",
+            "Kids Galaxy",
+            "Kindermelkweg"
+          ],
+          "url": "kids-galaxy.html"
+        },
+        {
+          "name": [
+            "مجرة الحيوانات الأليفة",
+            "Pet Galaxy",
+            "Huisdierenmelkweg"
+          ],
+          "url": "pet-galaxy.html",
+          "desc": [
+            "القطط · الكلاب · الببغاوات",
+            "Cats · dogs · parrots",
+            "Katten · honden · papegaaien"
+          ],
+          "img": "assets/pet-galaxy/animals.webp"
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "name": [
+        "",
+        "",
+        ""
+      ],
+      "items": [
+        {
+          "name": [
+            "مختبر الأنظمة الإنسانية",
+            "Human systems lab",
+            "Lab voor menselijke systemen"
+          ],
+          "url": "human-systems-lab.html",
+          "img": "assets/system-art/lab.webp"
+        },
+        {
+          "name": [
+            "مرصد الأنظمة الإنسانية",
+            "Human systems observatory",
+            "Observatorium menselijke systemen"
+          ],
+          "url": "human-systems-observatory.html"
+        },
+        {
+          "name": [
+            "مختبر المحاكاة",
+            "Simulation lab",
+            "Simulatielab"
+          ],
+          "url": "human-systems-simulation.html",
+          "img": "assets/system-art/simulation.webp"
+        },
+        {
+          "name": [
+            "مختبر التجارب الميدانية",
+            "Field experiments lab",
+            "Veldexperimentenlab"
+          ],
+          "url": "human-systems-field-lab.html"
+        },
+        {
+          "name": [
+            "مختبر الممارسات الإنسانية",
+            "Human practice lab",
+            "Lab voor menselijke praktijken"
+          ],
+          "url": "praxis.html"
+        },
+        {
+          "name": [
+            "مختبر الادعاءات الاستثنائية",
+            "Extraordinary claims lab",
+            "Lab voor bijzondere claims"
+          ],
+          "url": "extraordinary-claims-lab.html"
+        }
+      ]
+    }
+  ],
+  "traditions": [
+    {
+      "name": [
+        "",
+        "",
+        ""
+      ],
+      "items": [
+        {
+          "name": [
+            "الكتب والمصادر المقدسة",
+            "Sacred texts & sources",
+            "Heilige teksten en bronnen"
+          ],
+          "url": "faith.html"
+        },
+        {
+          "name": [
+            "المشتركات الإنسانية",
+            "Common ground",
+            "Gemeenschappelijke basis"
+          ],
+          "url": "common-ground.html"
+        },
+        {
+          "name": [
+            "التقاليد النبوية",
+            "Prophetic traditions",
+            "Profetische tradities"
+          ],
+          "url": "prophetic-traditions-atlas.html"
+        },
+        {
+          "name": [
+            "المكتبة",
+            "Library",
+            "Bibliotheek"
+          ],
+          "url": "library.html"
+        },
+        {
+          "name": [
+            "أطلس المخلّص",
+            "Global savior atlas",
+            "Wereldatlas van verlossers"
+          ],
+          "url": "savior-atlas.html"
+        }
+      ]
+    }
+  ],
+  "science": [
+    {
+      "name": [
+        "العلوم الطبيعية",
+        "Natural sciences",
+        "Natuurwetenschappen"
+      ],
+      "items": [
+        {
+          "name": [
+            "الفيزياء",
+            "Physics",
+            "Natuurkunde"
+          ],
+          "url": "quantum-entanglement.html"
+        },
+        {
+          "name": [
+            "الكيمياء",
+            "Chemistry",
+            "Scheikunde"
+          ],
+          "url": "psychoactive-substances.html"
+        },
+        {
+          "name": [
+            "الأحياء",
+            "Biology",
+            "Biologie"
+          ],
+          "url": "biology-animals-galaxy.html"
+        },
+        {
+          "name": [
+            "الفلك",
+            "Astronomy",
+            "Astronomie"
+          ],
+          "url": "extraterrestrial-intelligence-atlas.html"
+        },
+        {
+          "name": [
+            "علوم الأرض",
+            "Earth sciences",
+            "Aardwetenschappen"
+          ],
+          "url": "earth-interior.html"
+        },
+        {
+          "name": [
+            "علوم البيئة",
+            "Environmental science",
+            "Milieuwetenschappen"
+          ],
+          "url": "environment-sustainability.html"
+        }
+      ]
+    },
+    {
+      "name": [
+        "العلوم الصورية",
+        "Formal sciences",
+        "Formele wetenschappen"
+      ],
+      "items": [
+        {
+          "name": [
+            "الرياضيات",
+            "Mathematics",
+            "Wiskunde"
+          ],
+          "url": "numerical-atlas.html"
+        },
+        {
+          "name": [
+            "المنطق",
+            "Logic",
+            "Logica"
+          ],
+          "url": "phi-04.html"
+        },
+        {
+          "name": [
+            "الإحصاء",
+            "Statistics",
+            "Statistiek"
+          ],
+          "url": "knowledge-laws-galaxy.html#probability"
+        },
+        {
+          "name": [
+            "علوم الحاسوب",
+            "Computer science",
+            "Informatica"
+          ],
+          "url": "hsl-ai.html"
+        }
+      ]
+    },
+    {
+      "name": [
+        "العلوم الإنسانية والاجتماعية",
+        "Human & social sciences",
+        "Mens- en sociale wetenschappen"
+      ],
+      "items": [
+        {
+          "name": [
+            "علم اللسانيات",
+            "Linguistics",
+            "Taalkunde"
+          ],
+          "url": "linguistics-galaxy.html"
+        },
+        {
+          "name": [
+            "علم النفس",
+            "Psychology",
+            "Psychologie"
+          ],
+          "url": "knowledge-laws-galaxy.html#bias"
+        },
+        {
+          "name": [
+            "علم الاجتماع",
+            "Sociology",
+            "Sociologie"
+          ],
+          "url": "human-systems-lab.html"
+        },
+        {
+          "name": [
+            "الأنثروبولوجيا",
+            "Anthropology",
+            "Antropologie"
+          ],
+          "url": "humanity.html"
+        },
+        {
+          "name": [
+            "علم الآثار",
+            "Archaeology",
+            "Archeologie"
+          ],
+          "url": "underground-world-atlas.html"
+        },
+        {
+          "name": [
+            "الاقتصاد",
+            "Economics",
+            "Economie"
+          ],
+          "url": "hsl-economy.html"
+        }
+      ]
+    },
+    {
+      "name": [
+        "العلوم التطبيقية والبينية",
+        "Applied & interdisciplinary sciences",
+        "Toegepaste en interdisciplinaire wetenschappen"
+      ],
+      "items": [
+        {
+          "name": [
+            "الطب",
+            "Medicine",
+            "Geneeskunde"
+          ],
+          "url": "hsl-health.html"
+        },
+        {
+          "name": [
+            "الهندسة",
+            "Engineering",
+            "Techniek"
+          ],
+          "url": "civilization-transformers-atlas.html"
+        },
+        {
+          "name": [
+            "علوم الأعصاب",
+            "Neuroscience",
+            "Neurowetenschappen"
+          ],
+          "url": "chomsky-language-mind.html"
+        },
+        {
+          "name": [
+            "العلوم المعرفية",
+            "Cognitive science",
+            "Cognitiewetenschap"
+          ],
+          "url": "knowledge-laws-galaxy.html"
+        },
+        {
+          "name": [
+            "الذكاء الاصطناعي",
+            "Artificial intelligence",
+            "Kunstmatige intelligentie"
+          ],
+          "url": "hsl-ai.html"
+        },
+        {
+          "name": [
+            "علوم النظم",
+            "Systems science",
+            "Systeemwetenschap"
+          ],
+          "url": "human-systems-lab.html"
+        }
+      ]
+    }
+  ],
+  "linguistics": [
+    {
+      "name": [
+        "",
+        "",
+        ""
+      ],
+      "items": [
+        {
+          "name": [
+            "نشأة اللغة وتطورها",
+            "Language origins and evolution",
+            "Taalontstaan en evolutie"
+          ],
+          "url": "language-genealogy.html"
+        },
+        {
+          "name": [
+            "علم الأصوات",
+            "Phonetics & phonology",
+            "Fonetiek en fonologie"
+          ],
+          "url": "phonetics-phonology.html"
+        },
+        {
+          "name": [
+            "علم الصرف",
+            "Morphology",
+            "Morfologie"
+          ],
+          "url": "language-structure.html"
+        },
+        {
+          "name": [
+            "علم النحو",
+            "Syntax",
+            "Syntaxis"
+          ],
+          "url": "language-structure.html"
+        },
+        {
+          "name": [
+            "علم الدلالة",
+            "Semantics",
+            "Semantiek"
+          ],
+          "url": "language-structure.html"
+        },
+        {
+          "name": [
+            "علم التداولية",
+            "Pragmatics",
+            "Pragmatiek"
+          ],
+          "url": "language-structure.html"
+        },
+        {
+          "name": [
+            "اللسانيات التاريخية",
+            "Historical linguistics",
+            "Historische taalkunde"
+          ],
+          "url": "language-genealogy.html"
+        },
+        {
+          "name": [
+            "اللسانيات المقارنة",
+            "Comparative linguistics",
+            "Vergelijkende taalkunde"
+          ],
+          "url": "language-genealogy.html"
+        },
+        {
+          "name": [
+            "اللسانيات العصبية",
+            "Neurolinguistics",
+            "Neurolinguïstiek"
+          ],
+          "url": "chomsky-language-mind.html"
+        },
+        {
+          "name": [
+            "اللسانيات النفسية",
+            "Psycholinguistics",
+            "Psycholinguïstiek"
+          ],
+          "url": "chomsky-language-mind.html"
+        },
+        {
+          "name": [
+            "اللسانيات الاجتماعية",
+            "Sociolinguistics",
+            "Sociolinguïstiek"
+          ],
+          "url": "language-genealogy.html"
+        },
+        {
+          "name": [
+            "اللسانيات الحاسوبية",
+            "Computational linguistics",
+            "Computationele taalkunde"
+          ],
+          "url": "hsl-ai.html"
+        },
+        {
+          "name": [
+            "اللغات القديمة والمنقرضة",
+            "Ancient & extinct languages",
+            "Oude en uitgestorven talen"
+          ],
+          "url": "language-genealogy.html"
+        },
+        {
+          "name": [
+            "عائلات اللغات",
+            "Language families",
+            "Taalfamilies"
+          ],
+          "url": "language-genealogy.html"
+        },
+        {
+          "name": [
+            "الكتابة والأبجديات",
+            "Writing systems & alphabets",
+            "Schriftsystemen en alfabetten"
+          ],
+          "url": "human-writing-geometry-atlas.html"
+        },
+        {
+          "name": [
+            "السيميائيات وعلم الرموز",
+            "Semiotics",
+            "Semiotiek"
+          ],
+          "url": "universal-signals-atlas.html"
+        },
+        {
+          "name": [
+            "هندسة الحرف",
+            "Glyph geometry",
+            "Lettergeometrie"
+          ],
+          "url": "luxdot-harmonic-typography.html"
+        },
+        {
+          "name": [
+            "مقارنة شين وسين",
+            "Shin–Sin comparison",
+            "Shin–Sin-vergelijking"
+          ],
+          "url": "shin-sin-sacred-boundary.html"
+        }
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "name": [
+        "",
+        "",
+        ""
+      ],
+      "items": [
+        {
+          "name": [
+            "أطلس القوانين والمبادئ",
+            "Laws & principles atlas",
+            "Atlas van wetten en principes"
+          ],
+          "url": "laws-principles-atlas.html",
+          "desc": [
+            "مورفي وباريتو وباركنسون: الأصل والدليل وحدود الاستخدام",
+            "Murphy, Pareto and Parkinson: origin, evidence and limits",
+            "Murphy, Pareto en Parkinson: herkomst, bewijs en grenzen"
+          ]
+        },
+        {
+          "name": [
+            "نظرية المعرفة",
+            "Epistemology",
+            "Epistemologie"
+          ],
+          "url": "phi-03.html",
+          "desc": [
+            "الحقيقة والاعتقاد ومصادر المعرفة",
+            "Truth, belief and sources of knowledge",
+            "Waarheid, overtuiging en kennisbronnen"
+          ]
+        },
+        {
+          "name": [
+            "المنطق والمغالطات",
+            "Logic & fallacies",
+            "Logica en drogredenen"
+          ],
+          "url": "phi-04.html",
+          "desc": [
+            "الاستنباط والاستقراء وصحة الاستدلال",
+            "Deduction, induction and valid reasoning",
+            "Deductie, inductie en geldige redenering"
+          ]
+        },
+        {
+          "name": [
+            "مختبر اتخاذ القرار",
+            "Decision lab",
+            "Beslissingslab"
+          ],
+          "url": "#decision",
+          "desc": [
+            "قارن الخيارات وفق معايير وأوزان تختارها",
+            "Compare options using your own criteria and weights",
+            "Vergelijk opties met eigen criteria en gewichten"
+          ]
+        },
+        {
+          "name": [
+            "ميزان الادعاء والدليل",
+            "Claim & evidence",
+            "Claim en bewijs"
+          ],
+          "url": "laws-principles-atlas.html#method"
+        },
+        {
+          "name": [
+            "الانحيازات المعرفية",
+            "Cognitive biases",
+            "Cognitieve biases"
+          ],
+          "url": "#bias"
+        },
+        {
+          "name": [
+            "الاحتمالات وعدم اليقين",
+            "Probability & uncertainty",
+            "Kans en onzekerheid"
+          ],
+          "url": "#probability"
+        },
+        {
+          "name": [
+            "التعلم والتفكير",
+            "Learning & thinking",
+            "Leren en denken"
+          ],
+          "url": "academy.html"
+        }
+      ]
+    }
+  ]
+}
