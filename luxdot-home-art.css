@@ -1,0 +1,8 @@
+/* Homepage-only photographic cartouches; keep the original Pet Galaxy artwork. */
+.lx2-wrap .lx2-grid{align-items:stretch}
+.lx2-wrap .lx2-grid > .lx2-card{justify-content:flex-start;padding:8px;min-height:0}
+.lx2-wrap .lx2-grid > .lx2-card .lx2-art{width:100%;height:auto;aspect-ratio:3/2;border:0;border-radius:10px;overflow:hidden}
+.lx2-wrap .lx2-grid > .lx2-card h2{margin:0;padding:12px 4px 5px}
+.lx2-wrap .lx2-grid > .lx2-card p{margin:0 0 3px}
+.lx2-wrap .lx2-grid > .lx2-card .lx2-art img{object-fit:cover}
+@media(max-width:600px){.lx2-wrap .lx2-grid > .lx2-card{padding:6px}.lx2-wrap .lx2-grid > .lx2-card h2{padding:8px 2px 3px;overflow-wrap:anywhere}}
