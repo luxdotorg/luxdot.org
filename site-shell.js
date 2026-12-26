@@ -187,3 +187,6 @@ window.addEventListener('resize',()=>{let h=d.querySelector('.lux-header-43108')
 
 /* Install the language layer on shell pages missing the explicit bridge. */
 (()=>{function boot(){if(window.__luxContentLanguageFoundation||document.querySelector('script[src*="content-language-core.js"]'))return;const sc=document.createElement('script');sc.src='/content-language-core.js?v=20261220lang2';sc.defer=true;document.head.appendChild(sc)}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot,{once:true});else boot()})();
+
+/* Optional privacy-preserving visitor measurement. */
+(()=>{if(window.__luxdotVisitorMetricsLoader)return;window.__luxdotVisitorMetricsLoader=true;const el=document.createElement('script');el.src='/analytics-collector.js?v=1';el.defer=true;document.head.appendChild(el)})();

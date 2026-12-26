@@ -1,0 +1,8 @@
+# LuxDot visitor analytics
+
+Private dashboard: /analytics-admin.html. The collector runs only on the official domain, after a visitor grants optional consent (preferences are in the footer). It excludes witness, harm, correction, guardian, admin and shell pages. It counts browser-tab visit sessions, page views, recent activity and visible time estimates, derives country and coarse device at the Cloudflare edge, and stores only an external source hostname, never path/query/referrer details, IP address or precise location. Data expires after 30 days via the nightly retention job. Public API permits validated append-only events; analytics are approximate and may include automated/spoofed traffic. It is not a unique-person count or a full-traffic measurement.
+
+## Setup
+The separate Supabase analytics migration and retention job have been applied to the LuxDot project. The administrator allowlist is intentionally empty. The Guardian must create a Supabase Auth account using guardian@luxdot.org, confirm the email, then an authorized operator must verify the account and approve its specific UID in public.luxdot_analytics_admins. No password or privileged key belongs in this repository. Do not grant roles based solely on a client email or user-editable metadata. Configure the Auth redirect allowlist for https://luxdot.org/analytics-admin.html if needed. No production collection until this PR is approved and merges. No test or historical data fabricated.
+
+Existing Cloudflare transparency data returned analytics_access; this new opt-in source works independently. The older service is unchanged.
