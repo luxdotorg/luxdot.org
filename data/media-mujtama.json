@@ -1,0 +1,279 @@
+{
+  "reviewed": "2026-12-21",
+  "source": {
+    "id": "mujtama",
+    "channel": "https://www.youtube.com/@Mujtamaorg/videos",
+    "program": "https://mujtama.org/program/mujtama/",
+    "podcast": "https://podcasts.apple.com/sa/podcast/%D9%85%D8%AC%D8%AA%D9%85%D8%B9-%D9%85%D8%B9-%D8%AF-%D8%A8%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D9%84/id1728725797?l=ar",
+    "uploadPlaylist": "UUyWaBrXb9nxvM85P0hghwYg",
+    "archiveCountAtReview": 113
+  },
+  "episodes": [
+    {
+      "id": "DGLQVoPaGZ4",
+      "title": {
+        "ar": "مكتبة الإسكندرية · أحمد زايد",
+        "en": "Library of Alexandria · Ahmed Zayed",
+        "nl": "Bibliotheek van Alexandrië · Ahmed Zayed"
+      },
+      "publisherTitle": "مكتبة الإسكندرية.. 2000 عام من المعرفة | د. أحمد زايد – مجتمع",
+      "publisher": "https://mujtama.org/%D9%85%D9%83%D8%AA%D8%A8%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-2000-%D8%B9%D8%A7%D9%85-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81%D8%A9-%D8%AF-%D8%A3%D8%AD/",
+      "topics": [
+        "history",
+        "society"
+      ],
+      "related": "library.html",
+      "date": "2023-11-20",
+      "type": "interview",
+      "language": "ar",
+      "youtube": "https://www.youtube.com/watch?v=DGLQVoPaGZ4"
+    },
+    {
+      "id": "_rCCVwEO8rs",
+      "title": {
+        "ar": "من الرهبنة إلى الفلسفة · جورج الفار",
+        "en": "From monasticism to philosophy · George Al-Far",
+        "nl": "Van kloosterleven naar filosofie · George Al-Far"
+      },
+      "publisherTitle": "من الرهبنة إلى الفلسفة | د. جورج الفار – مجتمع",
+      "publisher": "https://mujtama.org/%D9%85%D9%86-%D8%A7%D9%84%D8%B1%D9%87%D8%A8%D9%86%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D9%81%D8%A9-%D8%AF-%D8%AC%D9%88%D8%B1%D8%AC-%D8%A7%D9%84%D9%81%D8%A7%D8%B1/",
+      "topics": [
+        "philosophy",
+        "faith"
+      ],
+      "related": "philosophy-atlas.html",
+      "date": "2023-12-24",
+      "type": "interview",
+      "language": "ar",
+      "youtube": "https://www.youtube.com/watch?v=_rCCVwEO8rs"
+    },
+    {
+      "id": "q5WwyUuJLB4",
+      "title": {
+        "ar": "القرآن ومقارنة الأديان · عامر الحافي",
+        "en": "Qur’an and comparative religion · Amer Al-Hafi",
+        "nl": "Koran en vergelijkende religie · Amer Al-Hafi"
+      },
+      "publisherTitle": "القرآن ومقارنة الأديان: فهم للآخر أم إنكار للذات | د. عامر الحافي – مجتمع",
+      "publisher": "https://mujtama.org/%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86-%D9%88%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A9-%D8%A7%D9%84%D8%A3%D8%AF%D9%8A%D8%A7%D9%86-%D9%81%D9%87%D9%85-%D9%84%D9%84%D8%A2%D8%AE%D8%B1-%D8%A3%D9%85-%D8%A5%D9%86/",
+      "topics": [
+        "faith",
+        "philosophy"
+      ],
+      "related": "common-ground.html",
+      "date": "2024-02-24",
+      "type": "interview",
+      "language": "ar",
+      "youtube": "https://www.youtube.com/watch?v=q5WwyUuJLB4"
+    },
+    {
+      "id": "mzPpEDLrUCs",
+      "title": {
+        "ar": "التلحين والموسيقى العربية والغربية · حسن زكي",
+        "en": "Composition and Arabic/Western music · Hassan Zaki",
+        "nl": "Compositie en Arabische/westerse muziek · Hassan Zaki"
+      },
+      "publisherTitle": "ما هو التلحين؟ وما الفرق بين الموسيقى العربية والغربية؟ | حسن زكي – مجتمع",
+      "publisher": "https://mujtama.org/%D9%85%D8%A7-%D9%87%D9%88-%D8%A7%D9%84%D8%AA%D9%84%D8%AD%D9%8A%D9%86%D8%9F-%D9%88%D9%85%D8%A7-%D8%A7%D9%84%D9%81%D8%B1%D9%82-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%89-%D8%A7/",
+      "topics": [
+        "art",
+        "society"
+      ],
+      "related": "radio.html",
+      "date": "2025-04-19",
+      "type": "interview",
+      "language": "ar",
+      "youtube": "https://www.youtube.com/watch?v=mzPpEDLrUCs"
+    },
+    {
+      "id": "7m86DDEBbRQ",
+      "title": {
+        "ar": "داروين وفهم نظرية التطور · رنا الدجاني",
+        "en": "Darwin and understanding evolution · Rana Dajani",
+        "nl": "Darwin en de evolutietheorie · Rana Dajani"
+      },
+      "publisherTitle": "ما لم يقله دارون.. لماذا أساء العرب والمسلمون فهم نظرية التطور؟ مع د. رنا الدجاني – مجتمع",
+      "publisher": "https://mujtama.org/%D9%85%D8%A7-%D9%84%D9%85-%D9%8A%D9%82%D9%84%D9%87-%D8%AF%D8%A7%D8%B1%D9%88%D9%86-%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D8%A3%D8%B3%D8%A7%D8%A1-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D9%85/",
+      "topics": [
+        "science",
+        "faith"
+      ],
+      "related": "origin-reader.html",
+      "date": "2025-11-29",
+      "type": "interview",
+      "language": "ar",
+      "youtube": "https://www.youtube.com/watch?v=7m86DDEBbRQ"
+    },
+    {
+      "id": "hA5Q9cgzUvo",
+      "title": {
+        "ar": "من الرياضيات إلى الذكاء الاصطناعي · محمد الخمسي",
+        "en": "From mathematics to AI · Mohamed Al-Khamsi",
+        "nl": "Van wiskunde naar AI · Mohamed Al-Khamsi"
+      },
+      "publisherTitle": "من الرياضيات إلى الذكاء الاصطناعي: كيف نعبر بمجتمعاتنا إلى رحابة الرؤية الحضارية؟ مع د. محمد الخمسي – Mujtama",
+      "publisher": "https://mujtama.org/%D9%85%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%83%D9%8A%D9%81/",
+      "topics": [
+        "science",
+        "society"
+      ],
+      "related": "science-galaxy.html",
+      "date": "2026-03-21",
+      "type": "interview",
+      "language": "ar",
+      "youtube": "https://www.youtube.com/watch?v=hA5Q9cgzUvo"
+    },
+    {
+      "id": "fA9y0GIsD_Y",
+      "title": {
+        "ar": "تنوع الأديان وبناء مجتمع مسالم · نائلة طبارة",
+        "en": "Religious diversity and peaceful society · Nayla Tabbara",
+        "nl": "Religieuze diversiteit en vreedzame samenleving · Nayla Tabbara"
+      },
+      "publisherTitle": "بين تنوع الأديان وأنسنة السلوك.. كيف نبني مجتمعًا مسالمًا؟ د. نائلة طبارة – Mujtama",
+      "publisher": "https://mujtama.org/%D8%A8%D9%8A%D9%86-%D8%AA%D9%86%D9%88%D8%B9-%D8%A7%D9%84%D8%A3%D8%AF%D9%8A%D8%A7%D9%86-%D9%88%D8%A3%D9%86%D8%B3%D9%86%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D9%88%D9%83-%D9%83%D9%8A%D9%81-%D9%86%D8%A8%D9%86/",
+      "topics": [
+        "faith",
+        "society"
+      ],
+      "related": "common-ground.html",
+      "date": "2026-03-28",
+      "type": "interview",
+      "language": "ar",
+      "youtube": "https://www.youtube.com/watch?v=fA9y0GIsD_Y"
+    },
+    {
+      "id": "HAS24tiWeKs",
+      "title": {
+        "ar": "الفلسفة ومحاكمة الواقع · محمد الدكالي",
+        "en": "Philosophy and critical inquiry · Mohamed Dekkali",
+        "nl": "Filosofie en kritisch onderzoek · Mohamed Dekkali"
+      },
+      "publisherTitle": "الفلسفة ومحاكمة الواقع: من شك ديكارت إلى أزمة العدالة المعاصرة | د. محمد الدكالي – Mujtama",
+      "publisher": "https://mujtama.org/%D8%A7%D9%84%D9%81%D9%84%D8%B3%D9%81%D8%A9-%D9%88%D9%85%D8%AD%D8%A7%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D9%88%D8%A7%D9%82%D8%B9-%D9%85%D9%86-%D8%B4%D9%83-%D8%AF%D9%8A%D9%83%D8%A7%D8%B1%D8%AA-%D8%A5%D9%84/",
+      "topics": [
+        "philosophy",
+        "society"
+      ],
+      "related": "philosophy-atlas.html",
+      "date": "2026-04-18",
+      "type": "interview",
+      "language": "ar",
+      "youtube": "https://www.youtube.com/watch?v=HAS24tiWeKs"
+    },
+    {
+      "id": "2S4KGqyQPTA",
+      "title": {
+        "ar": "التاريخ المقنّع والروايات المضللة · عارف المخلافي",
+        "en": "Historical narratives and evidence · Aref Al-Mikhlafi",
+        "nl": "Historische verhalen en bewijs · Aref Al-Mikhlafi"
+      },
+      "publisherTitle": "التاريخ المقنّع: كيف صُنعت الروايات التاريخية المضللة؟ | د. عارف المخلافي – مجتمع",
+      "publisher": "https://mujtama.org/%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D9%85%D9%82%D9%86%D9%91%D8%B9-%D9%83%D9%8A%D9%81-%D8%B5%D9%8F%D9%86%D8%B9%D8%AA-%D8%A7%D9%84%D8%B1%D9%88%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84/",
+      "topics": [
+        "history",
+        "mystery"
+      ],
+      "related": "history-galaxy.html",
+      "date": "2026-10-31",
+      "type": "interview",
+      "language": "ar",
+      "youtube": "https://www.youtube.com/watch?v=2S4KGqyQPTA"
+    },
+    {
+      "id": "3nVpWyXIvrE",
+      "title": {
+        "ar": "شهادة بلا مهارة · فايز السعودي",
+        "en": "Qualifications without skills · Fayez Al-Saudi",
+        "nl": "Diploma's zonder vaardigheden · Fayez Al-Saudi"
+      },
+      "publisherTitle": "شهادة بلا مهارة.. كيف يصنع التعليم العربي أزمته؟ | د. فايز السعودي – مجتمع",
+      "publisher": "https://mujtama.org/%D8%B4%D9%87%D8%A7%D8%AF%D8%A9-%D8%A8%D9%84%D8%A7-%D9%85%D9%87%D8%A7%D8%B1%D8%A9-%D8%AF-%D9%81%D8%A7%D9%8A%D8%B2-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A/",
+      "topics": [
+        "society",
+        "science"
+      ],
+      "related": "academy.html",
+      "date": "2026-11-07",
+      "type": "interview",
+      "language": "ar",
+      "youtube": "https://www.youtube.com/watch?v=3nVpWyXIvrE"
+    },
+    {
+      "id": "v2qbIMBQANk",
+      "title": {
+        "ar": "العربية في تركيا والترجمة · محمد حقي صوتشين",
+        "en": "Arabic in Türkiye and translation · Mehmet Hakkı Suçin",
+        "nl": "Arabisch in Turkije en vertaling · Mehmet Hakkı Suçin"
+      },
+      "publisherTitle": "ما الذي بقي من اللغة العربية في تركيا؟ | محمد حقي صوتشين – مجتمع",
+      "publisher": "https://mujtama.org/%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D9%85%D8%AD%D9%85%D8%AF-%D8%AD%D9%82%D9%8A-%D8%B5%D9%88%D8%AA%D8%B4%D9%8A%D9%86/",
+      "topics": [
+        "language",
+        "history"
+      ],
+      "related": "luxicon.html",
+      "date": "2026-11-21",
+      "type": "interview",
+      "language": "ar",
+      "youtube": "https://www.youtube.com/watch?v=v2qbIMBQANk"
+    },
+    {
+      "id": "waAjJiakYx8",
+      "title": {
+        "ar": "تاريخ بلا أقنعة · جنكيز طومار",
+        "en": "Ottoman history, Turks and Arabs · Cengiz Tomar",
+        "nl": "Ottomaanse geschiedenis, Turken en Arabieren · Cengiz Tomar"
+      },
+      "publisherTitle": "تاريخ بلا أقنعة: من العثمانيون إلى الأتراك والعرب | د. جنكيز طومار – مجتمع",
+      "publisher": "https://mujtama.org/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A8%D9%84%D8%A7-%D8%A3%D9%82%D9%86%D8%B9%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%AB%D9%85%D8%A7%D9%86%D9%8A%D9%88%D9%86-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D8%AA/",
+      "topics": [
+        "history",
+        "society"
+      ],
+      "related": "history-galaxy.html",
+      "date": "2026-12-05",
+      "type": "interview",
+      "language": "ar",
+      "youtube": "https://www.youtube.com/watch?v=waAjJiakYx8"
+    },
+    {
+      "id": "RMzm4WL7j4I",
+      "title": {
+        "ar": "العمارة الإسلامية والهوية · آراس النفطجي",
+        "en": "Islamic architecture and identity · Aras Naftchi",
+        "nl": "Islamitische architectuur en identiteit · Aras Naftchi"
+      },
+      "publisherTitle": "هل سُرقت هوية العمارة الإسلامية ونُسبت إلى حضارات أخرى؟ | د. آراس النفطجي – مجتمع",
+      "publisher": "https://mujtama.org/%D9%87%D9%84-%D8%B3%D9%8F%D8%B1%D9%82%D8%AA-%D9%87%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9-%D9%88%D9%86%D9%8F%D8%B3%D8%A8/",
+      "topics": [
+        "history",
+        "art"
+      ],
+      "related": "history-galaxy.html",
+      "date": "2026-12-12",
+      "type": "interview",
+      "language": "ar",
+      "youtube": "https://www.youtube.com/watch?v=RMzm4WL7j4I"
+    },
+    {
+      "id": "1_IQEhCHxc8",
+      "title": {
+        "ar": "هل نعيش تاريخنا أم تاريخًا كُتب لنا؟ · عبد الله إبراهيم",
+        "en": "Our history or a history written for us? · Abdullah Ibrahim",
+        "nl": "Onze geschiedenis of een voor ons geschreven geschiedenis? · Abdullah Ibrahim"
+      },
+      "publisherTitle": "هل نعيش تاريخنا أم تاريخًا كُتب لنا؟ | د. عبد الله إبراهيم – مجتمع",
+      "publisher": "https://mujtama.org/%D9%87%D9%84-%D9%86%D8%B9%D9%8A%D8%B4-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%86%D8%A7-%D8%A3%D9%85-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8B%D8%A7-%D9%83%D9%8F%D8%AA%D8%A8-%D9%84%D9%86%D8%A7%D8%9F-%D8%AF/",
+      "topics": [
+        "history",
+        "philosophy"
+      ],
+      "related": "history-galaxy.html",
+      "date": "2026-12-19",
+      "type": "interview",
+      "language": "ar",
+      "youtube": "https://www.youtube.com/watch?v=1_IQEhCHxc8"
+    }
+  ]
+}

@@ -30,3 +30,95 @@
 /harm-map.html
   Content-Security-Policy: connect-src 'self' https://zcjzhiyogexmbcsgbcwk.supabase.co
   Cache-Control: no-cache, must-revalidate, max-age=0
+
+/site-shell.js
+  Cache-Control: no-cache, must-revalidate
+/luxdot-challenge.js
+  Cache-Control: no-cache, must-revalidate
+/luxdot-symbol-ui.js
+  Cache-Control: no-cache, must-revalidate
+
+/luxdot-shell-bridge.js
+  Cache-Control: no-cache, must-revalidate
+/luxdot-stone-v2.css
+  Cache-Control: no-cache, must-revalidate
+/luxdot-stone-v2.js
+  Cache-Control: no-cache, must-revalidate
+/assets/icons/luxdot-symbols/*
+  Cache-Control: no-cache, must-revalidate
+/assets/icons/lx-review.svg
+  Cache-Control: no-cache, must-revalidate
+/styles.css
+  Cache-Control: no-cache, must-revalidate
+
+/language-core.js
+  Cache-Control: no-cache, must-revalidate
+/content-language-core.js
+  Cache-Control: no-cache, must-revalidate
+/luxdot-language-foundation.css
+  Cache-Control: no-cache, must-revalidate
+/data/i18n-coverage.json
+  Cache-Control: no-cache, must-revalidate
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+
+/app.js
+  Cache-Control: no-cache, must-revalidate
+/luxdot-bilingual-v41840.js
+  Cache-Control: no-cache, must-revalidate
+/luxdot-language-polish.js
+  Cache-Control: no-cache, must-revalidate
+/luxdot-projects-v5.js
+  Cache-Control: no-cache, must-revalidate
+/nabd.js
+  Cache-Control: no-cache, must-revalidate
+/luxdot-signal-header-v41832.js
+  Cache-Control: no-cache, must-revalidate
+/luxdot-challenge.js
+  Cache-Control: no-cache, must-revalidate
+/live-development.js
+  Cache-Control: no-cache, must-revalidate
+/adhan-clock.js
+  Cache-Control: no-cache, must-revalidate
+/luxdot-radio.js
+  Cache-Control: no-cache, must-revalidate
+/luxdot-sls-spectrum.js
+  Cache-Control: no-cache, must-revalidate
+/daily-identity.js
+  Cache-Control: no-cache, must-revalidate
+
+/kids-galaxy-atlas.js
+  Cache-Control: no-cache, must-revalidate
+/kids-galaxy-atlas.css
+  Cache-Control: no-cache, must-revalidate
+/data/kids-galaxy-atlas.json
+  Cache-Control: no-cache, must-revalidate
+
+/pet-galaxy.js
+  Cache-Control: no-cache, must-revalidate
+/pet-galaxy.css
+  Cache-Control: no-cache, must-revalidate
+
+# Witness local vault: prevent network submission and embedding.
+/witness-vault
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'none'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'; frame-src 'none'; worker-src 'none'; frame-ancestors 'none'
+  Referrer-Policy: no-referrer
+  X-Frame-Options: DENY
+  Cache-Control: no-store, max-age=0
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/witness-vault.html
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'none'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'; frame-src 'none'; worker-src 'none'; frame-ancestors 'none'
+  Referrer-Policy: no-referrer
+  X-Frame-Options: DENY
+  Cache-Control: no-store, max-age=0
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# Living Memory v2 atlas assets
+/memory-atlas-index-v2.js
+  Cache-Control: no-cache, must-revalidate
+/memory-atlas-v2.js
+  Cache-Control: no-cache, must-revalidate
+/memory-atlas-v2.css
+  Cache-Control: no-cache, must-revalidate

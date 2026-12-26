@@ -1,14 +1,14 @@
-@import url('https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;600;700&display=swap');
+@import url("/luxdot-language-foundation.css?v=20261220lang1");
 
 /* LuxDot Arabic visual pass v2.9.0 — Arabic first */
 html[lang="ar"] body,
-body[data-lang="ar"]{font-family:"Noto Kufi Arabic",Tahoma,Arial,sans-serif;direction:rtl;text-align:right;line-height:1.95;text-rendering:optimizeLegibility}
+body[data-lang="ar"]{font-family:var(--lux-kufi,"LuxDot Kufi"),Tahoma,Arial,sans-serif;direction:rtl;text-align:right;line-height:1.95;text-rendering:optimizeLegibility}
 html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,html[lang="ar"] h4,
 html[lang="ar"] .logo,html[lang="ar"] .brand,html[lang="ar"] .r-kicker,
-body[data-lang="ar"] h1,body[data-lang="ar"] h2,body[data-lang="ar"] h3{font-family:"Noto Kufi Arabic",Tahoma,Arial,sans-serif;letter-spacing:0;line-height:1.55}
+body[data-lang="ar"] h1,body[data-lang="ar"] h2,body[data-lang="ar"] h3{font-family:var(--lux-kufi,"LuxDot Kufi"),Tahoma,Arial,sans-serif;letter-spacing:0;line-height:1.55}
 html[lang="ar"] p,html[lang="ar"] li,html[lang="ar"] .lead,html[lang="ar"] .card,
 body[data-lang="ar"] p,body[data-lang="ar"] li{overflow-wrap:anywhere;word-break:normal;hyphens:none}
-html[lang="ar"] .ar,html[lang="ar"] .arabic-sacred,html[lang="ar"] .sacred-translation{font-family:"Noto Kufi Arabic",Tahoma,Arial,sans-serif;line-height:2.15}
+html[lang="ar"] .ar,html[lang="ar"] .arabic-sacred,html[lang="ar"] .sacred-translation{font-family:var(--lux-kufi,"LuxDot Kufi"),Tahoma,Arial,sans-serif;line-height:2.15}
 html[lang="ar"] [dir="ltr"],html[lang="ar"] .latin-name{font-family:Arial,sans-serif;unicode-bidi:isolate;direction:ltr;display:inline-block;font-size:.9em;opacity:.78}
 
 /* Cartouches: precision-circuit language */
@@ -20,7 +20,7 @@ html[lang="ar"] .card::before,html[lang="ar"] article::before,html[lang="ar"] .e
 /* Trees: organic knowledge carried by engineered geometry */
 html[lang="ar"] svg .edge,html[lang="ar"] svg path.branch,html[lang="ar"] svg line.branch{stroke:url(#luxBranchGradient);stroke-width:1.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
 html[lang="ar"] svg .cross,html[lang="ar"] svg .cross-link{stroke:#c9a34b;stroke-width:1.35;stroke-dasharray:8 5;animation:luxSignal 2.8s linear infinite}
-html[lang="ar"] svg text,body[data-lang="ar"] svg text{font-family:"Noto Kufi Arabic",Tahoma,Arial,sans-serif!important}
+html[lang="ar"] svg text,body[data-lang="ar"] svg text{font-family:var(--lux-kufi,"LuxDot Kufi"),Tahoma,Arial,sans-serif!important}
 @keyframes luxSignal{to{stroke-dashoffset:-26}}
 
 /* Generic circuit connectors for grids/timelines */
@@ -32,7 +32,7 @@ html[lang="ar"] .timeline .event{margin-inline-start:42px}
 .lux-visual{margin:28px 0;border:1px solid rgba(199,160,72,.32);border-radius:22px;overflow:hidden;background:#06100b;position:relative}
 .lux-visual img{display:block;width:100%;max-height:440px;object-fit:cover;filter:saturate(.78) contrast(1.05)}
 .lux-visual figcaption{padding:12px 16px;color:#b9c8bf;font-size:12px;line-height:1.8}
-html[lang="ar"] .lux-visual figcaption{font-family:"Noto Kufi Arabic",Tahoma,Arial,sans-serif;text-align:right}
+html[lang="ar"] .lux-visual figcaption{font-family:var(--lux-kufi,"LuxDot Kufi"),Tahoma,Arial,sans-serif;text-align:right}
 
 @media(max-width:720px){html[lang="ar"] body{font-size:15px;line-height:1.9}html[lang="ar"] h1{font-size:clamp(25px,8vw,38px)}html[lang="ar"] .card::after,html[lang="ar"] article::after,html[lang="ar"] .event::after,html[lang="ar"] .card::before,html[lang="ar"] article::before,html[lang="ar"] .event::before{display:none}}
 [data-ar-visual]{display:none}html[lang="ar"] [data-ar-visual],body[data-lang="ar"] [data-ar-visual]{display:block}

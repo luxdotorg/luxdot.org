@@ -1,0 +1,492 @@
+{
+  "version": "SS03-v1",
+  "scope": "Entirely synthetic assumptions, one hypothetical period, generic units U. Not forecasts or calibrated national data.",
+  "scenarios": [
+    {
+      "code": "YE02",
+      "path": "hsl-education.html",
+      "title": [
+        "التعليم والتربية",
+        "Education"
+      ],
+      "unit": [
+        "جلسة دعم تعلّم",
+        "learning support sessions"
+      ],
+      "alternatives": [
+        [
+          "تبسيط إعداد مواد الجلسات",
+          "Streamline session preparation"
+        ],
+        [
+          "ساعات إضافية للميسّرين",
+          "Add facilitator hours"
+        ]
+      ],
+      "pilot": [
+        "قياس الفهم وإتاحة الوصول، لا عدد الجلسات وحده.",
+        "Check comprehension and accessibility, not session counts alone."
+      ],
+      "safeguard": [
+        "حماية بيانات المتعلمين ومراجعة تربوية، وعدم اعتبار الوقت الأقل تعلماً أفضل.",
+        "Protect learner data; educational review; shorter sessions do not imply better learning."
+      ],
+      "demand": 120,
+      "options": [
+        {
+          "hours": 100,
+          "minutes": 60,
+          "budget": 6500,
+          "fixed": 1000,
+          "variable": 35
+        },
+        {
+          "hours": 100,
+          "minutes": 45,
+          "budget": 6500,
+          "fixed": 1200,
+          "variable": 35
+        },
+        {
+          "hours": 150,
+          "minutes": 60,
+          "budget": 9000,
+          "fixed": 1500,
+          "variable": 35
+        }
+      ]
+    },
+    {
+      "code": "JG03",
+      "path": "hsl-justice.html",
+      "title": [
+        "القضاء والعدالة",
+        "Justice"
+      ],
+      "unit": [
+        "موعد معلومات إجرائية",
+        "procedural information appointments"
+      ],
+      "alternatives": [
+        [
+          "أدلة مبسطة وموحّدة",
+          "Standard plain-language guides"
+        ],
+        [
+          "ساعات إضافية لمكتب المعلومات",
+          "Add information desk hours"
+        ]
+      ],
+      "pilot": [
+        "الفهم وإمكانية الوصول المستقل.",
+        "Check comprehension and independent access."
+      ],
+      "safeguard": [
+        "معلومات عامة فقط، لا استشارات قانونية أو أحكام.",
+        "General information only; no legal advice or judgments."
+      ],
+      "demand": 150,
+      "options": [
+        {
+          "hours": 90,
+          "minutes": 40,
+          "budget": 5500,
+          "fixed": 700,
+          "variable": 25
+        },
+        {
+          "hours": 90,
+          "minutes": 30,
+          "budget": 5500,
+          "fixed": 1000,
+          "variable": 25
+        },
+        {
+          "hours": 130,
+          "minutes": 40,
+          "budget": 7200,
+          "fixed": 900,
+          "variable": 25
+        }
+      ]
+    },
+    {
+      "code": "MG01",
+      "path": "hsl-health.html",
+      "title": [
+        "الصحة",
+        "Health"
+      ],
+      "unit": [
+        "اتصال لتوجيه المستفيد",
+        "care navigation contacts"
+      ],
+      "alternatives": [
+        [
+          "نماذج إرشاد متسقة",
+          "Standard navigation scripts"
+        ],
+        [
+          "ساعات إضافية للتوجيه",
+          "Add navigator hours"
+        ]
+      ],
+      "pilot": [
+        "تجربة المستفيد وإمكانية الوصول للإحالة.",
+        "Check referral accessibility and user experience."
+      ],
+      "safeguard": [
+        "لا تشخيص أو علاج أو فرز طبي؛ مراجعة مختصين وحماية الخصوصية.",
+        "No diagnosis, treatment or clinical triage; professional review and privacy."
+      ],
+      "demand": 220,
+      "options": [
+        {
+          "hours": 110,
+          "minutes": 35,
+          "budget": 8000,
+          "fixed": 1200,
+          "variable": 24
+        },
+        {
+          "hours": 110,
+          "minutes": 28,
+          "budget": 8000,
+          "fixed": 1500,
+          "variable": 24
+        },
+        {
+          "hours": 160,
+          "minutes": 35,
+          "budget": 10500,
+          "fixed": 1800,
+          "variable": 24
+        }
+      ]
+    },
+    {
+      "code": "EG01",
+      "path": "hsl-economy.html",
+      "title": [
+        "الاقتصاد والموارد",
+        "Economy & resources"
+      ],
+      "unit": [
+        "موعد دعم موارد أو عمل",
+        "resource or employment support appointments"
+      ],
+      "alternatives": [
+        [
+          "نموذج إحالة موحد",
+          "Harmonize referral forms"
+        ],
+        [
+          "زيادة ساعات الدعم",
+          "Add support hours"
+        ]
+      ],
+      "pilot": [
+        "إمكانية الوصول والتكلفة الفعلية.",
+        "Check access and actual cost."
+      ],
+      "safeguard": [
+        "لا تقدير للعائد الاستثماري أو ضمان للتوظيف.",
+        "No investment returns or employment guarantees."
+      ],
+      "demand": 180,
+      "options": [
+        {
+          "hours": 120,
+          "minutes": 50,
+          "budget": 7200,
+          "fixed": 1200,
+          "variable": 38
+        },
+        {
+          "hours": 120,
+          "minutes": 40,
+          "budget": 7200,
+          "fixed": 1500,
+          "variable": 38
+        },
+        {
+          "hours": 170,
+          "minutes": 50,
+          "budget": 9700,
+          "fixed": 1750,
+          "variable": 38
+        }
+      ]
+    },
+    {
+      "code": "SS01",
+      "path": "hsl-family.html",
+      "title": [
+        "الأسرة وحماية الأطفال",
+        "Family & child protection"
+      ],
+      "unit": [
+        "موعد معلومات دعم طوعي",
+        "voluntary family support appointments"
+      ],
+      "alternatives": [
+        [
+          "تحسين إتاحة المواعيد وتنظيمها",
+          "Improve accessibility and scheduling"
+        ],
+        [
+          "زيادة وقت فريق الدعم المدرّب",
+          "Add trained support hours"
+        ]
+      ],
+      "pilot": [
+        "وضوح المعلومات والوصول الآمن والطوعي.",
+        "Check clarity, safety and voluntary access."
+      ],
+      "safeguard": [
+        "لا تقييم للأطفال أو قرار بشأنهم؛ لا بيانات شخصية.",
+        "No assessments or decisions about children; no personal data."
+      ],
+      "demand": 100,
+      "options": [
+        {
+          "hours": 100,
+          "minutes": 70,
+          "budget": 6500,
+          "fixed": 1300,
+          "variable": 42
+        },
+        {
+          "hours": 100,
+          "minutes": 60,
+          "budget": 6500,
+          "fixed": 1700,
+          "variable": 42
+        },
+        {
+          "hours": 140,
+          "minutes": 70,
+          "budget": 8500,
+          "fixed": 1800,
+          "variable": 42
+        }
+      ]
+    },
+    {
+      "code": "DC02",
+      "path": "hsl-belief.html",
+      "title": [
+        "المعتقدات والحوار",
+        "Beliefs & dialogue"
+      ],
+      "unit": [
+        "مكان مشاركة طوعية",
+        "voluntary dialogue places"
+      ],
+      "alternatives": [
+        [
+          "تبسيط تنظيم الحوار",
+          "Simplify dialogue logistics"
+        ],
+        [
+          "زيادة قدرة الميسّرين",
+          "Add facilitator capacity"
+        ]
+      ],
+      "pilot": [
+        "تجربة آمنة واحترام مختلف المشاركين.",
+        "Check safety and respect across participants."
+      ],
+      "safeguard": [
+        "المشاركة والانسحاب طوعيان؛ لا تقييم للأديان.",
+        "Voluntary participation and withdrawal; no ranking of beliefs."
+      ],
+      "demand": 90,
+      "options": [
+        {
+          "hours": 60,
+          "minutes": 45,
+          "budget": 3500,
+          "fixed": 650,
+          "variable": 25
+        },
+        {
+          "hours": 60,
+          "minutes": 36,
+          "budget": 3500,
+          "fixed": 800,
+          "variable": 25
+        },
+        {
+          "hours": 90,
+          "minutes": 45,
+          "budget": 4700,
+          "fixed": 900,
+          "variable": 25
+        }
+      ]
+    },
+    {
+      "code": "VM05",
+      "path": "hsl-media.html",
+      "title": [
+        "الإعلام والوعي",
+        "Media & awareness"
+      ],
+      "unit": [
+        "طلب فحص مصدر",
+        "source-check requests reviewed"
+      ],
+      "alternatives": [
+        [
+          "قائمة تحقق لمنشأ المادة",
+          "Provenance checklist"
+        ],
+        [
+          "زيادة وقت المراجعين المدرّبين",
+          "Add trained reviewer time"
+        ]
+      ],
+      "pilot": [
+        "دقة التحقق بمراجعة مستقلة.",
+        "Independently review verification accuracy."
+      ],
+      "safeguard": [
+        "لا حكم آلي على الحقيقة ولا رقابة؛ إظهار عدم اليقين.",
+        "No automated truth verdict or censorship; expose uncertainty."
+      ],
+      "demand": 160,
+      "options": [
+        {
+          "hours": 100,
+          "minutes": 45,
+          "budget": 6000,
+          "fixed": 800,
+          "variable": 30
+        },
+        {
+          "hours": 100,
+          "minutes": 35,
+          "budget": 6000,
+          "fixed": 1100,
+          "variable": 30
+        },
+        {
+          "hours": 150,
+          "minutes": 45,
+          "budget": 8000,
+          "fixed": 1300,
+          "variable": 30
+        }
+      ]
+    },
+    {
+      "code": "IG01",
+      "path": "hsl-governance.html",
+      "title": [
+        "الحوكمة",
+        "Governance"
+      ],
+      "unit": [
+        "استفسار معلومات عامة",
+        "public information queries"
+      ],
+      "alternatives": [
+        [
+          "تصنيف الاستفسارات ودليل أسئلة",
+          "Standardize inquiry routing and FAQs"
+        ],
+        [
+          "زيادة ساعات فريق المعلومات",
+          "Add information team hours"
+        ]
+      ],
+      "pilot": [
+        "اكتمال الإجابة والوقت الفعلي وجودتها.",
+        "Review response completeness, timing and quality."
+      ],
+      "safeguard": [
+        "لا قياس للامتثال القانوني؛ حماية معلومات المواطنين.",
+        "No measure of legal compliance; protect citizens’ information."
+      ],
+      "demand": 300,
+      "options": [
+        {
+          "hours": 120,
+          "minutes": 30,
+          "budget": 6800,
+          "fixed": 1100,
+          "variable": 22
+        },
+        {
+          "hours": 120,
+          "minutes": 24,
+          "budget": 6800,
+          "fixed": 1500,
+          "variable": 22
+        },
+        {
+          "hours": 160,
+          "minutes": 30,
+          "budget": 9000,
+          "fixed": 1700,
+          "variable": 22
+        }
+      ]
+    },
+    {
+      "code": "TG01",
+      "path": "hsl-ai.html",
+      "title": [
+        "الذكاء الاصطناعي",
+        "Artificial intelligence"
+      ],
+      "unit": [
+        "طلب مساعدة مع مراجعة بشرية",
+        "assistance requests with human review"
+      ],
+      "alternatives": [
+        [
+          "مسودة مساعدة مع مراجعة بشرية",
+          "Assistive drafting with human review"
+        ],
+        [
+          "زيادة ساعات المراجعين المدرّبين",
+          "Add trained reviewer hours"
+        ]
+      ],
+      "pilot": [
+        "الأخطاء والخصوصية وإمكانية رفض استخدام النظام.",
+        "Check errors, privacy and ability to opt out."
+      ],
+      "safeguard": [
+        "لا قرارات آلية عالية الأثر؛ لا نشر قبل التحقق المستقل.",
+        "No automated high-impact decisions; no deployment before independent validation."
+      ],
+      "demand": 200,
+      "options": [
+        {
+          "hours": 120,
+          "minutes": 40,
+          "budget": 7900,
+          "fixed": 1200,
+          "variable": 30
+        },
+        {
+          "hours": 120,
+          "minutes": 30,
+          "budget": 7900,
+          "fixed": 1900,
+          "variable": 30
+        },
+        {
+          "hours": 160,
+          "minutes": 40,
+          "budget": 10200,
+          "fixed": 1800,
+          "variable": 30
+        }
+      ]
+    }
+  ]
+}

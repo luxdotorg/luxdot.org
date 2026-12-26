@@ -1,0 +1,742 @@
+{
+  "version": "0.2.0",
+  "date": "2026-12-21",
+  "code": "SS00",
+  "status": "research-design-only",
+  "systems": [
+    {
+      "id": "education",
+      "code": "YE02",
+      "path": "hsl-education.html",
+      "color": "#e5bf74",
+      "related": [
+        "family",
+        "health",
+        "media",
+        "ai"
+      ],
+      "source": {
+        "label": "UNESCO · SDG 4",
+        "url": "https://www.unesco.org/sdg4education2030/en/knowledge-hub/target-41-2030-ensure-all-girls-and-boys-complete-free-equitable-and-quality-primary-and-secondary"
+      },
+      "titles": {
+        "ar": "التعليم والتربية",
+        "en": "Education & upbringing",
+        "nl": "Onderwijs en opvoeding",
+        "de": "Bildung und Erziehung",
+        "fr": "Éducation et formation",
+        "es": "Educación y crianza",
+        "tr": "Eğitim ve yetiştirme",
+        "uk": "Освіта й виховання",
+        "pl": "Edukacja i wychowanie",
+        "he": "חינוך ולמידה",
+        "fa": "آموزش و پرورش",
+        "hi": "शिक्षा और पालन-पोषण",
+        "id": "Pendidikan dan pengasuhan",
+        "zh": "教育与培养",
+        "pt": "Educação e formação",
+        "sw": "Elimu na malezi",
+        "ku": "Perwerde û mezinbûn",
+        "jv": "Pendhidhikan lan panggulawenthah"
+      },
+      "reading": {
+        "ar": [
+          "كيف نجعل التعلم مرناً ومتاحاً للجميع؟",
+          "تفاوت الوصول والفهم والاحتياجات التعليمية؛ ندرس أثر طريقة تقديم المعلومات دون افتراض أن تنسيقاً واحداً يناسب الجميع.",
+          "مقارنة فهم تعليمات تعليمية خيالية بصيغتين متساويتين في المحتوى.",
+          "نسبة الإجابات الصحيحة؛ الإكمال؛ عوائق الوصول المبلّغ عنها في بيانات مجمعة.",
+          "اللغة، المعرفة السابقة، الوقت، اختلاف الحاجة إلى الدعم.",
+          "لا جمع بيانات أطفال أو تقييم قدراتهم؛ أمثلة خيالية للبالغين فقط."
+        ],
+        "en": [
+          "How can learning be accessible and adaptable to everyone?",
+          "Unequal access, comprehension and learning needs; study how information is presented without assuming one format suits everyone.",
+          "Compare comprehension of two fictional instruction formats with identical content.",
+          "Correct-answer rate; completion; reported accessibility barriers in aggregate.",
+          "Language, prior knowledge, time and differing support needs.",
+          "No child data or ability assessment; fictional examples for adults only."
+        ],
+        "nl": [
+          "Hoe maken we leren toegankelijk en flexibel voor iedereen?",
+          "Verschillen in toegang, begrip en leerbehoeften; onderzoek informatievormen zonder aan te nemen dat één vorm iedereen past.",
+          "Vergelijk het begrip van twee fictieve instructievormen met dezelfde inhoud.",
+          "Aandeel juiste antwoorden; voltooiing; gemelde toegankelijkheidsdrempels in aggregaat.",
+          "Taal, voorkennis, tijd en verschillende ondersteuningsbehoeften.",
+          "Geen gegevens van kinderen of beoordeling van hun vaardigheden; fictieve voorbeelden voor volwassenen."
+        ]
+      }
+    },
+    {
+      "id": "justice",
+      "code": "JG03",
+      "path": "hsl-justice.html",
+      "color": "#a9badc",
+      "related": [
+        "governance",
+        "family",
+        "economy"
+      ],
+      "source": {
+        "label": "UN · SDG 16",
+        "url": "https://www.un.org/sustainabledevelopment/peace-justice/"
+      },
+      "titles": {
+        "ar": "القضاء والعدالة",
+        "en": "Justice & legal systems",
+        "nl": "Rechtspraak en rechtvaardigheid",
+        "de": "Justiz und Recht",
+        "fr": "Justice et droit",
+        "es": "Justicia y sistemas jurídicos",
+        "tr": "Adalet ve hukuk",
+        "uk": "Правосуддя і право",
+        "pl": "Wymiar sprawiedliwości i prawo",
+        "he": "צדק ומשפט",
+        "fa": "دادگستری و عدالت",
+        "hi": "न्याय और विधि प्रणाली",
+        "id": "Keadilan dan sistem hukum",
+        "zh": "司法与公正",
+        "pt": "Justiça e sistemas jurídicos",
+        "sw": "Haki na sheria",
+        "ku": "Dadwerî û hiqûq",
+        "jv": "Kaadilan lan sistem hukum"
+      },
+      "reading": {
+        "ar": [
+          "كيف نحقق عدالة يسهل الوصول إليها وتحفظ الحقوق؟",
+          "صعوبة فهم المسار الإجرائي أو الوصول إلى المعلومات؛ نميّز الفهم عن نتيجة القضية.",
+          "مقارنة دليل إجرائي خيالي عادي بدليل منظم، دون تقديم استشارة.",
+          "نسبة فهم الخطوة التالية؛ زمن الوصول إلى المعلومة؛ نسبة الإجابات المكتملة.",
+          "اللغة والخبرة السابقة وتعقيد الإجراء؛ اختلاف الاختصاص.",
+          "لا ملفات قضايا أو أسماء أو قرارات حقيقية؛ لا نصيحة قانونية."
+        ],
+        "en": [
+          "How can justice be accessible while safeguarding rights?",
+          "Difficulty understanding procedures or finding information; distinguish comprehension from case outcomes.",
+          "Compare a fictional procedural guide with an organized version without providing advice.",
+          "Correct next-step rate; time to locate information; completion rate.",
+          "Language, prior experience, procedural complexity and jurisdiction.",
+          "No case files, names or real decisions; no legal advice."
+        ],
+        "nl": [
+          "Hoe maken we rechtvaardigheid toegankelijk met behoud van rechten?",
+          "Moeite met procedures of informatie vinden; onderscheid begrip van de uitkomst van een zaak.",
+          "Vergelijk een fictieve proceduregids met een geordende versie, zonder advies te geven.",
+          "Aandeel juiste vervolgstappen; zoektijd; voltooiing.",
+          "Taal, ervaring, complexiteit en rechtsgebied.",
+          "Geen dossiers, namen of echte besluiten; geen juridisch advies."
+        ]
+      }
+    },
+    {
+      "id": "health",
+      "code": "MG01",
+      "path": "hsl-health.html",
+      "color": "#93d2ba",
+      "related": [
+        "family",
+        "economy",
+        "education"
+      ],
+      "source": {
+        "label": "WHO · UHC",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/universal-health-coverage-%28UHC%29"
+      },
+      "titles": {
+        "ar": "الصحة الجسدية والنفسية",
+        "en": "Physical & mental health",
+        "nl": "Lichamelijke en mentale gezondheid",
+        "de": "Körperliche und psychische Gesundheit",
+        "fr": "Santé physique et mentale",
+        "es": "Salud física y mental",
+        "tr": "Fiziksel ve ruhsal sağlık",
+        "uk": "Фізичне та психічне здоров’я",
+        "pl": "Zdrowie fizyczne i psychiczne",
+        "he": "בריאות גופנית ונפשית",
+        "fa": "سلامت جسمی و روانی",
+        "hi": "शारीरिक और मानसिक स्वास्थ्य",
+        "id": "Kesehatan fisik dan mental",
+        "zh": "身心健康",
+        "pt": "Saúde física e mental",
+        "sw": "Afya ya mwili na akili",
+        "ku": "Tenduristiya laşî û derûnî",
+        "jv": "Kesehatan jasmani lan mental"
+      },
+      "reading": {
+        "ar": [
+          "كيف نقلل عوائق الوصول إلى الرعاية المناسبة؟",
+          "نبحث في قابلية العثور على الخدمات والمعلومات العامة، وليس فعالية العلاج.",
+          "قارن تنظيم دليل خدمات افتراضي قبل وبعد، بالمحتوى ذاته.",
+          "نسبة العثور على المعلومة العامة الصحيحة؛ الوقت؛ حالات عدم الإكمال.",
+          "اختلاف اللغة والإتاحة الرقمية والخبرة السابقة.",
+          "لا تشخيص أو فرز أو علاج؛ لا بيانات صحية أو أشخاص حقيقيين."
+        ],
+        "en": [
+          "How can barriers to appropriate care be reduced?",
+          "Study how people locate services and general information, not treatment effectiveness.",
+          "Compare two layouts of an identical fictional directory of services.",
+          "Correct general information retrieval; time; non-completions.",
+          "Language, digital accessibility and prior experience.",
+          "No diagnosis, triage or treatment; no health or personal data."
+        ],
+        "nl": [
+          "Hoe verminderen we drempels naar passende zorg?",
+          "Onderzoek het vinden van diensten en algemene informatie, niet het effect van behandeling.",
+          "Vergelijk twee indelingen van dezelfde fictieve dienstengids.",
+          "Juiste algemene informatie gevonden; tijd; niet-voltooide taken.",
+          "Taal, digitale toegankelijkheid en eerdere ervaring.",
+          "Geen diagnose, triage of behandeling; geen gezondheids- of persoonsgegevens."
+        ]
+      }
+    },
+    {
+      "id": "economy",
+      "code": "EG01",
+      "path": "hsl-economy.html",
+      "color": "#d8af84",
+      "related": [
+        "health",
+        "governance",
+        "education"
+      ],
+      "source": {
+        "label": "UN · SDG 8",
+        "url": "https://www.un.org/sustainabledevelopment/economic-growth/"
+      },
+      "titles": {
+        "ar": "الاقتصاد وتوزيع الموارد",
+        "en": "Economy & resource distribution",
+        "nl": "Economie en verdeling van middelen",
+        "de": "Wirtschaft und Ressourcenverteilung",
+        "fr": "Économie et répartition des ressources",
+        "es": "Economía y distribución de recursos",
+        "tr": "Ekonomi ve kaynak dağılımı",
+        "uk": "Економіка й розподіл ресурсів",
+        "pl": "Gospodarka i podział zasobów",
+        "he": "כלכלה וחלוקת משאבים",
+        "fa": "اقتصاد و توزیع منابع",
+        "hi": "अर्थव्यवस्था और संसाधन वितरण",
+        "id": "Ekonomi dan distribusi sumber daya",
+        "zh": "经济与资源分配",
+        "pt": "Economia e distribuição de recursos",
+        "sw": "Uchumi na ugawaji wa rasilimali",
+        "ku": "Aborî û belavkirina çavkaniyan",
+        "jv": "Ekonomi lan pambagian sumber daya"
+      },
+      "reading": {
+        "ar": [
+          "كيف نوازن بين الإنتاج والكفاءة والإنصاف والاستدامة؟",
+          "ندرس وضوح الوصول إلى الموارد والخدمات مع فصل الكلفة عن جودة المخرجات.",
+          "مقارنة نموذجين خياليين يشرحان طريقة طلب دعم عام؛ لا إرسال فعلي.",
+          "فهم التعليمات؛ زمن المهمة؛ نسبة عدم الإكمال.",
+          "تعقيد النموذج، اللغة، الوصول الرقمي، اختلاف الشروط.",
+          "لا بيانات مالية أو تقييم أهلية أو توقعات عوائد؛ أمثلة افتراضية فقط."
+        ],
+        "en": [
+          "How can productivity, efficiency, equity and sustainability be balanced?",
+          "Study access to resources and services while separating cost from quality.",
+          "Compare two fictional explanations for requesting general support; no actual submission.",
+          "Understanding instructions; task time; non-completion rate.",
+          "Form complexity, language, digital access and differing conditions.",
+          "No financial data, eligibility assessment or return forecasts; hypothetical examples only."
+        ],
+        "nl": [
+          "Hoe combineren we productiviteit, efficiëntie, billijkheid en duurzaamheid?",
+          "Onderzoek toegang tot middelen en diensten; onderscheid kosten van kwaliteit.",
+          "Vergelijk twee fictieve uitleggen voor het aanvragen van algemene ondersteuning; geen echte indiening.",
+          "Begrip van instructies; tijd; niet-voltooiing.",
+          "Complexiteit, taal, digitale toegang en verschillende voorwaarden.",
+          "Geen financiële gegevens, beoordeling van geschiktheid of rendementsverwachting; alleen hypothetische voorbeelden."
+        ]
+      }
+    },
+    {
+      "id": "family",
+      "code": "SS01",
+      "path": "hsl-family.html",
+      "color": "#df9eae",
+      "related": [
+        "justice",
+        "health",
+        "education"
+      ],
+      "source": {
+        "label": "UNICEF · CRC",
+        "url": "https://www.unicef.org/child-rights-convention/convention-text"
+      },
+      "titles": {
+        "ar": "الأسرة وحماية الأطفال",
+        "en": "Family & child protection",
+        "nl": "Gezin en kinderbescherming",
+        "de": "Familie und Kinderschutz",
+        "fr": "Famille et protection des enfants",
+        "es": "Familia y protección infantil",
+        "tr": "Aile ve çocuk koruma",
+        "uk": "Сім’я та захист дітей",
+        "pl": "Rodzina i ochrona dzieci",
+        "he": "משפחה והגנה על ילדים",
+        "fa": "خانواده و حفاظت از کودکان",
+        "hi": "परिवार और बाल संरक्षण",
+        "id": "Keluarga dan perlindungan anak",
+        "zh": "家庭与儿童保护",
+        "pt": "Família e proteção infantil",
+        "sw": "Familia na ulinzi wa watoto",
+        "ku": "Malbat û parastina zarokan",
+        "jv": "Kulawarga lan perlindungan bocah"
+      },
+      "reading": {
+        "ar": [
+          "كيف نضع مصلحة الطفل وصوته وسلامته في قلب القرار؟",
+          "ندرس قابلية فهم معلومات الدعم العامة للبالغين، ونميّز المعلومات عن قرارات الحماية.",
+          "قارن دليلاً خيالياً لخدمات دعم الأسرة بصيغتين متكافئتين.",
+          "فهم القنوات العامة؛ وضوح حق الاختيار؛ الإكمال.",
+          "اللغة واختلاف الخبرة والسياق المؤسسي.",
+          "لا مشاركة أطفال، لا ملفات أسر، لا تقييم سلامة أو قرار حماية؛ مراجعة مستقلة قبل أي اختبار."
+        ],
+        "en": [
+          "How can children’s interests, voice and safety remain central?",
+          "Study how adults understand general support information, distinct from protection decisions.",
+          "Compare two equivalent fictional family-support directories.",
+          "Understanding general channels; clarity of choice; completion.",
+          "Language, prior experience and institutional context.",
+          "No child participants, family files, safety evaluation or protection decisions; independent review before any test."
+        ],
+        "nl": [
+          "Hoe houden we belangen, stem en veiligheid van kinderen centraal?",
+          "Onderzoek begrip van algemene steuninformatie door volwassenen, los van beschermingsbesluiten.",
+          "Vergelijk twee gelijkwaardige fictieve gidsen voor gezinsondersteuning.",
+          "Begrip van kanalen; duidelijkheid van keuze; voltooiing.",
+          "Taal, ervaring en institutionele context.",
+          "Geen kinderen als deelnemers, gezinsdossiers, veiligheidsbeoordeling of beschermingsbesluit; onafhankelijke toetsing vóór elke proef."
+        ]
+      }
+    },
+    {
+      "id": "belief",
+      "code": "DC02",
+      "path": "hsl-belief.html",
+      "color": "#c9a7e4",
+      "related": [
+        "media",
+        "education",
+        "governance"
+      ],
+      "source": {
+        "label": "OHCHR · ICCPR",
+        "url": "https://www.ohchr.org/sites/default/files/ccpr.pdf"
+      },
+      "titles": {
+        "ar": "الأديان والمؤسسات الدينية",
+        "en": "Religions & religious institutions",
+        "nl": "Religies en religieuze instellingen",
+        "de": "Religionen und religiöse Institutionen",
+        "fr": "Religions et institutions religieuses",
+        "es": "Religiones e instituciones religiosas",
+        "tr": "Dinler ve dini kurumlar",
+        "uk": "Релігії та релігійні установи",
+        "pl": "Religie i instytucje religijne",
+        "he": "דתות ומוסדות דת",
+        "fa": "ادیان و نهادهای دینی",
+        "hi": "धर्म और धार्मिक संस्थाएँ",
+        "id": "Agama dan lembaga keagamaan",
+        "zh": "宗教与宗教机构",
+        "pt": "Religiões e instituições religiosas",
+        "sw": "Dini na taasisi za dini",
+        "ku": "Ol û saziyên olî",
+        "jv": "Agama lan lembaga agama"
+      },
+      "reading": {
+        "ar": [
+          "كيف نحمي حرية الضمير ونبني تعاوناً دون إلغاء الاختلاف؟",
+          "نبحث شروط الحوار الطوعي واحترام الاختلاف ووضوح التوقعات.",
+          "قارن صياغتين لقواعد حوار خيالي تحافظان على نفس الحقوق والواجبات.",
+          "فهم حق الانسحاب؛ فهم قواعد الاحترام؛ الإكمال.",
+          "خبرة الحوار واللغة وتفسير المصطلحات.",
+          "لا جمع المعتقدات أو تصنيف الأشخاص؛ لا دعوة قسرية إلى الحوار."
+        ],
+        "en": [
+          "How can freedom of conscience and cooperation coexist with difference?",
+          "Study informed voluntary dialogue, respect for difference and clear expectations.",
+          "Compare two fictional versions of dialogue rules preserving the same rights and duties.",
+          "Understanding withdrawal rights; understanding respect rules; completion.",
+          "Dialogue experience, language and interpretation of terms.",
+          "No collection of beliefs or classification of people; no forced participation."
+        ],
+        "nl": [
+          "Hoe combineren we gewetensvrijheid en samenwerking met verschillen?",
+          "Onderzoek geïnformeerde, vrijwillige dialoog, respect en duidelijke verwachtingen.",
+          "Vergelijk twee fictieve dialoogregels met dezelfde rechten en plichten.",
+          "Begrip van het recht te stoppen; begrip van respectregels; voltooiing.",
+          "Dialoogervaring, taal en interpretatie van termen.",
+          "Geen overtuigingen verzamelen of personen classificeren; geen gedwongen deelname."
+        ]
+      }
+    },
+    {
+      "id": "media",
+      "code": "VM05",
+      "path": "hsl-media.html",
+      "color": "#92bde3",
+      "related": [
+        "education",
+        "belief",
+        "ai"
+      ],
+      "source": {
+        "label": "UNESCO · MIL",
+        "url": "https://www.unesco.org/mil4teachers/en/curriculum"
+      },
+      "titles": {
+        "ar": "الإعلام وتأثيره على الوعي",
+        "en": "Media & public awareness",
+        "nl": "Media en publiek bewustzijn",
+        "de": "Medien und öffentliches Bewusstsein",
+        "fr": "Médias et conscience publique",
+        "es": "Medios y conciencia pública",
+        "tr": "Medya ve toplumsal farkındalık",
+        "uk": "Медіа й суспільна обізнаність",
+        "pl": "Media i świadomość społeczna",
+        "he": "תקשורת ומודעות ציבורית",
+        "fa": "رسانه و آگاهی عمومی",
+        "hi": "मीडिया और जनजागरूकता",
+        "id": "Media dan kesadaran publik",
+        "zh": "媒体与公众意识",
+        "pt": "Meios de comunicação e consciência pública",
+        "sw": "Vyombo vya habari na ufahamu wa umma",
+        "ku": "Medya û hişmendiya giştî",
+        "jv": "Media lan kesadaran umum"
+      },
+      "reading": {
+        "ar": [
+          "كيف نميّز الحقيقة من الرأي ونقلل الضجيج المعلوماتي؟",
+          "ندرس أثر وضوح منشأ المعلومة وسياقها على التمييز بين الادعاء والدليل.",
+          "أمثلة خبرية خيالية مع قائمة للتحقق من المصدر وبدونها.",
+          "صحة تمييز الادعاء غير المسند؛ زمن المهمة؛ عدد الأخطاء.",
+          "المعرفة السابقة، صعوبة اللغة، صياغة الأسئلة.",
+          "لا تصنيف أشخاص أو مراقبة حسابات؛ الأمثلة خيالية وغير قابلة للالتباس مع أخبار حقيقية."
+        ],
+        "en": [
+          "How can we distinguish evidence from opinion and reduce information noise?",
+          "Study whether clear provenance and context help distinguish claims from evidence.",
+          "Use fictional news examples with and without a source-checking checklist.",
+          "Correct identification of unsupported claims; task time; errors.",
+          "Prior knowledge, language difficulty and wording of questions.",
+          "No profiling or account surveillance; clearly fictional examples, not real news."
+        ],
+        "nl": [
+          "Hoe onderscheiden we bewijs van meningen en verminderen we informatieruis?",
+          "Onderzoek of duidelijke herkomst en context helpen bewering en bewijs te onderscheiden.",
+          "Gebruik fictieve nieuwsvoorbeelden met en zonder checklist voor broncontrole.",
+          "Juiste herkenning van ongefundeerde beweringen; tijd; fouten.",
+          "Voorkennis, taalniveau en vraagformulering.",
+          "Geen profilering of toezicht op accounts; duidelijk fictieve voorbeelden, geen echt nieuws."
+        ]
+      }
+    },
+    {
+      "id": "governance",
+      "code": "IG01",
+      "path": "hsl-governance.html",
+      "color": "#d7d4a0",
+      "related": [
+        "justice",
+        "economy",
+        "ai"
+      ],
+      "source": {
+        "label": "UN · SDG 16",
+        "url": "https://www.un.org/sustainabledevelopment/peace-justice/"
+      },
+      "titles": {
+        "ar": "السياسة والحوكمة",
+        "en": "Politics & governance",
+        "nl": "Politiek en bestuur",
+        "de": "Politik und Regierungsführung",
+        "fr": "Politique et gouvernance",
+        "es": "Política y gobernanza",
+        "tr": "Siyaset ve yönetişim",
+        "uk": "Політика й управління",
+        "pl": "Polityka i zarządzanie",
+        "he": "פוליטיקה וממשל",
+        "fa": "سیاست و حکمرانی",
+        "hi": "राजनीति और शासन",
+        "id": "Politik dan tata kelola",
+        "zh": "政治与治理",
+        "pt": "Política e governação",
+        "sw": "Siasa na utawala",
+        "ku": "Siyaset û rêveberî",
+        "jv": "Politik lan tata kelola"
+      },
+      "reading": {
+        "ar": [
+          "كيف نجعل القرار العام شفافاً وقابلاً للمساءلة والمشاركة؟",
+          "نبحث كيفية فهم المعلومات العامة وإمكان العثور على القنوات الرسمية، دون ترتيب المؤسسات.",
+          "قارن إعلاناً عاماً خيالياً بصيغة فقرة وبصيغة نقاط منظّمة.",
+          "نسبة من يفهمون جميع الحقائق؛ زمن القراءة؛ عدد غير المكتملين.",
+          "معرفة مسبقة، لغة، إمكانية الوصول، اختلاف محتوى النسختين.",
+          "لا استخدام لخدمة فعلية أو بلاغ أو أسماء موظفين؛ لا استنتاج بشأن مؤسسة من مثال خيالي."
+        ],
+        "en": [
+          "How can public decisions be transparent, accountable and participatory?",
+          "Study comprehension of public information and findability of official channels without ranking institutions.",
+          "Compare a fictional announcement as a paragraph and as organized points.",
+          "Share understanding all facts; reading time; non-completions.",
+          "Prior knowledge, language, accessibility and content differences.",
+          "No real service, complaint or employee names; a fictional example cannot establish institutional performance."
+        ],
+        "nl": [
+          "Hoe maken we publiek bestuur transparant, controleerbaar en participatief?",
+          "Onderzoek begrip van openbare informatie en vindbaarheid van officiële kanalen zonder instellingen te rangschikken.",
+          "Vergelijk een fictieve bekendmaking als alinea en als geordende punten.",
+          "Aandeel dat alle feiten begrijpt; leestijd; niet-voltooide taken.",
+          "Voorkennis, taal, toegankelijkheid en inhoudsverschillen.",
+          "Geen echte dienstverlening, klacht of namen van medewerkers; een fictief voorbeeld bewijst geen institutionele prestaties."
+        ]
+      }
+    },
+    {
+      "id": "ai",
+      "code": "TG01",
+      "path": "hsl-ai.html",
+      "color": "#93c7cc",
+      "related": [
+        "education",
+        "media",
+        "governance"
+      ],
+      "source": {
+        "label": "UNESCO · Ethics of AI",
+        "url": "https://www.unesco.org/ethics-ai/en/recommendation"
+      },
+      "titles": {
+        "ar": "الذكاء الاصطناعي ومستقبل الإنسان",
+        "en": "AI & humanity’s future",
+        "nl": "AI en de toekomst van de mens",
+        "de": "KI und die Zukunft des Menschen",
+        "fr": "IA et avenir de l’humanité",
+        "es": "IA y futuro humano",
+        "tr": "Yapay zekâ ve insanlığın geleceği",
+        "uk": "ШІ та майбутнє людства",
+        "pl": "AI i przyszłość człowieka",
+        "he": "בינה מלאכותית ועתיד האדם",
+        "fa": "هوش مصنوعی و آینده انسان",
+        "hi": "कृत्रिम बुद्धिमत्ता और मानव भविष्य",
+        "id": "AI dan masa depan manusia",
+        "zh": "人工智能与人类未来",
+        "pt": "IA e futuro da humanidade",
+        "sw": "Akili unde na mustakabali wa binadamu",
+        "ku": "Jîrekiya çêkirî û pêşeroja mirovahiyê",
+        "jv": "AI lan masa depan manungsa"
+      },
+      "reading": {
+        "ar": [
+          "كيف نوظف الذكاء الاصطناعي لخدمة الإنسان مع إبقاء المسؤولية بشرية؟",
+          "نبحث جودة المراجعة البشرية لمسودات مساعد آلي ضمن مهمة منخفضة المخاطر.",
+          "قارن تدقيق نصين خياليين مع مسودة مساعدة آلية وبدونها، بمفتاح مستقل.",
+          "اكتشاف الأخطاء الصحيحة؛ الإنذارات الخاطئة؛ زمن المراجعة.",
+          "صعوبة النص والخبرة والألفة بالأداة والانحياز إلى مخرجاتها.",
+          "لا بيانات شخصية أو قرارات عالية الأثر؛ الإنسان يراجع ويقرر."
+        ],
+        "en": [
+          "How can AI serve people while responsibility remains human?",
+          "Study the quality of human review of machine-assisted drafts in a low-risk task.",
+          "Compare checking two fictional texts with and without an AI draft, against an independent answer key.",
+          "Correctly detected errors; false alarms; review time.",
+          "Text difficulty, experience, tool familiarity and automation bias.",
+          "No personal data or high-impact decisions; people review and decide."
+        ],
+        "nl": [
+          "Hoe dient AI de mens terwijl verantwoordelijkheid menselijk blijft?",
+          "Onderzoek de kwaliteit van menselijke controle van machineondersteunde concepten in een taak met weinig risico.",
+          "Vergelijk controle van twee fictieve teksten met en zonder AI-concept, met een onafhankelijke antwoordsleutel.",
+          "Juist gevonden fouten; valse alarmen; controletijd.",
+          "Tekstmoeilijkheid, ervaring, vertrouwdheid en automatiseringsbias.",
+          "Geen persoonsgegevens of beslissingen met grote gevolgen; mensen controleren en beslissen."
+        ]
+      }
+    }
+  ],
+  "cases": [
+    {
+      "id": "access",
+      "systems": [
+        "governance",
+        "justice",
+        "media",
+        "education"
+      ],
+      "ar": [
+        "الوصول إلى المعلومة العامة",
+        "إعلان افتراضي عن خدمة عامة يصعب فهمه.",
+        "إذا بقي المحتوى متطابقاً، فقد تساعد بنية واضحة على العثور على المعلومة.",
+        "نص متصل مقابل نص منظم؛ ثلاثة أسئلة ثابتة عن الوقت والمكان والخطوة التالية.",
+        "عدد الإجابات الصحيحة من 3؛ عدد من أكملوا المهمة؛ الزمن اختيارياً.",
+        "اللغة والخبرة السابقة وطول النص؛ لا نستنتج أثر التصميم دون ضبط هذه العوامل.",
+        "عينة طوعية من بالغين، مواد خيالية فقط، لا أسماء ولا بلاغات حقيقية."
+      ],
+      "en": [
+        "Access to public information",
+        "A fictional public-service announcement is difficult to understand.",
+        "If content is held constant, clearer organization may help people find information.",
+        "Paragraph versus organized text; three fixed questions about time, place and next step.",
+        "Correct answers out of three; completed tasks; optional time.",
+        "Language, prior experience and text length; do not infer a layout effect without addressing them.",
+        "Voluntary adults, fictional materials only, no names or real complaints."
+      ],
+      "nl": [
+        "Toegang tot openbare informatie",
+        "Een fictieve openbare bekendmaking is moeilijk te begrijpen.",
+        "Bij gelijke inhoud kan een heldere indeling het vinden van informatie helpen.",
+        "Alinea versus geordende tekst; drie vaste vragen over tijd, plaats en vervolgstap.",
+        "Juiste antwoorden uit drie; voltooide taken; optioneel tijd.",
+        "Taal, voorkennis en tekstlengte; zonder controle geen conclusie over het indelingseffect.",
+        "Vrijwillige volwassenen, alleen fictief materiaal, geen namen of echte klachten."
+      ],
+      "titles": {
+        "de": "Zugang zu öffentlichen Informationen",
+        "fr": "Accès aux informations publiques",
+        "es": "Acceso a información pública",
+        "tr": "Kamu bilgisine erişim",
+        "uk": "Доступ до публічної інформації",
+        "pl": "Dostęp do informacji publicznych",
+        "he": "גישה למידע ציבורי",
+        "fa": "دسترسی به اطلاعات عمومی",
+        "hi": "सार्वजनिक सूचना तक पहुँच",
+        "id": "Akses informasi publik",
+        "zh": "获取公共信息",
+        "pt": "Acesso à informação pública",
+        "sw": "Upatikanaji wa taarifa za umma",
+        "ku": "Gihîştina agahiyên giştî",
+        "jv": "Akses informasi umum",
+        "ar": "الوصول إلى المعلومة العامة",
+        "en": "Access to public information",
+        "nl": "Toegang tot openbare informatie"
+      }
+    },
+    {
+      "id": "navigation",
+      "systems": [
+        "health",
+        "economy",
+        "family",
+        "governance"
+      ],
+      "ar": [
+        "العثور على قنوات الدعم",
+        "دليل خيالي لخدمات المجتمع يصعب التنقل فيه.",
+        "تصنيف معلومات متطابقة حسب الحاجة قد يسهل الوصول إليها.",
+        "قائمة طويلة مقابل دليل منظم حسب احتياجات خيالية دون معلومات طبية أو أهلية.",
+        "العثور على القناة العامة الصحيحة؛ الإكمال؛ زمن المهمة.",
+        "التصنيفات والتجربة السابقة واللغة؛ معرفة الخدمات الواقعية ليست شرطاً.",
+        "لا سجلات أسر أو مرضى أو دخل؛ لا إحالات حقيقية ولا قرارات أهلية."
+      ],
+      "en": [
+        "Finding support channels",
+        "A fictional community services directory is difficult to navigate.",
+        "Organizing identical information by need may make it easier to find.",
+        "Long list versus directory grouped by fictional needs, with no medical or eligibility information.",
+        "Finding the correct general channel; completion; task time.",
+        "Categories, prior experience and language; knowledge of real services is not required.",
+        "No family, health or income records; no real referrals or eligibility decisions."
+      ],
+      "nl": [
+        "Ondersteuningskanalen vinden",
+        "Een fictieve gids voor maatschappelijke diensten is lastig te gebruiken.",
+        "Gelijke informatie ordenen naar behoefte kan het zoeken vergemakkelijken.",
+        "Lange lijst versus gids op basis van fictieve behoeften, zonder medische of toelatingsinformatie.",
+        "Het juiste algemene kanaal vinden; voltooiing; taakduur.",
+        "Categorieën, voorkennis en taal; kennis van echte diensten is niet vereist.",
+        "Geen gezins-, gezondheids- of inkomensgegevens; geen echte verwijzingen of toelatingsbesluiten."
+      ],
+      "titles": {
+        "de": "Unterstützungsangebote finden",
+        "fr": "Trouver les services de soutien",
+        "es": "Encontrar canales de apoyo",
+        "tr": "Destek kanallarını bulma",
+        "uk": "Пошук каналів підтримки",
+        "pl": "Znajdowanie kanałów wsparcia",
+        "he": "מציאת ערוצי תמיכה",
+        "fa": "یافتن مسیرهای حمایت",
+        "hi": "सहायता के माध्यम ढूँढना",
+        "id": "Menemukan saluran dukungan",
+        "zh": "寻找支持渠道",
+        "pt": "Encontrar canais de apoio",
+        "sw": "Kutafuta njia za msaada",
+        "ku": "Dîtina rêyên piştgiriyê",
+        "jv": "Nggoleki saluran dhukungan",
+        "ar": "العثور على قنوات الدعم",
+        "en": "Finding support channels",
+        "nl": "Ondersteuningskanalen vinden"
+      }
+    },
+    {
+      "id": "literacy",
+      "systems": [
+        "media",
+        "ai",
+        "education",
+        "belief"
+      ],
+      "ar": [
+        "الوعي بالمصدر والمعلومة",
+        "مادتان خياليتان عن موضوع ثقافي تتضمنان ادعاءات بلا مصادر.",
+        "يمكن لقائمة تحقق أن تساعد على ربط الادعاء بدليل، سواء كُتب النص بشرياً أم بمساعدة آلية.",
+        "أمثلة خيالية مع قائمة تحقق وبدونها، ومفتاح إجابات مستقل.",
+        "الأخطاء المكتشفة؛ الإنذارات الخاطئة؛ الإكمال.",
+        "المعرفة السابقة وصعوبة النص؛ معرفة منشئ النص قد تغير التوقعات.",
+        "لا جمع معتقدات أو ملفات حسابات؛ لا تصنيف أشخاص أو مجتمعات."
+      ],
+      "en": [
+        "Source and information literacy",
+        "Two fictional cultural-topic texts include unsupported claims.",
+        "A checklist may help connect claims to evidence, whether the text was written by a person or machine-assisted.",
+        "Fictional examples with and without a checklist, with an independent answer key.",
+        "Detected errors; false alarms; completion.",
+        "Prior knowledge and text difficulty; knowing authorship may alter expectations.",
+        "No collection of beliefs or account records; no profiling people or communities."
+      ],
+      "nl": [
+        "Bron- en informatievaardigheid",
+        "Twee fictieve culturele teksten bevatten ongefundeerde beweringen.",
+        "Een checklist kan helpen beweringen aan bewijs te koppelen, ongeacht menselijke of machineondersteunde auteurschap.",
+        "Fictieve voorbeelden met en zonder checklist en een onafhankelijke antwoordsleutel.",
+        "Gevonden fouten; valse alarmen; voltooiing.",
+        "Voorkennis en tekstmoeilijkheid; kennis van auteurschap kan verwachtingen beïnvloeden.",
+        "Geen overtuigingen of accountgegevens verzamelen; geen profilering van mensen of gemeenschappen."
+      ],
+      "titles": {
+        "de": "Quellen- und Informationskompetenz",
+        "fr": "Éducation aux sources et à l’information",
+        "es": "Alfabetización informacional y fuentes",
+        "tr": "Kaynak ve bilgi okuryazarlığı",
+        "uk": "Грамотність щодо джерел та інформації",
+        "pl": "Kompetencje źródłowe i informacyjne",
+        "he": "אוריינות מקורות ומידע",
+        "fa": "سواد منابع و اطلاعات",
+        "hi": "स्रोत एवं सूचना साक्षरता",
+        "id": "Literasi sumber dan informasi",
+        "zh": "来源与信息素养",
+        "pt": "Literacia de fontes e informação",
+        "sw": "Ujuzi wa vyanzo na taarifa",
+        "ku": "Zanyariya çavkanî û agahiyan",
+        "jv": "Literasi sumber lan informasi",
+        "ar": "الوعي بالمصدر والمعلومة",
+        "en": "Source and information literacy",
+        "nl": "Bron- en informatievaardigheid"
+      }
+    }
+  ],
+  "methods": [
+    {
+      "label": "OECD · Systems Approaches to Public Sector Challenges (2017)",
+      "url": "https://doi.org/10.1787/9789264279865-en"
+    },
+    {
+      "label": "UK Government · Magenta Book — Annex A",
+      "url": "https://www.gov.uk/government/publications/the-magenta-book/magenta-book-annex-a-analytical-methods-for-use-within-an-evaluation-html"
+    },
+    {
+      "label": "UN Statistics Division · SDG indicator metadata",
+      "url": "https://unstats.un.org/sdgs/metadata/"
+    }
+  ]
+}

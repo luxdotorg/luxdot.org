@@ -1,0 +1,13 @@
+
+.sls-hero{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:26px!important;padding:clamp(20px,4vw,48px)!important;background:radial-gradient(ellipse at 50% 35%,#122a1d,#050b08 72%)!important}
+.lx-spectral-composition{position:relative;padding:16px 3px 4px;display:grid;gap:12px;--spectrum:linear-gradient(90deg,#c85c64,#d3a454,#63965d,#389dab,#527ec8,#9467bd)}
+.lx-light-point{width:7px;height:7px;border-radius:50%;background:#fff;margin:auto;box-shadow:0 0 10px 3px #fff9,0 0 32px 12px #80dab14a}
+.lx-spectrum-wave{direction:ltr;position:relative;height:clamp(90px,18vw,180px);overflow:hidden;background:radial-gradient(ellipse at 50% 15%,#fdfbf731,transparent 65%)}
+.lx-spectrum-wave>div{position:absolute;inset:0;background:var(--spectrum);clip-path:polygon(0 58%,8% 36%,15% 23%,22% 26%,29% 42%,36% 63%,43% 74%,50% 62%,57% 40%,64% 25%,71% 21%,78% 32%,85% 50%,92% 64%,100% 58%,100% 67%,92% 73%,85% 59%,78% 41%,71% 30%,64% 34%,57% 49%,50% 71%,43% 83%,36% 72%,29% 51%,22% 35%,15% 32%,8% 45%,0 67%);filter:drop-shadow(0 0 8px #f4efdc55);opacity:.83}
+.lx-spectrum-wave>div:nth-child(2){transform:translateY(-13px) scaleY(.88);opacity:.45}.lx-spectrum-wave>div:nth-child(3){transform:translateY(17px) scaleY(.9);opacity:.35}
+.lx-spectrum-bands{direction:ltr;display:grid;grid-template-columns:repeat(22,minmax(0,1fr));gap:3px;min-height:44px}
+.lx-spectrum-bands button{height:44px;min-width:0!important;border:1px solid #ffffff37!important;border-radius:4px!important;background:var(--domain)!important;cursor:pointer;transition:transform .15s,filter .15s}
+.lx-spectrum-bands button:hover,.lx-spectrum-bands button:focus-visible{transform:translateY(-5px);filter:brightness(1.25);outline:2px solid #fff}
+.lx-spectrum-caption{min-height:27px;color:#c5d7ca;text-align:center;font-size:12px}
+@media(max-width:600px){.lx-spectrum-bands{grid-template-columns:repeat(11,1fr)}.lx-spectrum-bands button{height:34px}.lx-spectrum-wave{height:100px}}
+@media(prefers-reduced-motion:reduce){.lx-spectrum-bands button{transition:none}}

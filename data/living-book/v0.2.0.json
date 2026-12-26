@@ -1,0 +1,1687 @@
+{
+  "version": "0.2.0",
+  "date": "2026-12-21",
+  "planned": 99,
+  "groups": [
+    {
+      "id": "foundation",
+      "ar": "الإشارة والمعنى",
+      "en": "Signal and meaning",
+      "nl": "Signaal en betekenis"
+    },
+    {
+      "id": "inquiry",
+      "ar": "البحث والمراجعة",
+      "en": "Inquiry and revision",
+      "nl": "Onderzoek en herziening"
+    },
+    {
+      "id": "care",
+      "ar": "المعرفة والكرامة",
+      "en": "Knowledge and dignity",
+      "nl": "Kennis en waardigheid"
+    },
+    {
+      "id": "practice",
+      "ar": "المعرفة والعمل والمستقبل",
+      "en": "Knowledge, action and the future",
+      "nl": "Kennis, handelen en de toekomst"
+    }
+  ],
+  "types": {
+    "principle": {
+      "ar": "مبدأ",
+      "en": "Principle",
+      "nl": "Beginsel"
+    },
+    "method": {
+      "ar": "منهج",
+      "en": "Method",
+      "nl": "Methode"
+    },
+    "reflection": {
+      "ar": "تأمّل",
+      "en": "Reflection",
+      "nl": "Reflectie"
+    },
+    "observation": {
+      "ar": "ملاحظة موثّقة",
+      "en": "Documented observation",
+      "nl": "Gedocumenteerde observatie"
+    },
+    "hypothesis": {
+      "ar": "فرضية قابلة للاختبار",
+      "en": "Testable hypothesis",
+      "nl": "Toetsbare hypothese"
+    }
+  },
+  "sources": {
+    "framework": {
+      "href": "what-is-luxdot.html",
+      "ar": "الإطار المفاهيمي",
+      "en": "Conceptual framework",
+      "nl": "Conceptueel kader",
+      "de": "Begriffsrahmen",
+      "fr": "Cadre conceptuel",
+      "es": "Marco conceptual",
+      "tr": "Kavramsal çerçeve",
+      "uk": "Концептуальна основа",
+      "pl": "Ramy pojęciowe",
+      "he": "מסגרת מושגית",
+      "fa": "چارچوب مفهومی",
+      "hi": "वैचारिक ढाँचा",
+      "id": "Kerangka konseptual",
+      "zh": "概念框架",
+      "pt": "Quadro conceptual",
+      "sw": "Mfumo wa dhana",
+      "ku": "Çarçoveya têgehan",
+      "jv": "Kerangka konsep"
+    },
+    "charter": {
+      "href": "luxdot-charter.html",
+      "ar": "ميثاق لوكسدوت",
+      "en": "LuxDot Charter",
+      "nl": "LuxDot-handvest",
+      "de": "LuxDot-Charta",
+      "fr": "Charte LuxDot",
+      "es": "Carta LuxDot",
+      "tr": "LuxDot şartı",
+      "uk": "Хартія LuxDot",
+      "pl": "Karta LuxDot",
+      "he": "אמנת LuxDot",
+      "fa": "منشور لوکس‌دات",
+      "hi": "LuxDot घोषणापत्र",
+      "id": "Piagam LuxDot",
+      "zh": "LuxDot 宪章",
+      "pt": "Carta LuxDot",
+      "sw": "Mkataba wa LuxDot",
+      "ku": "Peymana LuxDot",
+      "jv": "Piagam LuxDot"
+    },
+    "method": {
+      "href": "luxdot-method.html",
+      "ar": "منهج البحث",
+      "en": "Research method",
+      "nl": "Onderzoeksmethode",
+      "de": "Forschungsmethode",
+      "fr": "Méthode de recherche",
+      "es": "Método de investigación",
+      "tr": "Araştırma yöntemi",
+      "uk": "Метод дослідження",
+      "pl": "Metoda badawcza",
+      "he": "שיטת מחקר",
+      "fa": "روش پژوهش",
+      "hi": "शोध पद्धति",
+      "id": "Metode penelitian",
+      "zh": "研究方法",
+      "pt": "Método de investigação",
+      "sw": "Mbinu ya utafiti",
+      "ku": "Rêbaza lêkolînê",
+      "jv": "Cara panaliten"
+    },
+    "lab": {
+      "href": "luxdot-method-lab.html",
+      "ar": "مختبر المنهج",
+      "en": "Method lab",
+      "nl": "Methodenlab",
+      "de": "Methodenlabor",
+      "fr": "Laboratoire de méthodes",
+      "es": "Laboratorio de métodos",
+      "tr": "Yöntem laboratuvarı",
+      "uk": "Лабораторія методів",
+      "pl": "Laboratorium metod",
+      "he": "מעבדת שיטות",
+      "fa": "آزمایشگاه روش",
+      "hi": "विधि प्रयोगशाला",
+      "id": "Laboratorium metode",
+      "zh": "方法实验室",
+      "pt": "Laboratório de métodos",
+      "sw": "Maabara ya mbinu",
+      "ku": "Laboratûwara rêbazan",
+      "jv": "Laboratorium cara"
+    },
+    "cos": {
+      "href": "cos.html",
+      "ar": "نظام التشغيل الإدراكي",
+      "en": "Cognitive Operating System",
+      "nl": "Cognitief besturingssysteem",
+      "de": "Kognitionslabor",
+      "fr": "Laboratoire de cognition",
+      "es": "Laboratorio de cognición",
+      "tr": "Biliş laboratuvarı",
+      "uk": "Лабораторія мислення",
+      "pl": "Laboratorium poznania",
+      "he": "מעבדת קוגניציה",
+      "fa": "آزمایشگاه شناخت",
+      "hi": "संज्ञान प्रयोगशाला",
+      "id": "Lab kognisi",
+      "zh": "认知实验室",
+      "pt": "Laboratório de cognição",
+      "sw": "Maabara ya utambuzi",
+      "ku": "Laboratuwara têgihiştinê",
+      "jv": "Lab kognisi"
+    },
+    "lexicon": {
+      "href": "luxicon.html",
+      "ar": "المعجم الحي",
+      "en": "Living lexicon",
+      "nl": "Levend lexicon",
+      "de": "Lebendes Lexikon",
+      "fr": "Lexique vivant",
+      "es": "Léxico vivo",
+      "tr": "Yaşayan sözlük",
+      "uk": "Живий словник",
+      "pl": "Żywy leksykon",
+      "he": "מילון חי",
+      "fa": "واژه‌نامه زنده",
+      "hi": "जीवंत शब्दकोश",
+      "id": "Leksikon hidup",
+      "zh": "活词典",
+      "pt": "Léxico vivo",
+      "sw": "Kamusi hai",
+      "ku": "Ferhenga zindî",
+      "jv": "Kamus urip"
+    },
+    "sls": {
+      "href": "sls-system.html",
+      "ar": "نظام الإشارات والترميز",
+      "en": "Signal Language System",
+      "nl": "Signaal- en coderingssysteem",
+      "de": "Signal- und Codierlabor",
+      "fr": "Atelier de signaux et codage",
+      "es": "Laboratorio de señales y códigos",
+      "tr": "Sinyal ve kodlama laboratuvarı",
+      "uk": "Лабораторія сигналів і кодування",
+      "pl": "Laboratorium sygnałów i kodowania",
+      "he": "מעבדת אותות וקידוד",
+      "fa": "آزمایشگاه نشانه و کدگذاری",
+      "hi": "संकेत एवं कोड प्रयोगशाला",
+      "id": "Lab sinyal dan pengodean",
+      "zh": "信号与编码实验室",
+      "pt": "Laboratório de sinais e códigos",
+      "sw": "Maabara ya ishara na usimbaji",
+      "ku": "Laboratuwara nîşan û kodkirinê",
+      "jv": "Lab sinyal lan pengodean"
+    },
+    "spectrum": {
+      "href": "sls-spectrum.html",
+      "ar": "الطيف المعرفي",
+      "en": "Knowledge Spectrum",
+      "nl": "Kennisspectrum",
+      "de": "Wissensspektrum",
+      "fr": "Spectre des connaissances",
+      "es": "Espectro del conocimiento",
+      "tr": "Bilgi tayfı",
+      "uk": "Спектр знань",
+      "pl": "Spektrum wiedzy",
+      "he": "ספקטרום הידע",
+      "fa": "طیف دانش",
+      "hi": "ज्ञान स्पेक्ट्रम",
+      "id": "Spektrum pengetahuan",
+      "zh": "知识光谱",
+      "pt": "Espectro do conhecimento",
+      "sw": "Wigo wa maarifa",
+      "ku": "Spektruma zanînê",
+      "jv": "Spektrum kawruh"
+    },
+    "academy": {
+      "href": "academy.html",
+      "ar": "أكاديمية لوكسدوت",
+      "en": "LuxDot Academy",
+      "nl": "LuxDot Academie",
+      "de": "LuxDot Akademie",
+      "fr": "Académie LuxDot",
+      "es": "Academia LuxDot",
+      "tr": "LuxDot Akademi",
+      "uk": "Академія LuxDot",
+      "pl": "Akademia LuxDot",
+      "he": "אקדמיית LuxDot",
+      "fa": "آکادمی LuxDot",
+      "hi": "LuxDot अकादमी",
+      "id": "Akademi LuxDot",
+      "zh": "LuxDot 学院",
+      "pt": "Academia LuxDot",
+      "sw": "Akademia ya LuxDot",
+      "ku": "Akademiya LuxDot",
+      "jv": "Akademi LuxDot"
+    },
+    "memory": {
+      "href": "memory.html",
+      "ar": "الذاكرة الحية",
+      "en": "Living Memory",
+      "nl": "Levend geheugen",
+      "de": "Lebendiges Gedächtnis",
+      "fr": "Mémoire vivante",
+      "es": "Memoria viva",
+      "tr": "Yaşayan hafıza",
+      "uk": "Жива пам’ять",
+      "pl": "Żywa pamięć",
+      "he": "זיכרון חי",
+      "fa": "حافظه زنده",
+      "hi": "जीवंत स्मृति",
+      "id": "Ingatan hidup",
+      "zh": "活记忆",
+      "pt": "Memória viva",
+      "sw": "Kumbukumbu hai",
+      "ku": "Bîra zindî",
+      "jv": "Memori urip"
+    },
+    "witness": {
+      "href": "witness.html",
+      "ar": "الشهادة",
+      "en": "Witness",
+      "nl": "Getuigenis",
+      "de": "Zeugnis",
+      "fr": "Témoignage",
+      "es": "Testimonio",
+      "tr": "Tanıklık",
+      "uk": "Свідчення",
+      "pl": "Świadectwo",
+      "he": "עדות",
+      "fa": "گواهی",
+      "hi": "गवाही",
+      "id": "Kesaksian",
+      "zh": "见证",
+      "pt": "Testemunho",
+      "sw": "Ushuhuda",
+      "ku": "Şahidî",
+      "jv": "Paseksi"
+    },
+    "corrections": {
+      "href": "corrections.html",
+      "ar": "بوابة التصحيح",
+      "en": "Correction portal",
+      "nl": "Correctieportaal",
+      "de": "Korrekturportal",
+      "fr": "Portail de correction",
+      "es": "Portal de correcciones",
+      "tr": "Düzeltme portalı",
+      "uk": "Портал виправлень",
+      "pl": "Portal korekt",
+      "he": "שער התיקונים",
+      "fa": "درگاه اصلاح",
+      "hi": "सुधार पोर्टल",
+      "id": "Portal koreksi",
+      "zh": "纠错入口",
+      "pt": "Portal de correções",
+      "sw": "Lango la masahihisho",
+      "ku": "Deriyê rastkirinê",
+      "jv": "Portal koreksi"
+    },
+    "covenant": {
+      "href": "open-knowledge-covenant.html",
+      "ar": "ميثاق المعرفة المفتوحة",
+      "en": "Open knowledge covenant",
+      "nl": "Handvest voor open kennis",
+      "de": "Charta des offenen Wissens",
+      "fr": "Charte du savoir ouvert",
+      "es": "Carta del conocimiento abierto",
+      "tr": "Açık bilgi sözleşmesi",
+      "uk": "Хартія відкритих знань",
+      "pl": "Karta otwartej wiedzy",
+      "he": "אמנת ידע פתוח",
+      "fa": "منشور دانش باز",
+      "hi": "खुले ज्ञान का घोषणापत्र",
+      "id": "Piagam pengetahuan terbuka",
+      "zh": "开放知识宪章",
+      "pt": "Carta do conhecimento aberto",
+      "sw": "Mkataba wa maarifa wazi",
+      "ku": "Peymana zanîna vekirî",
+      "jv": "Piagam kawruh kabuka"
+    },
+    "care": {
+      "href": "research/circle-of-care-25km-original.html",
+      "ar": "دائرة الرعاية",
+      "en": "Circle of Care",
+      "nl": "Zorgkring",
+      "de": "Fürsorgekreis",
+      "fr": "Cercle de soin",
+      "es": "Círculo de cuidados",
+      "tr": "Bakım çemberi",
+      "uk": "Коло турботи",
+      "pl": "Krąg troski",
+      "he": "מעגל הדאגה",
+      "fa": "حلقه مراقبت",
+      "hi": "देखभाल चक्र",
+      "id": "Lingkar kepedulian",
+      "zh": "关怀圈",
+      "pt": "Círculo de cuidados",
+      "sw": "Duara la utunzaji",
+      "ku": "Çembera lênêrînê",
+      "jv": "Lingkar pangayoman"
+    },
+    "repair": {
+      "href": "removing-harm-way.html",
+      "ar": "إماطة الأذى عن الطريق",
+      "en": "Removing Harm",
+      "nl": "Schade wegnemen",
+      "de": "Schaden beseitigen",
+      "fr": "Éliminer les dangers",
+      "es": "Eliminar peligros",
+      "tr": "Zararı giderme",
+      "uk": "Усунення шкоди",
+      "pl": "Usuwanie zagrożeń",
+      "he": "הסרת מפגעים",
+      "fa": "رفع آسیب",
+      "hi": "हानि हटाना",
+      "id": "Menghilangkan bahaya",
+      "zh": "消除隐患",
+      "pt": "Remover perigos",
+      "sw": "Kuondoa madhara",
+      "ku": "Rakirinê zirarê",
+      "jv": "Ngilangi bebaya"
+    },
+    "values": {
+      "href": "values.html",
+      "ar": "شجرة القيم",
+      "en": "Living Values",
+      "nl": "Levende waarden",
+      "de": "Lebendige Werte",
+      "fr": "Valeurs vivantes",
+      "es": "Valores vivos",
+      "tr": "Yaşayan değerler",
+      "uk": "Живі цінності",
+      "pl": "Żywe wartości",
+      "he": "ערכים חיים",
+      "fa": "ارزش‌های زنده",
+      "hi": "जीवंत मूल्य",
+      "id": "Nilai hidup",
+      "zh": "活的价值观",
+      "pt": "Valores vivos",
+      "sw": "Maadili hai",
+      "ku": "Nirxên zindî",
+      "jv": "Nilai urip"
+    },
+    "library": {
+      "href": "library.html",
+      "ar": "المكتبة المشتركة",
+      "en": "Shared library",
+      "nl": "Gedeelde bibliotheek",
+      "de": "Gemeinsame Bibliothek",
+      "fr": "Bibliothèque partagée",
+      "es": "Biblioteca compartida",
+      "tr": "Ortak kütüphane",
+      "uk": "Спільна бібліотека",
+      "pl": "Wspólna biblioteka",
+      "he": "ספרייה משותפת",
+      "fa": "کتابخانه مشترک",
+      "hi": "साझा पुस्तकालय",
+      "id": "Perpustakaan bersama",
+      "zh": "共享图书馆",
+      "pt": "Biblioteca partilhada",
+      "sw": "Maktaba ya pamoja",
+      "ku": "Pirtûkxaneya hevpar",
+      "jv": "Perpustakaan bebarengan"
+    }
+  },
+  "entries": [
+    {
+      "id": "lb-001",
+      "group": "foundation",
+      "type": "principle",
+      "refs": [
+        "framework",
+        "charter"
+      ],
+      "ar": [
+        "نقطة نور",
+        "لا نحتاج دائماً إلى مزيد من المعلومات؛ قد نحتاج إلى سؤال أوضح. نقيس قيمة الإضافة بما توضحه من معنى، أو بما تزيله من تشويش، لا بحجمها وحده.",
+        "تبدأ نقطة نور من معلومة صغيرة يمكن تتبع مصدرها. ثم تتصل بغيرها، لكن وجود صلة لا يجعلها دليلاً قبل فحصها. هذا مبدأ عمل لوكسدوت، وليس قانوناً علمياً.",
+        "قبل نشر معلومة جديدة، ماذا تضيف إلى فهم القارئ؟"
+      ],
+      "en": [
+        "A point of light",
+        "We do not always need more information; we may need a clearer question. We judge an addition by the meaning it clarifies or the noise it removes, not by its size alone.",
+        "A point of light starts with a small piece of information whose source can be traced. It may connect to others, but a connection is not evidence until examined. This is a working principle of LuxDot, not a scientific law.",
+        "Before publishing something new, ask what it adds to the reader’s understanding."
+      ],
+      "nl": [
+        "Een lichtpunt",
+        "We hebben niet altijd meer informatie nodig; soms hebben we een duidelijkere vraag nodig. We beoordelen een toevoeging op wat ze verduidelijkt of welke ruis ze wegneemt, niet alleen op haar omvang.",
+        "Een lichtpunt begint met een klein gegeven waarvan de bron te achterhalen is. Het kan met andere gegevens verbonden worden, maar een verband is pas bewijs na onderzoek. Dit is een werkbeginsel van LuxDot, geen wetenschappelijke wet.",
+        "Wat voegt nieuwe informatie vóór publicatie toe aan het begrip van de lezer?"
+      ]
+    },
+    {
+      "id": "lb-002",
+      "group": "foundation",
+      "type": "method",
+      "refs": [
+        "cos",
+        "method"
+      ],
+      "ar": [
+        "ما رأيناه وما فهمناه",
+        "لنكتب الملاحظة أولاً بصيغة يمكن لغيرنا مراجعتها، ثم نكتب تفسيرنا بصورة مستقلة. الجملة «قرأت هذا الاسم في الوثيقة» تختلف عن «هذا الاسم يثبت العلاقة».",
+        "عندما نعزل الوصف عن التفسير يسهل علينا العودة إلى الدليل إذا تغيّرت القراءة، دون أن نفقد أصل السؤال. هذه عادة بحثية نتدرّب عليها في لوكسدوت.",
+        "اختر ملاحظة من يومك واكتب بجانبها تفسيرين محتملين، لا تفسيراً واحداً."
+      ],
+      "en": [
+        "What we saw and what we understood",
+        "Write the observation first in a form another person can review. Then state the interpretation separately. “I read this name in the document” differs from “This name proves a connection.”",
+        "Separating description from interpretation makes it easier to go back to the evidence when our reading changes, without losing the original question. LuxDot practices this as a research habit.",
+        "Choose an observation from your day and write two possible interpretations, not just one."
+      ],
+      "nl": [
+        "Wat we zagen en wat we begrepen",
+        "Schrijf de observatie eerst zo op dat iemand anders haar kan beoordelen. Noteer daarna afzonderlijk de interpretatie. ‘Ik las deze naam in het document’ is iets anders dan ‘Deze naam bewijst een verband.’",
+        "Door beschrijving en interpretatie te scheiden kunnen we gemakkelijker terugkeren naar het bewijs als onze lezing verandert, zonder de oorspronkelijke vraag te verliezen. LuxDot oefent dit als onderzoeksgewoonte.",
+        "Kies een observatie van vandaag en schrijf twee mogelijke interpretaties op in plaats van één."
+      ]
+    },
+    {
+      "id": "lb-003",
+      "group": "foundation",
+      "type": "observation",
+      "refs": [
+        "lexicon",
+        "sls",
+        "spectrum"
+      ],
+      "ar": [
+        "الكلمة والرمز والسياق",
+        "في النسخة المنشورة من لوكسدوت يوجد معجم للمفاهيم ونظام طيف معرفي لتصنيف موضوعات الأبحاث. ويمكن فتح المرجعين من الروابط أدناه. هذه ملاحظة عن بنية الموقع الحالية.",
+        "نستخدم الاسم والرمز لتنظيم القراءة ومعرفة المجال، لا لإثبات صحة النتيجة. تتغير التعريفات عند المراجعة، وتبقى اللغة وسيلة للتفاهم لا حكماً على الناس.",
+        "افتح المعجم ودليل الرموز وقارن بين تعريف المصطلح وتصنيف موضوعه."
+      ],
+      "en": [
+        "Word, symbol and context",
+        "The published LuxDot site contains a conceptual lexicon and a knowledge spectrum for classifying research topics. Both references can be opened below. This is an observation about the present site structure.",
+        "We use names and symbols to organize reading and identify a domain, not to prove a conclusion. Definitions change through review; language is a way to understand one another, not to judge people.",
+        "Open the lexicon and symbol guide and compare a term’s definition with the classification of its topic."
+      ],
+      "nl": [
+        "Woord, symbool en context",
+        "De gepubliceerde LuxDot-site bevat een begrippenlexicon en een kennisspectrum voor de indeling van onderzoeksonderwerpen. Beide verwijzingen staan hieronder. Dit is een observatie over de huidige websitestructuur.",
+        "Namen en symbolen helpen bij het ordenen van lezen en het herkennen van een domein, niet bij het bewijzen van een conclusie. Definities kunnen na herziening veranderen; taal dient wederzijds begrip, niet het beoordelen van mensen.",
+        "Open het lexicon en de symboolgids en vergelijk de definitie van een term met de indeling van het onderwerp."
+      ]
+    },
+    {
+      "id": "lb-004",
+      "group": "inquiry",
+      "type": "method",
+      "refs": [
+        "method",
+        "lab"
+      ],
+      "ar": [
+        "ادعاء له باب للخروج",
+        "الادعاء البحثي الجيد لا يخبرنا فقط بما نريد إثباته؛ يحدد أيضاً ما يمكن أن يضعفه. ما الوثيقة المفقودة؟ ما القراءة البديلة؟ وما الذي لو وجدناه لغيّرنا رأينا؟",
+        "نحتفظ بالدليل المؤيد والمعارض في السياق نفسه. وإذا لم نجد جواباً، نترك السؤال مفتوحاً بدلاً من سد الفراغ باليقين.",
+        "اكتب ادعاءً قابلاً للمراجعة، ثم حدد دليلاً واحداً يمكن أن يغيّر حكمك عليه."
+      ],
+      "en": [
+        "A claim with a way out",
+        "A useful research claim does not only tell us what we hope to establish; it also identifies what might weaken it. What document is missing? What alternative reading exists? What finding would change our mind?",
+        "We keep supporting and opposing evidence in the same context. When an answer is unavailable we leave the question open rather than filling the gap with certainty.",
+        "Write a reviewable claim, then identify one piece of evidence that could change your assessment."
+      ],
+      "nl": [
+        "Een bewering met een uitweg",
+        "Een bruikbare onderzoeksbewering zegt niet alleen wat we hopen aan te tonen, maar ook wat haar kan verzwakken. Welk document ontbreekt? Welke alternatieve lezing bestaat er? Welke vondst zou ons van mening doen veranderen?",
+        "We bewaren ondersteunend en tegensprekend bewijs in dezelfde context. Als een antwoord ontbreekt, houden we de vraag open in plaats van de leemte met zekerheid te vullen.",
+        "Schrijf een toetsbare bewering op en benoem één gegeven dat je oordeel zou kunnen veranderen."
+      ]
+    },
+    {
+      "id": "lb-005",
+      "group": "inquiry",
+      "type": "hypothesis",
+      "refs": [
+        "cos",
+        "academy",
+        "lab"
+      ],
+      "ar": [
+        "هل تساعدنا القراءة المصنّفة؟",
+        "فرضية أولية: عندما تظهر الملاحظة والتفسير والفرضية كأنواع منفصلة، قد يستطيع القارئ التفريق بينها بصورة أفضل من قراءتها في فقرة واحدة غير مصنّفة. هذه نتيجة متوقعة لم تُختبر بعد.",
+        "يمكن اختبارها بنصين متكافئين، أحدهما يحمل تسميات واضحة والآخر لا يحملها، ثم مقارنة الإجابات عن أسئلة فهم محددة مسبقاً. إذا لم يظهر فرق أو زاد الالتباس، نراجع طريقة التصنيف أو نرفض الفرضية.",
+        "ما السؤال الذي يقيس الفهم فعلاً بدلاً من مجرد حفظ اسم الفئة؟"
+      ],
+      "en": [
+        "Does labeled reading help?",
+        "Preliminary hypothesis: when observations, interpretations and hypotheses are explicitly labeled, readers may distinguish them better than in an unlabeled paragraph. This is an anticipated result, not a tested finding.",
+        "It could be tested with equivalent texts, one with clear labels and one without, followed by predefined comprehension questions. If no difference appears or confusion increases, we would revise the labeling or reject the hypothesis.",
+        "Which question would measure understanding rather than merely remembering category names?"
+      ],
+      "nl": [
+        "Helpt lezen met labels?",
+        "Voorlopige hypothese: wanneer observaties, interpretaties en hypothesen expliciet zijn gelabeld, onderscheiden lezers ze mogelijk beter dan in een alinea zonder labels. Dit is een verwachte uitkomst, geen getoetste bevinding.",
+        "De hypothese kan worden getoetst met gelijkwaardige teksten, één met duidelijke labels en één zonder, gevolgd door vooraf vastgelegde begripsvragen. Bij geen verschil of meer verwarring herzien we de labels of verwerpen we de hypothese.",
+        "Welke vraag meet werkelijk begrip in plaats van het onthouden van categorienamen?"
+      ]
+    },
+    {
+      "id": "lb-006",
+      "group": "inquiry",
+      "type": "reflection",
+      "refs": [
+        "method",
+        "corrections"
+      ],
+      "ar": [
+        "قيمة أن نغيّر رأينا",
+        "ليس التصحيح إخفاقاً في علاقة الإنسان بالمعرفة. يمكن أن يكون لحظة شجاعة: وضع ما تعلّمناه اليوم بجانب ما قلناه بالأمس، دون إنكار الطريق الذي أوصلنا إلى هنا.",
+        "في الكتاب الحي نريد أن يبقى تاريخ التغيير ظاهراً: من النص السابق إلى النص المُراجع، وما السبب وما الذي بقي مجهولاً. لا نقدّم هذا التأمل كحقيقة تجريبية.",
+        "لو عُرض عليك دليل مضاد لفكرة عزيزة عليك، كيف تحفظ احترامك لنفسك ولمن قدمه؟"
+      ],
+      "en": [
+        "The value of changing our minds",
+        "Correction need not be a failure in our relationship with knowledge. It can be a moment of courage: placing what we learned today beside what we said yesterday without denying the path that led here.",
+        "In the Living Book we want the history of change to remain visible: earlier text, revised text, the reason and what remains unknown. This is a reflection, not an empirical finding.",
+        "If contrary evidence challenges an idea you cherish, how can you preserve respect for yourself and the person who offers it?"
+      ],
+      "nl": [
+        "De waarde van van mening veranderen",
+        "Correctie hoeft geen mislukking te zijn in onze verhouding tot kennis. Het kan een moedig moment zijn: naast wat we gisteren zeiden plaatsen wat we vandaag leerden, zonder de afgelegde weg te ontkennen.",
+        "In het Levende Boek moet de geschiedenis van wijzigingen zichtbaar blijven: eerdere tekst, herziene tekst, de reden en wat onbekend blijft. Dit is een reflectie, geen empirische bevinding.",
+        "Als tegenbewijs een dierbaar idee uitdaagt, hoe behoud je respect voor jezelf en de persoon die het aandraagt?"
+      ]
+    },
+    {
+      "id": "lb-007",
+      "group": "care",
+      "type": "principle",
+      "refs": [
+        "memory",
+        "witness",
+        "charter"
+      ],
+      "ar": [
+        "الإنسان ليس رقماً",
+        "من حق الإنسان أن يُعامل بكرامة، سواء أمكن توثيق قصته كاملة أم لم نتمكن من ذلك. لا ينبغي أن تتحول الشهادة إلى مادة للإثارة، ولا تُنشر تفاصيل خاصة من دون أساس مناسب ومراجعة.",
+        "الذاكرة الحية ليست تجميع أسماء وحسب. نريد أن نحفظ السياق، ونسأل ما الذي يخدم الإنسان وما الذي قد يعرّضه للأذى. وقد يكون الامتناع عن النشر أحياناً هو الخيار الأنسب.",
+        "قبل توثيق تجربة إنسان، اسأل: هل يحفظ هذا كرامته وخصوصيته، وهل يخدمه فعلاً؟"
+      ],
+      "en": [
+        "A person is not a number",
+        "Every person should be treated with dignity, whether or not we can document their full story. Testimony should not become spectacle; private details should not be published without an appropriate basis and review.",
+        "Living Memory is more than collecting names. We want to preserve context and ask what helps a person and what might expose them to harm. Sometimes not publishing is the more appropriate choice.",
+        "Before documenting a human experience, ask whether it protects dignity and privacy and genuinely helps."
+      ],
+      "nl": [
+        "Een mens is geen nummer",
+        "Iedereen hoort waardig behandeld te worden, of we het hele verhaal nu kunnen vastleggen of niet. Getuigenissen mogen geen spektakel worden; privégegevens worden niet gepubliceerd zonder passende grondslag en beoordeling.",
+        "Levend geheugen is meer dan namen verzamelen. We willen de context bewaren en vragen wat iemand helpt en wat schade kan veroorzaken. Soms is niet publiceren de betere keuze.",
+        "Vraag voor het vastleggen van een ervaring of dit waardigheid en privacy beschermt en werkelijk helpt."
+      ]
+    },
+    {
+      "id": "lb-008",
+      "group": "care",
+      "type": "reflection",
+      "refs": [
+        "framework",
+        "charter",
+        "academy"
+      ],
+      "ar": [
+        "الاختلاف الذي نستطيع حمله",
+        "قد نتقاسم سؤالاً إنسانياً عميقاً من دون أن نتقاسم الإجابة نفسها. الإصغاء لا يعني الموافقة، وفهم معتقد الآخر لا يعني اعتناقه.",
+        "نريد مساحة معرفية يجد فيها القارئ المقارنة الدقيقة لا اختزال التقاليد إلى تشابه سطحي. نكتب المشترك حيث يظهر، ونحفظ الاختلاف حيث يبقى. هذه دعوة للحوار وليست حكماً لاهوتياً.",
+        "اختر فكرتين تختلفان في الجواب، ثم حاول صياغة السؤال الإنساني الذي تتناولانه دون محو الفارق."
+      ],
+      "en": [
+        "The differences we can carry",
+        "We may share a deep human question without sharing the same answer. Listening is not agreement, and understanding another belief does not require adopting it.",
+        "We want a space for careful comparison rather than reducing traditions to superficial likeness. Record common ground where it appears and preserve differences where they remain. This is an invitation to dialogue, not a theological verdict.",
+        "Choose two ideas with different answers, then formulate the human question they address without erasing the difference."
+      ],
+      "nl": [
+        "De verschillen die we kunnen dragen",
+        "We kunnen een indringende menselijke vraag delen zonder hetzelfde antwoord te geven. Luisteren betekent niet instemmen; een ander geloof begrijpen betekent niet het overnemen.",
+        "We willen ruimte voor zorgvuldige vergelijking in plaats van tradities tot oppervlakkige overeenkomsten te reduceren. Noteer wat gemeenschappelijk is en behoud waar verschillen blijven. Dit is een uitnodiging tot dialoog, geen theologisch oordeel.",
+        "Kies twee ideeën met verschillende antwoorden en formuleer de menselijke vraag die ze behandelen zonder het verschil uit te wissen."
+      ]
+    },
+    {
+      "id": "lb-009",
+      "group": "care",
+      "type": "principle",
+      "refs": [
+        "covenant",
+        "corrections",
+        "framework"
+      ],
+      "ar": [
+        "كتاب لا يغلق بابه",
+        "الكتاب الحي ليس نصاً مقدساً ولا مجموعة نتائج نهائية. هو سجل مفتوح لتطور أفكار لوكسدوت، يمكن نقد عباراته بلا حاجة إلى قبول المشروع أو مواقفه.",
+        "تبدأ كل رسالة بمعرّف ثابت ونوع معرفي ومراجع سياقية؛ وتحمل النسخة تاريخها. التحديثات القادمة تحفظ النص السابق وتشرح سبب التغيير. وما لم يكتمل لا نقدمه للقارئ على أنه مكتمل.",
+        "اختر رسالة من هذا الإصدار: ما الذي ترغب في تطويره أو تصحيحه، ولماذا؟"
+      ],
+      "en": [
+        "A book that leaves its door open",
+        "The Living Book is neither a sacred text nor a set of final conclusions. It is an open record of the development of LuxDot’s ideas; its statements can be challenged without accepting the project or its positions.",
+        "Every message starts with a stable identifier, a knowledge type and contextual references; the edition carries its date. Future updates will preserve earlier text and explain changes. We do not present incomplete work as finished.",
+        "Choose a message from this edition: what would you develop or correct, and why?"
+      ],
+      "nl": [
+        "Een boek dat zijn deur openlaat",
+        "Het Levende Boek is geen heilige tekst en geen verzameling definitieve conclusies. Het is een open verslag van de ontwikkeling van de ideeën van LuxDot; uitspraken kunnen worden bekritiseerd zonder het project of zijn standpunten te aanvaarden.",
+        "Elke boodschap krijgt een vaste identificatie, een kennistype en contextuele verwijzingen; de editie draagt haar datum. Toekomstige updates bewaren de eerdere tekst en lichten wijzigingen toe. Onvoltooid werk presenteren we niet als voltooid.",
+        "Kies een boodschap uit deze editie: wat zou je verder ontwikkelen of corrigeren, en waarom?"
+      ]
+    },
+    {
+      "id": "lb-010",
+      "group": "practice",
+      "type": "method",
+      "status": "draft",
+      "refs": [
+        "method",
+        "academy",
+        "repair"
+      ],
+      "ar": [
+        "من المعرفة إلى أثر قابل للمراجعة",
+        "لا يكفي أن نعرف أن مشكلة موجودة. تبدأ الاستجابة المسؤولة بتحديد ما لاحظناه، وما الذي نريد تغييره، ومن يستطيع التعامل معه بأمان وضمن حدود اختصاصه. اختيار خطوة صغيرة واقعية أو طلب مساعدة مناسب قد يكون أجدى من إعلان حل كبير قبل تجربته.",
+        "نكتب قبل العمل ما نتوقع حدوثه، ثم نراجع ما حدث بالفعل ومَن استفاد ومَن ربما تضرر. البلاغ ليس إصلاحاً منجزاً، والتجربة ليست نتيجة قابلة للتعميم. إذا غاب الدليل، نسجّل ذلك بوضوح؛ وإذا فشلت الخطوة، نتعلّم منها ونراجعها.",
+        "اختر مشكلة بسيطة وآمنة، واكتب خطوة واحدة ومعياراً يمكنك به معرفة ما إذا تحسّن الوضع."
+      ],
+      "en": [
+        "From knowledge to a reviewable effect",
+        "Knowing that a problem exists is not enough. A responsible response begins by stating what we observed, what we want to change, and who can address it safely within their remit. A small realistic step or an appropriate request for help may be more useful than declaring a large solution before testing it.",
+        "Before acting, record what we expect; afterwards, review what actually happened, who benefited, and who might have been harmed. A report is not a completed repair, and a trial is not a generalizable result. If evidence is missing, record that clearly; if a step fails, learn and revise it.",
+        "Choose a small safe problem. Write one action and a criterion for knowing whether the situation improved."
+      ],
+      "nl": [
+        "Van kennis naar toetsbaar effect",
+        "Weten dat een probleem bestaat is niet genoeg. Een verantwoord antwoord begint met wat we waarnamen, wat we willen veranderen en wie dit veilig binnen de eigen bevoegdheid kan aanpakken. Een kleine realistische stap of passende hulpvraag kan nuttiger zijn dan een grote oplossing aankondigen vóór die is getoetst.",
+        "Noteer vooraf wat je verwacht. Bekijk daarna wat er werkelijk gebeurde, wie baat had en wie mogelijk schade ondervond. Een melding is nog geen herstelling en een proef is geen algemeen geldige uitkomst. Ontbreekt bewijs, noteer dat; mislukt een stap, leer ervan en pas die aan.",
+        "Kies een klein veilig probleem. Noteer één handeling en een criterium waarmee je kunt zien of de situatie verbetert."
+      ]
+    },
+    {
+      "id": "lb-011",
+      "group": "practice",
+      "type": "principle",
+      "status": "draft",
+      "refs": [
+        "care",
+        "values",
+        "charter"
+      ],
+      "ar": [
+        "الرعاية التي لا تلغي الاختيار",
+        "الرعاية تبدأ بالاستماع إلى احتياج الآخر كما يعبّر عنه، لا كما نتخيله نحن. لا تمنحنا القدرة على المساعدة حق السيطرة على قرارات أحد، ولا تجعل حسن النية بديلاً عن الموافقة أو الاحترام. يمكن عرض مورد أو مرافقة أو سؤال بسيط، مع ترك مساحة حقيقية للرفض.",
+        "عندما تتجاوز المسألة خبرتنا، يكون دورنا توجيه الشخص إلى الدعم المختص، لا تقديم وعود لا نستطيع الوفاء بها. نحافظ على خصوصية من نساعده، ونقيّم أثر ما فعلناه معه لا نيابة عنه. بهذا تبقى الرعاية علاقة إنسانية تحترم الاستقلال والكرامة.",
+        "قبل تقديم مساعدة لشخص، كيف تتأكد من أنها مناسبة لما يريده، وأنه يستطيع قبولها أو رفضها بحرية؟"
+      ],
+      "en": [
+        "Care that preserves choice",
+        "Care starts by listening to another person’s needs as they express them, not as we imagine them. The ability to help does not give us control over someone’s decisions; good intentions do not replace consent or respect. We can offer a resource, companionship or a simple question while leaving real room to decline.",
+        "When a matter exceeds our expertise, our role is to connect someone to qualified support, not to make promises we cannot keep. Protect the privacy of those we help, and assess the effect together with them rather than on their behalf. Care can then remain a human relationship that respects autonomy and dignity.",
+        "Before offering help, how can you check that it fits the person’s needs and that they can freely accept or refuse?"
+      ],
+      "nl": [
+        "Zorg die keuzevrijheid bewaart",
+        "Zorg begint met luisteren naar behoeften zoals de ander die verwoordt, niet zoals wij ze bedenken. Kunnen helpen geeft geen zeggenschap over andermans keuzes; goede bedoelingen vervangen toestemming en respect niet. Bied een hulpmiddel, begeleiding of een vraag aan en laat echt ruimte om te weigeren.",
+        "Gaat een kwestie onze deskundigheid te boven, dan verwijzen we naar passende professionele hulp in plaats van beloften te doen die we niet kunnen nakomen. Bescherm de privacy van wie we helpen en beoordeel het effect samen met hen, niet namens hen. Zo blijft zorg een menselijke relatie met respect voor autonomie en waardigheid.",
+        "Hoe controleer je vóór je hulp aanbiedt of die past bij de behoefte van de ander en vrij aanvaard of geweigerd kan worden?"
+      ]
+    },
+    {
+      "id": "lb-012",
+      "group": "practice",
+      "type": "reflection",
+      "status": "draft",
+      "refs": [
+        "library",
+        "covenant",
+        "academy"
+      ],
+      "ar": [
+        "الصفحة التي نتركها لمن يأتي بعدنا",
+        "ليس من واجبنا أن نملأ كل صفحة بأجوبتنا. المعرفة التي ورثناها وصلت إلينا بفضل أناس حفظوا نصوصاً وأسئلة وتجارب، وبفضل أناس تجرّؤوا على مراجعتها. ومن حق الجيل القادم أن يقرأ ما كتبناه، ويعرف سياقه، ويكتب ما تعلّمه هو.",
+        "نترك مساحة للمجهول، للمراجعة، ولصوت لم يُسمع بعد. الصفحة البيضاء ليست نقصاً نخجل منه؛ إنها تذكير بأن خبرتنا محدودة، وأن إرثاً معرفياً جيداً يقدّم أدوات للسؤال ولا يفرض نتيجة. تبقى الرسائل اللاحقة في الكتاب الحي مفتوحة حتى تُكتب وتُراجع فعلاً.",
+        "ما السؤال الذي تتركه مفتوحاً لمن يأتي بعدك، وما الأدوات التي تساعده على البحث عن جوابه؟"
+      ],
+      "en": [
+        "The page we leave for those who follow",
+        "It is not our duty to fill every page with our answers. The knowledge we inherited reached us because people preserved texts, questions and experiences, and because others dared to revise them. The next generation has a right to read our words in context and to write what it learns for itself.",
+        "Leave room for the unknown, for revision, and for a voice not yet heard. A blank page is not a deficiency to conceal; it reminds us that our experience is limited and that a sound intellectual legacy offers tools for inquiry rather than imposing a conclusion. Later messages of the Living Book remain open until they are actually written and reviewed.",
+        "What question would you leave open for those who follow, and what tools would help them investigate it?"
+      ],
+      "nl": [
+        "De bladzijde voor wie na ons komt",
+        "Het is niet onze plicht elke bladzijde met onze antwoorden te vullen. De kennis die wij erfden bereikte ons doordat mensen teksten, vragen en ervaringen bewaarden én doordat anderen ze durfden te herzien. De volgende generatie heeft het recht onze woorden in hun context te lezen en zelf op te schrijven wat zij leert.",
+        "Laat ruimte voor het onbekende, voor herziening en voor een stem die nog niet is gehoord. Een blanco bladzijde is geen gebrek om te verbergen; zij herinnert ons aan de grenzen van onze ervaring. Een goed intellectueel erfgoed geeft gereedschap voor vragen in plaats van conclusies op te leggen. Latere boodschappen blijven open totdat ze werkelijk geschreven en beoordeeld zijn.",
+        "Welke vraag laat je open voor wie na jou komt, en welke hulpmiddelen helpen die persoon het antwoord te onderzoeken?"
+      ]
+    }
+  ],
+  "baseVersion": "0.1.0",
+  "readingSummaries": {
+    "de": [
+      [
+        "Ein Lichtpunkt",
+        "Mehr Information hilft nicht immer; entscheidend sind Klarheit und weniger Rauschen. Eine nachvollziehbare Verbindung muss geprüft werden und ist kein Beweis an sich.",
+        "Was trägt eine neue Information zum Verständnis bei?"
+      ],
+      [
+        "Was wir sahen und was wir verstanden",
+        "Schreibe die Beobachtung überprüfbar nieder und trenne sie von ihrer Deutung. So kannst du später zum Beleg zurückkehren.",
+        "Welche zwei Deutungen sind möglich?"
+      ],
+      [
+        "Wort, Symbol und Kontext",
+        "LuxDot nutzt Lexikon und Wissensspektrum zur Orientierung, nicht zum Beweis von Schlussfolgerungen. Definitionen bleiben revidierbar.",
+        "Wie unterscheiden sich Definition und Klassifikation?"
+      ],
+      [
+        "Eine Behauptung mit Ausweg",
+        "Eine überprüfbare Behauptung benennt auch Gegenbelege und Alternativen. Fehlende Antworten dürfen offen bleiben.",
+        "Welcher Beleg würde dein Urteil verändern?"
+      ],
+      [
+        "Hilft Lesen mit Kennzeichnungen?",
+        "Ungeprüfte Hypothese: Labels für Beobachtung, Deutung und Hypothese könnten Verständnis verbessern. Gleichwertige Texte mit und ohne Labels wären vergleichbar; bei keinem Vorteil muss die Idee revidiert werden.",
+        "Welche Frage misst wirklich Verständnis?"
+      ],
+      [
+        "Der Wert eines Meinungswechsels",
+        "Korrektur kann Mut zeigen. Frühere Texte und Gründe für Änderungen sollen sichtbar bleiben.",
+        "Wie reagierst du respektvoll auf Gegenbelege?"
+      ],
+      [
+        "Der Mensch ist keine Nummer",
+        "Würde, Privatsphäre und Kontext zählen mehr als Sensation oder bloßes Sammeln. Manchmal ist Nichtveröffentlichen angemessen.",
+        "Dient die Dokumentation der betroffenen Person?"
+      ],
+      [
+        "Unterschiede, die wir tragen können",
+        "Gemeinsame Fragen bedeuten nicht gleiche Antworten. Vergleiche präzise, ohne Glauben oder Unterschiede zu verwischen.",
+        "Welche Frage verbindet zwei verschiedene Antworten?"
+      ],
+      [
+        "Ein Buch mit offener Tür",
+        "Das Buch ist kein heiliger Text. Kennungen, Typen und datierte Versionen halten Kritik und Änderung möglich.",
+        "Was möchtest du korrigieren und warum?"
+      ],
+      [
+        "Vom Wissen zur überprüfbaren Wirkung",
+        "Beginne mit einer sicheren kleinen Handlung und einer messbaren Erwartung; prüfe danach die tatsächliche Wirkung. Eine Meldung ist keine abgeschlossene Reparatur.",
+        "Welche Handlung und welches Kriterium wählst du?"
+      ],
+      [
+        "Fürsorge, die Wahlfreiheit bewahrt",
+        "Höre auf wirkliche Bedürfnisse, respektiere freiwillige Zustimmung und Privatsphäre. Verweise an geeignete Fachhilfe, wenn deine Kompetenz nicht ausreicht.",
+        "Wie kann die Person frei zustimmen oder ablehnen?"
+      ],
+      [
+        "Die Seite für kommende Generationen",
+        "Lass Fragen offen und bewahre den Kontext. Kommende Generationen sollen selbst lernen und schreiben; die übrigen Botschaften bleiben ungeschrieben, bis sie geprüft sind.",
+        "Welche offene Frage hinterlässt du?"
+      ]
+    ],
+    "fr": [
+      [
+        "Un point de lumière",
+        "Plus d’information n’aide pas toujours ; l’essentiel est la clarté et la réduction du bruit. Un lien traçable doit être examiné et ne constitue pas une preuve en soi.",
+        "Qu’apporte une nouvelle information à la compréhension ?"
+      ],
+      [
+        "Ce que nous avons vu et compris",
+        "Écrivez l’observation de façon vérifiable, séparément de son interprétation. On peut ainsi revenir aux preuves.",
+        "Quelles sont deux interprétations possibles ?"
+      ],
+      [
+        "Mot, symbole et contexte",
+        "LuxDot emploie lexique et spectre du savoir pour organiser la lecture, non pour prouver les conclusions. Les définitions restent révisables.",
+        "Quelle différence entre définition et classification ?"
+      ],
+      [
+        "Une affirmation avec une issue",
+        "Une affirmation vérifiable précise aussi les preuves contraires et les alternatives. L’incertitude peut rester ouverte.",
+        "Quelle preuve changerait votre jugement ?"
+      ],
+      [
+        "Les étiquettes aident-elles à lire ?",
+        "Hypothèse non testée : étiqueter observation, interprétation et hypothèse pourrait améliorer la compréhension. Comparer des textes équivalents avec ou sans étiquette ; réviser si aucun gain.",
+        "Quelle question mesure la compréhension ?"
+      ],
+      [
+        "La valeur de changer d’avis",
+        "Se corriger peut être un acte de courage. Conservons les anciens textes et les raisons de leur révision.",
+        "Comment accueillir une preuve contraire avec respect ?"
+      ],
+      [
+        "Une personne n’est pas un nombre",
+        "Dignité, vie privée et contexte comptent plus que le sensationnalisme ou l’accumulation. Ne pas publier peut parfois être préférable.",
+        "La documentation sert-elle la personne concernée ?"
+      ],
+      [
+        "Les différences que nous pouvons porter",
+        "Partager une question ne signifie pas partager une réponse. Comparez avec précision sans effacer les croyances et les différences.",
+        "Quelle question relie deux réponses différentes ?"
+      ],
+      [
+        "Un livre à la porte ouverte",
+        "Ce livre n’est pas sacré. Identifiants, types et versions datées rendent possibles critique et révision.",
+        "Que souhaitez-vous corriger et pourquoi ?"
+      ],
+      [
+        "Du savoir à un effet vérifiable",
+        "Commencez par une petite action sûre et un critère mesurable, puis évaluez l’effet réel. Un signalement n’est pas une réparation achevée.",
+        "Quelle action et quel critère choisir ?"
+      ],
+      [
+        "Un soin qui préserve le choix",
+        "Écoutez les besoins exprimés, respectez consentement et vie privée. Orientez vers une aide qualifiée quand nécessaire.",
+        "Comment laisser la personne libre d’accepter ou de refuser ?"
+      ],
+      [
+        "La page laissée aux générations futures",
+        "Préservez le contexte et laissez des questions ouvertes. Les générations suivantes doivent apprendre et écrire elles-mêmes ; les autres messages attendent écriture et révision.",
+        "Quelle question laissez-vous ouverte ?"
+      ]
+    ],
+    "es": [
+      [
+        "Un punto de luz",
+        "Más información no siempre ayuda: importa la claridad y reducir el ruido. Una conexión rastreable se debe examinar y no es una prueba por sí sola.",
+        "¿Qué aporta una información nueva a la comprensión?"
+      ],
+      [
+        "Lo que vimos y lo que entendimos",
+        "Escribe la observación de forma revisable y por separado de la interpretación. Así podrás volver a las pruebas.",
+        "¿Qué dos interpretaciones son posibles?"
+      ],
+      [
+        "Palabra, símbolo y contexto",
+        "LuxDot usa el léxico y el espectro para organizar la lectura, no para demostrar conclusiones. Las definiciones se pueden revisar.",
+        "¿En qué se diferencian definición y clasificación?"
+      ],
+      [
+        "Una afirmación con salida",
+        "Una afirmación comprobable identifica evidencias contrarias y alternativas. Las preguntas pueden quedar abiertas.",
+        "¿Qué evidencia cambiaría tu juicio?"
+      ],
+      [
+        "¿Ayuda la lectura etiquetada?",
+        "Hipótesis sin probar: separar etiquetas de observación, interpretación e hipótesis podría mejorar la comprensión. Compara textos equivalentes con y sin etiquetas; revisa si no hay mejora.",
+        "¿Qué pregunta mide comprensión real?"
+      ],
+      [
+        "El valor de cambiar de opinión",
+        "Corregirse puede ser valiente. Conservemos textos anteriores y razones de cambios.",
+        "¿Cómo recibir pruebas contrarias con respeto?"
+      ],
+      [
+        "Una persona no es un número",
+        "Dignidad, privacidad y contexto importan más que el sensacionalismo o la acumulación. A veces es mejor no publicar.",
+        "¿La documentación beneficia a la persona?"
+      ],
+      [
+        "Las diferencias que podemos sostener",
+        "Compartir una pregunta no equivale a compartir una respuesta. Compara con precisión sin borrar creencias ni diferencias.",
+        "¿Qué pregunta une dos respuestas distintas?"
+      ],
+      [
+        "Un libro que no cierra su puerta",
+        "No es un texto sagrado. Identificadores, tipos y versiones fechadas permiten crítica y revisión.",
+        "¿Qué corregirías y por qué?"
+      ],
+      [
+        "Del conocimiento a un efecto comprobable",
+        "Empieza con una acción pequeña y segura y un criterio medible; evalúa su efecto real. Un aviso no es una reparación realizada.",
+        "¿Qué acción y qué criterio eliges?"
+      ],
+      [
+        "Cuidar sin negar la elección",
+        "Escucha necesidades expresadas, respeta consentimiento y privacidad. Deriva a apoyo cualificado si excede tus competencias.",
+        "¿Cómo dejar libertad de aceptar o rechazar?"
+      ],
+      [
+        "La página que dejamos a quienes vienen",
+        "Conserva el contexto y deja preguntas abiertas. Las generaciones futuras deben aprender y escribir por sí mismas; el resto espera escritura y revisión.",
+        "¿Qué pregunta dejarías abierta?"
+      ]
+    ],
+    "tr": [
+      [
+        "Bir ışık noktası",
+        "Daha çok bilgi her zaman yardımcı olmaz; açıklık ve gürültünün azalması önemlidir. İzlenebilir bağlantılar incelenmelidir, kendi başına kanıt değildir.",
+        "Yeni bilgi anlayışa ne katar?"
+      ],
+      [
+        "Gördüğümüz ve anladığımız",
+        "Gözlemi kontrol edilebilir biçimde, yorumdan ayrı yaz. Böylece kanıta geri dönebilirsin.",
+        "Hangi iki yorum mümkün?"
+      ],
+      [
+        "Sözcük, simge ve bağlam",
+        "LuxDot sözlük ve bilgi tayfını okumayı düzenlemek için kullanır, sonuçları kanıtlamak için değil. Tanımlar gözden geçirilebilir.",
+        "Tanım ile sınıflandırma nasıl ayrılır?"
+      ],
+      [
+        "Çıkış yolu olan iddia",
+        "Sınanabilir iddia karşı kanıtları ve alternatifleri de tanımlar. Cevapsız sorular açık kalabilir.",
+        "Hangi kanıt yargını değiştirir?"
+      ],
+      [
+        "Etiketli okuma yardımcı olur mu?",
+        "Sınanmamış hipotez: gözlem, yorum ve hipotez etiketleri anlamayı geliştirebilir. Etiketli ve etiketsiz eşdeğer metinler karşılaştırılabilir; yarar yoksa yöntem gözden geçirilir.",
+        "Hangi soru gerçek anlamayı ölçer?"
+      ],
+      [
+        "Fikir değiştirme değeri",
+        "Düzeltme cesaret göstergesi olabilir. Önceki metinler ve değişiklik nedenleri görünür kalmalı.",
+        "Karşı kanıtı saygıyla nasıl karşılarsın?"
+      ],
+      [
+        "İnsan bir sayı değildir",
+        "Onur, gizlilik ve bağlam sansasyondan ve bilgi biriktirmekten önemlidir. Bazen yayımlamamak uygundur.",
+        "Belgeleme kişiye yarar sağlıyor mu?"
+      ],
+      [
+        "Taşıyabileceğimiz farklılıklar",
+        "Aynı soruyu paylaşmak aynı cevabı paylaşmak değildir. İnanç ve farklılıkları silmeden karşılaştır.",
+        "İki farklı cevabı hangi soru birleştiriyor?"
+      ],
+      [
+        "Kapısı açık kitap",
+        "Kitap kutsal metin değildir. Kimlikler, türler ve tarihli sürümler eleştiri ve değişimi mümkün kılar.",
+        "Neyi neden düzeltmek istersin?"
+      ],
+      [
+        "Bilgiden ölçülebilir etkiye",
+        "Küçük güvenli adım ve ölçülebilir beklenti belirle; sonra gerçek etkiyi değerlendir. Bildirim tamamlanmış onarım değildir.",
+        "Hangi adım ve ölçütü seçersin?"
+      ],
+      [
+        "Seçimi koruyan bakım",
+        "İfade edilen ihtiyaçları dinle, rıza ve mahremiyete saygı duy. Uzmanlığın yetmezse uygun desteğe yönlendir.",
+        "Kişi özgürce kabul veya ret edebilir mi?"
+      ],
+      [
+        "Sonraki kuşağa bırakılan sayfa",
+        "Bağlamı koru ve soruları açık bırak. Gelecek kuşaklar kendi deneyimlerini yazmalı; kalan mesajlar yazılıp incelenene dek boştur.",
+        "Hangi soruyu açık bırakırsın?"
+      ]
+    ],
+    "uk": [
+      [
+        "Точка світла",
+        "Більше інформації не завжди допомагає: важлива ясність і зменшення шуму. Зв’язок, який можна простежити, ще треба перевірити; сам по собі він не доказ.",
+        "Що нова інформація додає до розуміння?"
+      ],
+      [
+        "Що побачили й що зрозуміли",
+        "Записуйте перевірне спостереження окремо від тлумачення, щоб згодом повернутися до доказу.",
+        "Які два тлумачення можливі?"
+      ],
+      [
+        "Слово, символ і контекст",
+        "LuxDot використовує словник і спектр знань для впорядкування читання, а не для доведення висновків. Визначення можна переглядати.",
+        "Чим визначення відрізняється від класифікації?"
+      ],
+      [
+        "Твердження з виходом",
+        "Перевірне твердження називає також контрдокази й альтернативи. Питання можуть залишатися відкритими.",
+        "Який доказ змінив би ваш висновок?"
+      ],
+      [
+        "Чи допомагає читання з позначками?",
+        "Неперевірена гіпотеза: позначки спостереження, тлумачення й гіпотези можуть покращити розуміння. Порівняйте рівноцінні тексти з позначками й без; перегляньте метод, якщо немає користі.",
+        "Яке питання вимірює розуміння?"
+      ],
+      [
+        "Цінність зміни думки",
+        "Виправлення може свідчити про мужність. Зберігайте попередні тексти й причини змін.",
+        "Як з повагою прийняти контрдоказ?"
+      ],
+      [
+        "Людина — не число",
+        "Гідність, приватність і контекст важливіші за сенсацію та накопичення. Іноді краще не публікувати.",
+        "Чи служить документування самій людині?"
+      ],
+      [
+        "Відмінності, які ми можемо прийняти",
+        "Спільне питання не означає спільну відповідь. Порівнюйте точно, не стираючи переконань і відмінностей.",
+        "Яке питання пов’язує дві різні відповіді?"
+      ],
+      [
+        "Книга з відчиненими дверима",
+        "Книга не є священним текстом. Ідентифікатори, типи й датовані версії залишають право на критику та зміни.",
+        "Що хотіли б виправити і чому?"
+      ],
+      [
+        "Від знання до перевірного ефекту",
+        "Почніть із безпечної малої дії та вимірюваного критерію, перевірте справжній результат. Повідомлення ще не є завершеним ремонтом.",
+        "Яку дію та критерій оберете?"
+      ],
+      [
+        "Турбота, що зберігає вибір",
+        "Слухайте висловлені потреби, поважайте згоду й приватність. Коли бракує компетенції, звертайте до фахівців.",
+        "Як залишити людині право вільно погодитись чи відмовитись?"
+      ],
+      [
+        "Сторінка для тих, хто прийде після нас",
+        "Зберігайте контекст і відкриті питання. Наступні покоління мають навчатися й писати самі; решта послань чекають написання та перегляду.",
+        "Яке питання залишити відкритим?"
+      ]
+    ],
+    "pl": [
+      [
+        "Punkt światła",
+        "Więcej informacji nie zawsze pomaga: ważna jest jasność i mniej szumu. Związek wymagający sprawdzenia nie jest sam w sobie dowodem.",
+        "Co nowa informacja wnosi do zrozumienia?"
+      ],
+      [
+        "Co widzieliśmy i co zrozumieliśmy",
+        "Zapisz sprawdzalną obserwację osobno od interpretacji, by móc wrócić do dowodów.",
+        "Jakie dwie interpretacje są możliwe?"
+      ],
+      [
+        "Słowo, symbol i kontekst",
+        "LuxDot używa leksykonu i spektrum wiedzy, aby porządkować lekturę, nie dowodzić wniosków. Definicje można zmieniać.",
+        "Czym różni się definicja od klasyfikacji?"
+      ],
+      [
+        "Twierdzenie z wyjściem",
+        "Sprawdzalne twierdzenie wskazuje też kontrdowody i alternatywy. Pytania mogą pozostać otwarte.",
+        "Jaki dowód zmieniłby twój osąd?"
+      ],
+      [
+        "Czy etykiety pomagają w czytaniu?",
+        "Niesprawdzona hipoteza: oznaczanie obserwacji, interpretacji i hipotez może poprawić zrozumienie. Porównaj równoważne teksty z etykietami i bez; zmień metodę, gdy brak korzyści.",
+        "Jakie pytanie mierzy zrozumienie?"
+      ],
+      [
+        "Wartość zmiany zdania",
+        "Korekta może wymagać odwagi. Zachowuj poprzednie teksty i przyczyny zmian.",
+        "Jak przyjąć kontrdowód z szacunkiem?"
+      ],
+      [
+        "Człowiek nie jest liczbą",
+        "Godność, prywatność i kontekst są ważniejsze niż sensacja czy gromadzenie danych. Czasem lepiej nie publikować.",
+        "Czy dokumentacja służy danej osobie?"
+      ],
+      [
+        "Różnice, które możemy nieść",
+        "Wspólne pytanie nie oznacza wspólnej odpowiedzi. Porównuj precyzyjnie, nie wymazując przekonań i różnic.",
+        "Jakie pytanie łączy dwie różne odpowiedzi?"
+      ],
+      [
+        "Księga o otwartych drzwiach",
+        "Nie jest świętym tekstem. Identyfikatory, typy i datowane wersje umożliwiają krytykę i zmianę.",
+        "Co chcesz poprawić i dlaczego?"
+      ],
+      [
+        "Od wiedzy do sprawdzalnego efektu",
+        "Zacznij od małego bezpiecznego działania i miernika, potem sprawdź rzeczywisty efekt. Zgłoszenie nie jest skończoną naprawą.",
+        "Jakie działanie i kryterium wybierzesz?"
+      ],
+      [
+        "Troska zachowująca wybór",
+        "Słuchaj zgłaszanych potrzeb, szanuj zgodę i prywatność. Gdy brakuje kompetencji, kieruj do fachowej pomocy.",
+        "Jak zapewnić swobodę przyjęcia lub odmowy?"
+      ],
+      [
+        "Strona dla tych, którzy przyjdą po nas",
+        "Zachowaj kontekst i otwarte pytania. Następne pokolenia mają się uczyć i pisać samodzielnie; pozostałe przesłania czekają na napisanie i ocenę.",
+        "Jakie pytanie pozostawisz otwarte?"
+      ]
+    ],
+    "he": [
+      [
+        "נקודת אור",
+        "מידע נוסף לא תמיד מועיל; חשובות הבהירות והפחתת הרעש. קשר שניתן להתחקות אחריו דורש בדיקה ואינו ראיה כשלעצמו.",
+        "מה מוסיף מידע חדש להבנת הקורא?"
+      ],
+      [
+        "מה ראינו ומה הבנו",
+        "כתבו תצפית שאפשר לבדוק בנפרד מהפרשנות, כדי שניתן יהיה לחזור לראיות.",
+        "אילו שתי פרשנויות אפשריות?"
+      ],
+      [
+        "מילה, סמל והקשר",
+        "LuxDot משתמש במילון ובספקטרום הידע כדי לארגן קריאה, לא להוכיח מסקנות. הגדרות ניתנות לעדכון.",
+        "מה ההבדל בין הגדרה לסיווג?"
+      ],
+      [
+        "טענה עם פתח יציאה",
+        "טענה ניתנת לבדיקה מציינת גם ראיות נגדיות וחלופות. אפשר להשאיר שאלות פתוחות.",
+        "איזו ראיה תשנה את שיפוטכם?"
+      ],
+      [
+        "האם תיוג מסייע לקריאה?",
+        "השערה שטרם נבדקה: תיוג תצפית, פרשנות והשערה עשוי לשפר הבנה. השוו טקסטים שקולים עם ובלי תיוג; אם אין יתרון יש לבחון מחדש.",
+        "איזו שאלה מודדת הבנה ממשית?"
+      ],
+      [
+        "ערך שינוי הדעה",
+        "תיקון יכול להיות ביטוי של אומץ. שמרו את הטקסטים הקודמים ואת הסיבות לשינוי.",
+        "כיצד לקבל ראיה נגדית בכבוד?"
+      ],
+      [
+        "אדם אינו מספר",
+        "כבוד, פרטיות והקשר חשובים יותר מסנסציה או איסוף מידע. לפעמים ראוי לא לפרסם.",
+        "האם התיעוד משרת את האדם הנוגע בדבר?"
+      ],
+      [
+        "הבדלים שאפשר לשאת",
+        "שאלה משותפת אינה תשובה משותפת. השוו בדייקנות בלי למחוק אמונות והבדלים.",
+        "איזו שאלה מחברת שתי תשובות שונות?"
+      ],
+      [
+        "ספר שדלתו פתוחה",
+        "הספר אינו טקסט קדוש. מזהים, סוגים ומהדורות מתוארכות מאפשרים ביקורת ושינוי.",
+        "מה הייתם רוצים לתקן ומדוע?"
+      ],
+      [
+        "מידע לפעולה שאפשר לבדוק",
+        "התחילו בפעולה קטנה ובטוחה ובמדד ברור, ובדקו את השפעתה בפועל. דיווח אינו תיקון שבוצע.",
+        "איזו פעולה ואיזה מדד תבחרו?"
+      ],
+      [
+        "דאגה ששומרת על בחירה",
+        "הקשיבו לצרכים כפי שהאדם מביע אותם, כבדו הסכמה ופרטיות. פנו לתמיכה מוסמכת כשחסרה מומחיות.",
+        "איך לאפשר בחירה חופשית להסכים או לסרב?"
+      ],
+      [
+        "הדף שנשאיר לדורות הבאים",
+        "שמרו הקשר והשאירו שאלות פתוחות. הדורות הבאים זכאים ללמוד ולכתוב בעצמם; יתר המסרים ימתינו לכתיבה ולעיון.",
+        "איזו שאלה תשאירו פתוחה?"
+      ]
+    ],
+    "fa": [
+      [
+        "نقطه‌ای از نور",
+        "اطلاعات بیشتر همیشه بهتر نیست؛ روشنی و کاهش آشفتگی مهم است. پیوند به تنهایی مدرک نیست و باید بررسی شود.",
+        "اطلاعات جدید چه کمکی به فهم می‌کند؟"
+      ],
+      [
+        "آنچه دیدیم و آنچه فهمیدیم",
+        "مشاهده قابل بررسی را جدا از تفسیر بنویسید تا بتوان به مدرک بازگشت.",
+        "دو تفسیر ممکن چیست؟"
+      ],
+      [
+        "واژه، نماد و زمینه",
+        "واژه‌نامه و طیف دانش برای نظم خواندن است نه اثبات نتیجه. تعریف‌ها قابل بازبینی‌اند.",
+        "تعریف و دسته‌بندی چه تفاوتی دارند؟"
+      ],
+      [
+        "ادعایی با راه خروج",
+        "ادعای آزمودنی مدرک مخالف و بدیل را مشخص می‌کند. پرسش بی‌پاسخ می‌تواند باز بماند.",
+        "چه مدرکی نظر شما را تغییر می‌دهد؟"
+      ],
+      [
+        "آیا برچسب‌گذاری به فهم کمک می‌کند؟",
+        "فرضیه آزموده نشده: برچسب مشاهده، تفسیر و فرضیه شاید فهم را بهتر کند. متن‌های هم‌ارز با برچسب و بدون آن را مقایسه کنید؛ اگر سودی نیست بازبینی کنید.",
+        "چه پرسشی فهم را می‌سنجد؟"
+      ],
+      [
+        "ارزش تغییر نظر",
+        "اصلاح می‌تواند شجاعت باشد. متن قبلی و دلیل تغییر را حفظ کنید.",
+        "چگونه مدرک مخالف را با احترام بپذیریم؟"
+      ],
+      [
+        "انسان عدد نیست",
+        "کرامت، حریم خصوصی و زمینه بر هیجان و گردآوری داده مقدم است. گاهی نباید منتشر کرد.",
+        "آیا ثبت داستان به شخص کمک می‌کند؟"
+      ],
+      [
+        "تفاوت‌هایی که می‌توان پذیرفت",
+        "پرسش مشترک پاسخ مشترک نمی‌سازد. دقیق مقایسه کنید بی‌آنکه تفاوت باورها را پاک کنید.",
+        "کدام پرسش دو پاسخ متفاوت را پیوند می‌دهد؟"
+      ],
+      [
+        "کتابی با درِ باز",
+        "کتاب مقدس نیست. شناسه، نوع و نسخه تاریخ‌دار امکان نقد و بازبینی می‌دهند.",
+        "چه چیزی را چرا اصلاح می‌کنید؟"
+      ],
+      [
+        "از دانش تا اثر قابل بررسی",
+        "گامی کوچک و ایمن و معیاری روشن تعیین کنید و اثر واقعی را بررسی کنید. گزارش به معنی تعمیر انجام‌شده نیست.",
+        "کدام گام و معیار؟"
+      ],
+      [
+        "مراقبت با حفظ انتخاب",
+        "نیاز بیان‌شده را بشنوید؛ رضایت و حریم خصوصی را رعایت کنید. در نبود تخصص به کمک واجد شرایط ارجاع دهید.",
+        "چگونه فرد آزادانه می‌پذیرد یا رد می‌کند؟"
+      ],
+      [
+        "صفحه برای نسل‌های بعد",
+        "زمینه را حفظ و پرسش‌ها را باز بگذارید. نسل‌های آینده حق تجربه و نگارش خود را دارند؛ پیام‌های بعدی نانوشته می‌مانند تا بررسی شوند.",
+        "کدام پرسش را باز می‌گذارید؟"
+      ]
+    ],
+    "hi": [
+      [
+        "प्रकाश का एक बिंदु",
+        "अधिक जानकारी हमेशा उपयोगी नहीं; स्पष्टता और कम शोर जरूरी हैं। जुड़ाव की जाँच होनी चाहिए, वह अपने आप प्रमाण नहीं है।",
+        "नई जानकारी समझ में क्या जोड़ती है?"
+      ],
+      [
+        "हमने क्या देखा और समझा",
+        "जाँच योग्य अवलोकन को व्याख्या से अलग लिखें ताकि प्रमाण पर लौट सकें।",
+        "दो संभावित व्याख्याएँ कौन सी हैं?"
+      ],
+      [
+        "शब्द, प्रतीक और संदर्भ",
+        "LuxDot शब्दकोश और ज्ञान स्पेक्ट्रम पढ़ने की व्यवस्था के लिए हैं, निष्कर्ष साबित करने के लिए नहीं। परिभाषाएँ बदली जा सकती हैं।",
+        "परिभाषा और वर्गीकरण में क्या अंतर है?"
+      ],
+      [
+        "जाँच योग्य दावा",
+        "दावा विरोधी प्रमाण और विकल्प भी बताए। अनुत्तरित प्रश्न खुले रह सकते हैं।",
+        "कौन सा प्रमाण आपका निर्णय बदलेगा?"
+      ],
+      [
+        "क्या लेबल पढ़ने में मदद करते हैं?",
+        "अपरिक्षित परिकल्पना: अवलोकन, व्याख्या और परिकल्पना के लेबल समझ बढ़ा सकते हैं। समान पाठ लेबल सहित और बिना तुलना करिए; लाभ न हो तो बदलें।",
+        "कौन सा प्रश्न समझ मापता है?"
+      ],
+      [
+        "राय बदलने का मूल्य",
+        "सुधार साहस हो सकता है। पिछले पाठ और बदलाव के कारण सुरक्षित रखें।",
+        "विरोधी प्रमाण का सम्मान कैसे करें?"
+      ],
+      [
+        "मनुष्य संख्या नहीं है",
+        "गरिमा, निजता और संदर्भ सनसनी या मात्र डेटा जमा करने से अधिक महत्वपूर्ण हैं। कभी प्रकाशित न करना उचित है।",
+        "क्या दस्तावेज़ उस व्यक्ति की मदद करता है?"
+      ],
+      [
+        "जिन भेदों को हम स्वीकार सकते हैं",
+        "साझा प्रश्न का अर्थ समान उत्तर नहीं। विश्वास और भेद मिटाए बिना तुलना करें।",
+        "कौन सा प्रश्न दो भिन्न उत्तरों को जोड़ता है?"
+      ],
+      [
+        "खुले द्वार वाली पुस्तक",
+        "यह पवित्र ग्रंथ नहीं। पहचान, प्रकार और दिनांकित संस्करण समीक्षा संभव करते हैं।",
+        "क्या सुधारना चाहेंगे और क्यों?"
+      ],
+      [
+        "ज्ञान से जाँच योग्य प्रभाव तक",
+        "छोटा सुरक्षित कदम और मापदंड तय करें, फिर असली प्रभाव जाँचें। रिपोर्ट पूरी मरम्मत नहीं है।",
+        "कौन सा कदम और मापदंड चुनेंगे?"
+      ],
+      [
+        "चुनाव बनाए रखने वाली देखभाल",
+        "व्यक्त जरूरतें सुनें, सहमति और निजता का सम्मान करें। योग्यता न होने पर विशेषज्ञ सहायता से जोड़ें।",
+        "व्यक्ति स्वतंत्र रूप से स्वीकार या मना कैसे करे?"
+      ],
+      [
+        "आने वाली पीढ़ियों के लिए पन्ना",
+        "संदर्भ सहेजें और प्रश्न खुले रखें। अगली पीढ़ी स्वयं सीखे और लिखे; शेष संदेश लिखे और जाँचे जाने तक खाली हैं।",
+        "आप कौन सा प्रश्न खुला छोड़ेंगे?"
+      ]
+    ],
+    "id": [
+      [
+        "Satu titik cahaya",
+        "Lebih banyak informasi tidak selalu membantu; kejelasan dan pengurangan gangguan penting. Hubungan perlu diperiksa dan bukan bukti dengan sendirinya.",
+        "Apa yang ditambahkan informasi baru pada pemahaman?"
+      ],
+      [
+        "Apa yang dilihat dan dipahami",
+        "Tulis pengamatan yang dapat diperiksa terpisah dari tafsiran agar dapat kembali ke bukti.",
+        "Apa dua kemungkinan tafsiran?"
+      ],
+      [
+        "Kata, simbol dan konteks",
+        "LuxDot memakai leksikon dan spektrum untuk menata bacaan, bukan membuktikan kesimpulan. Definisi dapat direvisi.",
+        "Apa beda definisi dan klasifikasi?"
+      ],
+      [
+        "Klaim dengan jalan keluar",
+        "Klaim yang dapat diuji juga menyebut bukti tandingan dan alternatif. Pertanyaan boleh tetap terbuka.",
+        "Bukti apa yang mengubah penilaian?"
+      ],
+      [
+        "Apakah label membantu membaca?",
+        "Hipotesis belum diuji: label pengamatan, tafsiran dan hipotesis mungkin meningkatkan pemahaman. Bandingkan teks setara dengan dan tanpa label; revisi jika tidak bermanfaat.",
+        "Pertanyaan apa yang mengukur pemahaman?"
+      ],
+      [
+        "Nilai mengubah pendapat",
+        "Koreksi bisa menunjukkan keberanian. Simpan teks sebelumnya dan alasan perubahan.",
+        "Bagaimana menerima bukti tandingan dengan hormat?"
+      ],
+      [
+        "Manusia bukan angka",
+        "Martabat, privasi dan konteks lebih penting daripada sensasi atau pengumpulan. Kadang lebih baik tidak menerbitkan.",
+        "Apakah dokumentasi bermanfaat bagi orang tersebut?"
+      ],
+      [
+        "Perbedaan yang dapat kita terima",
+        "Pertanyaan bersama bukan jawaban yang sama. Bandingkan dengan teliti tanpa menghapus keyakinan dan perbedaan.",
+        "Pertanyaan apa menghubungkan dua jawaban?"
+      ],
+      [
+        "Buku dengan pintu terbuka",
+        "Buku bukan teks suci. Identitas, jenis dan versi bertanggal memungkinkan kritik dan revisi.",
+        "Apa yang ingin dikoreksi dan mengapa?"
+      ],
+      [
+        "Dari pengetahuan ke dampak teruji",
+        "Pilih tindakan kecil yang aman dan kriteria terukur; periksa dampak nyata. Laporan bukan perbaikan yang selesai.",
+        "Tindakan dan kriteria apa?"
+      ],
+      [
+        "Perawatan yang menjaga pilihan",
+        "Dengarkan kebutuhan yang diungkapkan, hormati persetujuan dan privasi. Jika kurang ahli, arahkan ke bantuan yang kompeten.",
+        "Bagaimana orang bebas menerima atau menolak?"
+      ],
+      [
+        "Halaman untuk generasi berikutnya",
+        "Simpan konteks dan biarkan pertanyaan terbuka. Generasi berikutnya berhak belajar dan menulis sendiri; pesan lain menunggu penulisan dan tinjauan.",
+        "Pertanyaan apa yang dibiarkan terbuka?"
+      ]
+    ],
+    "zh": [
+      [
+        "一点光",
+        "更多信息未必有益；清晰、减少干扰更重要。可追溯的联系也需要检查，本身不是证据。",
+        "新信息如何增进理解？"
+      ],
+      [
+        "所见与所理解",
+        "把可核查的观察和解释分开记录，便于回到证据。",
+        "有哪些两种可能的解释？"
+      ],
+      [
+        "词语、符号与语境",
+        "LuxDot用词典与知识光谱组织阅读，并非证明结论。定义可以修订。",
+        "定义与分类有何不同？"
+      ],
+      [
+        "有退出路径的主张",
+        "可检验的主张也应说明反证和替代解释。未解问题可以保持开放。",
+        "哪种证据会改变判断？"
+      ],
+      [
+        "标注阅读有帮助吗？",
+        "未经检验的假设：标注观察、解释和假设可能提高理解。可比较有无标注的等效文本；若无改善就修订。",
+        "什么问题能衡量理解？"
+      ],
+      [
+        "改变观点的价值",
+        "修正可能需要勇气，应该保存旧文本和更改理由。",
+        "如何尊重地接受反证？"
+      ],
+      [
+        "人不是数字",
+        "尊严、隐私与背景比猎奇或收集数据更重要。有时不公开更合适。",
+        "记录是否服务当事人？"
+      ],
+      [
+        "可以容纳的差异",
+        "共同的问题不等于相同的答案。准确比较，不抹去信仰和差异。",
+        "什么问题联系两个不同答案？"
+      ],
+      [
+        "敞开门的书",
+        "这不是神圣经典。编号、类型和注明日期的版本允许批评与修订。",
+        "你想修正什么，为什么？"
+      ],
+      [
+        "从知识到可核查的成效",
+        "从安全的小行动和可衡量指标开始，再检查实际成效。报告不等于完成修复。",
+        "选什么行动和指标？"
+      ],
+      [
+        "保留选择权的关怀",
+        "倾听当事人表达的需求，尊重同意和隐私；超出能力时转介合格帮助。",
+        "如何让对方自由接受或拒绝？"
+      ],
+      [
+        "留给后来者的书页",
+        "保存背景，留下开放问题。下一代有权自己学习和书写；余下信息待真实撰写和审阅。",
+        "你会留下什么开放问题？"
+      ]
+    ],
+    "pt": [
+      [
+        "Um ponto de luz",
+        "Mais informação nem sempre ajuda; clareza e menos ruído importam. Uma ligação rastreável deve ser examinada, não é prova por si.",
+        "O que acrescenta informação nova à compreensão?"
+      ],
+      [
+        "O que vimos e o que entendemos",
+        "Regista a observação verificável separadamente da interpretação para voltar à evidência.",
+        "Que duas interpretações são possíveis?"
+      ],
+      [
+        "Palavra, símbolo e contexto",
+        "LuxDot usa o léxico e o espectro para organizar leitura, não provar conclusões. As definições podem ser revistas.",
+        "Qual a diferença entre definição e classificação?"
+      ],
+      [
+        "Uma afirmação com saída",
+        "Uma afirmação testável identifica contraprovas e alternativas. As perguntas podem ficar abertas.",
+        "Que evidência mudaria o teu juízo?"
+      ],
+      [
+        "A leitura com rótulos ajuda?",
+        "Hipótese não testada: distinguir observação, interpretação e hipótese por rótulos pode melhorar a compreensão. Compara textos equivalentes com e sem rótulos; revê se não houver vantagem.",
+        "Que pergunta mede a compreensão?"
+      ],
+      [
+        "O valor de mudar de opinião",
+        "Corrigir pode ser um ato de coragem. Guarda os textos anteriores e as razões da mudança.",
+        "Como acolher contraprovas com respeito?"
+      ],
+      [
+        "Uma pessoa não é um número",
+        "Dignidade, privacidade e contexto importam mais do que sensacionalismo ou acumulação. Por vezes é preferível não publicar.",
+        "A documentação serve a pessoa?"
+      ],
+      [
+        "Diferenças que podemos acolher",
+        "Ter uma pergunta comum não equivale a uma resposta comum. Compara com precisão sem apagar crenças e diferenças.",
+        "Que pergunta liga duas respostas diferentes?"
+      ],
+      [
+        "Um livro de porta aberta",
+        "Não é texto sagrado. Identificadores, tipos e versões datadas permitem crítica e revisão.",
+        "O que queres corrigir e porquê?"
+      ],
+      [
+        "Do conhecimento a um efeito verificável",
+        "Escolhe uma ação pequena e segura e um critério; avalia o efeito real. Um reporte não é reparação concluída.",
+        "Qual ação e qual critério?"
+      ],
+      [
+        "Cuidado que preserva a escolha",
+        "Escuta as necessidades expressas, respeita consentimento e privacidade. Encaminha para ajuda qualificada quando necessário.",
+        "Como garantir liberdade para aceitar ou recusar?"
+      ],
+      [
+        "A página para quem vem depois",
+        "Preserva contexto e perguntas abertas. As próximas gerações devem aprender e escrever por si; as restantes mensagens aguardam escrita e revisão.",
+        "Que pergunta deixarás em aberto?"
+      ]
+    ],
+    "sw": [
+      [
+        "Nukta ya mwanga",
+        "Habari nyingi zaidi si lazima zisaidie; uwazi na kupunguza mkanganyiko ni muhimu. Uhusiano lazima uchunguzwe, si ushahidi wenyewe.",
+        "Habari mpya inaongeza nini katika uelewa?"
+      ],
+      [
+        "Tulichokiona na tulichoelewa",
+        "Andika uchunguzi unaoweza kukaguliwa tofauti na tafsiri ili uweze kurudi kwenye ushahidi.",
+        "Ni tafsiri zipi mbili zinazowezekana?"
+      ],
+      [
+        "Neno, alama na muktadha",
+        "LuxDot hutumia kamusi na wigo wa maarifa kupanga usomaji, si kuthibitisha hitimisho. Fasili zinaweza kurekebishwa.",
+        "Fasili inatofautianaje na uainishaji?"
+      ],
+      [
+        "Dai lenye njia ya kutoka",
+        "Dai linalopimika hutaja ushahidi wa kupinga na njia nyingine. Maswali yanaweza kubaki wazi.",
+        "Ushahidi gani ungebadili hukumu yako?"
+      ],
+      [
+        "Je, lebo husaidia kusoma?",
+        "Dhana haijapimwa: lebo za uchunguzi, tafsiri na dhana huenda zikaboresha uelewa. Linganisha matini zinazolingana zenye na zisizo na lebo; rekebisha kama hakuna faida.",
+        "Swali gani linapima uelewa?"
+      ],
+      [
+        "Thamani ya kubadili maoni",
+        "Marekebisho yanaweza kuonyesha ujasiri. Hifadhi matini za awali na sababu za mabadiliko.",
+        "Unawezaje kukubali ushahidi wa kupinga kwa heshima?"
+      ],
+      [
+        "Mtu si namba",
+        "Hadhi, faragha na muktadha ni muhimu kuliko msisimko au ukusanyaji. Wakati mwingine kutochapisha ni bora.",
+        "Je, uhifadhi huu unamsaidia mtu?"
+      ],
+      [
+        "Tofauti tunazoweza kukubali",
+        "Swali la pamoja halimaanishi jibu moja. Linganisha kwa usahihi bila kufuta imani na tofauti.",
+        "Swali gani linaunganisha majibu mawili tofauti?"
+      ],
+      [
+        "Kitabu chenye mlango wazi",
+        "Si maandiko matakatifu. Vitambulisho, aina na matoleo yenye tarehe huruhusu ukosoaji na marekebisho.",
+        "Unataka kurekebisha nini, kwa nini?"
+      ],
+      [
+        "Kutoka maarifa hadi athari inayokaguliwa",
+        "Chagua hatua ndogo salama na kipimo; kagua athari halisi. Ripoti si ukarabati uliokamilika.",
+        "Hatua na kipimo gani?"
+      ],
+      [
+        "Utunzaji unaohifadhi uchaguzi",
+        "Sikiliza mahitaji yanayosemwa, heshimu ridhaa na faragha. Elekeza kwa msaada wenye utaalamu ukiuhitaji.",
+        "Mtu anawezaje kukubali au kukataa kwa uhuru?"
+      ],
+      [
+        "Ukurasa kwa vizazi vijavyo",
+        "Hifadhi muktadha na acha maswali wazi. Vizazi vijavyo vina haki ya kujifunza na kuandika; jumbe nyingine zinasubiri kuandikwa na kupitiwa.",
+        "Ni swali gani utaacha wazi?"
+      ]
+    ],
+    "ku": [
+      [
+        "Xala ronahiyê",
+        "Agahiya zêdetir her tim alîkar nîne; zelalî û kêmkirina tevliheviyê girîng e. Girêdan divê were kontrolkirin, bi xwe delîl nîne.",
+        "Agahiya nû çi li têgihiştinê zêde dike?"
+      ],
+      [
+        "Me çi dît û çi fêm kir",
+        "Çavdêriya kontrolbar ji şîroveyê cuda binivîse da ku vegerî delîlê.",
+        "Du şîroveyên gengaz kîjan in?"
+      ],
+      [
+        "Peyv, nîşan û kontekst",
+        "LuxDot ferheng û spektrumê ji bo rêxistina xwendinê bi kar tîne, ne îspata encaman. Pênase dikarin biguherin.",
+        "Pênase ji dabeşkirinê çawa cuda ye?"
+      ],
+      [
+        "Îdîayek bi rêya derketinê",
+        "Îdîaya ceribandinbar delîlên dijber û alternatîfan jî destnîşan dike. Pirs dikarin vekirî bimînin.",
+        "Kîjan delîl dê hukmê te biguherîne?"
+      ],
+      [
+        "Ma nîşankirin alîkarê xwendinê ye?",
+        "Hîpoteza neceribandî: veqetandina çavdêrî, şîrove û hîpotez bi nîşanan dibe ku fêmkirinê çêtir bike. Nivîsên wekhev bi nîşan û bê nîşan bide ber hev; heke feyde tune, biguherîne.",
+        "Kîjan pirs fêmkirinê dipîve?"
+      ],
+      [
+        "Nirxa guherandina ramanê",
+        "Rastkirin dikare wêrekî be. Nivîsên berê û sedemên guhertinê biparêze.",
+        "Tu çawa bi rêz delîla dijber dipejirînî?"
+      ],
+      [
+        "Mirov ne hejmar e",
+        "Rûmet, nepenî û kontekst ji heyecanê û berhevkirina daneyan girîngtir in. Carinan neweşandin baştir e.",
+        "Belgekirin xizmeta mirov dike?"
+      ],
+      [
+        "Cudahiyên ku em dikarin bipejirînin",
+        "Pirsa hevpar ne bersiva hevpar e. Bê rakirina bawerî û cudahiyan bi rastî bide ber hev.",
+        "Kîjan pirs du bersivên cuda girê dide?"
+      ],
+      [
+        "Pirtûk bi deriyê vekirî",
+        "Nivîsa pîroz nîne. Nasname, cure û guhertoyên bi tarîx rê didin rexne û rastkirinê.",
+        "Tu dixwazî çi rast bikî û çima?"
+      ],
+      [
+        "Ji zanînê heta bandora kontrolbar",
+        "Gaveke biçûk û ewle û pîvanekê hilbijêre, bandora rastîn kontrol bike. Rapor ne tamîra qediyayî ye.",
+        "Kîjan gav û pîvan?"
+      ],
+      [
+        "Lênêrîna ku hilbijartinê diparêze",
+        "Pêdiviyên ku tên gotin guhdar bike; rêzê bide razîbûn û nepeniyê. Gava pisporî tune, ji alîkariya pispor re bişîne.",
+        "Mirov çawa dikare bi azadî bipejirîne an red bike?"
+      ],
+      [
+        "Rûpela ji bo yên piştî me tên",
+        "Kontekstê biparêze û pirsan vekirî bihêle. Nifşên pêşerojê xwedî mafê hînbûn û nivîsandinê ne; peyamên mayî li benda nivîsandin û nirxandinê ne.",
+        "Kîjan pirsê vekirî dihêlî?"
+      ]
+    ],
+    "jv": [
+      [
+        "Titik cahya",
+        "Informasi luwih akeh ora mesthi migunani; kajelasan lan nyuda gangguan penting. Sesambungan kudu dipriksa, ora dadi bukti dhewe.",
+        "Informasi anyar nambah apa marang pangerten?"
+      ],
+      [
+        "Apa sing dideleng lan dimangerteni",
+        "Tulis pengamatan sing bisa dipriksa kapisah saka tafsiran supaya bisa bali menyang bukti.",
+        "Apa rong tafsiran sing mungkin?"
+      ],
+      [
+        "Tembung, simbol lan konteks",
+        "LuxDot nggunakake leksikon lan spektrum kanggo nata maca, dudu mbuktekake kesimpulan. Definisi bisa direvisi.",
+        "Apa bedane definisi lan klasifikasi?"
+      ],
+      [
+        "Pratelan kanthi dalan metu",
+        "Pratelan sing bisa dites uga nyebut bukti lawan lan alternatif. Pitakon bisa tetep mbukak.",
+        "Bukti apa sing ngganti panemumu?"
+      ],
+      [
+        "Apa label mbantu maca?",
+        "Hipotesis durung dites: label pengamatan, tafsiran lan hipotesis bisa uga nambah pangerten. Bandhingake teks padha nganggo lan tanpa label; revisi yen ora ana manfaat.",
+        "Pitakon apa sing ngukur pangerten?"
+      ],
+      [
+        "Wigatine ngganti panemu",
+        "Koreksi bisa nuduhake wani. Simpen teks sadurunge lan sebab owah-owahan.",
+        "Kepiye nampa bukti lawan kanthi ngajeni?"
+      ],
+      [
+        "Manungsa dudu angka",
+        "Martabat, privasi lan konteks luwih penting tinimbang sensasi utawa nglumpukake data. Kadhang luwih becik ora nerbitake.",
+        "Apa dokumentasi iki migunani kanggo wong kasebut?"
+      ],
+      [
+        "Bedane sing bisa ditampa",
+        "Pitakon bareng ora ateges wangsulan padha. Bandhingake kanthi cetha tanpa mbusak kapercayan lan bedane.",
+        "Pitakon apa sing nyambung rong wangsulan beda?"
+      ],
+      [
+        "Buku kanthi lawang mbukak",
+        "Dudu teks suci. Identitas, jinis lan edisi kanthi tanggal ngidini kritik lan revisi.",
+        "Apa sing arep dibenerake lan ngapa?"
+      ],
+      [
+        "Saka kawruh nganti pengaruh sing bisa dipriksa",
+        "Pilih tumindak cilik sing aman lan ukuran, priksa pengaruh nyata. Laporan dudu perbaikan rampung.",
+        "Tumindak lan ukuran apa?"
+      ],
+      [
+        "Perawatan sing njaga pilihan",
+        "Rungokna kabutuhan sing diandharake, ajeni idin lan privasi. Yen ora ahli, arahake menyang pitulung sing nduweni keahlian.",
+        "Kepiye wong bisa bebas nampa utawa nolak?"
+      ],
+      [
+        "Kaca kanggo sing teka sawise kita",
+        "Simpen konteks lan tinggalake pitakon mbukak. Generasi sabanjure nduweni hak sinau lan nulis dhewe; pesen liyane ngenteni ditulis lan ditinjau.",
+        "Pitakon apa sing bakal ditinggal mbukak?"
+      ]
+    ]
+  }
+}

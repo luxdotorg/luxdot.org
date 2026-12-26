@@ -1,0 +1,20 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const root=path.resolve(__dirname,'..'),read=name=>fs.readFileSync(path.join(root,name),'utf8');
+const sandbox={window:{}};vm.createContext(sandbox);for(const file of ['memory-data.js','memory-chaam-midwives.js','memory-september-2026.js','memory-douma-four.js','memory-atlas-index-v2.js'])vm.runInContext(read(file),sandbox,{filename:file});
+const db=sandbox.window.LUXDOT_MEMORY_DB,idx=sandbox.window.LuxDotMemoryIndex,langs=Object.keys(idx.labels);
+assert.equal(langs.length,18);
+assert.equal(new Set(db.nodes.map(n=>n.id)).size,db.nodes.length);
+for(const n of db.nodes){assert.ok(idx.records[n.id],'Missing curated record '+n.id);for(const lang of langs)assert.ok(idx.records[n.id].titles[lang],'Missing localized title '+n.id+' '+lang);for(const lang of ['ar','en','nl'])assert.ok(idx.records[n.id].summaries[lang]);}
+assert.equal(Object.keys(idx.records).length,db.nodes.length);
+const html=read('memory.html'),js=read('memory-atlas-v2.js'),ids=new Set([...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]));
+for(const [,k] of html.matchAll(/data-lm="([^"]+)"/g))for(const lang of langs)assert.ok(idx.labels[lang][k],lang+' missing '+k);
+for(const [,k] of js.matchAll(/\bt\('([^']+)'\)/g))for(const lang of langs)assert.ok(idx.labels[lang][k],lang+' missing '+k);
+for(const [,id] of js.matchAll(/\be\('([^']+)'\)/g))if(id!=='memoryLeafletMap')assert.ok(ids.has(id),'Missing DOM id '+id);
+assert.ok(html.includes('witness-vault.html?lang=ar&amp;mode=create'));
+assert.ok(!html.includes('memory-invite.js'));
+assert.ok(!/\b(fetch|sendBeacon|XMLHttpRequest)\s*\(/.test(js));
+assert.ok(js.includes("Math.round(n.lat*10)/10"));
+const statuses=[...new Set(db.nodes.map(n=>n.status))];assert.ok(statuses.includes('missing'));assert.ok(statuses.includes('documented-tradition'));
+assert.ok(js.includes('aria-modal="true"'));assert.ok(js.includes("ev.key==='Escape'"));
+console.log('Living Memory catalogue:',db.nodes.length,'records,',langs.length,'localized titles and UI;',db.nodes.reduce((a,n)=>a+(n.sources||[]).length,0),'listed source links.');

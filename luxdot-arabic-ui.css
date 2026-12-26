@@ -1,7 +1,7 @@
 /* LuxDot / نقطة نور — Arabic Design System v2.9.1 */
 :root{--lux-gold:#d6b45a;--lux-gold-soft:#8a6a2f;--lux-bark:#654325;--lux-olive:#778b4a;--lux-leaf:#63b779;--lux-leaf-bright:#83d29a;--lux-ink:#06100b}
-html[lang="ar"] body{font-family:"Noto Kufi Arabic",Tahoma,Arial,sans-serif;direction:rtl;text-align:right;line-height:1.95}
-html[lang="ar"] .logo,html[lang="ar"] .r-logo,html[lang="ar"] .brand-luxdot{letter-spacing:0;font-family:"Noto Kufi Arabic",Tahoma,Arial,sans-serif;font-weight:700;color:#f4f8f5}
+html[lang="ar"] body{font-family:var(--lux-kufi,"LuxDot Kufi"),Tahoma,Arial,sans-serif;direction:rtl;text-align:right;line-height:1.95}
+html[lang="ar"] .logo,html[lang="ar"] .r-logo,html[lang="ar"] .brand-luxdot{letter-spacing:0;font-family:var(--lux-kufi,"LuxDot Kufi"),Tahoma,Arial,sans-serif;font-weight:700;color:#f4f8f5}
 html[lang="ar"] .logo::after,html[lang="ar"] .r-logo::after{content:""}
 
 /* Whole cartouche = action. No inner open button */
@@ -54,7 +54,7 @@ html[lang="ar"] .logo::after,html[lang="ar"] .r-logo::after{content:""}
 .faith-forest{position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin:34px 0 56px}.faith-tradition{min-height:155px;padding:18px 18px 18px 74px!important}.faith-tradition .lux-thumb{width:42px;height:42px}.faith-tradition h3{margin:0 0 7px;font-size:17px}.faith-tradition p{margin:0;color:var(--muted);font-size:12px;line-height:1.85}
 
 /* Real map */
-#memoryLeafletMap{height:620px;border-radius:22px;overflow:hidden;background:#06100b}.leaflet-container{font-family:"Noto Kufi Arabic",Tahoma,Arial,sans-serif;background:#07100b}.leaflet-tile{filter:saturate(.45) brightness(.72) contrast(1.08)}.leaflet-control-attribution{font-size:9px!important}.lux-map-marker{width:14px;height:14px;border-radius:50%;background:#d6b45a;border:2px solid #07100b;box-shadow:0 0 0 1px rgba(214,180,90,.72),0 0 12px rgba(214,180,90,.4)}
+#memoryLeafletMap{height:620px;border-radius:22px;overflow:hidden;background:#06100b}.leaflet-container{font-family:var(--lux-kufi,"LuxDot Kufi"),Tahoma,Arial,sans-serif;background:#07100b}.leaflet-tile{filter:saturate(.45) brightness(.72) contrast(1.08)}.leaflet-control-attribution{font-size:9px!important}.lux-map-marker{width:14px;height:14px;border-radius:50%;background:#d6b45a;border:2px solid #07100b;box-shadow:0 0 0 1px rgba(214,180,90,.72),0 0 12px rgba(214,180,90,.4)}
 
 @media(max-width:720px){.lux-cartouche{padding-inline-start:70px!important}.lux-thumb{width:42px;height:42px}.human-books{grid-template-columns:repeat(2,1fr)!important}.human-book-object{width:120px;height:184px}.lux-living-tree{min-height:1080px}.lux-tree-node{width:44%;min-width:0;padding:10px 10px 10px 45px}.lux-tree-node img{width:30px;height:30px}.lux-blank-spread{height:60vh}.lux-book-close{top:72px}.faith-forest{grid-template-columns:1fr}.faith-tradition{padding-inline-start:68px!important}}
 
