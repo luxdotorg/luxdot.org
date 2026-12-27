@@ -280,6 +280,15 @@
         },
         {
           "name": [
+            "مجرة الموسيقا والصوت",
+            "Music & Sound Galaxy",
+            "Muziek- en geluidsmelkweg"
+          ],
+          "url": "music-galaxy.html",
+          "img": "assets/cartouche-art/audio.webp"
+        },
+        {
+          "name": [
             "مجرة المعرفة والقرار",
             "Knowledge & decision Galaxy",
             "Kennis- en beslissingsmelkweg"

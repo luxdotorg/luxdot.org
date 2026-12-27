@@ -15,6 +15,10 @@ def check_cards(file,n):
 check_cards('home.html',14)
 check_cards('index.html',1)
 check_cards('science-galaxy.html',22)
+check_cards('galaxies.html',8)
+check_cards('music-galaxy.html',10)
+for file in ('galaxies.html','audiovisual.html','audio-library.html','radio.html'):
+ assert 'href="music-galaxy.html"' in read(file),file
 check_cards('knowledge-laws-galaxy.html',8)
 check_cards('linguistics-galaxy.html',18)
 nav=data('data/luxdot-2-navigation.json')
