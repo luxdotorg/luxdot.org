@@ -87,15 +87,9 @@ function brokenLinkWatcher(){
  document.addEventListener('click',e=>{
    const a=e.target.closest('a[href]'); if(!a)return;
    if(a.href.startsWith('javascript:'))return;
-   // normal navigation untouched; the global troubleshooting entry is always available.
+   // normal navigation untouched; the dedicated correction page remains available.
  });
 }
-function addGlobal(){
- if(document.getElementById('luxCorrectionHub'))return;
- const a=document.createElement('a');a.id='luxCorrectionHub';a.href='corrections.html?lang='+encodeURIComponent(lang());a.className='lux-correction-hub';
- a.textContent='⚑ '+(window.LuxDotUI?.t(8)||(lang()==='ar'?'صحّح LuxDot':'Correct LuxDot'));
- document.body.appendChild(a);
-}
-function boot(){addButtons();addGlobal();brokenLinkWatcher();document.addEventListener('click',e=>{document.querySelectorAll('.lx-review-toggle[aria-expanded=true]').forEach(b=>{if(!b.closest('.lux-claim-actions').contains(e.target)){b.setAttribute('aria-expanded','false');b.nextElementSibling.hidden=true}})});document.addEventListener('keydown',e=>{if(e.key==='Escape')document.getElementById('luxChallengeModal')?.classList.remove('open')})}
+function boot(){addButtons();brokenLinkWatcher();document.addEventListener('click',e=>{document.querySelectorAll('.lx-review-toggle[aria-expanded=true]').forEach(b=>{if(!b.closest('.lux-claim-actions').contains(e.target)){b.setAttribute('aria-expanded','false');b.nextElementSibling.hidden=true}})});document.addEventListener('keydown',e=>{if(e.key==='Escape')document.getElementById('luxChallengeModal')?.classList.remove('open')})}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
 })();
