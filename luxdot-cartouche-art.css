@@ -1,0 +1,15 @@
+/* LuxDot illustrated navigation standard, applicable to static and generated cartouches. */
+html body #luxCorrectionHub,html body .lux-correction-hub,html body .lux-memory-fab{display:none!important}
+html body .lx2-grid > .lx2-card{justify-content:flex-start;padding:8px;min-height:0;order:0}
+html body .lx2-grid > .lx2-card .lx2-art,html body .lx-cartouche-art{display:block;width:100%;height:auto;aspect-ratio:3/2;border:0;border-radius:10px;overflow:hidden;background:#102018;flex:none}
+html body .lx2-grid > .lx2-card .lx2-art img,html body .lx-cartouche-art img{display:block;width:100%;height:100%;object-fit:cover}
+html body .lx2-grid > .lx2-card h2{margin:0;padding:12px 4px 5px}
+html body .lx2-grid > .lx2-card p{margin:0 0 3px}
+html body .lx-illustrated-cartouche,html body a.lux-sense-card:has(>.lx-cartouche-art){box-sizing:border-box;min-width:0;display:flex!important;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:8px;border:1px solid #6d8068!important;border-radius:10px!important;padding:8px!important;background:linear-gradient(145deg,#193a2b60,#07100d9a),url('/assets/stone/basalt.webp') center/cover!important;color:#f1ede0}
+html body .lx-illustrated-cartouche > .lx-cartouche-art,html body a.lux-sense-card > .lx-cartouche-art{margin:0 0 6px}
+html body a.lux-sense-card:has(>.lx-cartouche-art) .monkey{display:none}
+html body a.lx-system-link{display:flex;flex-direction:column;align-items:center}
+html body a.lx-system-link > img.gw-art{width:100%;aspect-ratio:3/2;height:auto;object-fit:contain;max-height:none;background:#102018;border-radius:10px}
+html body .lx2-wrap .lx2-grid{align-items:stretch}
+@media(max-width:600px){html body .lx2-grid > .lx2-card{padding:6px}html body .lx2-grid > .lx2-card h2{padding:8px 2px 3px;overflow-wrap:anywhere}}
+@media print{html body .lx-cartouche-art{display:none!important}}
