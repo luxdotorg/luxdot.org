@@ -22,7 +22,7 @@ const records=[
 ['spectrum','sls-spectrum.html','الطيف المعرفي · SLS','Knowledge Spectrum · SLS','live','طبقة التصنيف المعرفي العاملة.','The active knowledge classification layer.'],
 ['sls-system','sls-system.html','نظام الإشارات والترميز · SLS','Signal Language System','pilot','مختبر الهوية والترميز البصري.','Visual identity and encoding lab.'],
 ['academy','academy.html','أكاديمية لوكسدوت','LuxDot Academy','pilot','منهج تعليمي تجريبي.','Pilot curriculum.'],
-['book','living-book.html','الكتاب الحي','The Living Book','foundation','الرسائل التأسيسية المنشورة.','Published founding messages.'],
+['book','living-book.html','الكتاب الحي',tr('الكتاب الحي','The Living Book','Het Levende Boek'),'foundation','9 رسائل تأسيسية · قراءات موسّعة مقترحة وتطبيقات عملية · النصوص الأصلية محفوظة.',tr('9 رسائل تأسيسية · قراءات موسّعة مقترحة وتطبيقات عملية · النصوص الأصلية محفوظة.','9 founding messages · proposed expanded readings and exercises · originals preserved.','9 grondboodschappen · voorgestelde toelichtingen en oefeningen · originelen behouden.')],
 ['philosophy','philosophy-atlas.html','مجرة الفلسفة',phi(lang)[0],'reference',phi('ar')[2],phi(lang)[2]],
 ['humanity','humanity.html','الإنسان والمعنى',tr('الإنسان والمعنى','Humanity & Meaning','Mens & betekenis'),'reference','أطلس الأسئلة الإنسانية: 6 محاور، 12 دراسة، 16 مصدراً وفهرس الشخصيات.',tr('أطلس الأسئلة الإنسانية: 6 محاور، 12 دراسة، 16 مصدراً وفهرس الشخصيات.','Atlas of human questions: 6 tracks, 12 studies, 16 sources and people index.','Atlas van menselijke vragen: 6 thema’s, 12 studies, 16 bronnen en personenregister.')],
 ['ground','common-ground.html','المشتركات الإنسانية','Common Ground','pilot','أطلس تجريبي للتقاطعات الإنسانية.','Pilot atlas of human commonalities.'],
