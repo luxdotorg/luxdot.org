@@ -15,7 +15,6 @@ const filtered=(edition,list,lang,query,type,filter,read)=>list.filter(e=>{
 });
 if(typeof module==='object'&&module.exports){module.exports={norm,parseHash,cleanRead,cleanNotes,content,status,filtered};return}
 const {edition,ui,names}=window.LivingBookData,ids=edition.entries.map(e=>e.id);
-const foundationData=window.LivingBookFoundations;
 const $=id=>document.getElementById(id);
 const readKey='luxdot.livingbook.read.v2',oldKey='luxdot.livingbook.read.v1',notesKey='luxdot.livingbook.notes.v2';
 let storageOK=true;
@@ -38,35 +37,7 @@ function updateLabels(){
  $('type-filter').replaceChildren();['all','principle','method','reflection','observation','hypothesis'].forEach(k=>opt($('type-filter'),k,t[k]));
  $('status-filter').replaceChildren();['all','published','draft','read','unread'].forEach(k=>opt($('status-filter'),k,t[k]));
  $('text-lang').replaceChildren();opt($('text-lang'),'local',t.localized+' · '+names[lang]+(core.includes(lang)?'':' · '+t.summary));core.filter(l=>l!==lang).forEach(l=>opt($('text-lang'),l,names[l]));
- $('lang').value=lang;$('edition').value=archive?'0.1.0':'0.2.0';$('storage-warning').textContent=storageOK?'':t.storageError;renderFoundationPaths();
-}
-function renderFoundationPaths(){
- const root=$('foundations'),jump=$('foundation-jump');root.hidden=jump.hidden=!foundationData||archive;
- if(!foundationData||archive)return;
- const l=core.includes(lang)?lang:'en',labels=foundationData.labels[l];root.lang=l;root.dir=rtl.includes(l)?'rtl':'ltr';
- $('foundations-title').textContent=labels.title;$('foundations-intro').textContent=labels.intro;$('foundations-download').textContent=labels.download;jump.textContent=labels.jump;jump.lang=l;
- const paths=$('foundation-paths');paths.replaceChildren();
- const art=['/assets/cartouche-art/symbols.webp','/assets/cartouche-art/decision.webp','/assets/home-art/humanity.webp'];
- for(const [i,g] of edition.groups.slice(0,3).entries()){
-  const article=document.createElement('article');article.className='foundation-path';
-  const image=document.createElement('img');image.src=art[i];image.alt='';image.loading='lazy';image.width=378;image.height=250;
-  const title=document.createElement('h3');title.textContent=g[l];const desc=document.createElement('p');desc.textContent=labels.themes[i];const nav=document.createElement('div');nav.className='foundation-links';
-  for(const e of edition.entries.slice(0,9).filter(e=>e.group===g.id)){
-   const a=document.createElement('a');a.href='#'+e.id;const code=document.createElement('span');code.dir='ltr';code.textContent=e.id.slice(3);const name=document.createElement('span');name.textContent=e[l][0];a.append(code,name);
-   a.addEventListener('click',ev=>{if(ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey)return;ev.preventDefault();resetFilters();select(e.id,true);$('entry').scrollIntoView({block:'start'});});nav.append(a);
-  }
-  article.append(image,title,desc,nav);paths.append(article);
- }
-}
-function renderFoundationCommentary(e,l){
- const box=$('foundation-commentary'),data=!archive&&foundationData?.entries?.[e?.id];
- box.hidden=!data;if(!data)return;
- const actual=core.includes(l)?l:'en',label=foundationData.labels[actual],parts=data[actual];
- box.lang=actual;box.dir=rtl.includes(actual)?'rtl':'ltr';
- $('foundation-commentary-status').textContent=label.status+(l!==actual?' · '+label.fallback:'');
- $('foundation-commentary-title').textContent=label.commentary+' — '+parts[0];
- const body=$('foundation-commentary-body');body.replaceChildren();for(const line of parts.slice(1,-1)){const p=document.createElement('p');p.textContent=line;body.append(p)}
- $('foundation-practice-title').textContent=label.practice;$('foundation-practice-body').textContent=parts.at(-1);
+ $('lang').value=lang;$('edition').value=archive?'0.1.0':'0.2.0';$('storage-warning').textContent=storageOK?'':t.storageError;
 }
 function list(){return archive?edition.entries.slice(0,9):edition.entries}
 function renderIndex(){
@@ -97,7 +68,7 @@ function renderEntry(){
  $('entry-title').textContent=parts[0];$('entry-language').textContent=(isFull?t.full:t.summary)+' · '+names[l];
  for(const id of ['entry-title','body-copy','question']){$(id).lang=l;$(id).dir=rtl.includes(l)?'rtl':'ltr'}
  const body=$('body-copy');body.replaceChildren();parts.slice(1,-1).forEach(v=>{const p=document.createElement('p');p.textContent=v;body.append(p)});
- $('question').textContent=parts.at(-1);renderFoundationCommentary(e,l);
+ $('question').textContent=parts.at(-1);
  $('mark').textContent=state.read.includes(e.id)?t.unmark:t.mark;$('mark').setAttribute('aria-pressed',String(state.read.includes(e.id)));
  $('correct').href=localizedURL('/corrections.html');
  $('sources').replaceChildren();for(const key of e.refs){const ref=edition.sources[key],a=document.createElement('a');a.href=localizedURL('/'+ref.href);a.textContent=ref[lang]||ref.en;$('sources').append(a)}
@@ -125,7 +96,7 @@ Object.entries(names).forEach(([l,name])=>opt($('lang'),l,name));
 updateLabels();refresh();
 if(location.hash.endsWith('-versions'))$('versions').scrollIntoView();
 $('lang').addEventListener('change',()=>{lang=$('lang').value;textLang=lang;try{localStorage.setItem('luxdot_lang',lang)}catch{}updateLabels();refresh();changeURL()});
-$('edition').addEventListener('change',()=>{archive=$('edition').value==='0.1.0';renderFoundationPaths();resetFilters();changeURL()});
+$('edition').addEventListener('change',()=>{archive=$('edition').value==='0.1.0';resetFilters();changeURL()});
 $('text-lang').addEventListener('change',()=>{textLang=$('text-lang').value==='local'?lang:$('text-lang').value;renderEntry()});
 for(const id of ['search','type-filter','status-filter'])$(id).addEventListener(id==='search'?'input':'change',refresh);
 $('reset-filter').addEventListener('click',resetFilters);
