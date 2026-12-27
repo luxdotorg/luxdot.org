@@ -1,0 +1,390 @@
+{
+  "version": 1,
+  "originalExamples": [
+    {
+      "id": "oud",
+      "file": "assets/music-galaxy/oud.mp3",
+      "provenance": "Original generated educational audio; not a recording of any named artist."
+    },
+    {
+      "id": "piano",
+      "file": "assets/music-galaxy/piano.mp3",
+      "provenance": "Original generated educational audio; not a recording of any named artist."
+    },
+    {
+      "id": "violin",
+      "file": "assets/music-galaxy/violin.mp3",
+      "provenance": "Original generated educational audio; not a recording of any named artist."
+    },
+    {
+      "id": "ney",
+      "file": "assets/music-galaxy/ney.mp3",
+      "provenance": "Original generated educational audio; not a recording of any named artist."
+    },
+    {
+      "id": "baroque",
+      "file": "assets/music-galaxy/baroque.mp3",
+      "provenance": "Original generated educational audio; not a recording of any named artist."
+    },
+    {
+      "id": "romantic",
+      "file": "assets/music-galaxy/romantic.mp3",
+      "provenance": "Original generated educational audio; not a recording of any named artist."
+    },
+    {
+      "id": "jazz",
+      "file": "assets/music-galaxy/jazz.mp3",
+      "provenance": "Original generated educational audio; not a recording of any named artist."
+    },
+    {
+      "id": "maqam",
+      "file": "assets/music-galaxy/maqam.mp3",
+      "provenance": "Original generated educational audio; not a recording of any named artist."
+    }
+  ],
+  "historicalScores": [
+    {
+      "id": "bach-bwv846",
+      "file": "assets/music-galaxy/bach-bwv846.mp3",
+      "source": "https://imslp.org/wiki/Prelude_and_Fugue_in_C_major,_BWV_846_(Bach,_Johann_Sebastian)",
+      "edition": "Bach-Gesellschaft Ausgabe, Band 14, ed. Franz Kroll, Breitkopf und Härtel, 1866.",
+      "provenance": "Simplified digital rendition from public-domain score; no external recording reproduced."
+    },
+    {
+      "id": "mozart-k265",
+      "file": "assets/music-galaxy/mozart-k265.mp3",
+      "source": "https://imslp.org/wiki/Ah%21_vous_diraije%2C_Maman_%28Mozart%2C_Wolfgang_Amadeus%29",
+      "edition": "Mozarts Werke, Serie XXI, No. 6, Breitkopf & Härtel, 1878, plate W.A.M. 265.",
+      "provenance": "Simplified digital rendition from public-domain score; no external recording reproduced."
+    },
+    {
+      "id": "beethoven-op125",
+      "file": "assets/music-galaxy/beethoven-op125.mp3",
+      "source": "https://imslp.org/wiki/Symphony_No.9,_Op.125_(Beethoven,_Ludwig_van)",
+      "edition": "Mainz: Schott, first edition, 1826, plate 2322.",
+      "provenance": "Simplified digital rendition from public-domain score; no external recording reproduced."
+    }
+  ],
+  "entries": [
+    {
+      "category": "instruments",
+      "id": "oud",
+      "name": [
+        "العود",
+        "Oud",
+        "Oed"
+      ],
+      "clip": "oud"
+    },
+    {
+      "category": "instruments",
+      "id": "piano",
+      "name": [
+        "البيانو",
+        "Piano",
+        "Piano"
+      ],
+      "clip": "piano"
+    },
+    {
+      "category": "instruments",
+      "id": "violin",
+      "name": [
+        "الكمان",
+        "Violin",
+        "Viool"
+      ],
+      "clip": "violin"
+    },
+    {
+      "category": "instruments",
+      "id": "ney",
+      "name": [
+        "الناي",
+        "Ney flute",
+        "Neyfluit"
+      ],
+      "clip": "ney"
+    },
+    {
+      "category": "instruments",
+      "id": "qanun",
+      "name": [
+        "القانون",
+        "Qanun",
+        "Qanun"
+      ],
+      "clip": null
+    },
+    {
+      "category": "instruments",
+      "id": "harp",
+      "name": [
+        "القيثارة",
+        "Harp",
+        "Harp"
+      ],
+      "clip": null
+    },
+    {
+      "category": "instruments",
+      "id": "cello",
+      "name": [
+        "التشيلو",
+        "Cello",
+        "Cello"
+      ],
+      "clip": null
+    },
+    {
+      "category": "instruments",
+      "id": "riqq",
+      "name": [
+        "الرق",
+        "Riqq",
+        "Riqq"
+      ],
+      "clip": "maqam"
+    },
+    {
+      "category": "instruments",
+      "id": "drums",
+      "name": [
+        "الطبول",
+        "Drums",
+        "Drums"
+      ],
+      "clip": null
+    },
+    {
+      "category": "musicians",
+      "id": "bach",
+      "name": [
+        "يوهان سباستيان باخ",
+        "Johann Sebastian Bach",
+        "Johann Sebastian Bach"
+      ],
+      "clip": "bach-bwv846"
+    },
+    {
+      "category": "musicians",
+      "id": "mozart",
+      "name": [
+        "فولفغانغ أماديوس موزارت",
+        "Wolfgang Amadeus Mozart",
+        "Wolfgang Amadeus Mozart"
+      ],
+      "clip": "mozart-k265"
+    },
+    {
+      "category": "musicians",
+      "id": "beethoven",
+      "name": [
+        "لودفيغ فان بيتهوفن",
+        "Ludwig van Beethoven",
+        "Ludwig van Beethoven"
+      ],
+      "clip": "beethoven-op125"
+    },
+    {
+      "category": "musicians",
+      "id": "chopin",
+      "name": [
+        "فريدريك شوبان",
+        "Frédéric Chopin",
+        "Frédéric Chopin"
+      ],
+      "clip": null
+    },
+    {
+      "category": "musicians",
+      "id": "debussy",
+      "name": [
+        "كلود ديبوسي",
+        "Claude Debussy",
+        "Claude Debussy"
+      ],
+      "clip": null
+    },
+    {
+      "category": "musicians",
+      "id": "umm-kulthum",
+      "name": [
+        "أم كلثوم",
+        "Umm Kulthum",
+        "Umm Kulthum"
+      ],
+      "clip": null
+    },
+    {
+      "category": "musicians",
+      "id": "abdel-wahab",
+      "name": [
+        "محمد عبد الوهاب",
+        "Mohammed Abdel Wahab",
+        "Mohammed Abdel Wahab"
+      ],
+      "clip": null
+    },
+    {
+      "category": "musicians",
+      "id": "fairuz",
+      "name": [
+        "فيروز والأخوان رحباني",
+        "Fairuz & Rahbani Brothers",
+        "Fairuz en de gebroeders Rahbani"
+      ],
+      "clip": null
+    },
+    {
+      "category": "musicians",
+      "id": "omar-khairat",
+      "name": [
+        "عمر خيرت",
+        "Omar Khairat",
+        "Omar Khairat"
+      ],
+      "clip": null
+    },
+    {
+      "category": "schools",
+      "id": "baroque",
+      "name": [
+        "الباروك",
+        "Baroque",
+        "Barok"
+      ],
+      "clip": "baroque"
+    },
+    {
+      "category": "schools",
+      "id": "classical",
+      "name": [
+        "الكلاسيكية",
+        "Classical era",
+        "Classicisme"
+      ],
+      "clip": "mozart-k265"
+    },
+    {
+      "category": "schools",
+      "id": "romantic",
+      "name": [
+        "الرومانسية",
+        "Romanticism",
+        "Romantiek"
+      ],
+      "clip": "romantic"
+    },
+    {
+      "category": "schools",
+      "id": "arab-maqam",
+      "name": [
+        "المدرسة المقامية العربية",
+        "Arabic maqam tradition",
+        "Arabische maqamtraditie"
+      ],
+      "clip": "maqam"
+    },
+    {
+      "category": "schools",
+      "id": "ottoman",
+      "name": [
+        "المدرسة العثمانية والتركية",
+        "Ottoman and Turkish tradition",
+        "Ottomaanse en Turkse traditie"
+      ],
+      "clip": null
+    },
+    {
+      "category": "schools",
+      "id": "persian",
+      "name": [
+        "الموسيقا الفارسية التقليدية",
+        "Persian classical tradition",
+        "Perzische klassieke traditie"
+      ],
+      "clip": null
+    },
+    {
+      "category": "genres",
+      "id": "jazz",
+      "name": [
+        "الجاز",
+        "Jazz",
+        "Jazz"
+      ],
+      "clip": "jazz"
+    },
+    {
+      "category": "genres",
+      "id": "symphony",
+      "name": [
+        "السمفونية",
+        "Symphony",
+        "Symfonie"
+      ],
+      "clip": "beethoven-op125"
+    },
+    {
+      "category": "genres",
+      "id": "taqsim",
+      "name": [
+        "التقاسيم الموسيقية",
+        "Taqsim improvisation",
+        "Taqsim-improvisatie"
+      ],
+      "clip": "maqam"
+    },
+    {
+      "category": "genres",
+      "id": "chamber",
+      "name": [
+        "موسيقا الحجرة",
+        "Chamber music",
+        "Kamermuziek"
+      ],
+      "clip": "baroque"
+    },
+    {
+      "category": "genres",
+      "id": "blues",
+      "name": [
+        "البلوز",
+        "Blues",
+        "Blues"
+      ],
+      "clip": null
+    },
+    {
+      "category": "genres",
+      "id": "film",
+      "name": [
+        "الموسيقا التصويرية",
+        "Film music",
+        "Filmmuziek"
+      ],
+      "clip": null
+    },
+    {
+      "category": "genres",
+      "id": "electronic",
+      "name": [
+        "الموسيقا الإلكترونية",
+        "Electronic music",
+        "Elektronische muziek"
+      ],
+      "clip": null
+    },
+    {
+      "category": "genres",
+      "id": "folk",
+      "name": [
+        "الموسيقا الشعبية والتراثية",
+        "Folk & traditional music",
+        "Volks- en traditionele muziek"
+      ],
+      "clip": null
+    }
+  ]
+}
