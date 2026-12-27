@@ -2554,6 +2554,19 @@
       "legacyCluster": "",
       "lki": "XC00",
       "aliasOf": ""
+    },
+    {
+      "id": "universal-saviour.html",
+      "primary": "prophecy",
+      "secondary": [
+        "religion",
+        "symbol",
+        "human",
+        "civilization"
+      ],
+      "legacyCluster": "",
+      "lki": "DS30",
+      "aliasOf": ""
     }
   ]
 }

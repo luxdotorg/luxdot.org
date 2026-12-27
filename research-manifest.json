@@ -315,7 +315,7 @@
     "confidence": "not-assigned",
     "external_sources": 0,
     "source_class_suggestions": {},
-    "internal_connections": 9,
+    "internal_connections": 10,
     "related": [
       {
         "id": "research.html",
@@ -352,6 +352,11 @@
       {
         "id": "shaam-breda-comparative-study.html",
         "title": "الشام وشام وبريدا — الدراسة المقارنة · Bilad al-Sham, Chaam & Breda — Comparative Study",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "universal-saviour.html",
+        "title": "US01 — المخلّص الواحد — تعدد الأسماء ووحدة الشخصية · One Saviour — Many Names, One Identity?",
         "relationship": "thematic-or-methodological"
       }
     ],
@@ -482,7 +487,7 @@
     "confidence": "not-assigned",
     "external_sources": 0,
     "source_class_suggestions": {},
-    "internal_connections": 14,
+    "internal_connections": 15,
     "related": [
       {
         "id": "home.html",
@@ -515,6 +520,11 @@
       {
         "id": "abulafia-comparative-lab.html",
         "title": "أبو العافية: تركيب الحروف والجيماتريا والتجربة النبوية · LuxDot"
+      },
+      {
+        "id": "universal-saviour.html",
+        "title": "US01 — المخلّص الواحد — تعدد الأسماء ووحدة الشخصية · One Saviour — Many Names, One Identity?",
+        "relationship": "thematic-or-methodological"
       }
     ],
     "lki": "DS09"
@@ -2049,7 +2059,7 @@
     "confidence": "not-assigned",
     "external_sources": 0,
     "source_class_suggestions": {},
-    "internal_connections": 11,
+    "internal_connections": 12,
     "related": [
       {
         "id": "home.html",
@@ -2096,6 +2106,11 @@
       {
         "id": "shaam-breda-comparative-study.html",
         "title": "الشام وشام وبريدا — الدراسة المقارنة · Bilad al-Sham, Chaam & Breda — Comparative Study",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "universal-saviour.html",
+        "title": "US01 — المخلّص الواحد — تعدد الأسماء ووحدة الشخصية · One Saviour — Many Names, One Identity?",
         "relationship": "thematic-or-methodological"
       }
     ],
@@ -3339,9 +3354,15 @@
       {
         "id": "science-galaxy.html",
         "title": "مجرة العلوم"
+      },
+      {
+        "id": "universal-saviour.html",
+        "title": "US01 — المخلّص الواحد — تعدد الأسماء ووحدة الشخصية · One Saviour — Many Names, One Identity?",
+        "relationship": "thematic-or-methodological"
       }
     ],
-    "lki": "LL00"
+    "lki": "LL00",
+    "internal_connections": 2
   },
   "human-writing-geometry-atlas.html": {
     "id": "human-writing-geometry-atlas.html",
@@ -15235,7 +15256,7 @@
     "source_class_suggestions": {
       "reference leads": 5
     },
-    "internal_connections": 22,
+    "internal_connections": 23,
     "related": [
       {
         "id": "phi-01.html",
@@ -15345,6 +15366,11 @@
       {
         "id": "media-observatory.html",
         "title": "مرصد لوكسدوت الإعلامي والمعرفي · LuxDot Media Observatory",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "universal-saviour.html",
+        "title": "US01 — المخلّص الواحد — تعدد الأسماء ووحدة الشخصية · One Saviour — Many Names, One Identity?",
         "relationship": "thematic-or-methodological"
       }
     ],
@@ -17821,6 +17847,131 @@
         }
       ],
       "full": "christianity-atlas.html"
+    }
+  },
+  "universal-saviour.html": {
+    "id": "universal-saviour.html",
+    "title": "US01 — المخلّص الواحد — تعدد الأسماء ووحدة الشخصية · One Saviour — Many Names, One Identity?",
+    "standard": "LuxDot Research Standard v0.2 PREVIEW",
+    "review_status": "expanded-foundational-source-review",
+    "confidence": "E",
+    "external_sources": 36,
+    "source_class_suggestions": {
+      "A": 13,
+      "B": 14,
+      "C": 4,
+      "D": 3,
+      "E": 2
+    },
+    "internal_connections": 9,
+    "related": [
+      {
+        "id": "savior-atlas.html",
+        "title": "أطلس المخلّص العالمي · Global Saviour Atlas",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "messianic-method-comparison.html",
+        "title": "مصفوفة المخلّص · Comparative messianic matrix",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "philosophy-atlas.html",
+        "title": "أطلس الفلسفة · Philosophy Atlas",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "linguistics-galaxy.html",
+        "title": "علم اللسانيات · Linguistics",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "prophetic-traditions-atlas.html",
+        "title": "أطلس التقاليد النبوية · Prophetic Traditions Atlas",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "messianic-names-numbers-atlas.html",
+        "title": "أطلس أسماء المخلّص والأعداد · Messianic Names and Numbers Atlas",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "sls-spectrum.html",
+        "title": "طيف المعرفة — DS30 · Knowledge Spectrum — DS30",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "luxdot-hypotheses.html",
+        "title": "فرضيات لوكسدوت · LuxDot hypotheses",
+        "relationship": "thematic-or-methodological"
+      },
+      {
+        "id": "research.html",
+        "title": "الأبحاث الحية · Living research",
+        "relationship": "research-index"
+      }
+    ],
+    "lki": "DS30",
+    "research_code": "US01",
+    "epistemic_scope": "Open comparative hypothesis, literal identity unproven; sources document traditions, not prophetic fulfilment. No personal identification. Some records are research leads.",
+    "preview": {
+      "status": "expanded-reading",
+      "titles": [
+        "المخلّص الواحد — تعدد الأسماء ووحدة الشخصية",
+        "One Saviour — Many Names, One Identity?",
+        "Eén verlosser — vele namen, één identiteit?"
+      ],
+      "sections": [
+        {
+          "title": [
+            "السؤال المركزي",
+            "Central question",
+            "Centrale vraag"
+          ],
+          "text": [
+            "هل تشير تقاليد الخلاص المتعددة إلى شخص واحد، أم تتقاطع في وظائف وأفكار مستقلة؟ نبدأ بالتصورات كما يفهمها أصحابها. لا نقرر مقدماً أن جميع الأديان تتوقع مخلّصاً فردياً، ولا نفترض شخصاً بعينه. نقارن الأسماء، والهوية، والتوقيت، والجغرافيا، والنسب، وطبيعة الخلاص، ثم نختبر التوافق على مستوى النصوص لا على مستوى الانطباع.",
+            "Do traditions point to one person or converge in independently meaningful roles? Begin with the traditions on their own terms, without assuming all religions expect an individual or identifying any person. Compare identity, time, place, genealogy and salvation; then test textual compatibility rather than impressions.",
+            "Verwijzen tradities naar één persoon of delen ze functies die onafhankelijk betekenis hebben? Begin bij de tradities zelf, zonder te veronderstellen dat alle religies één individu verwachten. Vergelijk identiteit, tijd, plaats, afstamming en verlossing op tekstniveau."
+          ]
+        },
+        {
+          "title": [
+            "ما الذي يتشابه؟",
+            "What converges?",
+            "Wat komt overeen?"
+          ],
+          "text": [
+            "يمكن فصل ثلاثة نماذج رئيسية: المعلم الروحي (الفارقليط، مايتريا)؛ الحاكم العادل (المهدي، المشيح، راتو عادل)؛ المجدّد الكوني (سوشيانت، كالكي). وقد تجمع بعض التقاليد أكثر من نموذج. هذه التشابهات مهمة فكرياً، لكنها عامة وقد تنشأ من حاجات بشرية مشتركة للعدل والهداية والأمان.",
+            "Three recurring models are spiritual guidance (Paraclete, Maitreya), just rulership (Mahdi, Messiah, Ratu Adil) and cosmic renewal (Saoshyant, Kalki). Some traditions combine models. These similarities matter but may reflect shared needs for justice, guidance and security.",
+            "Drie terugkerende modellen: geestelijke leiding (Parakleet, Maitreya), rechtvaardig bestuur (Mahdi, Messias, Ratu Adil) en kosmische vernieuwing (Saosjant, Kalki). Sommige combineren modellen. Zulke gelijkenissen kunnen uit gedeelde menselijke behoeften ontstaan."
+          ]
+        },
+        {
+          "title": [
+            "ما الذي يختلف؟",
+            "What differs?",
+            "Wat verschilt?"
+          ],
+          "text": [
+            "النصوص لا تستخدم «الخلاص» بمعنى واحد: ففي يوحنا الفارقليط روح القدس؛ في أعمال الرسل العائد هو يسوع نفسه؛ لدى الإمامية المهدي الإمام الثاني عشر؛ في اليهودية التقليدية مشيح داوودي؛ لدى مايتريا الاستنارة وتعليم الدارما؛ وفي الزرادشتية التجديد والقيامة. وقد يصف النص شخصيتين منفصلتين كما في مايتريا والملك سانكا، أو أكثر من مخلّص كما في التقليد الزرادشتي. لذلك لا تساوي وحدة الوظيفة وحدة الشخصية.",
+            "Salvation has different meanings: John identifies the Advocate as the Holy Spirit; Acts identifies returning Jesus; Twelver belief names the hidden Imam; rabbinic tradition expects a Davidic Messiah; Maitreya teaches the Dharma; the Zoroastrian saviour brings renewal and resurrection. Some traditions expressly distinguish multiple figures, such as Metteyya and King Saṅkha.",
+            "Verlossing heeft verschillende betekenissen: Johannes noemt de Geest, Handelingen de terugkerende Jezus, het twaalver-sjiisme de verborgen imam, rabbijnse traditie een Davidische Messias, Maitreya onderwijst dharma en Saosjant vernieuwt de schepping. Sommige teksten onderscheiden meerdere figuren, zoals Metteyya en koning Saṅkha."
+          ]
+        },
+        {
+          "title": [
+            "النتيجة الحالية",
+            "Current conclusion",
+            "Huidige conclusie"
+          ],
+          "text": [
+            "المادة تدعم وجود تشابهات وظيفية ونماذج ثقافية متكررة، وتتيح بحث انتقال الأفكار. أما فرضية الشخص الواحد حرفياً فغير مثبتة وتواجه تعارضات نصية وعقدية حقيقية. إعادة تأويل تلك التعارضات ممكنة في فلسفة دينية محددة، لكنها تحتاج إعلان مقدماتها ولا تصبح دليلاً تاريخياً بذلك. لا تستخدم الدراسة أسماء أو أعداداً أو مصادفات أو سِيَراً معاصرة لتعيين مخلّص.",
+            "The material supports recurring roles and cultural patterns and warrants studying transmission. Literal identity remains unproven and faces genuine textual and doctrinal conflicts. A theological reinterpretation can be explored but must state its assumptions; it is not historical proof. Names, numbers, coincidences or modern biographies cannot identify a saviour.",
+            "Het materiaal ondersteunt terugkerende rollen en culturele patronen en onderzoek naar overdracht. Letterlijke identiteit is onbewezen en botst met tekstuele en leerstellige verschillen. Theologische herinterpretatie vereist expliciete aannames; het is geen historisch bewijs. Namen, getallen, toevalligheden of moderne biografieën identificeren geen verlosser."
+          ]
+        }
+      ],
+      "full": "universal-saviour.html"
     }
   }
 }
