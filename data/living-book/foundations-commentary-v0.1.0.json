@@ -1,0 +1,235 @@
+{
+  "version": "0.1.0",
+  "date": "2026-12-27",
+  "basedOn": "0.2.0",
+  "status": "editorial-draft",
+  "entries": {
+    "lb-001": {
+      "ar": [
+        "ميزان الوضوح",
+        "النور هنا استعارة للمعرفة التي يمكن تتبعها ومراجعتها، وليس وصفاً لقوة خفية. الضجيج ليس كل اختلاف أو سؤال مزعج؛ قد يكون الاعتراض هو الإشارة الأهم. الضجيج هو ما يستنزف الانتباه دون أن يساعدنا على التمييز بين الممكن والمثبت، أو بين المهم والعابر.",
+        "المبدأ الأول في لوكسدوت يطلب من كل إضافة أن تزيد الإشارة أو تقلل الضجيج. لهذا لا نقيس جودة البحث بعدد صفحاته، بل بوضوح سؤاله، ومتانة مصادره، وقدرته على الاعتراف بما لا نعرفه. قد تختصر فقرة واحدة عشر صفحات، وقد تستدعي كلمة واحدة بحثاً كاملاً. الاختصار ليس حذفاً للاختلاف؛ إنه ترتيب المعنى بحيث يستطيع القارئ أن يمتحنه.",
+        "خذ خبراً متداولاً، واكتب السؤال المركزي، والمعلومة القابلة للتحقق، والمصدر، وما لا تعرفه. احذف الزوائد فقط بعد أن تتأكد أنها لا تحمل سياقاً ضرورياً."
+      ],
+      "en": [
+        "A measure of clarity",
+        "Light is a metaphor for knowledge we can trace and review, not a hidden force. Noise is not every disagreement or uncomfortable question; an objection may be the most important signal. Noise consumes attention without helping us distinguish the possible from the established, or the important from the passing.",
+        "LuxDot's first principle asks every addition to increase the signal or reduce noise. The quality of inquiry is measured not by page count but by a clear question, sound sources and acknowledgment of uncertainty. One paragraph may clarify ten pages; one word may require a whole study. Brevity must preserve meaningful differences.",
+        "Choose a circulating news item. Write down its central question, verifiable information, source and unknowns. Remove only material that carries no necessary context."
+      ],
+      "nl": [
+        "Een maat voor helderheid",
+        "Licht is een metafoor voor kennis die we kunnen herleiden en toetsen, geen verborgen kracht. Ruis is niet elk meningsverschil of elke ongemakkelijke vraag; een bezwaar kan juist het belangrijkste signaal zijn. Ruis verbruikt aandacht zonder ons te helpen het mogelijke van het aangetoonde te onderscheiden.",
+        "LuxDots eerste beginsel vraagt dat elke toevoeging het signaal versterkt of ruis vermindert. Onderzoek beoordelen we niet op paginatal, maar op een heldere vraag, betrouwbare bronnen en erkenning van onzekerheid. Eén alinea kan tien pagina's verhelderen; één woord kan een volledige studie vergen. Beknoptheid mag verschillen niet uitwissen.",
+        "Kies een nieuwsbericht. Noteer de kernvraag, verifieerbare informatie, bron en onbekenden. Verwijder alleen wat geen noodzakelijke context draagt."
+      ]
+    },
+    "lb-002": {
+      "ar": [
+        "بين الشهادة والتأويل",
+        "نعيش الحدث مرة، ثم نستعيده بالذاكرة ونمنحه معنى. ما نكتبه عن الحدث يجمع أحياناً هذه المستويات الثلاثة من دون قصد. الفصل بينها لا ينكر صدق التجربة أو قيمتها، بل يمنح القارئ القدرة على فهم ما وقع وما استنتجناه منه.",
+        "قد يلحظ باحث تشابهاً بين اسمين أو رمزين أو تاريخين. يسجل التشابه أولاً كما يظهر في المصدر، ثم يسأل عن احتمالات المصادفة، والتأثير التاريخي، واختلاف السياق. لا يكفي أن تبدو القصة متماسكة لتكون صحيحة؛ ولا يكفي ألا نجد تفسيراً آخر لكي يصبح تفسيرنا مثبتاً. هذه المسافة الصغيرة بين الملاحظة والحكم هي إحدى أدوات الحرية الفكرية.",
+        "أنشئ ثلاثة أعمدة: ما أستطيع وصفه؛ ما أظنه يعنيه؛ وما يمكن أن يميز بين التفسيرات. استخدم حدثاً عادياً أو وثيقة عامة، ولا تضع معلومات خاصة بالآخرين."
+      ],
+      "en": [
+        "Between testimony and interpretation",
+        "We experience an event, recall it, and give it meaning. Writing often mixes these levels unintentionally. Separating them does not deny the sincerity or value of experience; it lets readers see what happened and what was inferred.",
+        "A researcher may notice similarities between two names, symbols or dates. Record the similarity as it appears in the source, then consider chance, historical influence and different contexts. A coherent story is not necessarily true, and lack of an alternative does not establish our interpretation. The small space between observation and judgment is a tool of intellectual freedom.",
+        "Make three columns: what I can describe; what I think it means; what could distinguish the interpretations. Use an ordinary event or public document, without anyone's private information."
+      ],
+      "nl": [
+        "Tussen getuigenis en interpretatie",
+        "We beleven een gebeurtenis, herinneren haar en geven haar betekenis. In ons verslag lopen die niveaus vaak onbedoeld door elkaar. Scheiding ontkent de oprechtheid of waarde van de ervaring niet; zij maakt zichtbaar wat gebeurde en wat we afleidden.",
+        "Een onderzoeker kan overeenkomsten tussen namen, symbolen of data zien. Noteer die eerst zoals ze in de bron staan, en onderzoek toeval, historische invloed en contextverschillen. Een samenhangend verhaal is niet vanzelf waar; het ontbreken van een alternatief bewijst onze uitleg evenmin. De ruimte tussen waarneming en oordeel beschermt onze denkruimte.",
+        "Maak drie kolommen: wat ik kan beschrijven; wat het volgens mij betekent; wat tussen verklaringen onderscheid kan maken. Gebruik een gewone gebeurtenis of openbaar document, zonder privégegevens."
+      ]
+    },
+    "lb-003": {
+      "ar": [
+        "اللغة خريطة لا أرض",
+        "الرمز يضغط المعنى لكي نستطيع حمله ونقله، لكنه لا يحمل كل السياق الذي نشأ فيه. الكلمة الواحدة قد تكون لها معان مختلفة في العلوم واللاهوت والحياة اليومية. لذلك نبدأ بالتعريف ونبين حدود استعماله، ولا ننتقل من تشابه اللفظ إلى وحدة الحقيقة من دون حجة مستقلة.",
+        "في نظام الطيف المعرفي تبيّن ألوان المجالات أين يقع الموضوع، بينما ينبغي أن يبيّن وصف حالته المعرفية ما إذا كان ملاحظة أو فرضية أو تأملاً. فلا يجوز أن يتحول انتماء بحثٍ إلى المجال العلمي إلى شهادة بصحة نتيجته. التصنيف يساعد على العثور على المادة، والمصدر والدليل هما ما يساعدان على تقييمها.",
+        "اختر كلمة من المعجم، مثل الإشارة أو المعرفة. اكتب معناها في سياقين، ثم حدد ما الذي يبقى مشتركاً وما الذي يتغير. اربطها بالمجال دون أن تمنح التصنيف سلطة الإثبات."
+      ],
+      "en": [
+        "Language is a map, not the terrain",
+        "A symbol compresses meaning so we can carry and communicate it, but it cannot contain its entire original context. One word may mean different things in science, theology and daily life. Start by defining its use and limits; verbal resemblance is not proof of an identical reality.",
+        "In the Knowledge Spectrum, domain colors indicate a topic's field, while its epistemic status should distinguish observation, hypothesis and reflection. A research item being grouped under science does not certify its conclusion. Classification helps retrieval; sources and evidence support evaluation.",
+        "Choose a lexicon term such as signal or knowledge. Describe it in two contexts, identify what remains shared and what changes, then classify it without treating classification as proof."
+      ],
+      "nl": [
+        "Taal is een kaart, niet het landschap",
+        "Een symbool vat betekenis samen zodat we haar kunnen overdragen, maar bevat niet alle oorspronkelijke context. Eén woord kan in wetenschap, theologie en het dagelijks leven iets anders betekenen. Begin met definitie en grenzen; woordgelijkenis bewijst geen gelijke werkelijkheid.",
+        "In het Kennisspectrum geven kleuren het vakgebied aan en behoort de kennisstatus waarneming, hypothese en reflectie te onderscheiden. Indeling bij wetenschap verklaart een conclusie niet waar. Classificatie helpt vinden; bronnen en bewijs helpen beoordelen.",
+        "Kies een begrip zoals signaal of kennis. Beschrijf het in twee contexten, noteer overeenkomsten en verschillen en classificeer het zonder de indeling als bewijs te behandelen."
+      ]
+    },
+    "lb-004": {
+      "ar": [
+        "الفرضية التي تقبل الامتحان",
+        "ليس من الإنصاف تجاه الفكرة أن نبني حولها سوراً لا يستطيع أي دليل اختراقه. الادعاء الذي يفسر كل نتيجة ممكنة بعد ظهورها لا يخاطر بالفشل، لكنه لا يمنحنا وسيلة قوية للتمييز بينه وبين المصادفة. قبل البحث ينبغي أن نحدد ما نتوقع رؤيته إذا صح، وما الذي يجعلنا نخفض ثقتنا به.",
+        "ليست كل الأسئلة من النوع التجريبي نفسه. السؤال التاريخي قد يعتمد على وثيقة مؤرخة، والسؤال الأخلاقي على الحجة والقيم المتعارضة، والسؤال العلمي على تجربة أو رصد مناسب. نختار معياراً يناسب نوع الادعاء، ونوثق النتائج المخالفة بالقدر نفسه الذي نوثق به المؤيدة. المجهول نتيجة مشروعة حين لا يكفي الدليل.",
+        "اكتب فرضية محددة، والنتيجة التي تتوقعها، ونتيجة بديلة ستغير تقييمك. عيّن مصادر أو طريقة اختبار مسبقاً ولا تبدّل المعيار بعد رؤية النتائج."
+      ],
+      "en": [
+        "A hypothesis that accepts a test",
+        "It is unfair to a question to build a wall around it that no evidence can penetrate. A claim that explains every possible result after it occurs risks no failure, but offers little way to distinguish itself from chance. Before inquiry, specify what would be expected if true and what would lower confidence.",
+        "Not all questions are empirical in the same way. History may depend on dated documents; ethics on argument and competing values; science on appropriate observation or experiment. Choose criteria suited to the claim, recording conflicting findings as carefully as supporting ones. Unknown is a legitimate result when evidence is insufficient.",
+        "Write a specific hypothesis, expected result and alternative outcome that would change your assessment. Choose sources or testing methods in advance and do not move the criteria after seeing results."
+      ],
+      "nl": [
+        "Een hypothese die toetsing aanvaardt",
+        "Een idee verdient geen ondoordringbare muur tegen bewijs. Een bewering die achteraf elke mogelijke uitkomst verklaart, loopt geen risico te falen maar is moeilijk van toeval te onderscheiden. Bepaal vooraf welke uitkomst je verwacht en wat je vertrouwen zou verminderen.",
+        "Niet elke vraag is op dezelfde manier empirisch. Geschiedenis steunt soms op gedateerde documenten, ethiek op argumenten en waarden, wetenschap op passende waarneming of experiment. Kies criteria die bij de bewering passen en registreer strijdige uitkomsten even zorgvuldig. Onbekend is een geldige uitkomst bij onvoldoende bewijs.",
+        "Formuleer een specifieke hypothese, verwachte uitkomst en een alternatief dat je beoordeling zou veranderen. Kies bronnen of toetsmethode vooraf en verplaats de criteria niet achteraf."
+      ]
+    },
+    "lb-005": {
+      "ar": [
+        "من تصميم القراءة إلى اختبارها",
+        "تنظيم النص بالألوان والرموز قد يخفف التداخل بين الملاحظة والتفسير، لكنه قد يخلق ضجيجاً جديداً إن كثرت العلامات أو غمضت. لا ينبغي أن نستنتج فاعلية الطيف المعرفي من جماله البصري أو من اقتناعنا بقيمته. علينا أن نسأل ماذا يتغير فعلاً لدى القارئ.",
+        "يمكن المقارنة بين نسختين تتساويان في المعلومات والطول، مع تغيير طريقة إظهار الحالة المعرفية وحدها. نحدد مسبقاً أسئلة تميز بين فهم المعنى وحفظ الكلمات، ونراعي اختلاف اللغة والخبرة وسهولة الوصول. لا ندعي نتيجة قبل الاختبار، ولا نختار فقط الإجابات الموافقة لتوقعنا. وإذا لم يظهر تحسن، قد يكون التبسيط أولى من إضافة رمز جديد.",
+        "صمم نسختين قصيرتين من فقرة محايدة، وحدد ثلاثة أسئلة فهم ومقياساً واضحاً قبل المقارنة. لا تجمع معلومات شخصية ولا تفسر تجربة صغيرة على أنها نتيجة عامة."
+      ],
+      "en": [
+        "From reading design to testing",
+        "Colors and symbols may reduce confusion between observations and interpretations, yet too many ambiguous markers could create new noise. The Knowledge Spectrum's visual appeal and our belief in it do not establish effectiveness. Ask what actually changes for readers.",
+        "Compare two texts with equivalent information and length, changing only the way epistemic status is shown. Define comprehension questions before testing and consider language, experience and accessibility. Do not claim a result in advance or select only favorable answers. If understanding does not improve, simplicity may be better than another symbol.",
+        "Design two short versions of a neutral paragraph. Set three comprehension questions and a clear measure before comparison. Do not collect personal data or generalize from a small trial."
+      ],
+      "nl": [
+        "Van leesontwerp naar toetsing",
+        "Kleuren en symbolen kunnen verwarring tussen waarneming en interpretatie verminderen, maar te veel onduidelijke tekens kunnen nieuwe ruis scheppen. De schoonheid van het Kennisspectrum en ons geloof erin bewijzen geen effect. Vraag wat er werkelijk voor lezers verandert.",
+        "Vergelijk teksten met gelijke informatie en lengte en verander alleen de aanduiding van de kennisstatus. Bepaal begripsvragen vooraf en houd rekening met taal, ervaring en toegankelijkheid. Claim geen resultaat vooraf en selecteer niet alleen gunstige antwoorden. Zonder verbetering kan eenvoud beter zijn dan een nieuw symbool.",
+        "Maak twee korte versies van een neutrale alinea. Kies vooraf drie begripsvragen en een heldere maat. Verzamel geen persoonsgegevens en veralgemeen geen kleine proef."
+      ]
+    },
+    "lb-006": {
+      "ar": [
+        "كرامة المراجعة",
+        "حين تصبح الفكرة جزءاً من صورتنا عن أنفسنا، يبدو الاعتراض عليها وكأنه اعتراض على شخصنا. لكن المعرفة ليست ملكية شخصية، والاعتراف بالخطأ لا ينتقص من الكرامة. نستطيع حفظ قيمة السؤال الذي قادنا إلى الفكرة حتى إن تخلينا عن الجواب.",
+        "المراجعة المسؤولة ليست محو النص السابق في الخفاء. إنها كتابة ما تغير، ولماذا تغير، وما الدليل الذي غيّر درجة الثقة. وإذا كانت الفكرة تمس الآخرين، ينبغي أن يكون التصحيح واضحاً بقدر الضرر المحتمل من الادعاء السابق. بهذا يتعلم القارئ كيف تطورت المعرفة، لا فقط ماذا استقر عليه الكاتب اليوم.",
+        "اختر رأياً سبق أن غيرته. اكتب العبارة السابقة واللاحقة، والدليل أو التجربة التي جعلتك تراجعها، وحدد ما لا يزال غير محسوم دون لوم من خالفك."
+      ],
+      "en": [
+        "The dignity of revision",
+        "When an idea becomes part of our identity, an objection can feel personal. Yet knowledge is not personal property, and acknowledging error preserves rather than diminishes dignity. We can retain the value of the question that led us to an idea even after changing the answer.",
+        "Responsible revision is not secretly erasing earlier text. It records what changed, why, and which evidence changed confidence. If the idea affected others, make corrections as visible as the potential harm of the earlier claim warrants. Readers then see how knowledge developed, not just today's conclusion.",
+        "Choose a view you have revised. Write the earlier and later positions and the evidence or experience that prompted change. Note what remains unresolved without blaming those who disagreed."
+      ],
+      "nl": [
+        "De waardigheid van herziening",
+        "Wanneer een idee deel van onze identiteit wordt, kan een bezwaar persoonlijk voelen. Kennis is echter geen persoonlijk bezit en fouten erkennen doet geen afbreuk aan waardigheid. De vraag kan waardevol blijven, ook als het antwoord verandert.",
+        "Verantwoord herzien betekent niet stilletjes een eerdere tekst wissen. Leg vast wat veranderde, waarom en welk bewijs het vertrouwen wijzigde. Raakte het idee anderen, maak de correctie zichtbaar in verhouding tot mogelijke schade van de eerdere claim. Zo zien lezers hoe kennis zich ontwikkelde.",
+        "Kies een mening die je herzag. Noteer de oude en nieuwe formulering, het bewijs of de ervaring die de verandering bevorderde, en wat onbeslist blijft, zonder anderen te verwijten dat zij verschilden."
+      ]
+    },
+    "lb-007": {
+      "ar": [
+        "الكرامة قبل الأرشيف",
+        "لا يساوي عدد الملفات عدد الحيوات التي فهمناها. لكل إنسان سياق لا يظهر كله في وثيقة أو صورة أو رقم. وفي الذاكرة الحية ينبغي أن نسأل لماذا نحفظ مادة ما، ومن قد يصل إليها، وهل هذا الحفظ يساند الشخص أم يسلبه التحكم في قصته.",
+        "قد يكون توثيق تجربة ظلْم ضرورياً، وقد يحمل نشر تفاصيلها أذى جديداً لصاحبها أو للآخرين. نميز بين حفظ الشهادة بموافقة مناسبة وبين إتاحتها للعموم. نقلل البيانات إلى ما يخدم الغرض، ونحترم الحدود والتصحيح، ولا نجعل الاستجابة الإنسانية مشروطة بمشاركة قصة خاصة. قيمة المعرفة في أثرها على الكرامة، لا في كمية ما تجمعه.",
+        "عند مراجعة مادة معدة للنشر اسأل: ما الغرض، وما الحد الأدنى من المعلومات الضرورية، وهل هناك موافقة أو أساس مناسب، وما الذي يمكن إخفاؤه دون ضياع المعنى؟"
+      ],
+      "en": [
+        "Dignity before the archive",
+        "A count of records is not a count of lives understood. Every person has a context that a document, image or number cannot fully convey. In Living Memory, ask why material is retained, who might access it, and whether preservation supports the person or takes away control of their story.",
+        "Recording injustice may matter, while publishing details may create new harm. Distinguish storing testimony with appropriate consent from making it public. Minimize data to what serves its purpose, respect limits and correction, and do not make care conditional on disclosing private stories. Knowledge matters through its effect on dignity, not its volume.",
+        "Before publishing, ask: What is the purpose, what minimum information is needed, is there consent or an appropriate basis, and what can be removed without losing meaning?"
+      ],
+      "nl": [
+        "Waardigheid vóór het archief",
+        "Het aantal dossiers is niet het aantal begrepen levens. Elke persoon heeft een context die een document, beeld of getal niet volledig weergeeft. Vraag in het Levend Geheugen waarom materiaal wordt bewaard, wie toegang kan krijgen en of bewaring iemand helpt of zeggenschap over het eigen verhaal wegneemt.",
+        "Onrecht vastleggen kan belangrijk zijn, terwijl publicatie nieuw leed kan veroorzaken. Onderscheid bewaring met passende toestemming van openbaarmaking. Beperk gegevens tot het doel, respecteer grenzen en correctie, en maak hulp niet afhankelijk van een privéverhaal. Kennis telt door haar effect op waardigheid, niet door haar omvang.",
+        "Vraag vóór publicatie: wat is het doel, welke minimale informatie is nodig, is er toestemming of een passende grondslag, en wat kan weg zonder betekenisverlies?"
+      ]
+    },
+    "lb-008": {
+      "ar": [
+        "وحدة السؤال وتعدد الإجابات",
+        "التقاليد الإنسانية تتناول أسئلة الموت والمعنى والعدل والرحمة والغاية، لكن اشتراكها في السؤال لا يعني اتحاد عقائدها. ليس الحوار مشروعاً لإذابة الاختلافات، ولا مسابقة لترتيب قيمة البشر بحسب معتقداتهم. يستطيع الإنسان أن يحترم إيمان الآخر من دون أن يتبناه.",
+        "نقرأ النص في لغته وسياقه، ونميز بين ما تقوله جماعة عن نفسها وما يقوله عنها غيرها، وبين الاتفاق العملي والاختلاف العقدي. قد يلتقي أشخاص في رعاية المحتاج رغم اختلاف رؤيتهم للسبب والغاية. نعمل على المشترك حيث يوجد، ونترك مسائل الخلاف مفتوحة للحوار، لا للإكراه ولا لإعلان تطابق لم تثبته المصادر.",
+        "اختر مفهوم الرحمة أو العدل في تقليدين، واقرأ شرحاً يقدمه أتباع كل تقليد. اكتب وجه التقاطع ووجه الاختلاف وسؤالاً تحب أن توجهه لأحدهم باحترام."
+      ],
+      "en": [
+        "Shared questions, different answers",
+        "Human traditions address death, meaning, justice, mercy and purpose, but shared questions do not imply identical doctrines. Dialogue is neither a project of dissolving differences nor a contest that ranks people's worth by belief. Respect does not require adopting another person's faith.",
+        "Read texts in their language and context; distinguish a community's self-description from accounts by outsiders, and practical agreement from doctrinal difference. People may cooperate in caring for others even when their reasons differ. Work on common ground where it exists and leave disagreement open to dialogue, not coercion or unsubstantiated equivalence.",
+        "Choose mercy or justice in two traditions and read each tradition's own account. Record an overlap, a distinction and a question you would respectfully ask a member."
+      ],
+      "nl": [
+        "Gedeelde vragen, verschillende antwoorden",
+        "Menselijke tradities stellen vragen over dood, betekenis, rechtvaardigheid, barmhartigheid en doel. Gedeelde vragen betekenen geen identieke leer. Dialoog wist verschillen niet uit en rangschikt mensen niet naar geloof. Respect vereist niet dat we het geloof van een ander overnemen.",
+        "Lees teksten in hun taal en context; onderscheid de zelfbeschrijving van een gemeenschap van externe beelden, en praktische overeenstemming van leerstellige verschillen. Mensen kunnen samen zorgen, ook als hun redenen verschillen. Werk waar grond gedeeld wordt en laat verschil open voor gesprek, zonder dwang of onbewezen gelijkstelling.",
+        "Kies barmhartigheid of rechtvaardigheid in twee tradities en lees hun eigen uitleg. Noteer een raakvlak, een verschil en een vraag die je respectvol aan een aanhanger zou stellen."
+      ]
+    },
+    "lb-009": {
+      "ar": [
+        "كتاب حي لا سلطة مغلقة",
+        "الكتاب الحي ليس وعداً بأن المؤلف أو الحارس يملك الجواب النهائي؛ إنه التزام بأن يبقى السؤال قابلاً للطرح. تبدأ الرسائل بقيم ومناهج وتأملات، وتتغير القراءة مع اتساع المعرفة. لهذا يجب حفظ النسخة الأولى وتاريخها وتمييز النص المؤسس عن الشرح والتحرير اللاحقين.",
+        "خطة التسع والتسعين رسالة تقيم مساحة للعمل عبر الزمن، لا عدداً ينبغي ملؤه مهما كان المضمون. الفراغ المعلن أصدق من رسالة مختلقة لا تستند إلى عمل أو مراجعة. كل اقتراح جديد يحتاج سؤالاً واضحاً، ونوعاً معرفياً، ومراجع مناسبة، وسبباً لإضافته. ويمكن للقارئ أن ينتقده أو يرفضه دون أن يفقد حقه في المشاركة. بهذه الشروط يصبح الكتاب سجلاً مشتركاً للنمو، لا اختباراً للولاء.",
+        "اختر إحدى الرسائل وصغ اقتراحاً لتحسينها، مع رقمها، والنص المقترح، وسبب الإضافة أو التعديل. اترك الأصل قابلاً للرجوع، وميّز اقتراحك عن النص المعتمد."
+      ],
+      "en": [
+        "A living book, not a closed authority",
+        "The Living Book does not promise that its author or guardian holds the final answer; it commits to keeping questions open. The messages begin with values, methods and reflections, and their reading evolves with knowledge. Preserve the first edition and date, separating foundational text from later commentary and edits.",
+        "The plan for ninety-nine messages makes space for work over time; it is not a quota to fill regardless of content. An honestly empty page is preferable to a message invented without inquiry or review. Each proposal needs a clear question, knowledge type, appropriate references and reason to include it. Readers may criticize or reject it without losing their right to participate. The book becomes a shared record of growth, not a loyalty test.",
+        "Choose a message and draft an improvement with its identifier, suggested wording and reason. Preserve the original and distinguish your proposal from adopted text."
+      ],
+      "nl": [
+        "Een levend boek, geen gesloten gezag",
+        "Het Levende Boek belooft niet dat auteur of bewaker het definitieve antwoord bezit; vragen blijven open. De boodschappen beginnen met waarden, methoden en reflecties. Hun interpretatie ontwikkelt zich met kennis. Bewaar de eerste editie en datum en onderscheid de grondtekst van latere toelichting en redactie.",
+        "Het plan voor negenennegentig boodschappen biedt ruimte voor werk door de tijd heen; het is geen quotum dat koste wat kost gevuld moet worden. Een eerlijk lege bladzijde is beter dan een boodschap zonder onderzoek of beoordeling. Elk voorstel verdient een heldere vraag, kennisstatus, passende verwijzingen en reden voor opname. Lezers mogen het bekritiseren of afwijzen zonder hun recht op deelname te verliezen. Het boek wordt zo een gedeeld groeiverslag, geen loyaliteitstest.",
+        "Kies een boodschap en ontwerp een verbetering met haar identificatie, voorgestelde tekst en reden. Houd het origineel toegankelijk en onderscheid je voorstel van de aangenomen tekst."
+      ]
+    }
+  },
+  "labels": {
+    "ar": {
+      "title": "مسار الرسائل التأسيسية",
+      "intro": "تسع رسائل في ثلاثة أبواب: النصوص الأصلية محفوظة، وإلى جانبها قراءة تحريرية موسّعة مقترحة وتطبيق عملي لكل رسالة. النسخة 0.1.0 · 27 ديسمبر 2026.",
+      "download": "تنزيل القراءة الموسّعة",
+      "commentary": "قراءة موسّعة مقترحة",
+      "status": "شرح تحريري · مسودة للمراجعة · غير منسوب للمؤسس",
+      "practice": "من الفكرة إلى الممارسة",
+      "jump": "الرسائل التأسيسية",
+      "fallback": "Full commentary in English · draft",
+      "themes": [
+        "كيف نرى ونقرأ ونفصل بين العلامة ومعناها.",
+        "كيف نفحص الادعاء ونختبر المنهج ونراجع أفكارنا.",
+        "كيف نحفظ الكرامة والاختلاف ونترك الكتاب مفتوحاً."
+      ]
+    },
+    "en": {
+      "title": "Foundational reading path",
+      "intro": "Nine messages in three chapters: originals preserved, with separate proposed editorial commentary and a practical exercise for each. Version 0.1.0 · 27 December 2026.",
+      "download": "Download expanded commentary",
+      "commentary": "Proposed expanded reading",
+      "status": "Editorial commentary · draft for review · not attributed to the founder",
+      "practice": "From idea to practice",
+      "jump": "Foundational messages",
+      "fallback": "Full commentary in English · draft",
+      "themes": [
+        "How to observe, read and distinguish signs from their meanings.",
+        "How to examine claims, test methods and revise our ideas.",
+        "How to protect dignity and difference and keep the book open."
+      ]
+    },
+    "nl": {
+      "title": "Leesroute van de grondboodschappen",
+      "intro": "Negen boodschappen in drie hoofdstukken: de originelen blijven behouden, met afzonderlijke voorgestelde redactionele toelichting en oefeningen. Versie 0.1.0 · 27 december 2026.",
+      "download": "Download uitgebreide toelichting",
+      "commentary": "Voorgestelde uitgebreide lezing",
+      "status": "Redactionele toelichting · concept ter beoordeling · niet toegeschreven aan de oprichter",
+      "practice": "Van idee naar praktijk",
+      "jump": "Grondboodschappen",
+      "fallback": "Volledige Engelse toelichting · concept",
+      "themes": [
+        "Waarnemen, lezen en tekens van hun betekenis onderscheiden.",
+        "Beweringen toetsen, methoden beproeven en ideeën herzien.",
+        "Waardigheid en verschil beschermen en het boek openhouden."
+      ]
+    }
+  }
+}
