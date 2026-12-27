@@ -44,3 +44,6 @@ for xs in people.values():
   if 'photo' in x:
    ph=x['photo'];assert ph['source'].startswith('https://commons.wikimedia.org/wiki/File:') and ph['license'] and ph['image'].startswith('https://')
 print('PASS: 14 home cards; landing pet; 22 science; 8 knowledge; 18 linguistics; 12 clusters /',len(manifest),'records; people counts',[(k,len(v),sum('photo' in x for x in v)) for k,v in people.items()])
+
+import runpy
+runpy.run_path(str(ROOT/'tools/test_music_catalogue.py'))
