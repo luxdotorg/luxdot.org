@@ -39,3 +39,6 @@
 @media(max-width:850px){#careDirectory .care-controls{grid-template-columns:1fr 1fr}#careDirectory .care-layout{display:flex;flex-direction:column}#careDirectory .care-map{width:100%;position:relative!important;top:auto}#careDirectory #careLeafletMap{height:350px}#careDirectory .care-list{width:100%;max-height:none;overflow:visible}}
 @media(max-width:420px){#careDirectory .care-controls{grid-template-columns:1fr}#careDirectory .care-paths{grid-template-columns:1fr 1fr}#careDirectory .care-path{min-width:0;padding:8px;font-size:12px}}
 @media(prefers-reduced-motion:reduce){#careDirectory *{scroll-behavior:auto!important}}
+/* Leaflet positions its renderer in a zero-width pane. Keep its explicit pixel
+   dimensions instead of applying the site's responsive media constraints. */
+#careLeafletMap .leaflet-overlay-pane canvas{max-width:none!important;max-height:none!important}
