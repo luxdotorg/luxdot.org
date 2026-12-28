@@ -1,0 +1,25 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),crypto=require('node:crypto'),path=require('node:path');
+const root=path.resolve(__dirname,'..');
+const read=f=>fs.readFileSync(path.join(root,f),'utf8');
+let calls=[],outside=false,uploadFail=false,networkFail=false;
+const response=(data,status=200)=>({ok:status<400,status,text:async()=>data==null?'':JSON.stringify(data)});
+const fetch=async(url,opt)=>{calls.push({url,opt});if(url.includes('harm_service_ready'))return response(true);if(url.includes('harm_check_location'))return response(!outside);if(url.endsWith('/harm_reports')&&opt.method==='POST'){if(networkFail)throw Error('network');return response(null,201)}if(url.includes('/storage/v1/object/harm-private/'))return response(null,uploadFail?500:200);if(url.endsWith('/harm_report_images'))return response(null,201);if(url.includes('harm_public_cases'))return response([]);throw new Error('unexpected '+url)};
+const ctx={window:{LUXDOT_SUPABASE:{url:'https://test.supabase.co',anonKey:'sb_publishable_mock_fixture'}},document:{getElementById:()=>null,createElement:()=>({getContext:()=>({fillRect(){},drawImage(){}}),toBlob:cb=>cb(new Blob(['test'],{type:'image/jpeg'}))})},fetch,FormData:class{constructor(f){this.f=f}get(k){return this.f.fields[k]}},crypto,Blob,AbortSignal,URL,URLSearchParams,createImageBitmap:async()=>({width:30,height:30,close(){}}),console};vm.createContext(ctx);
+vm.runInContext(read('harm-app.js'),ctx);vm.runInContext(read('harm-ui-v2.js'),ctx);
+const A=ctx.window.LuxHarm;
+const form=(files=[],stamp=new Date().toISOString())=>({fields:{title:'QA-only',description:'mock test',consent:'on',latitude:'51.506',longitude:'4.862',location_accuracy_m:'20',location_captured_at:stamp,risk_level:'normal'},querySelectorAll:()=>[{value:'road'}],querySelector:()=>({files})});
+(async()=>{
+assert.equal(A.validateGPS(51.5,4.8,20,new Date().toISOString()),true);
+assert.equal(A.validateGPS(51.5,4.8,501,new Date().toISOString()),false);
+assert.equal(A.validateGPS(51.5,4.8,20,new Date(Date.now()-360000).toISOString()),false);
+assert.equal(await A.testConnection(),true);assert.equal(calls[0].opt.headers.Authorization,undefined);assert.equal(calls[0].opt.headers.apikey,'sb_publishable_mock_fixture');
+let result=await A.submitReport(form());assert.match(result.reference,/^CHAAM-\d{4}-[A-F0-9]{16}$/);assert.equal(result.uploaded,0);
+outside=true;calls=[];await assert.rejects(A.submitReport(form()),e=>e.code==='outside');assert(!calls.some(x=>x.url.endsWith('/harm_reports')));outside=false;
+calls=[];await assert.rejects(A.submitReport(form([new Blob(['x'],{type:'text/plain'})])),e=>e.code==='fileType');assert.equal(calls.length,0);
+uploadFail=true;result=await A.submitReport(form([new Blob(['x'],{type:'image/jpeg'})]));assert.equal(result.uploaded,0);assert.equal(result.total,1);assert(result.reference);uploadFail=false;
+result=await A.submitReport(form([new Blob(['x'],{type:'image/jpeg'})]));assert.equal(result.uploaded,1);
+networkFail=true;await assert.rejects(A.submitReport(form()),e=>e.code==='unconfirmed'&&!!e.reference);networkFail=false;
+calls=[];await A.published();assert(calls.every(x=>x.url.includes('/harm_public_cases?')));assert(!calls[0].url.includes('reporter_'));
+for(const f of ['removing-harm-way.html','harm-map.html'])for(const m of read(f).matchAll(/data-h="([^"]+)"/g))for(const l of ['ar','en','nl'])assert(ctx.window.HarmLabels[l][m[1]],l+' '+m[1]);
+console.log('PASS: location freshness/accuracy, read-only readiness, mock report, outside rejection before insert, file validation, partial upload receipt, successful image flow, ambiguous response warning, sanitized public list, all form/map text keys in AR/EN/NL');
+})().catch(e=>{console.error(e);process.exit(1)});
