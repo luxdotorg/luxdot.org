@@ -27,3 +27,5 @@ subprocess.run(['node', 'tools/test_kids_atlas.js'], check=True)
 subprocess.run(['node', 'tools/test_pet_galaxy.js'], check=True)
 
 subprocess.run(['node', 'tools/test_pet_home_card.js'], check=True)
+
+subprocess.run(["python", "tools/test_unified_shell.py"], check=True)

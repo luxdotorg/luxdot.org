@@ -29,7 +29,11 @@ const DIRECT_NATIVE=new Set([
   '/human-systems-observatory.html',
   '/human-systems-simulation.html',
   '/human-systems-field-lab.html',
-  '/environment-sustainability.html'
+  '/environment-sustainability.html',
+  '/support.html',
+  '/report-verify.html',
+  '/radio-studio.html',
+  '/ruth-606.html'
 ]);
 
 const normalizedPath=()=>{
@@ -49,6 +53,7 @@ const normalizedPath=()=>{
   if(p==='/human-systems-simulation'||p==='/human-systems-simulation/')p='/human-systems-simulation.html';
   if(p==='/human-systems-field-lab'||p==='/human-systems-field-lab/')p='/human-systems-field-lab.html';
   if(p==='/environment-sustainability'||p==='/environment-sustainability/')p='/environment-sustainability.html';
+  if(DIRECT_NATIVE.has(p.replace(/\/$/,'')+'.html'))p=p.replace(/\/$/,'')+'.html';
   return p;
 };
 
