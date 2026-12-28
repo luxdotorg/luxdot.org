@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
-<head>
+<head><script src="/luxdot-shell-bridge.js?v=20261228unified"></script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ادعم نقطة نور · LuxDot</title>
 <meta name="description" content="Voluntary contributions for LuxDot operating costs, without subscriptions or donor privileges, and a public expense register.">
@@ -31,9 +31,13 @@ html[lang="ar"] .summary strong,html[lang="ar"] #record-rows td:last-child{font-
 @media(max-width:740px){html[lang="ar"] .card{padding:16px}html[lang="ar"] .top nav{gap:10px}html[lang="ar"] .hero p{font-size:.96rem}html[lang="ar"] .notice{line-height:1.9}html[lang="ar"] .actions button{font-size:.9rem}}
 @media print{html[lang="ar"] body{font-family:"LuxDot Kufi",Tahoma,sans-serif;font-size:10pt;line-height:1.85}html[lang="ar"] .ledger h2{font-size:15pt}html[lang="ar"] .quiet,html[lang="ar"] .notice{font-size:9pt}html[lang="ar"] th,html[lang="ar"] td{font-size:9pt;padding:7px 8px}html[lang="ar"] .summary strong{font-size:12pt}.print-title{font-family:Arial,sans-serif;direction:ltr}}
 </style>
+
+<script src="/language-core.js?v=20261228unified"></script>
+<link rel="stylesheet" href="/luxdot-native-shell.css?v=20261228unified">
+<script src="/luxdot-native-shell.js?v=20261228unified"></script>
 </head>
-<body>
-<header class="top"><div class="top-inner"><a class="brand" href="https://luxdot.org/home.html" aria-label="LuxDot"><span class="brand-dot"></span>LUXDOT</a><nav><a href="https://luxdot.org/home.html" data-nav data-t="home">الرئيسية</a><a href="https://luxdot.org/media-center.html" data-nav data-t="media">المركز الإعلامي</a><label class="sr" for="lang">Language</label><select id="lang" aria-label="Language"><option value="ar" lang="ar">العربية</option><option value="en" lang="en">English</option><option value="nl" lang="nl">Nederlands</option></select></nav></div></header>
+<body data-lux-shell-native="1">
+<header class="top" data-lux-legacy-header hidden aria-hidden="true"><div class="top-inner"><a class="brand" href="https://luxdot.org/home.html" aria-label="LuxDot"><span class="brand-dot"></span>LUXDOT</a><nav><a href="https://luxdot.org/home.html" data-nav data-t="home">الرئيسية</a><a href="https://luxdot.org/media-center.html" data-nav data-t="media">المركز الإعلامي</a><label class="sr" for="lang">Language</label><select id="lang" aria-label="Language" data-lux-native-language><option value="ar" lang="ar">العربية</option><option value="en" lang="en">English</option><option value="nl" lang="nl">Nederlands</option></select></nav></div></header>
 <main class="wrap">
 <section class="hero"><span class="signal" aria-hidden="true"></span><h1 data-t="title">ادعم نقطة نور</h1><p class="promise" data-t="promise">المعرفة حق مشترك — لا اشتراك ولا مقابل</p><p data-t="intro">مساهمتك الطوعية تساعد على إبقاء لوكسدوت متاحاً للجميع وتغطية مصاريفه التشغيلية. لا يحصل الداعم على خدمة مدفوعة أو امتياز أو سلطة على المحتوى.</p></section>
 <div class="grid">
@@ -79,4 +83,5 @@ async function copy(value){try{await navigator.clipboard.writeText(value);docume
 document.getElementById("copy-iban").onclick=()=>copy(document.getElementById("iban").textContent.replace(/\s/g,""));document.getElementById("copy-ref").onclick=()=>copy(document.getElementById("reference").textContent);document.getElementById("print").onclick=()=>window.print();apply(lang);
 })();
 </script>
+<script src="/site-shell.js?v=20261228unified"></script>
 </body></html>

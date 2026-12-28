@@ -1,0 +1,19 @@
+/* One shell, local content designs left intact. */
+[data-lux-legacy-header],[data-lux-native-control][hidden]{display:none!important}
+body[data-lux-shell-native]{margin:0;color-scheme:dark;--lux-native-gold:#e4c982;--lux-native-line:#355442}
+body[data-lux-shell-native].lux-shell-page{padding-top:var(--lux-native-header-height,112px)!important}
+body[data-lux-shell-native]>.lux-header-43108{max-width:none!important;width:100%!important;margin:0!important;display:block!important;box-sizing:border-box!important;min-height:0!important}
+body[data-lux-shell-native] .lux-header-43108 .lux-header-inner{box-sizing:border-box!important}
+body[data-lux-shell-native] .lux-header-43108 .lux-header-brand{color:#77f0a0!important}
+body[data-lux-shell-native] .lux-header-43108[lang=ar] :is(.lux-main-nav a,.lux-lang-menu button,.lux-header-brand){font-family:"LuxDot Kufi","Noto Kufi Arabic",Tahoma,sans-serif!important;letter-spacing:normal!important}
+body[data-lux-shell-native] main[lang=ar]{font-family:"LuxDot Kufi","Noto Kufi Arabic",Tahoma,Arial,sans-serif}
+body[data-lux-shell-native] main[lang=ar] :where(button,select,input,textarea){font-family:inherit}
+body[data-lux-shell-native] .lux-native-context{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:7px;max-width:1180px;padding:12px 16px 0;margin:0 auto 3px;text-align:center;position:static;background:none;border:0}
+body[data-lux-shell-native] .lux-native-context a{display:inline-flex;align-items:center;max-width:100%;border:1px solid #355442;background:#0b1a10;color:#e4d3a2;text-decoration:none;padding:6px 12px;border-radius:8px;font-size:13px;line-height:1.55}
+body[data-lux-shell-native] .lux-native-context a:hover{border-color:#e4c982}
+body[data-lux-shell-native] .lux-native-locale-note{max-width:1100px;margin:12px auto 0;padding:9px 14px;border:1px solid #7d693f;border-radius:9px;background:#1f2016;color:#e4d3a2;font-size:13px;text-align:center}
+body[data-lux-shell-native] .lux-native-locale-note[hidden]{display:none!important}
+body[data-lux-shell-native] .lux-header-43108 .lux-lang-menu{top:38px!important}
+body[data-lux-shell-native] :where(main,section)[id]{scroll-margin-top:calc(var(--lux-header-h,60px) + 10px)}
+@media(max-width:600px){body[data-lux-shell-native] .lux-native-context{padding:9px 10px 0;gap:5px}body[data-lux-shell-native] .lux-native-context a{font-size:12px;padding:5px 8px}body[data-lux-shell-native] .lux-native-locale-note{margin-inline:10px}}
+@media print{body[data-lux-shell-native]>.lux-header-43108,body[data-lux-shell-native]>.lux-native-context,body[data-lux-shell-native]>.lux-native-locale-note,body[data-lux-shell-native] #luxPrayerBadge,body[data-lux-shell-native] #luxdot-radio-dock{display:none!important}body[data-lux-shell-native].lux-shell-page{padding-top:0!important}}
