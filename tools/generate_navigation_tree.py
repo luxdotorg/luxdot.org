@@ -178,6 +178,13 @@ def under(parent,paths):
     for p in paths:
         if isinstance(p,tuple):link(p[0],parentid,p[1],base=parent)
         else:link(p,parentid,base=parent)
+under('legal-affairs.html',[('legal-affairs.html#registration', ['التأسيس والتسجيل', 'Establishment & registration', 'Oprichting en registratie']),
+    ('legal-affairs.html#governance', ['الهيكلية والحوكمة', 'Structure & governance', 'Structuur en bestuur']),
+    ('legal-affairs.html#statutes', ['النظام الأساسي والنظام الداخلي', 'Articles & internal regulations', 'Statuten en huishoudelijk reglement']),
+    ('legal-affairs.html#rights', ['الملكية الفكرية والتراخيص', 'Intellectual property & licensing', 'Intellectuele eigendom en licenties']),
+    ('legal-affairs.html#compliance', ['التراخيص والامتثال', 'Permits & compliance', 'Vergunningen en naleving']),
+    ('legal-affairs.html#finance', ['التمويل والشفافية', 'Funding & transparency', 'Financiering en transparantie']),
+    ('legal-affairs.html#documents', ['سجل الوثائق والإجراءات', 'Document & action register', 'Documenten- en actieregister'])])
 under('about-luxdot.html',[('support.html',['ادعم نقطة نور','Support LuxDot','Steun LuxDot']),'open-knowledge-covenant.html','corrections.html'])
 under('media.html',['media-center.html','media-observatory.html'])
 under('radio.html',['radio-studio.html'])
