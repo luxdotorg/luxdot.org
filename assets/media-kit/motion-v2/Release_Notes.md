@@ -1,0 +1,2 @@
+# LX-MEDIA-001 · Motion Films v2
+Published 2026-12-28 after Guardian approval. 26 HD films, Arabic and English on-screen; optional Arabic, English and Dutch subtitle tracks. Original instrumental scores: main film 120 seconds, shared short-film theme for 25 clips of 35 seconds. No voiceover or field recordings. The rejected cartoon is excluded. Clips and posters are hosted on the approved public LuxDot film gallery: https://luxdot-motion-films-review-20261228.rafi-alhaji.chatgpt.site. Project states remain unchanged.
