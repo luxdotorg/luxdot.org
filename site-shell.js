@@ -46,6 +46,9 @@ d.querySelectorAll('body > .langbar,body > .language-bar,body > .lang-switcher')
  let mb=h.querySelector('.lux-menu-toggle');mb.onclick=()=>{let on=nav.classList.toggle('open');mb.setAttribute('aria-expanded',String(on))};
  d.addEventListener('click',e=>{if(!h.querySelector('.lux-language').contains(e.target)){menu.classList.remove('open');lb.setAttribute('aria-expanded','false')}});
  d.body.classList.add('lux-shell-page');if(window.LuxNativeShell)window.LuxNativeShell.refresh();d.documentElement.style.setProperty('--lux-header-h',Math.ceil(h.getBoundingClientRect().height)+'px');
+ if(!d.querySelector('script[data-lux-nav-tree]')){
+  const tree=d.createElement('script');tree.src=rootHref('luxdot-navigation-tree.js?v=20261228tree1');tree.defer=true;tree.dataset.luxNavTree='1';d.head.appendChild(tree);
+ }
 }
 if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',build);else build();
 window.addEventListener('resize',()=>{let h=d.querySelector('.lux-header-43108');if(h)d.documentElement.style.setProperty('--lux-header-h',Math.ceil(h.getBoundingClientRect().height)+'px')},{passive:true});

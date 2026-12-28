@@ -122,3 +122,11 @@
   Cache-Control: no-cache, must-revalidate
 /memory-atlas-v2.css
   Cache-Control: no-cache, must-revalidate
+
+# LX-NAV-TREE-001: the tree and catalog must be revalidated together.
+/luxdot-navigation-tree.js
+  Cache-Control: no-cache, must-revalidate
+/luxdot-navigation-tree.css
+  Cache-Control: no-cache, must-revalidate
+/data/navigation-tree.json
+  Cache-Control: no-cache, must-revalidate
