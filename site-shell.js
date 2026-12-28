@@ -175,10 +175,10 @@ window.addEventListener('resize',()=>{let h=d.querySelector('.lux-header-43108')
 (function(){
  try{
   if(!document.querySelector('link[href*="luxdot-symbol-ui.css"]')){
-   const l=document.createElement('link');l.rel='stylesheet';l.href='/luxdot-symbol-ui.css?v=20261220lx9';document.head.appendChild(l);
+   const l=document.createElement('link');l.rel='stylesheet';l.href='/luxdot-symbol-ui.css?v=20261228headerfit1';document.head.appendChild(l);
   }
   if(!document.querySelector('script[src*="luxdot-symbol-ui.js"]')){
-   const sc=document.createElement('script');sc.src='/luxdot-symbol-ui.js?v=20261220lx9';sc.defer=true;document.head.appendChild(sc);
+   const sc=document.createElement('script');sc.src='/luxdot-symbol-ui.js?v=20261228headerfit1';sc.defer=true;document.head.appendChild(sc);
   }
  }catch(e){console.warn('symbol-ui',e)}
 })();
