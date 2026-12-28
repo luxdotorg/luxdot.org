@@ -150,7 +150,8 @@ window.addEventListener('resize',()=>{let h=d.querySelector('.lux-header-43108')
 (function(){if(document.querySelector('link[href*="memory-invite.css"]')==null){let l=document.createElement('link');l.rel='stylesheet';l.href='/memory-invite.css?v=20261227';document.head.append(l)}})();
 
 /* LuxDot v4.14.0 — living research snapshot reports */
-(()=>{const c=document.createElement('link');c.rel='stylesheet';c.href='/research-report.css?v=4140';document.head.appendChild(c);const s=document.createElement('script');s.src='/research-report.js?v=4140';s.defer=true;document.head.appendChild(s)})();
+/* LX-RPT-001 — print the selected cartouche or knowledge page. */
+(()=>{if(new URLSearchParams(location.search).has('lxreport')||window.__lxReportShared)return;window.__lxReportShared=true;const c=document.createElement('link');c.rel='stylesheet';c.href='/research-report.css?v=20261228rpt2';document.head.append(c);const s=document.createElement('script');s.src='/research-report.js?v=20261228rpt2';s.defer=true;document.head.append(s)})();
 
 // v4.17.4 universal falsification/correction layer
 (function(){try{if(!document.querySelector('link[href*="luxdot-challenge.css"]')){const l=document.createElement('link');l.rel='stylesheet';l.href='/luxdot-challenge.css?v=20261227';document.head.appendChild(l)}if(!document.querySelector('script[src*="luxdot-challenge.js"]')){const s=document.createElement('script');s.src='/luxdot-challenge.js?v=20261227';s.defer=true;document.head.appendChild(s)}}catch(e){console.warn('challenge layer',e)}})();

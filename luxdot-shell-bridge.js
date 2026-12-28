@@ -62,7 +62,7 @@ const publicLocation=()=>{
 
 try{
   const u=new URL(location.href);
-  if(u.pathname.endsWith(SHELL_PATH)) return;
+  if(u.pathname.endsWith(SHELL_PATH)||u.searchParams.get('lxreport')==='1') return;
 
   if(isDirectNative()){
     if(u.searchParams.has(EMBED_PARAM)){
@@ -127,3 +127,6 @@ try{
 
 /* Illustrated cartouches across the public site. */
 (()=>{if(!document.head||window.__lxCartoucheLoader)return;window.__lxCartoucheLoader=true;const l=document.createElement('link');l.rel='stylesheet';l.href='/luxdot-cartouche-art.css?v=20261227';document.head.append(l);const s=document.createElement('script');s.src='/luxdot-cartouche-art.js?v=20261227';s.defer=true;document.head.append(s)})();
+
+/* LX-RPT-001 — print the selected cartouche or knowledge page. */
+(()=>{if(new URLSearchParams(location.search).has('lxreport')||window.__lxReportShared)return;window.__lxReportShared=true;const c=document.createElement('link');c.rel='stylesheet';c.href='/research-report.css?v=20261228rpt2';document.head.append(c);const s=document.createElement('script');s.src='/research-report.js?v=20261228rpt2';s.defer=true;document.head.append(s)})();

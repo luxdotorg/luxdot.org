@@ -1,7 +1,7 @@
 {
   "product": "LuxDot",
-  "version": "4.18.47",
-  "build_time": "2026-08-28T11:57:00+02:00",
+  "version": "4.18.56",
+  "build_time": "2026-12-28T13:06:35+01:00",
   "timezone": "Europe/Amsterdam",
   "repository": "luxdotorg/luxdot.org",
   "release_type": "FULL_REPLACE",
@@ -18,9 +18,16 @@
     "Removing Harm report database workflow",
     "Private public-submission image storage + approved publication copies",
     "Harm admin dashboard with statuses and before/after workflow",
-    "Public harm map/list showing approved repairs only"
+    "Public harm map/list showing approved repairs only",
+    "LX-RPT-001 — public cartouche reports with compact printer icon, timestamp, PDF printing and QR fingerprint verification"
   ],
   "latest_changes": [
+    {
+      "date": "2026-12-28",
+      "title_ar": "نظام تقارير موحّد للخراطيش بأيقونة طابعة صغيرة وبصمة QR",
+      "title_en": "Unified cartouche reports with compact printer icon and QR fingerprint",
+      "title_nl": "Uniforme kaartrapporten met compact printerpictogram en QR-vingerafdruk"
+    },
     {
       "date": "2026-08-28",
       "title_ar": "إصلاح سياسة أمان المحتوى للسماح باتصال مشروع إماطة الأذى بواجهة Supabase وقاعدة البيانات والتخزين",
