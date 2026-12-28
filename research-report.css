@@ -1,4 +1,26 @@
-.lux-report-btn{position:fixed;right:12px;bottom:82px;z-index:9998;border:1px solid #1f6f4a;background:#f7fff9;color:#123c2b;border-radius:999px;padding:10px 16px;font:600 14px system-ui;box-shadow:0 8px 28px #0002;cursor:pointer}.lux-report-btn:hover{transform:translateY(-1px)}
-@media print{.lux-report-btn,header,.lux-header-43108,.no-print{display:none!important}}
-
-@media(max-width:600px){.lux-report-btn{right:7px;bottom:62px;padding:8px 11px;font-size:11px}}
+/* LX-RPT-001. Controls remain separate from navigational anchors. */
+.lx-report-card-frame{display:flex;flex-direction:column;align-items:stretch;min-width:0;max-width:100%;position:relative;gap:0}
+.lx-report-card-frame>a,.lx-report-card-frame>button{flex:1 1 auto;min-width:0;max-width:100%;width:100%;box-sizing:border-box}
+.lx-report-card-actions{display:flex;align-items:center;justify-content:flex-end;flex:0 0 auto;padding:3px 6px;gap:4px;box-sizing:border-box;min-width:0}
+.lx-report-trigger{display:inline-flex!important;justify-content:center!important;align-items:center!important;flex:0 0 32px!important;width:32px!important;height:32px!important;min-width:32px!important;min-height:32px!important;max-width:32px!important;max-height:32px!important;margin:0!important;padding:0!important;box-sizing:border-box!important;color:#e8d5a4!important;background:#11281d!important;border:1px solid #6b8165!important;border-radius:7px!important;cursor:pointer;box-shadow:none!important;text-decoration:none!important}
+.lx-report-trigger svg{display:block!important;flex:0 0 17px!important;width:17px!important;height:17px!important;pointer-events:none;fill:none!important;stroke:currentColor!important}
+.lx-report-trigger:hover,.lx-report-trigger:focus-visible{color:#fff7d6!important;border-color:#e3c36f!important;outline:2px solid #e3c36f;outline-offset:2px}
+.lx-report-page-trigger{margin:8px 0 12px}
+.lx2-grid>.lx-report-card-frame>.lx2-card{justify-content:flex-start;padding:8px;min-height:0}
+.lx2-grid>.lx-report-card-frame>.lx2-card .lx2-art{width:100%;height:auto;aspect-ratio:3/2;border:0;border-radius:10px;overflow:hidden}
+.lx2-grid>.lx-report-card-frame>.lx2-card h2{margin:0;padding:12px 4px 5px}
+.lx2-grid>.lx-report-card-frame>.lx2-card .lx2-art img{object-fit:cover}
+.lx2-sky>.lx-report-card-frame>button:first-child{min-height:95px}
+.sls-page-cartouche .lx-report-card-actions{padding:0 4px;flex-shrink:0}
+.lux-report-dialog{position:fixed!important;inset:0!important;box-sizing:border-box!important;width:min(1020px,96vw)!important;height:min(94vh,960px)!important;max-width:96vw!important;max-height:94vh!important;margin:auto!important;border:1px solid #698273!important;border-radius:14px!important;padding:0!important;background:#10251c!important;color:#f2efe1!important;z-index:2147483645!important;overflow:hidden!important}
+.lux-report-dialog[open]{display:flex!important;flex-direction:column!important}
+.lux-report-dialog::backdrop{background:#07120de6!important}
+.lx-report-top{display:flex!important;position:static!important;align-items:flex-start!important;justify-content:space-between!important;padding:14px 18px 6px!important;gap:12px;border:0!important;background:transparent!important;color:#f2efe1!important}
+.lx-report-top h2{font:700 19px/1.5 system-ui,Tahoma,sans-serif!important;margin:0!important;color:#e9d39b!important}
+.lx-report-message{font:14px/1.55 system-ui,Tahoma,sans-serif!important;margin:3px 0!important;color:#dce7dc!important}
+.lx-report-controls{display:flex!important;flex-wrap:wrap!important;gap:7px!important;align-items:center!important;padding:6px 18px 12px!important}
+.lx-report-controls button,.lx-report-controls a,.lx-report-close{font:600 14px/1.5 system-ui,Tahoma,sans-serif!important;background:#17382a!important;color:#eef3ec!important;border:1px solid #6b826b!important;border-radius:7px!important;padding:8px 12px!important;cursor:pointer;text-decoration:none!important}
+.lx-report-controls .lx-report-primary{background:#e2c47c!important;color:#10271a!important;border-color:#e2c47c!important}.lx-report-controls button:disabled{opacity:.42;cursor:wait}.lx-report-controls [hidden]{display:none!important}
+.lx-report-frame{display:block;width:100%!important;border:0!important;min-height:0!important;flex:1!important;background:#e8eee8!important}
+@media(max-width:600px){.lx-report-top{padding:10px!important}.lx-report-controls{padding:6px 10px 10px!important}.lx-report-controls button,.lx-report-controls a,.lx-report-close{font-size:12px!important;padding:7px!important}}
+@media print{.lx-report-card-actions,.lx-report-page-trigger,.lux-report-dialog{display:none!important}}
