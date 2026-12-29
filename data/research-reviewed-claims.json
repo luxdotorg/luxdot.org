@@ -1,0 +1,288 @@
+{
+  "schema": "luxdot.scoped-claim-review.v1",
+  "checked_on": "2026-12-28",
+  "records": {
+    "gothic-architecture.html": {
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "القوس المدبب والقبوة المضلعة والدعامة الطائرة عناصر إنشائية مميزة في العمارة القوطية.",
+            "Pointed arches, rib vaults and flying buttresses are characteristic structural elements of Gothic architecture.",
+            "Spitsbogen, ribgewelven en luchtbogen zijn kenmerkende constructieve elementen van de gotische architectuur."
+          ],
+          "sources": [
+            {
+              "url": "https://www.metmuseum.org/essays/gothic-art",
+              "title": "The Metropolitan Museum of Art — Gothic Art",
+              "class": "scholarly-reference"
+            }
+          ],
+          "scope": [
+            "يدعم المصدر الوصف العام؛ لا يثبت أن كل مبنى قوطي يضم جميع العناصر أو أن هذه التقنيات نشأت من سبب رمزي واحد.",
+            "Supports the general architectural description, not the presence of every element in every building or one symbolic cause.",
+            "Ondersteunt de algemene beschrijving, niet de aanwezigheid van elk element in ieder gebouw of één symbolische oorzaak."
+          ]
+        },
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "توثّق مؤسسة كنيسة بريدا الكبرى أول ذكر لكنيسة حجرية في الموقع سنة 1269.",
+            "The Grote Kerk Breda institution records a first mention of a stone church at the site in 1269.",
+            "De instelling Grote Kerk Breda vermeldt de eerste vermelding van een stenen kerk op deze locatie in 1269."
+          ],
+          "sources": [
+            {
+              "url": "https://www.grotekerkbreda.nl/en/about-the-church",
+              "title": "Grote Kerk Breda — About the church",
+              "class": "institutional"
+            }
+          ],
+          "scope": [
+            "تاريخ الذكر ليس تاريخ اكتمال المبنى الحالي؛ تبقى مراحل البناء والتأويلات الرمزية محتاجة إلى مصادر مستقلة.",
+            "The date of the reference is not the completion date of the current building; construction phases and symbolic interpretations still require independent evidence.",
+            "Het jaar van vermelding is niet het voltooiingsjaar van het huidige gebouw; bouwfasen en symbolische interpretaties vergen afzonderlijk bewijs."
+          ]
+        }
+      ]
+    },
+    "num-19.html": {
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يرد العدد 19 في سورة المدثر 74:30، وتوضح الآية التالية سياق حراس النار والعدد بوصفه اختباراً.",
+            "The number 19 is present in Qur’an 74:30, and 74:31 explains the context of the guardians of the Fire and the number as a test.",
+            "Het getal 19 komt voor in Koran 74:30; 74:31 verduidelijkt de context van de wachters van het Vuur en het getal als beproeving."
+          ],
+          "sources": [
+            {
+              "url": "https://quran.com/en/al-muddaththir/30-31",
+              "title": "Qur’an 74:30–31 — Quran.com",
+              "class": "primary-text"
+            }
+          ],
+          "scope": [
+            "يثبت وجود العدد وسياقه النصي؛ لا يثبت نظاماً حسابياً شاملاً مستقلاً عن طريقة العد، ولا مدلولاً كونياً أو تنبؤياً. يلزم بروتوكول عد مسبق محدد وبيانات قابلة لإعادة الفحص.",
+            "Establishes the number and textual context, not a universal mathematical code independent of counting choices, or a cosmic or predictive meaning. Such claims need a specified, reproducible counting protocol.",
+            "Bevestigt het getal en de tekstcontext, niet een universele wiskundige code onafhankelijk van telkeuzes, of een kosmische of voorspellende betekenis. Daarvoor is een reproduceerbaar telprotocol vereist."
+          ]
+        }
+      ]
+    },
+    "num-606.html": {
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "وفق القيم الأبجدية العبرية التقليدية، الاسم רות يساوي 200 + 6 + 400 = 606.",
+            "Under conventional Hebrew letter values, רות adds to 200 + 6 + 400 = 606.",
+            "Volgens de conventionele Hebreeuwse letterwaarden telt רות op tot 200 + 6 + 400 = 606."
+          ],
+          "sources": [
+            {
+              "url": "https://www.chabad.org/library/article_cdo/aid/2836850/jewish/Reading-Megillat-Ruth-on-Shavuot.htm",
+              "title": "Chabad — Reading Megillat Ruth on Shavuot",
+              "class": "tradition-commentary"
+            }
+          ],
+          "scope": [
+            "الحساب قابل للإعادة ضمن النظام والتهجئة المذكورين؛ لا يثبت صلة سببية أو تطابقاً في الهوية بين أسماء أخرى.",
+            "The arithmetic is reproducible for the stated system and spelling; it does not establish a causal or identity connection to other names.",
+            "De berekening is reproduceerbaar voor dit systeem en deze spelling; zij bewijst geen oorzakelijk of identiteitsverband met andere namen."
+          ]
+        },
+        {
+          "status": "documented-interpretation",
+          "claim": [
+            "يوثّق مصدر تفسيري يهودي الربط بين 606 وطرح الوصايا السبع من 613 ضمن تفسير قراءة سفر راعوث في شفوعوت.",
+            "A Jewish commentary documents the association of 606 with subtracting seven commandments from 613 as an explanation of the reading of Ruth at Shavuot.",
+            "Een Joodse uitleg documenteert het verband van 606 met 613 min zeven geboden als verklaring voor het lezen van Ruth op Sjavoeot."
+          ],
+          "sources": [
+            {
+              "url": "https://www.chabad.org/library/article_cdo/aid/2836850/jewish/Reading-Megillat-Ruth-on-Shavuot.htm",
+              "title": "Chabad — Reading Megillat Ruth on Shavuot",
+              "class": "tradition-commentary"
+            }
+          ],
+          "scope": [
+            "توثيق تفسير ديني من بين عدة تفسيرات؛ لا يجعل التأويل حقيقة تاريخية أو علمية مثبتة.",
+            "Documents one religious interpretation among several; not an established historical or scientific fact.",
+            "Documenteert één religieuze interpretatie onder meerdere; geen bewezen historisch of wetenschappelijk feit."
+          ]
+        },
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يعرض سفر راعوث 4:13–22 سلسلة النسب التي تنتهي بداوود.",
+            "Ruth 4:13–22 presents the lineage ending with David.",
+            "Ruth 4:13–22 geeft de geslachtslijn die eindigt bij David."
+          ],
+          "sources": [
+            {
+              "url": "https://www.sefaria.org/Ruth.4.13-22?lang2=en",
+              "title": "Sefaria — Ruth 4:13–22",
+              "class": "primary-text"
+            }
+          ],
+          "scope": [
+            "توثيق مضمون النص، وليس إثباتاً جينياً مستقلاً لكل شخص أو تفصيل تاريخي معاصر.",
+            "Documents the content of the text, not independent genetic proof or every historical detail.",
+            "Documenteert de tekstinhoud, niet onafhankelijk genetisch bewijs of elk historisch detail."
+          ]
+        }
+      ]
+    },
+    "burckhardt.html": {
+      "checked_on": "2026-12-29",
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "أعدّت الجمعية الإفريقية بوركهارت لرحلة إلى داخل إفريقيا؛ وتعلّم العربية وأقام قرابة ثلاث سنوات في بلاد الشام، ومنها حلب.",
+            "The African Association prepared Burckhardt for an African expedition; he studied Arabic and spent nearly three years in Syria, including Aleppo.",
+            "De African Association bereidde Burckhardt voor op een Afrikaanse expeditie; hij leerde Arabisch en verbleef bijna drie jaar in Syrië, onder meer in Aleppo."
+          ],
+          "sources": [
+            {
+              "url": "https://www.gutenberg.org/cache/epub/8884/pg8884-images.html",
+              "title": "Travels in Syria and the Holy Land (1822), editor’s preface",
+              "class": "primary-text"
+            },
+            {
+              "url": "https://blog.nationalmuseum.ch/en/2024/08/johan-ludwig-burckhardt-an-intrepid-swiss-explorer/",
+              "title": "Swiss National Museum · Johan Ludwig Burckhardt",
+              "class": "institutional"
+            }
+          ],
+          "scope": [
+            "تدعم المصادر رواية الإعداد والإقامة، لا الحكم على النوايا أو المعتقد الشخصي.",
+            "The sources document preparation and residence, not private motives or beliefs.",
+            "De bronnen documenteren voorbereiding en verblijf, niet persoonlijke motieven of overtuigingen."
+          ]
+        },
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "زار بوركهارت وادي موسى والبتراء في 22 أغسطس 1812؛ وكان الموقع معروفاً للسكان المحليين.",
+            "Burckhardt visited Wadi Musa and Petra on 22 August 1812; the site was known to local inhabitants.",
+            "Burckhardt bezocht Wadi Musa en Petra op 22 augustus 1812; de plek was bekend bij de lokale bevolking."
+          ],
+          "sources": [
+            {
+              "url": "https://blog.nationalmuseum.ch/en/2024/08/johan-ludwig-burckhardt-an-intrepid-swiss-explorer/",
+              "title": "Swiss National Museum · Johan Ludwig Burckhardt",
+              "class": "institutional"
+            },
+            {
+              "url": "https://www.gutenberg.org/cache/epub/8884/pg8884-images.html",
+              "title": "Travels in Syria and the Holy Land (1822), editor’s preface",
+              "class": "primary-text"
+            }
+          ],
+          "scope": [
+            "لا تعني الزيارة اكتشافاً لأول مرة في التاريخ أو إثبات الأولوية المطلقة لأي زائر.",
+            "The visit does not establish a first discovery in history or absolute priority among visitors.",
+            "Het bezoek bewijst geen eerste ontdekking in de geschiedenis of absolute voorrang onder bezoekers."
+          ]
+        },
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "توفي بوركهارت في القاهرة سنة 1817 قبل انطلاقه في الرحلة الإفريقية التالية المخطط لها.",
+            "Burckhardt died in Cairo in 1817 before embarking on his planned further African expedition.",
+            "Burckhardt overleed in 1817 in Caïro voordat hij aan zijn geplande verdere Afrikaanse expeditie kon beginnen."
+          ],
+          "sources": [
+            {
+              "url": "https://blog.nationalmuseum.ch/en/2024/08/johan-ludwig-burckhardt-an-intrepid-swiss-explorer/",
+              "title": "Swiss National Museum · Johan Ludwig Burckhardt",
+              "class": "institutional"
+            },
+            {
+              "url": "https://www.gutenberg.org/cache/epub/8884/pg8884-images.html",
+              "title": "Travels in Syria and the Holy Land (1822), editor’s preface",
+              "class": "primary-text"
+            }
+          ],
+          "scope": [
+            "يدعم المصدر الوفاة وعدم إتمام المهمة، وليس كل تفاصيل الرحلات السابقة.",
+            "This supports the death and unfinished mission, not every detail of prior journeys.",
+            "Dit ondersteunt het overlijden en de onafgemaakte missie, niet alle details van eerdere reizen."
+          ]
+        }
+      ]
+    },
+    "human-writing-geometry-atlas.html": {
+      "checked_on": "2026-12-29",
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تظهر الكتابة المسمارية الأولية على ألواح طينية في جنوب بلاد الرافدين أواخر الألف الرابع قبل الميلاد؛ وتطورت العلامات المسمارية الوتدية لاحقاً.",
+            "Proto-cuneiform appears on clay tablets in southern Mesopotamia in the late fourth millennium BCE; wedge-shaped cuneiform signs developed later.",
+            "Proto-spijkerschrift verschijnt op kleitabletten in Zuid-Mesopotamië aan het einde van het vierde millennium v.Chr.; wigvormige tekens ontwikkelden zich later."
+          ],
+          "sources": [
+            {
+              "url": "https://www.metmuseum.org/essays/the-origins-of-writing",
+              "title": "Metropolitan Museum · The Origins of Writing",
+              "class": "scholarly-reference"
+            },
+            {
+              "url": "https://www.metmuseum.org/art/collection/search/321991",
+              "title": "Metropolitan Museum · Proto-cuneiform tablet",
+              "class": "institutional"
+            }
+          ],
+          "scope": [
+            "التأريخ تقريبي؛ لا يحدد لحظة اختراع واحدة ولا أصل جميع نظم الكتابة.",
+            "The dating is approximate; it does not identify a single invention moment or the origin of all writing systems.",
+            "De datering is bij benadering; zij bepaalt geen enkel uitvindingsmoment of oorsprong van alle schriftstelsels."
+          ]
+        },
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يحفظ اللوفر اللوح AO 19992، وهو أبجدية مسمارية أوغاريتية غير مكتملة من رأس شمرا مؤرخة بين 1400 و1200 قبل الميلاد.",
+            "The Louvre holds AO 19992, an incomplete Ugaritic cuneiform alphabet from Ras Shamra dated 1400–1200 BCE.",
+            "Het Louvre bewaart AO 19992, een onvolledig Ugaritisch spijkerschriftalfabet uit Ras Shamra, gedateerd 1400–1200 v.Chr."
+          ],
+          "sources": [
+            {
+              "url": "https://collections.louvre.fr/ark:/53355/cl010144705",
+              "title": "Louvre · Alphabet in Ugaritic cuneiform, AO 19992",
+              "class": "institutional"
+            }
+          ],
+          "scope": [
+            "تأريخ القطعة لا يحدد تاريخ اختراع الأبجدية ولا يثبت نسب سائر الأبجديات إليها.",
+            "The object's date does not establish the alphabet's invention date or the ancestry of other alphabets.",
+            "De datering van het object bepaalt niet de uitvindingsdatum of de afstamming van andere alfabetten."
+          ]
+        },
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "اكتمل إعداد نظام هانغول سنة 1443 وأُعلن في مخطوطة هونمين جونغوم سنة 1446.",
+            "Hangul was completed in 1443 and promulgated in the Hunminjeongum manuscript in 1446.",
+            "Hangul werd in 1443 voltooid en in 1446 bekendgemaakt in het Hunminjeongum-manuscript."
+          ],
+          "sources": [
+            {
+              "url": "https://www.unesco.org/en/memory-world/hunminjeongum-manuscript?hub=1081",
+              "title": "UNESCO · Hunminjeongum Manuscript",
+              "class": "institutional"
+            }
+          ],
+          "scope": [
+            "لا يدل شكل المقاطع المربعة وحده على صلة نسب بينه وبين خطوط مربعة أخرى.",
+            "Square syllable blocks alone do not demonstrate genealogical ties to other square scripts.",
+            "Vierkante lettergreepblokken alleen bewijzen geen verwantschap met andere vierkante schriften."
+          ]
+        }
+      ]
+    }
+  }
+}

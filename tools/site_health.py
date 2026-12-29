@@ -7,9 +7,10 @@ and basic language/accessibility signals without requiring third-party packages.
 from __future__ import annotations
 
 import argparse
+import json
 import re
 from collections import Counter
-from dataclasses import dataclass
+from dataclasses import dataclass, asdict
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
@@ -70,6 +71,7 @@ def local_target(source: Path, raw: str):
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument('--fail-on', choices=['none','error','warning'], default='error')
+    ap.add_argument('--json', action='store_true', help='Emit audit data as JSON for the local improvement generator')
     args=ap.parse_args()
     issues=[]; pages=0; refs=0
     for p in iter_html():
@@ -112,10 +114,13 @@ def main():
                 # Pretty/extensionless routes may be handled externally; LuxDot is static, so flag them.
                 issues.append(Issue('error',rel,'missing-local-target',f'{tag}: {raw} -> {target.relative_to(ROOT)}'))
     counts=Counter(i.severity for i in issues)
-    print(f'LuxDot site-health: {pages} HTML pages, {refs} local/external references inspected')
-    print(f"Issues: {counts['error']} error(s), {counts['warning']} warning(s), {counts['info']} info")
-    for i in issues:
-        print(f'{i.severity.upper():7} {i.path} [{i.code}] {i.detail}')
+    if args.json:
+        print(json.dumps({'pages':pages, 'references':refs, 'counts':{k:counts[k] for k in ('error','warning','info')}, 'issues':[asdict(i) for i in issues]},ensure_ascii=False))
+    else:
+        print(f'LuxDot site-health: {pages} HTML pages, {refs} local/external references inspected')
+        print(f"Issues: {counts['error']} error(s), {counts['warning']} warning(s), {counts['info']} info")
+        for i in issues:
+            print(f'{i.severity.upper():7} {i.path} [{i.code}] {i.detail}')
     if args.fail_on == 'none': return 0
     if args.fail_on == 'error' and counts['error']: return 1
     if args.fail_on == 'warning' and (counts['error'] or counts['warning']): return 1

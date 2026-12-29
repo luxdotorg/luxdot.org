@@ -31,9 +31,36 @@ const DIRECT_NATIVE=new Set([
   '/human-systems-field-lab.html',
   '/environment-sustainability.html',
   '/support.html',
+  '/participate.html',
   '/report-verify.html',
   '/radio-studio.html',
-  '/ruth-606.html'
+  '/ruth-606.html',
+  '/knowledge-explorer.html',
+  '/research-quality.html',
+  '/knowledge-workbench.html',
+  '/institutional-memory.html',
+  '/kaizen-observatory.html',
+  '/knowledge-timeline.html',
+  '/world-knowledge-atlas.html',
+  '/galaxies.html',
+  '/about-luxdot.html',
+  '/labs-observatories.html',
+  '/legal-affairs.html',
+  '/media-center.html',
+  '/index.html',
+  '/traditions-religions.html',
+  '/science-galaxy.html',
+  '/philosophy-atlas.html',
+  '/music-galaxy.html',
+  '/knowledge-laws-galaxy.html',
+  '/history-galaxy.html',
+  '/numerical-atlas.html',
+  '/num-19.html',
+  '/num-606.html',
+  '/gothic-architecture.html',
+  '/parapsychology.html',
+  '/values.html',
+  '/luxdot-hypotheses.html'
 ]);
 
 const normalizedPath=()=>{
@@ -75,6 +102,7 @@ try{
     }
     const clean=u.pathname+u.search+u.hash;
     if(window.top!==window.self){
+      window.__lxBridgeNavigating=true;
       window.top.location.replace(clean);
       return;
     }
@@ -91,6 +119,7 @@ try{
       return;
     }
     const here=u.pathname.replace(/^\//,'')+u.search+u.hash;
+    window.__lxBridgeNavigating=true;
     location.replace(SHELL_PATH+'?page='+encodeURIComponent(here));
     return;
   }
@@ -116,13 +145,13 @@ try{
 })();
 
 /* SLS v0.2 – shared site-wide loading, guarded against duplicate inclusion. */
-(()=>{const p=location.pathname.replace(/\/+$/,"");if(!p||/\/(?:index|player-shell|kids-galaxy|pet-galaxy|cos|luxicon|sls-spectrum|sls-system|academy|living-book|common-ground|human-systems-lab|human-systems-observatory|human-systems-simulation|human-systems-field-lab|environment-sustainability)(?:\.html)?$/i.test(p)||window.__luxdotSLSLoader)return;window.__luxdotSLSLoader=true;const s=document.createElement("script");s.src="/luxdot-sls-spectrum.js?v=20261221env2";s.defer=true;s.dataset.luxSls="1";document.head.append(s)})();
+(()=>{const p=location.pathname.replace(/\/+$/,"");if(window.__lxBridgeNavigating||!p||/\/(?:index|player-shell|kids-galaxy|pet-galaxy|cos|luxicon|sls-spectrum|sls-system|academy|living-book|common-ground|human-systems-lab|human-systems-observatory|human-systems-simulation|human-systems-field-lab|environment-sustainability)(?:\.html)?$/i.test(p)||window.__luxdotSLSLoader)return;window.__luxdotSLSLoader=true;function loadOnce(){if(window.__luxdotSLS02||document.querySelector('script[src*="luxdot-sls-spectrum.js"]'))return;const s=document.createElement("script");s.src="/luxdot-sls-spectrum.js?v=20261221env2";s.defer=true;s.dataset.luxSls="1";document.head.append(s)}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",loadOnce,{once:true});else loadOnce()})();
 
 /* LX-STONE-002 shared materials and engraved symbols. */
-(()=>{const d=document;if(!d.head||/\/(?:kids-galaxy|pet-galaxy|cos|luxicon|sls-spectrum|sls-system|academy|living-book|common-ground|human-systems-lab|human-systems-observatory|human-systems-simulation|human-systems-field-lab|environment-sustainability)(?:\.html)?\/?$/i.test(location.pathname))return;let l=d.getElementById('lx-stone-v2-style');if(!l){l=d.createElement('link');l.id='lx-stone-v2-style';l.rel='stylesheet';l.href='/luxdot-stone-v2.css?v=20261220stone2';d.head.appendChild(l)}if(!d.querySelector('script[data-lx-stone-loader]')){const s=d.createElement('script');s.src='/luxdot-stone-v2.js?v=20261220stone2';s.defer=true;s.dataset.lxStoneLoader='1';d.head.appendChild(s)}})();
+(()=>{const d=document;if(window.__lxBridgeNavigating||!d.head||/\/(?:kids-galaxy|pet-galaxy|cos|luxicon|sls-spectrum|sls-system|academy|living-book|common-ground|human-systems-lab|human-systems-observatory|human-systems-simulation|human-systems-field-lab|environment-sustainability)(?:\.html)?\/?$/i.test(location.pathname))return;let l=d.getElementById('lx-stone-v2-style');if(!l){l=d.createElement('link');l.id='lx-stone-v2-style';l.rel='stylesheet';l.href='/luxdot-stone-v2.css?v=20261220stone2';d.head.appendChild(l)}if(!d.querySelector('script[data-lx-stone-loader]')){const s=d.createElement('script');s.src='/luxdot-stone-v2.js?v=20261220stone2';s.defer=true;s.dataset.lxStoneLoader='1';d.head.appendChild(s)}})();
 
 /* LX-QA-LANG-001: one typography foundation; recover missing core only on embedded/direct pages after the parser has seen their script tags. */
-(()=>{const d=document;if(!d.head||/\/(?:cos|luxicon|sls-spectrum|sls-system|academy|living-book|common-ground|human-systems-lab|human-systems-observatory|human-systems-simulation|human-systems-field-lab|environment-sustainability)(?:\.html)?\/?$/i.test(location.pathname))return;if(!d.getElementById('lx-qa-lang-typography')){const l=d.createElement('link');l.id='lx-qa-lang-typography';l.rel='stylesheet';l.href='/luxdot-language-foundation.css?v=20261220lang1';d.head.appendChild(l)}function recover(){if(window.LuxLang||d.querySelector('script[src*="/language-core.js"],script[src^="language-core.js"],script[src^="../language-core.js"]'))return;const s=d.createElement('script');s.src='/language-core.js?v=20261220lang1';s.async=false;d.head.append(s)}if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',recover,{once:true});else recover()})();
+(()=>{const d=document;if(window.__lxBridgeNavigating||!d.head||/\/(?:cos|luxicon|sls-spectrum|sls-system|academy|living-book|common-ground|human-systems-lab|human-systems-observatory|human-systems-simulation|human-systems-field-lab|environment-sustainability)(?:\.html)?\/?$/i.test(location.pathname))return;if(!d.getElementById('lx-qa-lang-typography')){const l=d.createElement('link');l.id='lx-qa-lang-typography';l.rel='stylesheet';l.href='/luxdot-language-foundation.css?v=20261220lang1';d.head.appendChild(l)}function recover(){if(window.LuxLang||d.querySelector('script[src*="/language-core.js"],script[src^="language-core.js"],script[src^="../language-core.js"]'))return;const s=d.createElement('script');s.src='/language-core.js?v=20261220lang1';s.async=false;d.head.append(s)}if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',recover,{once:true});else recover()})();
 
 
 
@@ -131,7 +160,7 @@ try{
 
 
 /* Illustrated cartouches across the public site. */
-(()=>{if(!document.head||window.__lxCartoucheLoader)return;window.__lxCartoucheLoader=true;const l=document.createElement('link');l.rel='stylesheet';l.href='/luxdot-cartouche-art.css?v=20261227';document.head.append(l);const s=document.createElement('script');s.src='/luxdot-cartouche-art.js?v=20261227';s.defer=true;document.head.append(s)})();
+(()=>{if(window.__lxBridgeNavigating||!document.head||window.__lxCartoucheLoader)return;window.__lxCartoucheLoader=true;const l=document.createElement('link');l.rel='stylesheet';l.href='/luxdot-cartouche-art.css?v=20261227';document.head.append(l);const s=document.createElement('script');s.src='/luxdot-cartouche-art.js?v=20261227';s.defer=true;document.head.append(s)})();
 
 /* LX-RPT-001 — print the selected cartouche or knowledge page. */
-(()=>{if(new URLSearchParams(location.search).has('lxreport')||window.__lxReportShared)return;window.__lxReportShared=true;const c=document.createElement('link');c.rel='stylesheet';c.href='/research-report.css?v=20261228rpt2';document.head.append(c);const s=document.createElement('script');s.src='/research-report.js?v=20261228rpt2';s.defer=true;document.head.append(s)})();
+(()=>{if(window.__lxBridgeNavigating||new URLSearchParams(location.search).has('lxreport')||window.__lxReportShared)return;window.__lxReportShared=true;const c=document.createElement('link');c.rel='stylesheet';c.href='/research-report.css?v=20261228rpt2';document.head.append(c);const s=document.createElement('script');s.src='/research-report.js?v=20261228rpt2';s.defer=true;document.head.append(s)})();

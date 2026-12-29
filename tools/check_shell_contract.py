@@ -32,3 +32,27 @@ subprocess.run(["python", "tools/test_unified_shell.py"], check=True)
 
 subprocess.run(["python", "tools/generate_navigation_tree.py", "--check"], check=True)
 subprocess.run(["node", "tools/test_navigation_tree.cjs"], check=True)
+
+subprocess.run(["python", "tools/generate_knowledge_index.py", "--check"], check=True)
+subprocess.run(["node", "tools/test_knowledge_index.cjs"], check=True)
+
+subprocess.run(["python", "tools/generate_research_quality.py", "--check"], check=True)
+subprocess.run(["node", "tools/test_research_quality.cjs"], check=True)
+
+subprocess.run(["python", "tools/generate_public_seo.py", "--check"], check=True)
+subprocess.run(["node", "tools/test_performance.cjs"], check=True)
+
+subprocess.run(["node", "tools/test_knowledge_atlas.cjs"], check=True)
+
+subprocess.run(["node", "tools/test_academy_v2.cjs"], check=True)
+subprocess.run(["node", "tools/test_academy_knowledge.cjs"], check=True)
+
+subprocess.run(["node", "tools/test_participate.cjs"], check=True)
+
+subprocess.run(["python", "tools/generate_workbench_index.py", "--check"], check=True)
+subprocess.run(["node", "tools/test_workbench.cjs"], check=True)
+
+subprocess.run(["node", "tools/test_institutional_memory.cjs"], check=True)
+
+subprocess.run(["python", "tools/generate_kaizen_observatory.py", "--check"], check=True)
+subprocess.run(["node", "tools/test_kaizen_observatory.cjs"], check=True)

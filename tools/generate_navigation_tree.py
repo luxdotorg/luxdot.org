@@ -74,6 +74,26 @@ cluster_data=read_json('data/luxdot-2-clusters.json')
 people=read_json('data/luxdot-2-people.json')
 manifest=read_json('research-manifest.json')
 nodes={};canonical={}; children=defaultdict(list)
+ACADEMY_LESSONS={
+ 'observation':['الملاحظة والمعلومة','Observation & information','Waarneming en informatie'],
+ 'signals':['الإشارات والرموز','Signals & symbols','Signalen en symbolen'],
+ 'listening':['الإصغاء والفهم','Listening & understanding','Luisteren en begrijpen'],
+ 'learning':['تعلّم كيف تتعلم','Learning to learn','Leren leren'],
+ 'safety':['السلامة وطلب المساعدة','Safety & seeking help','Veiligheid en hulp vragen'],
+ 'traffic':['الطريق والسلامة','Road & safety','Verkeer en veiligheid'],
+ 'animals':['الطبيعة والحيوانات','Nature & animals','Natuur en dieren'],
+ 'media-literacy':['التحقق من الأخبار والصور','Checking news & images','Nieuws en beelden controleren'],
+ 'privacy':['الكرامة والخصوصية الرقمية','Dignity & digital privacy','Waardigheid en digitale privacy'],
+ 'environment':['البيئة والمسؤولية','Environment & responsibility','Milieu en verantwoordelijkheid'],
+ 'memory':['الذاكرة والإنسانية','Memory & humanity','Geheugen en menselijkheid'],
+ 'cooperation':['التعاون','Cooperation','Samenwerking'],
+ 'knowledge-search':['البحث في شبكة المعرفة','Search the knowledge network','Zoeken in het kennisnetwerk'],
+ 'knowledge-evidence':['من الادعاء إلى الدليل','From claim to evidence','Van bewering naar bewijs'],
+ 'knowledge-time':['قراءة الخط الزمني','Read the timeline','De tijdlijn lezen'],
+ 'knowledge-map':['قراءة خريطة المعرفة','Read the knowledge map','De kenniskaart lezen'],
+ 'knowledge-relations':['فهم العلاقات المعرفية','Read knowledge relationships','Kennisrelaties lezen'],
+ 'knowledge-dossier':['إعداد مسودة بحث','Prepare a research draft','Een onderzoeksconcept maken'],
+}
 def urlkey(raw,base='home.html'):
     if not raw:return None
     u=urlsplit(urljoin('/'+base,raw))
@@ -86,7 +106,7 @@ def urlkey(raw,base='home.html'):
     params=[(k,v) for k,v in parse_qsl(u.query) if k in ('person','category')]
     query=urlencode(sorted(params))
     frag=unquote(u.fragment)
-    if frag not in pages[path].ids:frag=''
+    if frag not in pages[path].ids and not (path=='academy.html' and frag in ACADEMY_LESSONS):frag=''
     return path+('?' + query if query else '')+('#'+frag if frag else '')
 def primary_title(key):
     route=key.split('?')[0].split('#')[0]
@@ -178,6 +198,24 @@ def under(parent,paths):
     for p in paths:
         if isinstance(p,tuple):link(p[0],parentid,p[1],base=parent)
         else:link(p,parentid,base=parent)
+under('research.html',[('kaizen-observatory.html',['مرصد التحسين المستمر','Kaizen Improvement Observatory','Kaizen-verbeterobservatorium'])])
+under('kaizen-observatory.html',[
+ ('kaizen-observatory.html#metrics',['المؤشرات','Indicators','Indicatoren']),
+ ('kaizen-observatory.html#backlog',['أولويات التحسين','Improvement priorities','Verbeterprioriteiten']),
+ ('kaizen-observatory.html#cycle',['دورة العمل','Work cycle','Werkcyclus'])])
+under('research.html',[('institutional-memory.html',['الذاكرة المؤسسية','Institutional memory','Institutioneel geheugen'])])
+under('institutional-memory.html',[
+ ('institutional-memory.html#versions',['تاريخ الإصدارات','Release history','Uitgavegeschiedenis']),
+ ('institutional-memory.html#records',['سجل تطوّر الأبحاث','Research history','Onderzoeksgeschiedenis']),
+ ('institutional-memory.html#workflow',['دورة المراجعة','Review cycle','Toetsingscyclus'])])
+under('research.html',[('knowledge-workbench.html',['منصة أدوات المعرفة','Knowledge Workbench','Kenniswerkplaats'])])
+under('knowledge-workbench.html',[
+ ('knowledge-workbench.html#compare',['مقارن السجلات','Record comparison','Dossiers vergelijken']),
+ ('knowledge-workbench.html#reading',['مسار البحث والقراءة','Research and reading trail','Onderzoeks- en leesroute']),
+ ('knowledge-workbench.html#tools',['دليل الأدوات','Tool directory','Gereedschapsgids'])])
+under('research.html',[('knowledge-explorer.html',['مستكشف المعرفة','Knowledge explorer','Kennisverkenner']),('research-quality.html',['سجل جودة الأبحاث','Research quality register','Register onderzoekskwaliteit'])])
+under('research.html',[('knowledge-timeline.html',['الأطلس الزمني','Knowledge timeline','Kennis-tijdatlas']),('world-knowledge-atlas.html',['الأطلس الجغرافي العالمي','World knowledge atlas','Wereldkennisatlas'])])
+under('academy.html', [('academy.html#'+slug, labels) for slug,labels in ACADEMY_LESSONS.items()])
 under('legal-affairs.html',[('legal-affairs.html#registration', ['التأسيس والتسجيل', 'Establishment & registration', 'Oprichting en registratie']),
     ('legal-affairs.html#governance', ['الهيكلية والحوكمة', 'Structure & governance', 'Structuur en bestuur']),
     ('legal-affairs.html#statutes', ['النظام الأساسي والنظام الداخلي', 'Articles & internal regulations', 'Statuten en huishoudelijk reglement']),
@@ -185,7 +223,13 @@ under('legal-affairs.html',[('legal-affairs.html#registration', ['التأسيس
     ('legal-affairs.html#compliance', ['التراخيص والامتثال', 'Permits & compliance', 'Vergunningen en naleving']),
     ('legal-affairs.html#finance', ['التمويل والشفافية', 'Funding & transparency', 'Financiering en transparantie']),
     ('legal-affairs.html#documents', ['سجل الوثائق والإجراءات', 'Document & action register', 'Documenten- en actieregister'])])
-under('about-luxdot.html',[('support.html',['ادعم نقطة نور','Support LuxDot','Steun LuxDot']),'open-knowledge-covenant.html','corrections.html'])
+under('about-luxdot.html',[('participate.html',['الشراكات والمشاركة','Partnerships & participation','Samenwerking & deelname']),('support.html',['ادعم نقطة نور','Support LuxDot','Steun LuxDot']),'open-knowledge-covenant.html','corrections.html'])
+under('participate.html',[
+ ('participate.html#partnerships',['التعاون المؤسسي','Institutional collaboration','Institutionele samenwerking']),
+ ('participate.html#contributions',['المساهمة المجتمعية والمعرفية','Community & knowledge contributions','Maatschappelijke en kennisbijdragen']),
+ ('participate.html#process',['كيف يبدأ التعاون؟','Collaboration process','Samenwerkingsproces']),
+ ('participate.html#contact',['جهز رسالة اهتمام بالتعاون','Prepare an expression of interest','Stel een interessebericht op']),
+ ('participate.html#transparency',['الشفافية المؤسسية','Institutional transparency','Institutionele transparantie'])])
 under('media.html',['media-center.html','media-observatory.html'])
 under('radio.html',['radio-studio.html'])
 under('sls-spectrum.html',['sls-system.html'])
@@ -290,6 +334,15 @@ for p in pages:
 for id in list(nodes):
     if id.startswith('g:') and not children[id]:
         children[nodes[id]['parent']].remove(id);del nodes[id]
+# Curated Dutch index titles fill missing labels only; they are not claims of full translation.
+overrides=json.loads((ROOT/'data/dutch-index-titles.json').read_text(encoding='utf-8'))['titles']
+used=set()
+for node in nodes.values():
+    key=(node.get('href') or '').lstrip('/')
+    if key in overrides:
+        if node.get('canonical'):used.add(key)
+        if not node['labels'][2]:node['labels'][2]=overrides[key]
+assert used==set(overrides), sorted(set(overrides)-used)
 data={'version':'LX-NAV-TREE-001','root':HOME,'nodes':list(nodes.values())}
 payload=json.dumps(data,ensure_ascii=False,separators=(',',':'))+'\n'
 if '--check' in sys.argv:

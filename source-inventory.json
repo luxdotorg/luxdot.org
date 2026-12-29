@@ -3007,7 +3007,33 @@
       "class_suggestion": "E? · research lead / external"
     }
   ],
-  "burckhardt.html": [],
+  "burckhardt.html": [
+    {
+      "url": "https://www.cam.ac.uk/research/news/the-man-who-discovered-a-lost-wonder-of-the-world",
+      "label": "Cambridge University · Burckhardt and Petra",
+      "class_suggestion": "Existing dynamic page link; not independently checked"
+    },
+    {
+      "url": "https://houseofswitzerland.org/swissstories/history/sheikh-ibrahim-swiss-who-discovered-petra",
+      "label": "Swiss Federal Department of Foreign Affairs · Burckhardt",
+      "class_suggestion": "Existing dynamic page link; not independently checked"
+    },
+    {
+      "url": "https://archivesearch.lib.cam.ac.uk/agents/corporate_entities/1809",
+      "label": "Cambridge ArchiveSearch · African Association",
+      "class_suggestion": "Existing dynamic page link; not independently checked"
+    },
+    {
+      "url": "https://www.rct.uk/collection/1141330/proceedings-of-the-association-for-promoting-the-discovery-of-the-interior-parts",
+      "label": "Royal Collection Trust · Proceedings of the African Association",
+      "class_suggestion": "Existing dynamic page link; not independently checked"
+    },
+    {
+      "url": "https://archive.org/details/travelsinarabiac02burc",
+      "label": "Primary text · Travels in Arabia",
+      "class_suggestion": "Existing dynamic page link; not independently checked"
+    }
+  ],
   "primbon-java.html": [
     {
       "url": "https://www.bl.uk/manuscripts/",
