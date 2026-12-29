@@ -1,0 +1,28 @@
+/* LX-PERF-001: responsive bounds without replacing LuxDot's established shell. */
+@media(max-width:760px){
+  header.top.lux-header-43108 .lux-header-inner{max-width:100%;padding-inline:max(6px,env(safe-area-inset-left));gap:5px!important}
+  header.top.lux-header-43108 .lux-main-nav.open{max-width:calc(100vw - 16px)!important;max-height:calc(100dvh - 116px)!important;overflow-y:auto!important;overscroll-behavior:contain}
+  header.top.lux-header-43108 .lux-main-nav.open a{min-height:44px!important;white-space:normal!important;overflow-wrap:anywhere!important}
+  header.top.lux-header-43108 .lux-lang-menu{max-height:calc(100dvh - 120px)!important;overflow-y:auto!important;max-width:calc(100vw - 16px)!important}
+  header.top.lux-header-43108 .lx-header-utility-menu a{min-height:44px!important}
+  #luxdot-tree-dialog .lux-tree-panel{max-height:min(86dvh,850px)!important}
+  #luxdot-tree-dialog .lux-tree-body{max-height:58dvh!important}
+  #luxdot-tree-dialog .lux-tree-link{white-space:normal!important;overflow-wrap:anywhere!important}
+  #luxSearchOverlay .lux-search-panel{max-width:calc(100vw - 16px)!important;max-height:calc(100dvh - 48px)!important;overflow-y:auto!important}
+  #luxSearchInput,#kx-query,#rq-query{font-size:16px!important}
+  #kx button,#rq-dashboard button,#kx select,#rq-dashboard select{min-height:44px}
+  #kx .kx-columns,#rq-dashboard .rq-record{min-width:0}
+  #kx .kx-focus-card,#rq-dashboard .rq-record-head{overflow-wrap:anywhere}
+  #kx .kx-network #kx-edges{max-height:65dvh;overflow-y:auto}
+}
+@media(max-width:380px){
+  header.top.lux-header-43108 .lux-header-inner{gap:3px!important;padding-inline:5px!important}
+  header.top.lux-header-43108 .lux-header-brand{font-size:15px!important;flex-shrink:1!important;min-width:0!important}
+  #luxdot-route-bar .lux-route-here{display:none!important}
+  #kx,#rq-dashboard{padding-inline:10px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  #matrix,.ghost,.belief-star{animation:none!important;transition:none!important}
+  #kx,#rq-dashboard,#luxdot-tree-dialog{scroll-behavior:auto!important}
+  #kx .kx-graphbtn,#rq-dashboard .rq-stat{transition:none!important}
+}

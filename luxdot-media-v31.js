@@ -2,6 +2,7 @@
 const D=window.LuxDotMediaV31, root=document.querySelector('#lx-media-center');if(!D||!root)return;
 const $=s=>root.querySelector(s), langs=['ar','en','nl'], langSelect=$('#mc-lang');
 const copy={
+participate:["الشراكات والمشاركة", "Partnerships & participation", "Samenwerking & deelname"],
 center:['المركز الإعلامي','Media center','Mediacentrum'],promise:['إنسانية واحدة، تقاليد متعددة، بحث مشترك عن الحقيقة','One humanity, many traditions, a shared search for truth','Eén mensheid, vele tradities, samen zoeken naar waarheid'],
 lead:['المواد التعريفية، عروض المنظومات، وسيناريوهات الإنتاج. يميز المركز بين ما نُشر، وما يعمل كتجربة، وما يزال مخططاً.','Profiles, system presentations and production scripts. The center distinguishes published work, pilots and planned work.','Profielen, systeempresentaties en productiescripts. Het centrum onderscheidt publicaties, proeven en geplande projecten.'],
 getDeck:['العروض التعريفية','Presentations','Presentaties'],projects:['المشاريع والأنظمة','Projects & systems','Projecten en systemen'],language:['اللغة','Language','Taal'],
