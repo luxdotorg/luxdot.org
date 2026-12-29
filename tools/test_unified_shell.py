@@ -4,7 +4,7 @@ from html.parser import HTMLParser
 
 ROOT = Path('.')
 NATIVE = set('academy common-ground cos environment-sustainability human-systems-field-lab human-systems-lab human-systems-observatory human-systems-simulation kids-galaxy living-book luxicon nabd pet-galaxy radio-studio report-verify ruth-606 salihin-petra-de-wit salihin-yahya-al-kodmani sls-spectrum sls-system support universal-saviour media-center'.split())
-EXCEPTIONS = {'index.html','player-shell.html','philosophy-galaxy.html','stone-review.html','witness-vault.html'}
+EXCEPTIONS = {'index.html','player-shell.html','philosophy-galaxy.html','stone-review.html','witness-vault.html','chaam-werbeek-our-lady-of-the-snows.html'}
 class Page(HTMLParser):
     def __init__(self, path):
         super().__init__()

@@ -23,8 +23,16 @@ for file in sorted(ROOT.rglob('*.html')):
         'attributes':sorted(set(re.findall(r'\bdata-('+LANGS+r')\s*=',s,re.I))),
         'core':script('language-core.js'),'auto':script('content-language-core.js'),
         'bridge':script('luxdot-shell-bridge.js'),
-        'redirect':bool(re.search(r'<meta[^>]+http-equiv\s*=\s*["\']?refresh',s,re.I))},
+        'redirect':bool(re.search(r'<meta[^>]+http-equiv\s*=\s*["\']?refresh',s,re.I) or re.search(r'location\.replace\(next\.href\)',s))},
         'review':old.get('review','unverified'),
         'nativeEvidence':old.get('nativeEvidence','legacy-index' if path in prior else 'not-registered')}
+    if path=='home.html' and 'luxdot-home-locales28.js' in s:
+        result[path]['native']=LANGS.split('|')
+        result[path]['nativeEvidence']='LX28: all 23 home main labels locally translated; original text retained'
+        result[path]['review']='local-translation-draft'
+    if 'data-lux-profile28' in s:
+        result[path]['interfaceLanguages']=LANGS.split('|')
+        result[path]['interfaceEvidence']='LX28: shared profile template and category labels; original Arabic note and existing names retained'
+        result[path]['review']='local-interface-translation-draft'
 OUT.write_text('{\n'+',\n'.join('  '+json.dumps(k,ensure_ascii=False)+':'+json.dumps(v,ensure_ascii=False,separators=(',',':')) for k,v in result.items())+'\n}\n',encoding='utf-8')
 print(f'Indexed {len(result)} HTML files; {sum(not x["signals"]["auto"] for x in result.values())} without direct content core')

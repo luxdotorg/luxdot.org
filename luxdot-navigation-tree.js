@@ -100,8 +100,10 @@ const tr=i=>(LANG[locale()]||LANG.en)[i];
 const localizedSupport={ar:'ادعم نقطة نور',en:'Support LuxDot',nl:'Steun LuxDot',de:'LuxDot unterstützen',fr:'Soutenir LuxDot',es:'Apoyar a LuxDot',tr:'LuxDot’u destekle',uk:'Підтримати LuxDot',pl:'Wesprzyj LuxDot',he:'תמיכה ב-LuxDot',fa:'حمایت از LuxDot',hi:'LuxDot का समर्थन करें',id:'Dukung LuxDot',zh:'支持 LuxDot',pt:'Apoie o LuxDot',sw:'Saidia LuxDot',ku:'Piştgiriya LuxDot bike',jv:'Dhukung LuxDot'};
 const localLabel=n=>{const l=locale(),i=l==='ar'?0:l==='nl'?2:1,base=n?.href?.split(/[?#]/)[0]?.replace(/^\//,'');const map={'home.html':'home','index.html':'home','library.html':'library','faith.html':'faith','memory.html':'memory','research.html':'research','projects.html':'projects','media.html':'media','luxdot-hypotheses.html':'hypotheses','radio.html':'radio','tv.html':'tv','world-calendar.html':'calendar','nabd.html':'pulse'};const native=global.LuxLang?.nav?.[l]?.[map[base]];
  if(native)return native.replace(/^[📻●]\s*/u,'');if(base==='support.html')return localizedSupport[l]||localizedSupport.en;
- const source=n?.labels?.[1];const local=global.LuxDotAboutLocales24?.lookup(l,source);if(local)return local;
- if(base&&base===location.pathname.replace(/^\//,'')&&['native-local','auto-selected'].includes(d.documentElement.dataset.luxTranslationMode)){const h=d.querySelector('main h1')?.textContent?.trim();if(h)return h}
+ const source=n?.labels?.[1];const homeLabel=global.LuxDotHomeLocales28?.lookup(l,source);if(homeLabel)return homeLabel;
+ const groupKeys={'Mathematics & logic':'math','Astronomy & cosmos':'astronomy','Physics & energy':'physics','Chemistry & materials':'chemistry','Biology & ecology':'biology','Medicine & neuroscience':'medicine','Engineering & invention':'engineering','Computing & AI':'computing','Language & writing':'linguistics','Philosophy & humanities':'humanities','Literature & poetry':'literature','Visual arts & design':'art','Architecture & cities':'architecture','Music & performance':'music','Society, economy & psychology':'society','Philosophy & schools':'philosophy'};
+ const group=global.LuxTransformerLocales28?.packs?.[l]?.[groupKeys[source]];if(group)return group;const local=global.LuxDotAboutLocales24?.lookup(l,source);if(local)return local;
+ if(base&&routeKey('/'+base,origin)===routeKey(location.pathname,origin)&&['native-local','native-content','native-interface','auto-selected'].includes(d.documentElement.dataset.luxTranslationMode)){const h=d.querySelector('main h1')?.textContent?.trim();if(h)return h}
  return n?.labels?.[i]||source||n?.labels?.[0]||n?.labels?.[2]||n?.href||''};
 const txt=(tag,cl,t)=>{const e=d.createElement(tag);if(cl)e.className=cl;if(t!=null)e.textContent=t;return e};
 function bdi(text){const e=txt('bdi','',text);e.dir='auto';return e}
@@ -244,7 +246,7 @@ async function load(){
  try{const r=await fetch(relative('data/navigation-tree.json?v=cycle22'),{credentials:'same-origin'});if(!r.ok)throw Error('map');idx=buildIndex(await r.json(),origin);if(!idx.node(idx.root))throw Error('root');sync(true)}
  catch{idx=null;failed=true;sync(true)}finally{loading=false;if(dialog.open)render()}
 }
-d.addEventListener('luxdot-language-ready',()=>sync());d.addEventListener('luxdot-content-language-ready',()=>sync(true));
+d.addEventListener('luxdot-language-ready',()=>sync());d.addEventListener('luxdot-home-locales28-ready',()=>sync(true));d.addEventListener('luxdot-content-language-ready',()=>sync(true));
 d.addEventListener('luxlang',()=>setTimeout(sync,0));
 global.addEventListener('hashchange',()=>sync(true));global.addEventListener('popstate',()=>sync(true));
 // Some native cartouches modify location through the History API.
