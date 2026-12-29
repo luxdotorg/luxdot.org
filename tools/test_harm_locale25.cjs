@@ -1,0 +1,33 @@
+const fs=require('node:fs'),assert=require('node:assert/strict'),vm=require('node:vm');
+const html=fs.readFileSync('removing-harm-way.html','utf8'), core=fs.readFileSync('content-language-core.js','utf8'), app=fs.readFileSync('harm-app.js','utf8');const code=fs.readFileSync('luxdot-harm-locales25.js','utf8');
+const languages='ar en nl de fr es tr uk pl he fa hi id zh pt sw ku jv'.split(' '),document={readyState:'loading',documentElement:{},addEventListener(){}};const ctx={document,location:{search:'?lang=ar'},URLSearchParams};ctx.window=ctx;vm.runInNewContext(code,ctx);vm.runInNewContext(fs.readFileSync('luxdot-harm-extra27.js','utf8'),ctx);const L=ctx.LuxHarmLocale25;assert.deepEqual(Object.keys(L.packs),languages);const keys=Object.keys(L.packs.ar);assert.equal(keys.length,58);
+for(const lang of languages){ctx.location.search='?lang='+lang;assert.deepEqual(Object.keys(L.packs[lang]),keys);for(const key of keys){assert.ok(L.packs[lang][key].trim());for(const m of L.packs.ar[key].matchAll(/\{(\w+)\}/g))assert.ok(L.packs[lang][key].includes(m[0]),`${lang}:${key}`)}assert.ok(L.t('success',{code:'TEST-25'}).includes('TEST-25'));assert.ok(L.t('gpsInaccurate',{accuracy:501}).includes('501'))}
+for(const m of html.matchAll(/data-lux-harm-(?:t|placeholder|status)="([\w]+)"/g))assert.ok(keys.includes(m[1]),m[1]);
+for(const m of app.matchAll(/(?:feedback|issue)\('([\w]+)'/g))assert.ok(keys.includes(m[1])||m[1] in ctx.LuxHarmExtra27.packs.ar,m[1]);
+for(const s of ['name="latitude"','name="longitude"','name="location_accuracy_m"','name="location_captured_at"','name="consent" required','enableHighAccuracy:true','accuracy>500','maximumAge:0','LuxHarm.submitReport'])assert.ok(html.includes(s),s);
+for(const s of ['locationAge>5*60*1000','report.location_accuracy_m>500','harm-private','published:false','row-level security','inputFiles.length>6','10*1024*1024'])assert.ok(app.includes(s),s);
+assert.ok(core.includes("'removing-harm-way'"));assert.ok(!/\b(fetch|XMLHttpRequest|sendBeacon|localStorage|sessionStorage)\s*\(/.test(code));assert.ok(!/translate\.google|googleapis/i.test(code));
+assert.deepEqual(JSON.parse(fs.readFileSync('data/i18n-coverage.json'))['removing-harm-way.html'].native,languages);
+console.log('Stage 25: 18 × 58 local report strings, placeholders, private-route protection, GPS and upload contract, status-code interpolation.');
+// Exercise actual submit handler without any live requests.
+(async()=>{let calls=[],seq=0,locationAllowed=true,failUpload=false;
+const status={dataset:{},textContent:''},gps={dataset:{},textContent:''};
+const now=new Date().toISOString();let fields={title:'TEST',description:'TEST',consent:'on',latitude:'51.5',longitude:'4.9',location_accuracy_m:'100',location_captured_at:now},cat=[],files=[];
+const form={reset(){this.didReset=true},querySelectorAll(sel){return sel.includes('categories')?cat.map(value=>({value})):[]},querySelector(){return{files}}};
+ctx.location.search='?lang=de';ctx.document.getElementById=()=>gps;ctx.document.createElement=()=>({getContext:()=>({fillRect(){},drawImage(){}}),toBlob:cb=>cb({type:'image/jpeg',size:123})});
+ctx.crypto={randomUUID:()=>`12345678-1234-4234-8234-${(++seq).toString().padStart(12,'0')}`,getRandomValues:a=>a.fill(0xab)};
+ctx.createImageBitmap=async()=>({width:100,height:100,close(){}});ctx.FormData=class{get(k){return fields[k]??null}};ctx.LUXDOT_SUPABASE={url:'https://mock.supabase.co',anonKey:'mock-test-key'};
+const reply=body=>({ok:true,status:200,text:async()=>JSON.stringify(body)});
+ctx.fetch=async (url,options)=>{calls.push({url,method:options.method,body:typeof options.body==='string'?JSON.parse(options.body):options.body});if(url.includes('rpc/harm_check_location'))return reply(locationAllowed);if(url.includes('rpc/harm_service_ready'))return reply(true);if(failUpload&&url.includes('storage/v1/object/harm-private'))return{ok:false,json:async()=>({message:'mock failure'})};return{ok:true,status:204}};
+ctx.console={error(){},warn(){}};vm.runInNewContext(app,ctx);
+await ctx.LuxHarm.submitReport(form,status);assert.equal(status.dataset.luxHarmStatus,'categoryRequired');assert.equal(calls.length,0);cat=['road'];
+fields.location_accuracy_m='600';await ctx.LuxHarm.submitReport(form,status);assert.equal(status.dataset.luxHarmStatus,'gpsRequired');assert.equal(calls.length,0);fields.location_accuracy_m='100';
+files=[{size:11*1024*1024,name:'mock.jpg',type:'image/jpeg'}];await ctx.LuxHarm.submitReport(form,status);assert.equal(status.dataset.luxHarmStatus,'largeFile');assert.equal(calls.length,0);
+files=Array(7).fill({size:1,type:'image/jpeg'});await ctx.LuxHarm.submitReport(form,status);assert.equal(status.dataset.luxHarmStatus,'tooMany');assert.equal(calls.length,0);
+files=[{size:1,type:'image/svg+xml'}];await ctx.LuxHarm.submitReport(form,status);assert.equal(status.dataset.luxHarmStatus,'invalidPhoto');assert.equal(calls.length,0);
+files=[];locationAllowed=false;await ctx.LuxHarm.submitReport(form,status);assert.equal(status.dataset.luxHarmStatus,'outside');assert.equal(calls.length,1);assert.ok(calls[0].url.endsWith('rpc/harm_check_location'));
+locationAllowed=true;files=[{size:10,type:'image/png'}];await ctx.LuxHarm.submitReport(form,status);assert.equal(status.dataset.luxHarmStatus,'success');assert.equal(gps.dataset.luxHarmStatus,'gpsPending');assert.ok(form.didReset);
+const report=calls.find(x=>x.url.endsWith('/harm_reports'));assert.match(report.body.public_code,/^CHAAM-\d{4}-[A-F0-9]{16}$/);assert.equal(report.body.reporter_consent,true);assert.ok(!('published' in report.body));assert.ok(calls.find(x=>x.url.includes('/harm-private/')&&x.url.endsWith('.jpg')));assert.ok(calls.find(x=>x.url.endsWith('/harm_report_images')).body.private_path.endsWith('.jpg'));
+failUpload=true;await ctx.LuxHarm.submitReport(form,status);assert.equal(status.dataset.luxHarmStatus,'partial');assert.match(status.textContent,/CHAAM-/);
+await ctx.LuxHarm.testConnection();assert.ok(calls.at(-1).url.endsWith('/rpc/harm_service_ready'));
+console.log('Stage 27 mock-only submit: categories, GPS, size/type/count, location RPC, cryptographic code, private JPEG upload, partial failure and readiness passed.');})().catch(err=>{console.error(err);process.exitCode=1});

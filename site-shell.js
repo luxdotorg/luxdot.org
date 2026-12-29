@@ -9,7 +9,7 @@ const SITE_ROOT=new URL('./',SCRIPT_URL);
 const d=document, FILE=()=>location.pathname.split('/').pop().toLowerCase()||'index.html';
 const rootHref=(file)=>new URL(file,SITE_ROOT).href;
 if(FILE()==='index.html'||FILE()==='player-shell.html') return;
-const SUP=['ar','en','nl','he','jv','id','fr','es','de','tr'];
+const SUP=['ar','en','nl','de','fr','es','tr','uk','pl','he','fa','hi','id','zh','pt','sw','ku','jv'];
 const NAMES={ar:'AR',en:'EN',nl:'NL',he:'HE',jv:'JV',id:'ID',fr:'FR',es:'ES',de:'DE',tr:'TR'};
 const FULL={ar:'العربية',en:'English',nl:'Nederlands',he:'עברית',jv:'Basa Jawa',id:'Bahasa Indonesia',fr:'Français',es:'Español',de:'Deutsch',tr:'Türkçe'};
 const T={
@@ -24,12 +24,18 @@ const T={
  de:{home:'Start',library:'Bibliothek',faith:'Glaube & Weisheit',memory:'Erinnerung',research:'Forschung',media:'Medien / Nachrichten',projects:'Projekte'},
  tr:{home:'Ana sayfa',library:'Kütüphane',faith:'İnanç & Bilgelik',memory:'Hafıza',research:'Araştırma',media:'Medya / Haberler',projects:'Projeler'}
 };
-const registry=()=>window.LuxLang;const supported=()=>registry()?.supported||SUP;const lang=()=>{if(window.LuxNativeShell)return window.LuxNativeShell.get();const q=new URLSearchParams(location.search).get('lang'),s=localStorage.getItem('luxdot.lang');return registry()?.get()||(supported().includes(q)?q:supported().includes(s)?s:'en')};const labels=()=>registry()?.nav?.[lang()]||T[lang()]||T.en;
+const SUPPORTED_DOC=()=>SUP.includes(d.documentElement.dataset.luxLang)?d.documentElement.dataset.luxLang:'en';const registry=()=>window.LuxLang;const supported=()=>registry()?.supported||SUP;const lang=()=>{if(window.LuxNativeShell)return window.LuxNativeShell.get();const q=new URLSearchParams(location.search).get('lang');let s;try{s=localStorage.getItem('luxdot.lang')}catch{}return supported().includes(q)?q:registry()?.get()||(supported().includes(s)?s:SUPPORTED_DOC())};const labels=()=>registry()?.nav?.[lang()]||T[lang()]||T.en;
 const withLang=(href,l=lang())=>{let u=new URL(rootHref(href),location.href);u.searchParams.set('lang',l);return u.pathname+u.search+u.hash};
 function ensureStyle(){if(!d.getElementById('lx-qa-lang-typography')){const l=d.createElement('link');l.id='lx-qa-lang-typography';l.rel='stylesheet';l.href=rootHref('luxdot-language-foundation.css?v=20261220lang1');d.head.appendChild(l)}if(!d.getElementById('lux43113-header-style')){let l=d.createElement('link');l.id='lux43113-header-style';l.rel='stylesheet';l.href=rootHref('luxdot-header-v43108.css?v=41840');d.head.appendChild(l)}if(!d.getElementById('lux41832-signal-style')){let l=d.createElement('link');l.id='lux41832-signal-style';l.rel='stylesheet';l.href=rootHref('luxdot-signal-header-v41832.css?v=41840');d.head.appendChild(l)}if(!d.getElementById('lux41840-bi-style')){let l=d.createElement('link');l.id='lux41840-bi-style';l.rel='stylesheet';l.href=rootHref('luxdot-bilingual-v41840.css?v=41840');d.head.appendChild(l)}if(!d.getElementById('lux41827-cosmic-style')){let c=d.createElement('link');c.id='lux41827-cosmic-style';c.rel='stylesheet';c.href=rootHref('luxdot-cosmic-site-v41827.css?v=41827');d.head.appendChild(c)}if(!d.getElementById('lux-compact-entry-style')){const c=d.createElement('link');c.id='lux-compact-entry-style';c.rel='stylesheet';c.href=rootHref('luxdot-compact-entry-v1.css?v=20261217compact2');d.head.appendChild(c)}}
 function go(l){if(window.LuxNativeShell?.changeLanguage(l))return;if(registry())return registry().navigate(l);if(!supported().includes(l))l='en';try{localStorage.setItem('luxdot.lang',l);localStorage.setItem('luxdot.lang.explicit','1')}catch{}let u=new URL(location.href);u.searchParams.set('lang',l);location.assign(u.pathname+u.search+u.hash)}
 function refreshLocale(){const h=d.querySelector('.lux-header-43108');if(!h)return;const l=lang(),tx=labels(),menu=h.querySelector('.lux-lang-menu');if(menu){menu.replaceChildren();supported().forEach(code=>{let b=d.createElement('button');b.type='button';b.dataset.lang=code;b.lang=code;b.dir=registry()?.dir?.[code]||(['ar','he','fa'].includes(code)?'rtl':'ltr');b.textContent=(registry()?.names?.[code]||FULL[code]||code)+(registry()?.tier?.[code]==='beta'?' · Beta':'');b.classList.toggle('active',code===l);b.setAttribute('aria-current',code===l?'true':'false');b.onclick=()=>go(code);menu.appendChild(b)});h.querySelector('.lux-lang-btn span').textContent=l.toUpperCase()}h.querySelectorAll('[data-bi-key]').forEach(a=>{const k=a.dataset.biKey,t=tx[k];if(t){a.dataset.luxNavLabel=t;a.setAttribute('aria-label',t);const primary=a.querySelector('.lux-bi-primary');if(primary){primary.textContent=t;primary.lang=l}else a.textContent=t}});h.querySelectorAll('[data-sig32]').forEach(a=>{const t=tx[a.dataset.sig32];if(t){a.title=t;a.setAttribute('aria-label',t);const tip=a.querySelector('.lux-sig32-tip');if(tip)tip.textContent=t}});h.querySelectorAll('a[href]').forEach(a=>{try{const u=new URL(a.href,location.href);if(u.origin===location.origin){u.searchParams.set('lang',l);a.href=u.pathname+u.search+u.hash}}catch{}});}
-d.addEventListener('luxdot-language-ready',refreshLocale);
+function loadNavLocales(){
+ for(const file of ['luxdot-home-locales28.js','luxdot-transformer-locales28.js']){if(d.querySelector('script[src*="'+file+'"]'))continue;const s=d.createElement('script');s.src=rootHref(file+'?v=28');s.defer=true;s.onload=()=>d.dispatchEvent(new CustomEvent('luxdot-home-locales28-ready'));d.head.append(s)}
+}
+d.addEventListener('DOMContentLoaded',loadNavLocales,{once:true});if(d.readyState!=='loading')loadNavLocales();
+d.addEventListener('luxdot-language-ready',refreshLocale);d.addEventListener('luxlang',refreshLocale);
+function ensureLanguageCore(){if(registry()||d.querySelector('script[src*="/language-core.js"],script[src^="language-core.js"],script[src^="../language-core.js"]'))return;const sc=d.createElement('script');sc.src=rootHref('language-core.js?v=lx28');sc.async=false;d.head.append(sc)}
+if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',ensureLanguageCore,{once:true});else ensureLanguageCore();
 function build(){if(!d.body||d.querySelector('.lux-header-43108'))return;window.LuxNativeShell?.prepare();ensureStyle();d.querySelectorAll('.luxdot-history-arrows,.luxdot-page-actions,.luxdot-breadcrumb').forEach(x=>x.remove());d.querySelectorAll('header.top,header.site-header,.global-header,.legacy-header,.topbar,header.r-top,header.sr-top').forEach(x=>{if(!x.hasAttribute('data-lux-legacy-header'))x.remove()});
 d.querySelectorAll('body > .langbar,body > .language-bar,body > .lang-switcher').forEach(x=>x.remove());
  let h=d.createElement('header');h.className='top lux-header-43108';h.innerHTML='<div class="lux-header-inner"><a class="lux-header-brand" data-lux-brand href="'+withLang('home.html')+'">LuxDot</a><button class="lux-menu-toggle" type="button" aria-label="Menu" aria-expanded="false">☰</button><nav class="lux-main-nav"></nav><div class="lux-language"><button class="lux-lang-btn" type="button" aria-expanded="false"><span>'+lang().toUpperCase()+'</span><b>⌄</b></button><div class="lux-lang-menu" role="menu"></div></div><div class="lux-global-search"><button class="lux-search-open" type="button" aria-label="Search">⌕</button></div></div>';d.body.prepend(h);
@@ -49,14 +55,14 @@ d.querySelectorAll('body > .langbar,body > .language-bar,body > .lang-switcher')
  d.addEventListener('click',e=>{if(!h.querySelector('.lux-language').contains(e.target)){menu.classList.remove('open');lb.setAttribute('aria-expanded','false')}});
  d.body.classList.add('lux-shell-page');if(window.LuxNativeShell)window.LuxNativeShell.refresh();d.documentElement.style.setProperty('--lux-header-h',Math.ceil(h.getBoundingClientRect().height)+'px');
  if(!d.querySelector('script[data-lux-nav-tree]')){
-  const tree=d.createElement('script');tree.src=rootHref('luxdot-navigation-tree.js?v=cycle22');tree.defer=true;tree.dataset.luxNavTree='1';d.head.appendChild(tree);
+  const tree=d.createElement('script');tree.src=rootHref('luxdot-navigation-tree.js?v=lx28');tree.defer=true;tree.dataset.luxNavTree='1';d.head.appendChild(tree);
  }
 }
 if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',build);else build();
 window.addEventListener('resize',()=>{let h=d.querySelector('.lux-header-43108');if(h)d.documentElement.style.setProperty('--lux-header-h',Math.ceil(h.getBoundingClientRect().height)+'px')},{passive:true});
 })();
 
-(()=>{if(document.querySelector('script[data-lux-bilingual]'))return;const here=document.currentScript&&document.currentScript.src;const s=document.createElement('script');s.src=new URL('luxdot-bilingual-v41840.js?v=20261220lang2',here||location.href).href;s.defer=true;s.dataset.luxBilingual='1';document.head.appendChild(s)})();
+(()=>{if(document.querySelector('script[data-lux-bilingual]'))return;const here=document.currentScript&&document.currentScript.src;const s=document.createElement('script');s.src=new URL('luxdot-bilingual-v41840.js?v=lx28',here||location.href).href;s.defer=true;s.dataset.luxBilingual='1';document.head.appendChild(s)})();
 
 
 
@@ -146,7 +152,7 @@ window.addEventListener('resize',()=>{let h=d.querySelector('.lux-header-43108')
 (()=>{if(document.querySelector('script[src*="today-context.js"]'))return;const x=document.createElement("script");x.src="/today-context.js?v=4173";x.defer=true;document.head.append(x)})();
 
 /* v4.4.2 global daily identity loader */
-(()=>{if(document.querySelector('script[data-lux-daily]'))return;const x=document.createElement("script");x.src="/daily-identity.js?v=442";x.defer=true;x.dataset.luxDaily="1";document.head.append(x)})();
+(()=>{if(document.querySelector('script[data-lux-daily]'))return;const x=document.createElement("script");x.src="/daily-identity.js?v=lx28";x.defer=true;x.dataset.luxDaily="1";document.head.append(x)})();
 
 (()=>{if(!document.getElementById('luxPrayerBadge')){let b=document.createElement('div');b.id='luxPrayerBadge';b.setAttribute('data-lux-prayer-next','');b.textContent='الصلاة القادمة…';document.body.append(b)}if(!document.querySelector('script[src*="adhan-clock.js"]')){let x=document.createElement('script');x.src='/adhan-clock.js?v=461';document.head.append(x)}})();
 
@@ -157,10 +163,10 @@ function open(){if(o.open||document.querySelector('dialog[open]'))return;returnF
 
 /* LuxDot v4.14.0 — living research snapshot reports */
 /* LX-RPT-001 — print the selected cartouche or knowledge page. */
-(()=>{if(new URLSearchParams(location.search).has('lxreport')||window.__lxReportShared)return;window.__lxReportShared=true;const c=document.createElement('link');c.rel='stylesheet';c.href='/research-report.css?v=20261228rpt2';document.head.append(c);const s=document.createElement('script');s.src='/research-report.js?v=20261228rpt2';s.defer=true;document.head.append(s)})();
+(()=>{if(new URLSearchParams(location.search).has('lxreport')||window.__lxReportShared)return;window.__lxReportShared=true;const c=document.createElement('link');c.rel='stylesheet';c.href='/research-report.css?v=20261228rpt2';document.head.append(c);const s=document.createElement('script');s.src='/research-report.js?v=20261229-lx26';s.defer=true;document.head.append(s)})();
 
 // v4.17.4 universal falsification/correction layer
-(function(){try{if(!document.querySelector('link[href*="luxdot-challenge.css"]')){const l=document.createElement('link');l.rel='stylesheet';l.href='/luxdot-challenge.css?v=20261227';document.head.appendChild(l)}if(!document.querySelector('script[src*="luxdot-challenge.js"]')){const s=document.createElement('script');s.src='/luxdot-challenge.js?v=20261227';s.defer=true;document.head.appendChild(s)}}catch(e){console.warn('challenge layer',e)}})();
+(function(){try{if(!document.querySelector('link[href*="luxdot-challenge.css"]')){const l=document.createElement('link');l.rel='stylesheet';l.href='/luxdot-challenge.css?v=20261227';document.head.appendChild(l)}if(!document.querySelector('script[src*="luxdot-challenge.js"]')){const s=document.createElement('script');s.src='/luxdot-challenge.js?v=20261229-lx26';s.defer=true;document.head.appendChild(s)}}catch(e){console.warn('challenge layer',e)}})();
 
 
 (function(){
@@ -193,7 +199,7 @@ function open(){if(o.open||document.querySelector('dialog[open]'))return;returnF
 (()=>{const d=document;if(!d.head)return;let l=d.getElementById('lx-stone-v2-style');if(!l){l=d.createElement('link');l.id='lx-stone-v2-style';l.rel='stylesheet';l.href='/luxdot-stone-v2.css?v=20261220stone2';d.head.appendChild(l)}if(!d.querySelector('script[data-lx-stone-loader]')){const s=d.createElement('script');s.src='/luxdot-stone-v2.js?v=20261220stone2';s.defer=true;s.dataset.lxStoneLoader='1';d.head.appendChild(s)}})();
 
 /* Install the language layer on shell pages missing the explicit bridge. */
-(()=>{function boot(){if(window.__luxContentLanguageFoundation||document.querySelector('script[src*="content-language-core.js"]'))return;const sc=document.createElement('script');sc.src='/content-language-core.js?v=24';sc.defer=true;document.head.appendChild(sc)}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot,{once:true});else boot()})();
+(()=>{function boot(){if(window.__luxContentLanguageFoundation||document.querySelector('script[src*="content-language-core.js"]'))return;const sc=document.createElement('script');sc.src='/content-language-core.js?v=lx28';sc.defer=true;document.head.appendChild(sc)}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot,{once:true});else boot()})();
 
 /* Illustrated cartouches across the public site. */
 (()=>{if(!document.head||window.__lxCartoucheLoader)return;window.__lxCartoucheLoader=true;const l=document.createElement('link');l.rel='stylesheet';l.href='/luxdot-cartouche-art.css?v=20261227';document.head.append(l);const s=document.createElement('script');s.src='/luxdot-cartouche-art.js?v=20261227';s.defer=true;document.head.append(s)})();

@@ -1,0 +1,14 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const read=f=>fs.readFileSync(f,'utf8'),langs='ar en nl de fr es tr uk pl he fa hi id zh pt sw ku jv'.split(' ');
+const ctx={URL,URLSearchParams,location:{search:'?lang=zh'},document:{readyState:'loading',documentElement:{},addEventListener(){}}};ctx.window=ctx;
+for(const f of ['luxdot-harm-extra27.js','luxdot-harm-locales25.js','luxdot-harm-admin-locales26.js'])vm.runInNewContext(read(f),ctx);
+const X=ctx.LuxHarmExtra27,F=ctx.LuxHarmLocale25,A=ctx.LuxHarmAdminLocale26;
+assert.deepEqual(Object.keys(X.packs),langs);const keys=Object.keys(X.packs.en);assert.equal(keys.length,22);
+for(const l of langs){ctx.location.search='?lang='+l;assert.deepEqual(Object.keys(X.packs[l]),keys);for(const k of keys){assert.ok(X.packs[l][k].trim());assert.equal(F.t(k),X.packs[l][k]);assert.equal(A.t(k),X.packs[l][k])}}
+const admin=read('harm-dashboard26.js'),map=read('harm-map27.js'),app=read('harm-app.js');
+for(const s of ['public_title','public_summary','public_location_label','public_latitude','public_longitude','public_safe:true','data-public-copy','toJpeg(copy)','publicFieldsRequired'])assert.ok(admin.includes(s),s);
+assert.ok(!admin.includes('.download(img.private_path)'));assert.ok(!map.includes('r.description')&&!map.includes('r.reporter_'));assert.ok(read('harm-map.html').includes('data-lux-local-page="all"'));
+const id='12345678-1234-4234-8234-123456789abc',path='published/'+id+'/before-'+id+'.jpg',calls=[];
+ctx.LUXDOT_SUPABASE={url:'https://mock.supabase.co',anonKey:'mock'};ctx.fetch=async (url,opt)=>{calls.push({url,opt});let data=[];if(url.includes('harm_public_cases?'))data=[{id,title:'Public',summary:'Approved only'}];if(url.includes('harm_public_case_images?'))data=[{id,report_id:id,phase:'before',public_path:path},{id:'bad',public_path:'incoming/'+id+'/private.jpg'}];if(url.includes('/object/sign/'))data={signedURL:'/object/sign/harm-public/'+path+'?token=mock'};return {ok:true,status:200,text:async()=>JSON.stringify(data)}};
+vm.runInNewContext(app,ctx);
+(async()=>{const r=await ctx.LuxHarm.published();assert.equal(r[0].summary,'Approved only');const imgs=await ctx.LuxHarm.images(id);assert.ok(imgs[0].url.startsWith('https://mock.supabase.co/storage/v1/object/sign/harm-public/'));assert.equal(imgs[1].url,null);assert.equal(calls.length,3);assert.ok(calls.every(x=>!x.url.includes('/harm_reports?')&&!x.url.includes('/harm_report_images?')&&!x.url.includes('select=*')&&!x.url.includes('/object/public/')));assert.equal(JSON.parse(calls.at(-1).opt.body).expiresIn,600);assert.deepEqual(JSON.parse(read('data/i18n-coverage.json'))['harm-map.html'].native,langs);console.log('Stage 27: 18 × 22 additional labels; anonymous public projection reads, short-lived approved-image URL and rejection of private image path passed; admin uses explicitly selected public copy.');})().catch(e=>{console.error(e);process.exitCode=1});

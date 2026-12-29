@@ -1,46 +1,78 @@
+/* LX27 — align the public client with the private reporting and approved-public projection contract. */
 (() => {
-  const raw = window.LUXDOT_SUPABASE || {};
-  const base = String(raw.url || '').trim().replace(/\/+$/, '').replace(/\/rest\/v1$/i, '');
-  const key = String(raw.anonKey || '').trim();
-  const ok = /^https:\/\/[^/]+\.supabase\.co$/i.test(base) && !!key && !key.includes('PASTE_');
-  window.LuxHarm = { configured: ok, baseUrl: base };
+  const raw=window.LUXDOT_SUPABASE||{};
+  const base=String(raw.url||'').trim().replace(/\/+$/,'').replace(/\/rest\/v1$/i,'');
+  const key=String(raw.anonKey||'').trim(),ok=/^https:\/\/[^/]+\.supabase\.co$/i.test(base)&&!!key&&!key.includes('PASTE_');
+  window.LuxHarm={configured:ok,baseUrl:base};
   const headers=(extra={})=>({apikey:key,Authorization:`Bearer ${key}`,...extra});
   const esc=s=>(s??'').toString().replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const code=()=>`CHAAM-${new Date().getFullYear()}-${Math.random().toString(36).slice(2,7).toUpperCase()}`;
-  const uuid=()=>crypto.randomUUID();
-  async function api(path, options={}){
-    if(!ok) throw new Error('إعداد Supabase غير صحيح. تأكد من Project URL وPublishable Key.');
-    const res=await fetch(`${base}${path}`,options);
-    if(!res.ok){let detail='';try{const j=await res.json();detail=j.message||j.error_description||j.error||JSON.stringify(j)}catch{detail=await res.text()}if(/row-level security/i.test(detail)&&path.includes('/harm_reports'))throw new Error('لا يمكن قبول البلاغ. تأكد من التقاط موقع حديث ودقيق وأنت داخل حدود بلدية Alphen-Chaam.');throw new Error(`${res.status} ${res.statusText}${detail?': '+detail:''}`)}
-    if(res.status===204)return null; const text=await res.text(); return text?JSON.parse(text):null;
+  const uuid=()=>crypto.randomUUID(), code=()=>`CHAAM-${new Date().getFullYear()}-${Array.from(crypto.getRandomValues(new Uint8Array(8)),n=>n.toString(16).padStart(2,'0')).join('').toUpperCase()}`;
+  const issue=k=>Object.assign(new Error(k),{luxHarmKey:k});
+  const json=()=>headers({'Content-Type':'application/json','Prefer':'return=minimal'});
+  async function api(path,options={}){
+    if(!ok)throw issue('unavailable');
+    const res=await fetch(base+path,{...options,cache:'no-store'});
+    if(!res.ok){let detail='';try{const j=await res.json();detail=j.message||''}catch{}if(/row-level security/i.test(detail)&&path==='/rest/v1/harm_reports')throw issue('outside');throw issue('failed')}
+    if(res.status===204)return null;const body=await res.text();return body?JSON.parse(body):null;
   }
-  async function testConnection(){
-    await api('/rest/v1/harm_reports?select=id&limit=1',{headers:headers()});
-    return true;
-  }
-  async function submitReport(form,statusEl){
+  async function rpc(name,args={}){return api('/rest/v1/rpc/'+name,{method:'POST',headers:headers({'Content-Type':'application/json'}),body:JSON.stringify(args)})}
+  async function testConnection(){if(await rpc('harm_service_ready')!==true)throw issue('connectionFailed');return true}
+  // Decode and re-encode an explicitly supplied image; metadata is not copied.
+  async function toJpeg(file){
+    if(!file||!['image/jpeg','image/png','image/webp'].includes(file.type)||!(file.size>0))throw issue('invalidPhoto');
+    if(file.size>10*1024*1024)throw issue('largeFile');
+    let img,url;
     try{
-      statusEl.textContent='جاري الاتصال بقاعدة البيانات…';
-      const id=uuid(), public_code=code(), fd=new FormData(form);
-      const categories=[...form.querySelectorAll('input[name="categories"]:checked')].map(x=>x.value);
-      const report={id,public_code,title:String(fd.get('title')||'').trim(),description:String(fd.get('description')||'').trim(),categories,risk_level:fd.get('risk_level')||'normal',latitude:fd.get('latitude')?Number(fd.get('latitude')):null,longitude:fd.get('longitude')?Number(fd.get('longitude')):null,location_accuracy_m:fd.get('location_accuracy_m')?Number(fd.get('location_accuracy_m')):null,location_captured_at:fd.get('location_captured_at')||null,location_text:fd.get('location_text')||null,reporter_name:fd.get('reporter_name')||null,reporter_email:fd.get('reporter_email')||null,reporter_phone:fd.get('reporter_phone')||null,reporter_consent:fd.get('consent')==='on'};
-      if(!report.title||!report.description||!report.reporter_consent)throw new Error('يرجى تعبئة العنوان والوصف والموافقة على سياسة الإرسال.');
-      const locationAge=report.location_captured_at?Date.now()-Date.parse(report.location_captured_at):Infinity;
-      if(!Number.isFinite(report.latitude)||!Number.isFinite(report.longitude)||!Number.isFinite(report.location_accuracy_m)||report.location_accuracy_m>500||locationAge<0||locationAge>5*60*1000)throw new Error('يجب التحقق من موقعك الحالي بدقة عبر الزر قبل إرسال البلاغ.');
-      await api('/rest/v1/harm_reports',{method:'POST',headers:headers({'Content-Type':'application/json','Prefer':'return=minimal'}),body:JSON.stringify(report)});
-      const files=[...form.querySelector('input[type=file]').files].slice(0,6);
-      for(let i=0;i<files.length;i++){
-        const f=files[i]; if(f.size>10*1024*1024)throw new Error(`الصورة ${f.name} أكبر من 10MB`);
-        statusEl.textContent=`تم حفظ البلاغ. جاري رفع الصورة ${i+1}/${files.length}…`;
-        const ext=(f.name.split('.').pop()||'jpg').toLowerCase(), path=`incoming/${id}/${uuid()}.${ext}`;
-        await api(`/storage/v1/object/harm-private/${path}`,{method:'POST',headers:headers({'Content-Type':f.type||'application/octet-stream','x-upsert':'false'}),body:f});
-        await api('/rest/v1/harm_report_images',{method:'POST',headers:headers({'Content-Type':'application/json','Prefer':'return=minimal'}),body:JSON.stringify({report_id:id,phase:'before',private_path:path,published:false})});
-      }
-      form.reset(); const gpsText=document.getElementById('gpsText');if(gpsText)gpsText.textContent='لم يتم التحقق من الموقع بعد.';statusEl.innerHTML=`✅ تم تسجيل البلاغ بنجاح. رقم المتابعة: <b>${esc(public_code)}</b>`;
-    }catch(e){console.error('[LuxDot Harm]',e);statusEl.textContent='❌ تعذر إرسال البلاغ: '+(e.message||e)}
+      if(typeof createImageBitmap==='function')img=await createImageBitmap(file);
+      else {url=URL.createObjectURL(file);img=new Image();await new Promise((resolve,reject)=>{img.onload=resolve;img.onerror=reject;img.src=url})}
+      const w=img.width,h=img.height;if(!w||!h)throw issue('invalidPhoto');
+      const scale=Math.min(1,2400/Math.max(w,h)),canvas=document.createElement('canvas');
+      canvas.width=Math.max(1,Math.round(w*scale));canvas.height=Math.max(1,Math.round(h*scale));
+      const ctx=canvas.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.drawImage(img,0,0,canvas.width,canvas.height);
+      const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',.85));canvas.width=canvas.height=1;
+      if(!blob||blob.type!=='image/jpeg'||blob.size>10*1024*1024)throw issue('invalidPhoto');return blob;
+    }catch{throw issue('invalidPhoto')}finally{img?.close?.();if(url)URL.revokeObjectURL(url)}
   }
-  async function published(){return await api('/rest/v1/harm_reports?select=*&published=eq.true&order=created_at.desc',{headers:headers()})||[]}
-  async function images(reportId){const rows=await api(`/rest/v1/harm_report_images?select=*&report_id=eq.${encodeURIComponent(reportId)}&published=eq.true`,{headers:headers()})||[];return rows.map(x=>({...x,url:x.public_path?`${base}/storage/v1/object/public/harm-public/${x.public_path}`:null}))}
-  if(ok && window.supabase?.createClient){try{window.LuxHarm.sb=window.supabase.createClient(base,key,{auth:{persistSession:true,autoRefreshToken:true}})}catch(e){console.warn('[LuxDot Harm] Supabase SDK unavailable; public form will use REST.',e)}}
-  Object.assign(window.LuxHarm,{submitReport,published,images,testConnection,esc});
+  const limits={title:140,description:3000,location_text:300,reporter_name:100,reporter_email:254,reporter_phone:50};
+  const categorySet=new Set(['waste','traffic','road','lighting','nature','accessibility','other']),busy=new WeakSet();
+  async function submitReport(form,statusEl){
+    if(busy.has(form))return;busy.add(form);
+    const feedback=(k,args={})=>window.LuxHarmLocale25?.set(statusEl,k,args);let savedCode=null;
+    const controls=form.querySelectorAll('button[type="submit"],button#testDbBtn');controls.forEach(b=>b.disabled=true);
+    try{
+      feedback('preparing');
+      const id=uuid(),public_code=code(),fd=new FormData(form),value=k=>String(fd.get(k)||'').trim(),number=k=>value(k)?Number(value(k)):null;
+      const categories=[...form.querySelectorAll('input[name="categories"]:checked')].map(x=>x.value);
+      const report={id,public_code,title:value('title'),description:value('description'),categories,risk_level:fd.get('risk_level')||'normal',latitude:number('latitude'),longitude:number('longitude'),location_accuracy_m:number('location_accuracy_m'),location_captured_at:value('location_captured_at')||null,location_text:value('location_text')||null,reporter_name:value('reporter_name')||null,reporter_email:value('reporter_email')||null,reporter_phone:value('reporter_phone')||null,reporter_consent:fd.get('consent')==='on'};
+      if(!report.title||!report.description||!report.reporter_consent)throw issue('required');
+      if(!categories.length||categories.length>7||categories.some(x=>!categorySet.has(x)))throw issue('categoryRequired');
+      if(Object.entries(limits).some(([k,max])=>String(report[k]||'').length>max))throw issue('lengthInvalid');
+      const locationAge=report.location_captured_at?Date.now()-Date.parse(report.location_captured_at):Infinity;
+      if(!Number.isFinite(report.latitude)||!Number.isFinite(report.longitude)||!Number.isFinite(report.location_accuracy_m)||report.location_accuracy_m<=0||report.location_accuracy_m>500||!Number.isFinite(locationAge)||locationAge< -60000||locationAge>5*60*1000)throw issue('gpsRequired');
+      const inputFiles=[...form.querySelector('input[type=file]').files];if(inputFiles.length>6)throw issue('tooMany');
+      const files=[];for(const f of inputFiles)files.push(await toJpeg(f));
+      feedback('submitting');
+      if(await rpc('harm_check_location',{p_lat:report.latitude,p_lon:report.longitude,p_accuracy:report.location_accuracy_m,p_captured_at:report.location_captured_at})!==true)throw issue('outside');
+      await api('/rest/v1/harm_reports',{method:'POST',headers:json(),body:JSON.stringify(report)});savedCode=public_code;
+      for(let i=0;i<files.length;i++){
+        feedback('uploading',{index:i+1,total:files.length});
+        const path=`incoming/${id}/${uuid()}.jpg`;
+        await api('/storage/v1/object/harm-private/'+path,{method:'POST',headers:headers({'Content-Type':'image/jpeg','x-upsert':'false'}),body:files[i]});
+        await api('/rest/v1/harm_report_images',{method:'POST',headers:json(),body:JSON.stringify({report_id:id,phase:'before',private_path:path,published:false})});
+      }
+      form.reset();window.LuxHarmLocale25?.set(document.getElementById('gpsText'),'gpsPending');feedback('success',{code:public_code});
+    }catch(e){if(savedCode){form.reset();window.LuxHarmLocale25?.set(document.getElementById('gpsText'),'gpsPending');feedback('partial',{code:savedCode})}else feedback(e.luxHarmKey||'failed')}finally{busy.delete(form);controls.forEach(b=>b.disabled=false)}
+  }
+  // Anonymous reads never request private report or image tables.
+  async function published(){return await api('/rest/v1/harm_public_cases?select=id,public_code,status,title,summary,categories,risk_level,location_label,latitude,longitude,resolution_summary,fixed_at,updated_at&order=updated_at.desc',{headers:headers()})||[]}
+  async function images(reportId){
+    const rows=await api('/rest/v1/harm_public_case_images?select=id,report_id,phase,public_path&report_id=eq.'+encodeURIComponent(reportId),{headers:headers()})||[];
+    return Promise.all(rows.map(async x=>{let url=null;try{
+      const path=String(x.public_path||''),prefix='published/'+reportId+'/';if(!path.startsWith(prefix)||!/^published\/[a-f0-9-]+\/(before|after)-[a-f0-9-]+\.jpg$/i.test(path))return {...x,url};
+      const sign=await api('/storage/v1/object/sign/harm-public/'+path.split('/').map(encodeURIComponent).join('/'),{method:'POST',headers:headers({'Content-Type':'application/json'}),body:JSON.stringify({expiresIn:600})});
+      const p=sign?.signedURL||sign?.signedUrl;if(p){const u=new URL(/^\/object\//.test(p)?'/storage/v1'+p:p,base);if(u.origin===base&&u.pathname.startsWith('/storage/v1/object/sign/harm-public/'))url=u.href}
+    }catch{}return {...x,url}}));
+  }
+  if(ok&&window.supabase?.createClient){try{window.LuxHarm.sb=window.supabase.createClient(base,key,{auth:{persistSession:true,autoRefreshToken:true}})}catch{}}
+  Object.assign(window.LuxHarm,{submitReport,published,images,testConnection,esc,toJpeg});
 })();
