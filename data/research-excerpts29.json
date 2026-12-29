@@ -1,0 +1,1989 @@
+{
+  "schema": "LX29-evidence-excerpt-1",
+  "records": {
+    "gothic-architecture.html": {
+      "claimIndex": 0,
+      "anchorClaim": "Pointed arches, rib vaults and flying buttresses are characteristic structural elements of Gothic architecture.",
+      "anchorScope": "Supports the general architectural description, not the presence of every element in every building or one symbolic cause.",
+      "translations": {
+        "ar": [
+          "العمارة القوطية",
+          "القوس المدبب والقبوة المضلعة والدعامة الطائرة عناصر إنشائية مميزة في العمارة القوطية.",
+          "يدعم المصدر الوصف العام؛ لا يثبت أن كل مبنى قوطي يضم جميع العناصر أو أن هذه التقنيات نشأت من سبب رمزي واحد."
+        ],
+        "en": [
+          "Gothic architecture",
+          "Pointed arches, rib vaults and flying buttresses are characteristic structural elements of Gothic architecture.",
+          "Supports the general architectural description, not the presence of every element in every building or one symbolic cause."
+        ],
+        "nl": [
+          "Gotische architectuur",
+          "Spitsbogen, ribgewelven en luchtbogen zijn kenmerkende constructieve elementen van de gotische architectuur.",
+          "Ondersteunt de algemene beschrijving, niet de aanwezigheid van elk element in ieder gebouw of één symbolische oorzaak."
+        ],
+        "de": [
+          "Gotische Architektur",
+          "Spitzbögen, Rippengewölbe und Strebebögen sind charakteristische Bauelemente gotischer Architektur.",
+          "Dies stützt die allgemeine architektonische Beschreibung, nicht das Vorhandensein jedes Elements in jedem Bauwerk oder eine einzige symbolische Ursache."
+        ],
+        "fr": [
+          "Architecture gothique",
+          "Les arcs brisés, les voûtes sur croisée d’ogives et les arcs-boutants sont des éléments structurels caractéristiques de l’architecture gothique.",
+          "Cela étaye la description architecturale générale, et non la présence de chaque élément dans chaque bâtiment ni une cause symbolique unique."
+        ],
+        "es": [
+          "Arquitectura gótica",
+          "Los arcos apuntados, las bóvedas de crucería y los arbotantes son elementos estructurales característicos de la arquitectura gótica.",
+          "Esto respalda la descripción arquitectónica general, no la presencia de todos los elementos en todos los edificios ni una única causa simbólica."
+        ],
+        "tr": [
+          "Gotik mimari",
+          "Sivri kemerler, kaburgalı tonozlar ve uçan payandalar Gotik mimarinin karakteristik yapısal öğeleridir.",
+          "Bu, genel mimari tanımı destekler; her öğenin her yapıda bulunduğunu veya tek bir simgesel nedeni kanıtlamaz."
+        ],
+        "uk": [
+          "Готична архітектура",
+          "Стрілчасті арки, нервюрні склепіння та аркбутани є характерними конструктивними елементами готичної архітектури.",
+          "Це підтверджує загальний архітектурний опис, а не наявність кожного елемента в кожній будівлі чи єдину символічну причину."
+        ],
+        "pl": [
+          "Architektura gotycka",
+          "Ostrołuki, sklepienia krzyżowo-żebrowe i łuki przyporowe są charakterystycznymi elementami konstrukcyjnymi architektury gotyckiej.",
+          "Potwierdza to ogólny opis architektoniczny, a nie występowanie każdego elementu w każdym budynku ani jedną przyczynę symboliczną."
+        ],
+        "he": [
+          "אדריכלות גותית",
+          "קשתות מחודדות, קמרונות צלעות ותמיכות דואות הם רכיבים מבניים אופייניים לאדריכלות גותית.",
+          "הדבר תומך בתיאור האדריכלי הכללי, ולא בקיומו של כל רכיב בכל מבנה או בסיבה סמלית אחת."
+        ],
+        "fa": [
+          "معماری گوتیک",
+          "طاق‌های نوک‌تیز، طاق‌های دنده‌ای و پشت‌بندهای پرنده عناصر سازه‌ای شاخص معماری گوتیک هستند.",
+          "این توصیف کلی معماری را پشتیبانی می‌کند، نه وجود همه عناصر در هر بنا یا یک علت نمادین واحد را."
+        ],
+        "hi": [
+          "गोथिक वास्तुकला",
+          "नुकीले मेहराब, पसलीदार वाल्ट और उड़ते पुश्ते गोथिक वास्तुकला के विशिष्ट संरचनात्मक तत्व हैं।",
+          "यह सामान्य वास्तु-विवरण का समर्थन करता है, न कि हर भवन में हर तत्व की उपस्थिति या किसी एक प्रतीकात्मक कारण का।"
+        ],
+        "id": [
+          "Arsitektur Gotik",
+          "Lengkung runcing, kubah berusuk dan penopang terbang merupakan unsur struktur khas arsitektur Gotik.",
+          "Ini mendukung deskripsi arsitektur umum, bukan keberadaan setiap unsur di setiap bangunan atau satu penyebab simbolis."
+        ],
+        "zh": [
+          "哥特式建筑",
+          "尖拱、肋架拱顶与飞扶壁是哥特式建筑的典型结构元素。",
+          "这支持一般建筑特征的描述，但不能证明每座建筑都具备每种元素，也不能证明存在单一的象征性原因。"
+        ],
+        "pt": [
+          "Arquitetura gótica",
+          "Arcos quebrados, abóbadas nervuradas e arcobotantes são elementos estruturais característicos da arquitetura gótica.",
+          "Isto sustenta a descrição arquitetónica geral, não a presença de cada elemento em todos os edifícios ou uma única causa simbólica."
+        ],
+        "sw": [
+          "Usanifu wa Kigothiki",
+          "Matao yenye ncha, dari zenye mbavu na vitegemeo vya nje vya matao ni vipengele bainifu vya kimuundo vya usanifu wa Kigothiki.",
+          "Hii inaunga mkono maelezo ya jumla ya usanifu, si uwepo wa kila kipengele katika kila jengo au sababu moja ya kiishara."
+        ],
+        "ku": [
+          "Mîmariya gotîk",
+          "Kemerên tûj, banên bi hestî û piştgirên kemerî yên derve hêmanên avahî yên taybet ên mîmariya gotîk in.",
+          "Ev danasîna giştî ya mîmariyê piştgirî dike, ne hebûna her hêmanê di her avahiyê de an sedemek sembolîk a yekane."
+        ],
+        "jv": [
+          "Arsitektur Gotik",
+          "Lengkungan runcing, kubah nganggo iga lan penyangga lengkung njaba minangka unsur struktur khas arsitektur Gotik.",
+          "Iki ndhukung katrangan umum arsitektur, dudu anane saben unsur ing saben bangunan utawa sebab simbolis tunggal."
+        ]
+      },
+      "anchorSources": [
+        "https://www.metmuseum.org/essays/gothic-art"
+      ],
+      "readingEdition": {
+        "stage": 32,
+        "translations": {
+          "ar": [
+            "تتناول الدراسة القوطية من خلال الحجر ومسارات انتقال الأحمال والقبوات والزجاج الملون. يربط الملف بين هندسة المبنى وتجربة الضوء وتاريخ الحرف والرعاية، من دون اختزالها في معنى رمزي واحد.",
+            "نميز بين القياس المادي والتأريخ الموثق، وبين التفسير اللاهوتي والجمالي للعلو والضوء. وتُدرس كنيسة بريدا الكبرى ضمن سياق القوطية البرابانتية، من دون افتراض صلة سرية بجهة تاريخية.",
+            "تُقارن مخططات المباني وتواريخ مراحل الإنشاء والترميم وسجلات الرعاة والبنائين. ما العناصر الموجودة فعلاً في كل مبنى؟ وأين ينتهي الدليل الهندسي ويبدأ التأويل؟"
+          ],
+          "en": [
+            "The study examines Gothic architecture through stone, load paths, vaults and stained glass. It relates construction and the experience of light to craft and patronage without reducing the style to a single symbolic meaning.",
+            "We distinguish physical measurement and documented chronology from theological and aesthetic readings of height and light. Breda’s Grote Kerk is studied in its Brabantine Gothic context without presuming a secret connection to a historical group.",
+            "Compare building plans, construction and restoration phases, and records of patrons and builders. Which elements actually occur in each building? Where does engineering evidence end and interpretation begin?"
+          ],
+          "nl": [
+            "De studie onderzoekt gotische architectuur via steen, belastingspaden, gewelven en gebrandschilderd glas. Ze verbindt constructie en lichtbeleving met ambacht en opdrachtgevers, zonder de stijl tot één symbolische betekenis te herleiden.",
+            "We onderscheiden fysieke metingen en gedocumenteerde chronologie van theologische en esthetische interpretaties van hoogte en licht. De Grote Kerk in Breda wordt binnen de Brabantse gotiek bestudeerd, zonder een geheime band met een historische groep aan te nemen.",
+            "Vergelijk bouwtekeningen, bouw- en restauratiefasen en gegevens over opdrachtgevers en bouwers. Welke elementen zijn in elk gebouw werkelijk aanwezig? Waar eindigt het constructieve bewijs en begint de interpretatie?"
+          ],
+          "de": [
+            "Die Studie betrachtet gotische Architektur anhand von Stein, Lastpfaden, Gewölben und farbigem Glas. Sie verbindet Bauweise und Lichterfahrung mit Handwerk und Auftraggeberschaft, ohne den Stil auf eine einzige symbolische Bedeutung zu reduzieren.",
+            "Wir unterscheiden physische Messung und dokumentierte Chronologie von theologischen und ästhetischen Deutungen von Höhe und Licht. Die Grote Kerk in Breda wird im Kontext der Brabanter Gotik untersucht, ohne eine geheime Verbindung zu einer historischen Gruppe anzunehmen.",
+            "Vergleiche Baupläne, Bau- und Restaurierungsphasen sowie Aufzeichnungen über Auftraggeber und Baumeister. Welche Elemente sind tatsächlich vorhanden? Wo endet der bautechnische Beleg und beginnt die Interpretation?"
+          ],
+          "fr": [
+            "L’étude examine l’architecture gothique par la pierre, les chemins de charge, les voûtes et les vitraux. Elle relie la construction et l’expérience de la lumière à l’artisanat et au mécénat, sans réduire le style à une seule signification symbolique.",
+            "Nous distinguons les mesures physiques et la chronologie documentée des lectures théologiques et esthétiques de la hauteur et de la lumière. La Grote Kerk de Breda est étudiée dans le contexte du gothique brabançon, sans présumer de lien secret avec un groupe historique.",
+            "Comparer les plans, les phases de construction et de restauration ainsi que les archives des commanditaires et bâtisseurs. Quels éléments sont réellement présents ? Où s’arrête la preuve technique et commence l’interprétation ?"
+          ],
+          "es": [
+            "El estudio examina la arquitectura gótica mediante la piedra, las trayectorias de carga, las bóvedas y las vidrieras. Relaciona la construcción y la experiencia de la luz con la artesanía y el patronazgo sin reducir el estilo a un significado simbólico único.",
+            "Distinguimos las mediciones físicas y la cronología documentada de las lecturas teológicas y estéticas de la altura y la luz. La Grote Kerk de Breda se estudia en el contexto del gótico brabanzón sin presuponer un vínculo secreto con un grupo histórico.",
+            "Comparar planos, fases de construcción y restauración y registros de mecenas y constructores. ¿Qué elementos existen realmente en cada edificio? ¿Dónde termina la evidencia constructiva y empieza la interpretación?"
+          ],
+          "tr": [
+            "Çalışma Gotik mimariyi taş, yük aktarım yolları, tonozlar ve vitraylar üzerinden inceler. İnşaatı ve ışık deneyimini zanaat ve himayeyle ilişkilendirir, üslubu tek bir sembolik anlama indirgemez.",
+            "Fiziksel ölçümler ve belgelenmiş kronoloji, yükseklik ve ışığın teolojik ve estetik yorumlarından ayrılır. Breda Grote Kerk'i Brabant Gotik mimarisi bağlamında, tarihsel bir grupla gizli bağlantı varsaymadan incelenir.",
+            "Yapı planlarını, inşa ve restorasyon aşamalarını, destekçilerin ve ustaların kayıtlarını karşılaştırın. Hangi unsurlar her yapıda gerçekten var? Mühendislik kanıtı nerede bitip yorum nerede başlıyor?"
+          ],
+          "uk": [
+            "Дослідження розглядає готичну архітектуру через камінь, шляхи передавання навантажень, склепіння та вітражі. Воно пов’язує конструкцію й сприйняття світла з ремеслом та опікою, не зводячи стиль до одного символічного значення.",
+            "Фізичні вимірювання й документована хронологія відрізняються від богословських та естетичних тлумачень висоти й світла. Grote Kerk у Бреді досліджується в контексті брабантської готики без припущення таємного зв’язку з історичною групою.",
+            "Порівнюємо плани, фази будівництва й реставрації та записи про замовників і майстрів. Які елементи справді наявні в кожній будівлі? Де закінчується інженерний доказ і починається тлумачення?"
+          ],
+          "pl": [
+            "Badanie analizuje architekturę gotycką poprzez kamień, drogi przenoszenia obciążeń, sklepienia i witraże. Łączy konstrukcję i doświadczenie światła z rzemiosłem i mecenatem, bez sprowadzania stylu do jednego znaczenia symbolicznego.",
+            "Odróżniamy pomiary fizyczne i udokumentowaną chronologię od teologicznych i estetycznych odczytań wysokości oraz światła. Grote Kerk w Bredzie badamy w kontekście gotyku brabanckiego bez zakładania tajnego związku z grupą historyczną.",
+            "Porównaj plany, etapy budowy i renowacji oraz zapisy o fundatorach i budowniczych. Które elementy faktycznie występują w każdym budynku? Gdzie kończy się dowód inżynieryjny, a zaczyna interpretacja?"
+          ],
+          "he": [
+            "המחקר בוחן אדריכלות גותית דרך האבן, נתיבי העברת העומסים, הקמרונות והוויטראז׳ים. הוא קושר בין הבנייה וחוויית האור לבין המלאכה והחסות, בלי לצמצם את הסגנון למשמעות סמלית אחת.",
+            "אנו מבחינים בין מדידות פיזיות וכרונולוגיה מתועדת ובין פרשנויות תאולוגיות ואסתטיות של הגובה והאור. כנסיית Grote Kerk בברדה נבחנת בהקשר של הגותיקה הברבנטית, בלי להניח קשר סודי לקבוצה היסטורית.",
+            "נשווה תוכניות, שלבי בנייה ושיקום ורישומים על נותני החסות והבנאים. אילו מרכיבים קיימים בפועל בכל מבנה? היכן מסתיימת הראיה ההנדסית ומתחילה הפרשנות?"
+          ],
+          "fa": [
+            "این پژوهش معماری گوتیک را از راه سنگ، مسیرهای انتقال بار، طاق‌ها و شیشه‌های رنگین بررسی می‌کند. ساخت‌وساز و تجربه نور با پیشه‌وری و حمایت مالی پیوند می‌یابد، بی‌آنکه سبک به یک معنای نمادین فروکاسته شود.",
+            "اندازه‌گیری فیزیکی و گاه‌شماری مستند از تفسیرهای الهیاتی و زیبایی‌شناختی ارتفاع و نور جدا می‌شوند. کلیسای بزرگ بردا در زمینه گوتیک برابانت بررسی می‌شود، بدون فرض پیوند پنهانی با گروهی تاریخی.",
+            "نقشه‌های بنا، مراحل ساخت و مرمت و اسناد حامیان و سازندگان را مقایسه کنیم. کدام عناصر واقعاً در هر بنا وجود دارند؟ شواهد مهندسی کجا پایان می‌یابند و تفسیر کجا آغاز می‌شود؟"
+          ],
+          "hi": [
+            "यह अध्ययन पत्थर, भार के मार्ग, मेहराबी छतों और रंगीन काँच के माध्यम से गॉथिक वास्तुकला को देखता है। निर्माण और प्रकाश के अनुभव को शिल्प तथा संरक्षण से जोड़ता है, शैली को एक प्रतीकात्मक अर्थ तक सीमित नहीं करता।",
+            "भौतिक माप और प्रलेखित कालक्रम को ऊँचाई और प्रकाश की धार्मिक व सौंदर्यपरक व्याख्याओं से अलग रखते हैं। ब्रेडा की Grote Kerk का अध्ययन ब्राबांट की गॉथिक शैली में किया जाता है, किसी ऐतिहासिक समूह से गुप्त संबंध माने बिना।",
+            "भवनों की योजनाएँ, निर्माण तथा मरम्मत के चरण और संरक्षकों व निर्माताओं के अभिलेख मिलाएँ। हर भवन में वास्तव में कौन-से तत्व हैं? अभियांत्रिकी का साक्ष्य कहाँ समाप्त होता है और व्याख्या कहाँ शुरू होती है?"
+          ],
+          "id": [
+            "Studi ini mengkaji arsitektur Gotik melalui batu, jalur beban, kubah dan kaca patri. Konstruksi serta pengalaman cahaya dihubungkan dengan kerajinan dan patronase tanpa mereduksi gaya menjadi satu makna simbolis.",
+            "Kami membedakan pengukuran fisik dan kronologi terdokumentasi dari tafsir teologis serta estetis tentang ketinggian dan cahaya. Grote Kerk di Breda dipelajari dalam konteks Gotik Brabant tanpa mengandaikan hubungan rahasia dengan kelompok historis.",
+            "Bandingkan denah, fase pembangunan dan restorasi, serta arsip patron dan pembangun. Unsur apa yang benar-benar terdapat pada tiap bangunan? Di mana bukti teknik berakhir dan penafsiran dimulai?"
+          ],
+          "zh": [
+            "本研究从石材、荷载传递路径、拱顶和彩色玻璃考察哥特式建筑，把建造和光的体验与工艺、赞助联系起来，而不将风格简化为单一的象征含义。",
+            "我们区分物理测量与有文献支持的年代顺序，以及对高度和光的神学、美学解读。布雷达大教堂（Grote Kerk）置于布拉班特哥特式背景中研究，不预设其与历史团体存在秘密联系。",
+            "比较建筑图纸、建造和修复阶段及赞助者和工匠记录。每座建筑实际有哪些构件？工程证据在哪里结束，解释又从哪里开始？"
+          ],
+          "pt": [
+            "O estudo analisa a arquitetura gótica através da pedra, dos percursos das cargas, das abóbadas e dos vitrais. Relaciona a construção e a experiência da luz com o artesanato e o mecenato, sem reduzir o estilo a um único significado simbólico.",
+            "Distinguimos a medição física e a cronologia documentada das leituras teológicas e estéticas da altura e da luz. A Grote Kerk de Breda é estudada no contexto do gótico brabantino, sem pressupor uma ligação secreta a um grupo histórico.",
+            "Comparar plantas, fases de construção e restauro e registos de mecenas e construtores. Que elementos estão efetivamente presentes em cada edifício? Onde termina a evidência de engenharia e começa a interpretação?"
+          ],
+          "sw": [
+            "Utafiti unachunguza usanifu wa Kigothiki kupitia mawe, njia za mizigo ya jengo, matao ya dari na vioo vya rangi. Unaunganisha ujenzi na uzoefu wa mwanga na ufundi pamoja na ufadhili, bila kuufupisha mtindo kuwa maana moja ya kiishara.",
+            "Tunatenganisha vipimo vya kimwili na mpangilio wa tarehe wenye nyaraka na tafsiri za kiteolojia na za urembo kuhusu urefu na mwanga. Grote Kerk ya Breda inachunguzwa katika muktadha wa Kigothiki cha Brabant bila kudhani uhusiano wa siri na kundi la kihistoria.",
+            "Linganisha ramani za majengo, awamu za ujenzi na ukarabati na rekodi za wafadhili na wajenzi. Ni vipengele gani vilivyopo kweli katika kila jengo? Ushahidi wa uhandisi unaishia wapi na tafsiri inaanza wapi?"
+          ],
+          "ku": [
+            "Lêkolîn mîmariya gotîk bi kevir, rêyên barkirinê, qemerên ban û camên rengîn dinirxîne. Avakirin û ezmûna ronahiyê bi huner û piştgiriyê ve girê dide, bêyî ku şêwazê bike tenê maneyeke sembolîk.",
+            "Em pîvanên fizîkî û rêza dema belgekirî ji şîroveyên olî û estetîk ên bilindahî û ronahiyê cuda dikin. Grote Kerk li Breda di çarçoveya gotîka Brabant de tê lêkolîn, bêyî texmîna têkiliya veşartî bi komeke dîrokî.",
+            "Planên avahiyan, qonaxên avakirin û nûkirinê, û tomarên alîkar û avakeran bidin ber hev. Kîjan hêman bi rastî li her avahiyê hene? Delîlên endezyariyê li ku diqedin û şîrove li ku dest pê dike?"
+          ],
+          "jv": [
+            "Panaliten iki nliti arsitektur Gotik liwat watu, jalur beban, langit-langit lengkung lan kaca warna. Konstruksi lan pengalaman cahya disambungake karo kerajinan lan patronase tanpa nyuda gaya kasebut dadi siji makna simbolis.",
+            "Pangukuran fisik lan kronologi sing kacathet dibedakake saka tafsir teologis lan estetis babagan dhuwur lan cahya. Grote Kerk ing Breda ditliti sajrone konteks Gotik Brabant tanpa nganggep hubungan rahasia karo kelompok sejarah.",
+            "Bandhingake denah, tahap pambangunan lan restorasi, uga cathetan patron lan tukang. Unsur apa sing pancen ana ing saben bangunan? Ing endi bukti teknik rampung lan tafsir diwiwiti?"
+          ]
+        }
+      }
+    },
+    "num-19.html": {
+      "claimIndex": 0,
+      "anchorClaim": "The number 19 is present in Qur’an 74:30, and 74:31 explains the context of the guardians of the Fire and the number as a test.",
+      "anchorScope": "Establishes the number and textual context, not a universal mathematical code independent of counting choices, or a cosmic or predictive meaning. Such claims need a specified, reproducible counting protocol.",
+      "translations": {
+        "ar": [
+          "الرقم 19",
+          "يرد العدد 19 في سورة المدثر 74:30، وتوضح الآية التالية سياق حراس النار والعدد بوصفه اختباراً.",
+          "يثبت وجود العدد وسياقه النصي؛ لا يثبت نظاماً حسابياً شاملاً مستقلاً عن طريقة العد، ولا مدلولاً كونياً أو تنبؤياً. يلزم بروتوكول عد مسبق محدد وبيانات قابلة لإعادة الفحص."
+        ],
+        "en": [
+          "The number 19",
+          "The number 19 is present in Qur’an 74:30, and 74:31 explains the context of the guardians of the Fire and the number as a test.",
+          "Establishes the number and textual context, not a universal mathematical code independent of counting choices, or a cosmic or predictive meaning. Such claims need a specified, reproducible counting protocol."
+        ],
+        "nl": [
+          "Het getal 19",
+          "Het getal 19 komt voor in Koran 74:30; 74:31 verduidelijkt de context van de wachters van het Vuur en het getal als beproeving.",
+          "Bevestigt het getal en de tekstcontext, niet een universele wiskundige code onafhankelijk van telkeuzes, of een kosmische of voorspellende betekenis. Daarvoor is een reproduceerbaar telprotocol vereist."
+        ],
+        "de": [
+          "Die Zahl 19",
+          "Die Zahl 19 steht in Koran 74:30; 74:31 erläutert den Zusammenhang mit den Wächtern des Feuers und der Zahl als Prüfung.",
+          "Belegt sind die Zahl und ihr Textkontext, nicht ein von Zählentscheidungen unabhängiger universeller mathematischer Code oder eine kosmische oder vorhersagende Bedeutung. Solche Ansprüche erfordern ein festgelegtes, reproduzierbares Zählverfahren."
+        ],
+        "fr": [
+          "Le nombre 19",
+          "Le nombre 19 figure dans le Coran 74:30, et 74:31 explique le contexte des gardiens du Feu et du nombre comme épreuve.",
+          "Cela établit le nombre et son contexte textuel, pas un code mathématique universel indépendant des choix de comptage, ni une signification cosmique ou prédictive. Ces affirmations exigent un protocole de comptage défini et reproductible."
+        ],
+        "es": [
+          "El número 19",
+          "El número 19 aparece en el Corán 74:30, y 74:31 explica el contexto de los guardianes del Fuego y el número como prueba.",
+          "Establece el número y su contexto textual, no un código matemático universal independiente de las decisiones de recuento ni un significado cósmico o predictivo. Tales afirmaciones requieren un protocolo de recuento especificado y reproducible."
+        ],
+        "tr": [
+          "19 sayısı",
+          "19 sayısı Kur’an 74:30’da geçer; 74:31 ise ateşin bekçileri ve sayının bir sınama olması bağlamını açıklar.",
+          "Sayıyı ve metinsel bağlamı ortaya koyar; sayım tercihlerinden bağımsız evrensel bir matematik kodu veya kozmik ya da öngörücü anlamı değil. Böyle iddialar belirlenmiş, tekrarlanabilir bir sayım protokolü gerektirir."
+        ],
+        "uk": [
+          "Число 19",
+          "Число 19 згадується в Корані 74:30, а 74:31 пояснює контекст вартових Вогню та числа як випробування.",
+          "Це встановлює число та його текстовий контекст, а не універсальний математичний код, незалежний від способу підрахунку, чи космічне або прогностичне значення. Такі твердження потребують визначеного, відтворюваного протоколу підрахунку."
+        ],
+        "pl": [
+          "Liczba 19",
+          "Liczba 19 występuje w Koranie 74:30, a 74:31 wyjaśnia kontekst strażników Ognia i liczby jako próby.",
+          "Ustala to liczbę i kontekst tekstowy, nie uniwersalny kod matematyczny niezależny od sposobu liczenia ani kosmiczne lub prognostyczne znaczenie. Takie twierdzenia wymagają określonej i powtarzalnej procedury liczenia."
+        ],
+        "he": [
+          "המספר 19",
+          "המספר 19 מופיע בקוראן 74:30, ופסוק 74:31 מסביר את ההקשר של שומרי האש והמספר כמבחן.",
+          "הדבר מבסס את המספר ואת הקשרו הטקסטואלי, ולא קוד מתמטי אוניברסלי שאינו תלוי בבחירות ספירה או משמעות קוסמית או נבואית. טענות כאלה דורשות פרוטוקול ספירה מוגדר שניתן לשחזרו."
+        ],
+        "fa": [
+          "عدد ۱۹",
+          "عدد ۱۹ در آیه ۳۰ سوره ۷۴ قرآن آمده و آیه ۳۱ زمینه نگهبانان آتش و عدد به‌عنوان آزمون را توضیح می‌دهد.",
+          "این عدد و زمینه متنی آن را اثبات می‌کند، نه کد ریاضی جهان‌شمول مستقل از شیوه شمارش یا معنای کیهانی یا پیش‌بینانه را. چنین ادعاهایی نیازمند روش شمارش مشخص و تکرارپذیر هستند."
+        ],
+        "hi": [
+          "संख्या 19",
+          "संख्या 19 क़ुरआन 74:30 में आती है और 74:31 अग्नि के रखवालों तथा परीक्षा के रूप में संख्या का संदर्भ समझाती है।",
+          "इससे संख्या और उसका पाठ-संदर्भ स्थापित होता है, न कि गणना के विकल्पों से स्वतंत्र सार्वभौमिक गणितीय कोड या ब्रह्मांडीय या भविष्यवाणी संबंधी अर्थ। ऐसे दावों के लिए निर्दिष्ट, दोहराने योग्य गणना प्रोटोकॉल आवश्यक है।"
+        ],
+        "id": [
+          "Angka 19",
+          "Angka 19 terdapat dalam Al-Qur’an 74:30; 74:31 menjelaskan konteks para penjaga Neraka dan angka itu sebagai ujian.",
+          "Ini menetapkan angka dan konteks tekstualnya, bukan kode matematika universal yang bebas dari pilihan penghitungan atau makna kosmis maupun prediktif. Klaim tersebut memerlukan protokol penghitungan yang ditetapkan dan dapat diulang."
+        ],
+        "zh": [
+          "数字19",
+          "《古兰经》74:30出现数字19，74:31解释了火狱守卫的语境以及该数字作为考验的意义。",
+          "这确立了数字及其文本语境，而非独立于计数选择的普遍数学密码、宇宙意义或预测意义。此类主张需要明确、可重复的计数方案。"
+        ],
+        "pt": [
+          "O número 19",
+          "O número 19 está presente no Alcorão 74:30, e 74:31 explica o contexto dos guardiões do Fogo e do número como prova.",
+          "Estabelece o número e o seu contexto textual, não um código matemático universal independente das escolhas de contagem, nem um significado cósmico ou preditivo. Tais alegações exigem um protocolo de contagem definido e reproduzível."
+        ],
+        "sw": [
+          "Nambari 19",
+          "Nambari 19 inatajwa katika Qur’ani 74:30, na 74:31 inaeleza muktadha wa walinzi wa Moto na nambari kama jaribio.",
+          "Hii inathibitisha nambari na muktadha wake wa maandishi, si msimbo wa kihisabati wa ulimwengu mzima usiotegemea uchaguzi wa kuhesabu, wala maana ya kikosmia au utabiri. Madai hayo yanahitaji utaratibu mahususi na unaoweza kurudiwa wa kuhesabu."
+        ],
+        "ku": [
+          "Hejmara 19",
+          "Hejmara 19 di Quran 74:30 de heye û 74:31 çarçoveya parêzvanên Agir û hejmarê wek ceribandinekê rave dike.",
+          "Ev hejmar û çarçoveya wê ya nivîsê diyar dike, ne kodeke matematîkî ya gerdûnî serbixwe ji hilbijartinên hejmartinê, an wateyek kozmîk an pêşbînî. Ev îdia rêbazeke hejmartinê ya diyarkirî û dubarebar dixwazin."
+        ],
+        "jv": [
+          "Angka 19",
+          "Angka 19 ana ing Al-Qur’an 74:30, lan 74:31 nerangake konteks para penjaga Geni lan angka kasebut minangka ujian.",
+          "Iki netepake angka lan konteks tekse, dudu kode matematika universal sing ora gumantung pilihan cara ngitung, utawa makna kosmis utawa prédhiksi. Pratelan kuwi mbutuhake protokol ngitung sing ditemtokake lan bisa dibaleni."
+        ]
+      },
+      "anchorSources": [
+        "https://quran.com/en/al-muddaththir/30-31"
+      ]
+    },
+    "genetics-memory-hypothesis.html": {
+      "claimIndex": 0,
+      "anchorClaim": "A scientific review describes indirect evidence of intergenerational effects in humans.",
+      "anchorScope": "Another review stresses difficulty distinguishing direct exposure and genetic inheritance from transgenerational epigenetics. This does not establish inheritance of event-specific memories.",
+      "translations": {
+        "ar": [
+          "فرضية الوراثة والذاكرة",
+          "تصف مراجعة علمية أدلة غير مباشرة على آثار عابرة للأجيال في البشر.",
+          "تؤكد مراجعة أخرى صعوبة فصل التعرض المباشر والوراثة الجينية عن الوراثة اللاجينية العابرة للأجيال. لا يثبت ذلك انتقال ذكريات أحداث بعينها."
+        ],
+        "en": [
+          "Genetics and memory hypothesis",
+          "A scientific review describes indirect evidence of intergenerational effects in humans.",
+          "Another review stresses difficulty distinguishing direct exposure and genetic inheritance from transgenerational epigenetics. This does not establish inheritance of event-specific memories."
+        ],
+        "nl": [
+          "Hypothese over genetica en geheugen",
+          "Een wetenschappelijk overzicht beschrijft indirect bewijs voor effecten over generaties bij mensen.",
+          "Een ander overzicht benadrukt hoe moeilijk directe blootstelling en genetische overerving te onderscheiden zijn van transgenerationele epigenetica. Dit bewijst geen overerving van specifieke herinneringen."
+        ],
+        "de": [
+          "Hypothese zu Genetik und Gedächtnis",
+          "Eine wissenschaftliche Übersichtsarbeit beschreibt indirekte Hinweise auf generationenübergreifende Effekte beim Menschen.",
+          "Eine weitere Übersichtsarbeit betont die Schwierigkeit, direkte Exposition und genetische Vererbung von transgenerationaler Epigenetik zu unterscheiden. Dies belegt keine Vererbung ereignisspezifischer Erinnerungen."
+        ],
+        "fr": [
+          "Hypothèse génétique et mémoire",
+          "Une revue scientifique décrit des indices indirects d’effets intergénérationnels chez l’être humain.",
+          "Une autre revue souligne la difficulté de distinguer l’exposition directe et l’hérédité génétique de l’épigénétique transgénérationnelle. Cela n’établit pas l’hérédité de souvenirs propres à un événement."
+        ],
+        "es": [
+          "Hipótesis de genética y memoria",
+          "Una revisión científica describe indicios indirectos de efectos intergeneracionales en seres humanos.",
+          "Otra revisión subraya la dificultad de distinguir la exposición directa y la herencia genética de la epigenética transgeneracional. Esto no establece la herencia de recuerdos de acontecimientos específicos."
+        ],
+        "tr": [
+          "Genetik ve bellek hipotezi",
+          "Bir bilimsel derleme, insanlarda kuşaklar arası etkilerin dolaylı kanıtlarını açıklar.",
+          "Başka bir derleme, doğrudan maruziyet ve genetik kalıtımı kuşaklar ötesi epigenetikten ayırmanın zorluğunu vurgular. Bu, belirli olaylara ait anıların kalıtımını göstermez."
+        ],
+        "uk": [
+          "Гіпотеза генетики та пам’яті",
+          "Науковий огляд описує непрямі свідчення міжпоколінних ефектів у людей.",
+          "Інший огляд наголошує на складності відокремлення прямого впливу та генетичної спадковості від трансгенераційної епігенетики. Це не встановлює успадкування спогадів про конкретні події."
+        ],
+        "pl": [
+          "Hipoteza genetyki i pamięci",
+          "Przegląd naukowy opisuje pośrednie dowody efektów międzypokoleniowych u ludzi.",
+          "Inny przegląd podkreśla trudności w odróżnieniu bezpośredniego narażenia i dziedziczenia genetycznego od epigenetyki transgeneracyjnej. Nie dowodzi to dziedziczenia wspomnień o konkretnych wydarzeniach."
+        ],
+        "he": [
+          "השערת הגנטיקה והזיכרון",
+          "סקירה מדעית מתארת ראיות עקיפות להשפעות בין-דוריות בבני אדם.",
+          "סקירה אחרת מדגישה את הקושי להבחין בין חשיפה ישירה והורשה גנטית לבין אפיגנטיקה רב-דורית. אין בכך כדי לבסס הורשה של זיכרונות מאירועים מסוימים."
+        ],
+        "fa": [
+          "فرضیه ژنتیک و حافظه",
+          "یک مرور علمی شواهد غیرمستقیم اثرات بین‌نسلی در انسان را شرح می‌دهد.",
+          "مروری دیگر بر دشواری تمایز مواجهه مستقیم و وراثت ژنتیکی از اپی‌ژنتیک فرانسلی تأکید دارد. این امر انتقال ارثی خاطرات رویدادهای خاص را اثبات نمی‌کند."
+        ],
+        "hi": [
+          "आनुवंशिकी और स्मृति की परिकल्पना",
+          "एक वैज्ञानिक समीक्षा मानवों में पीढ़ियों के बीच प्रभावों के अप्रत्यक्ष साक्ष्य का वर्णन करती है।",
+          "दूसरी समीक्षा प्रत्यक्ष संपर्क और आनुवंशिक विरासत को परापीढ़ी एपिजेनेटिक्स से अलग करने की कठिनाई पर बल देती है। इससे विशिष्ट घटनाओं की स्मृतियों की विरासत स्थापित नहीं होती।"
+        ],
+        "id": [
+          "Hipotesis genetika dan ingatan",
+          "Sebuah tinjauan ilmiah menjelaskan bukti tidak langsung mengenai efek antargenerasi pada manusia.",
+          "Tinjauan lain menekankan sulitnya membedakan paparan langsung dan pewarisan genetik dari epigenetika transgenerasi. Hal ini tidak menetapkan pewarisan ingatan tentang peristiwa tertentu."
+        ],
+        "zh": [
+          "遗传与记忆假说",
+          "一项科学综述描述了人类代际效应的间接证据。",
+          "另一项综述强调，区分直接暴露和遗传继承与跨代表观遗传效应存在困难。这并不能证明特定事件的记忆能够遗传。"
+        ],
+        "pt": [
+          "Hipótese da genética e da memória",
+          "Uma revisão científica descreve indícios indiretos de efeitos intergeracionais em seres humanos.",
+          "Outra revisão realça a dificuldade de distinguir a exposição direta e a herança genética da epigenética transgeracional. Isto não estabelece a herança de memórias de eventos específicos."
+        ],
+        "sw": [
+          "Dhana ya jenetiki na kumbukumbu",
+          "Mapitio ya kisayansi yanaeleza ushahidi usio wa moja kwa moja wa athari kati ya vizazi kwa binadamu.",
+          "Mapitio mengine yanasisitiza ugumu wa kutofautisha kukabiliwa moja kwa moja na urithi wa kijenetiki dhidi ya epijenetiki inayovuka vizazi. Hii haithibitishi urithi wa kumbukumbu za matukio mahususi."
+        ],
+        "ku": [
+          "Hîpoteza genetîk û bîrê",
+          "Nirxandineke zanistî delîlên nerasterast ên bandorên navbera nifşan di mirovan de vedibêje.",
+          "Nirxandineke din zehmetiya cudakirina bandora rasterast û mîrata genetîkî ji epîgenetîka derbasî nifşan diyar dike. Ev îsbata mîrata bîranînên bûyerên taybet nîne."
+        ],
+        "jv": [
+          "Hipotesis genetika lan pangeling",
+          "Tinjauan ilmiah nerangake bukti ora langsung ngenani pengaruh antarane generasi ing manungsa.",
+          "Tinjauan liyane negesake angelé mbedakake paparan langsung lan warisan genetis saka epigenetika lintas generasi. Iki ora mbuktekake warisan pangeling kedadeyan tartamtu."
+        ]
+      },
+      "anchorSources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6172332/"
+      ]
+    },
+    "luxdot-hypothesis-philadelphia.html": {
+      "claimIndex": 0,
+      "anchorClaim": "The US naval archive holds and has reviewed records for the ship named in the story.",
+      "anchorScope": "The archive reports finding no document confirming the alleged event or an attempt to achieve it. This is documentary opposition to the story, not merely a missing LuxDot reference.",
+      "translations": {
+        "ar": [
+          "تجربة فيلادلفيا",
+          "يحتفظ الأرشيف البحري الأمريكي بسجلات السفينة المذكورة في الرواية، وقد راجعها.",
+          "تذكر مراجعة الأرشيف عدم العثور على سجل يؤكد الحدث المزعوم أو محاولة تحقيقه؛ توجد معارضة وثائقية للرواية، وليس مجرد غياب في فهرس المشروع."
+        ],
+        "en": [
+          "Philadelphia Experiment",
+          "The US naval archive holds and has reviewed records for the ship named in the story.",
+          "The archive reports finding no document confirming the alleged event or an attempt to achieve it. This is documentary opposition to the story, not merely a missing LuxDot reference."
+        ],
+        "nl": [
+          "Philadelphia-experiment",
+          "Het Amerikaanse marinearchief bewaart en onderzocht documenten van het genoemde schip.",
+          "Het archief meldt geen document te hebben gevonden dat de beweerde gebeurtenis of een poging daartoe bevestigt. Dit is documentair tegenbewijs, niet alleen een ontbrekende LuxDot-bron."
+        ],
+        "de": [
+          "Philadelphia-Experiment",
+          "Das US-Marinearchiv besitzt und prüfte Unterlagen zu dem in der Geschichte genannten Schiff.",
+          "Das Archiv berichtet, kein Dokument gefunden zu haben, das das behauptete Ereignis oder einen Versuch seiner Durchführung bestätigt. Dies ist ein dokumentarischer Gegenbefund zur Geschichte, nicht bloß ein fehlender LuxDot-Verweis."
+        ],
+        "fr": [
+          "L’expérience de Philadelphie",
+          "Les archives navales américaines conservent et ont examiné les dossiers du navire nommé dans le récit.",
+          "Les archives indiquent n’avoir trouvé aucun document confirmant l’événement allégué ou une tentative de le réaliser. C’est un élément documentaire allant à l’encontre du récit, et pas seulement une référence absente de LuxDot."
+        ],
+        "es": [
+          "Experimento Filadelfia",
+          "El archivo naval estadounidense conserva y ha examinado los registros del barco mencionado en la historia.",
+          "El archivo informa que no encontró ningún documento que confirme el supuesto acontecimiento ni un intento de realizarlo. Es evidencia documental contraria a la historia, no solo una referencia que falta en LuxDot."
+        ],
+        "tr": [
+          "Philadelphia Deneyi",
+          "ABD deniz arşivi, hikâyede adı geçen geminin kayıtlarını muhafaza etmekte ve incelemiş bulunmaktadır.",
+          "Arşiv, iddia edilen olayın veya onu gerçekleştirme girişiminin doğruluğunu gösteren hiçbir belge bulamadığını bildirir. Bu, hikâyeye karşı belgesel bir bulgudur; yalnızca LuxDot’ta eksik bir kaynak değildir."
+        ],
+        "uk": [
+          "Філадельфійський експеримент",
+          "Військово-морський архів США зберігає та перевірив документи щодо корабля, названого в історії.",
+          "Архів повідомляє, що не знайшов жодного документа, який підтверджував би заявлену подію чи спробу її здійснення. Це документальне свідчення проти історії, а не просто відсутнє посилання в LuxDot."
+        ],
+        "pl": [
+          "Eksperyment filadelfijski",
+          "Archiwum marynarki wojennej USA przechowuje i zbadało dokumentację statku wymienionego w opowieści.",
+          "Archiwum informuje, że nie znalazło żadnego dokumentu potwierdzającego rzekome wydarzenie ani próbę jego przeprowadzenia. To dokumentalny argument przeciwko opowieści, a nie jedynie brak odniesienia w LuxDot."
+        ],
+        "he": [
+          "ניסוי פילדלפיה",
+          "ארכיון הצי האמריקאי מחזיק ברשומות הספינה המוזכרת בסיפור ובחן אותן.",
+          "הארכיון מדווח שלא מצא מסמך המאשר את האירוע הנטען או ניסיון לבצעו. זוהי ראיה תיעודית נגד הסיפור, ולא רק הפניה החסרה בלוקסדוט."
+        ],
+        "fa": [
+          "آزمایش فیلادلفیا",
+          "آرشیو نیروی دریایی آمریکا اسناد کشتی نام‌برده در داستان را در اختیار دارد و بررسی کرده است.",
+          "آرشیو گزارش می‌دهد هیچ سندی دال بر رویداد ادعایی یا تلاش برای انجام آن نیافته است. این یک یافته مستند علیه داستان است، نه صرفاً نبود ارجاع در لوکسدوت."
+        ],
+        "hi": [
+          "फिलाडेल्फिया प्रयोग",
+          "अमेरिकी नौसेना अभिलेखागार के पास कहानी में बताए गए जहाज़ के अभिलेख हैं और उसने उनकी समीक्षा की है।",
+          "अभिलेखागार के अनुसार कथित घटना या उसे करने के प्रयास की पुष्टि करने वाला कोई दस्तावेज़ नहीं मिला। यह कहानी के विरुद्ध दस्तावेज़ी निष्कर्ष है, केवल LuxDot में संदर्भ की कमी नहीं।"
+        ],
+        "id": [
+          "Eksperimen Philadelphia",
+          "Arsip Angkatan Laut AS menyimpan dan telah meninjau catatan kapal yang disebut dalam cerita.",
+          "Arsip melaporkan tidak menemukan dokumen yang mengonfirmasi peristiwa yang diklaim atau upaya melakukannya. Ini merupakan temuan dokumenter yang menentang cerita tersebut, bukan sekadar rujukan yang hilang dari LuxDot."
+        ],
+        "zh": [
+          "费城实验",
+          "美国海军档案馆保存并审查过故事中所指舰船的档案。",
+          "档案馆报告未找到任何证实所称事件或尝试实施该事件的文件。这是与该故事相反的文献证据，而不只是LuxDot缺少引用。"
+        ],
+        "pt": [
+          "Experiência de Filadélfia",
+          "O arquivo naval dos EUA guarda e analisou os registos do navio mencionado na história.",
+          "O arquivo informa não ter encontrado qualquer documento que confirme o suposto evento ou uma tentativa de o realizar. Trata-se de evidência documental contrária à história, não apenas de uma referência ausente no LuxDot."
+        ],
+        "sw": [
+          "Jaribio la Philadelphia",
+          "Hifadhi ya nyaraka ya jeshi la majini la Marekani ina na imepitia rekodi za meli iliyotajwa katika simulizi.",
+          "Hifadhi inaripoti kutopata hati yoyote inayothibitisha tukio linalodaiwa au jaribio la kulitekeleza. Huu ni ushahidi wa nyaraka unaopingana na simulizi, si ukosefu tu wa marejeo katika LuxDot."
+        ],
+        "ku": [
+          "Ceribandina Philadelphia",
+          "Arşîva behriyê ya Amerîkayê tomarên keştiya di çîrokê de navlêkirî digire û nirxandiye.",
+          "Arşîv dibêje ku tu belgeyek ji bo piştrastkirina bûyera îdiakirî an hewla pêkanîna wê nehat dîtin. Ev delîleke belgeyî li dijî çîrokê ye, ne tenê çavkaniyeke kêm di LuxDot de."
+        ],
+        "jv": [
+          "Eksperimen Philadelphia",
+          "Arsip Angkatan Laut AS nyimpen lan wis mriksa cathetan kapal sing kasebut ing crita kasebut.",
+          "Arsip nglaporake ora nemokake dokumen sing negesake kedadeyan sing diklaim utawa upaya nindakake. Iki minangka bukti dokumen sing nentang crita, dudu mung rujukan sing kurang ing LuxDot."
+        ]
+      },
+      "anchorSources": [
+        "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/p/philadelphia-experiment.html"
+      ]
+    },
+    "chaam-deep-history.html": {
+      "claimIndex": 0,
+      "anchorClaim": "The local heritage association reports finds of ancient flint and arrowheads in Chaam and, in its account, notes no discovered settlement farms or burial monuments in the low-lying area.",
+      "anchorScope": "This is a local heritage summary, not an excavation report or proof of continuous settlement or sacredness at every location. Non-discovery is not proof of absence.",
+      "translations": {
+        "ar": [
+          "تاريخ شام القديم",
+          "يذكر مركز التراث المحلي كارل دي روي العثور على صوان ورؤوس سهام قديمة في شام، ويشير إلى غياب آثار مزارع أو مدافن مكتشفة في المنطقة المنخفضة بحسب عرضه.",
+          "هذا ملخص تراثي محلي، لا تقرير تنقيب أصلي ولا برهان على استمرارية سكن كل موضع أو قدسيته. عدم العثور ليس دليلاً على عدم الوجود."
+        ],
+        "en": [
+          "Early history of Chaam",
+          "The local heritage association reports finds of ancient flint and arrowheads in Chaam and, in its account, notes no discovered settlement farms or burial monuments in the low-lying area.",
+          "This is a local heritage summary, not an excavation report or proof of continuous settlement or sacredness at every location. Non-discovery is not proof of absence."
+        ],
+        "nl": [
+          "Vroege geschiedenis van Chaam",
+          "De lokale heemkundekring vermeldt oude vuurstenen en pijlpunten in Chaam en signaleert in haar overzicht geen gevonden boerderijen of grafmonumenten in het laaggelegen gebied.",
+          "Dit is een lokaal erfgoedoverzicht, geen opgravingsrapport of bewijs van continue bewoning of heiligheid op elke locatie. Niet vinden bewijst geen afwezigheid."
+        ],
+        "de": [
+          "Frühe Geschichte von Chaam",
+          "Der lokale Geschichtsverein berichtet über Funde alter Feuersteine und Pfeilspitzen in Chaam und vermerkt in seiner Darstellung, dass in dem tief liegenden Gebiet keine Siedlungsgehöfte oder Grabmonumente entdeckt wurden.",
+          "Dies ist eine Zusammenfassung des lokalen Kulturerbes, kein Ausgrabungsbericht und kein Beleg für durchgehende Besiedlung oder Heiligkeit jedes Ortes. Das Ausbleiben einer Entdeckung beweist keine Abwesenheit."
+        ],
+        "fr": [
+          "Histoire ancienne de Chaam",
+          "L’association locale du patrimoine rapporte des découvertes d’anciens silex et de pointes de flèches à Chaam et précise dans son récit qu’aucune ferme d’habitation ni aucun monument funéraire n’a été découvert dans la zone basse.",
+          "Il s’agit d’une synthèse du patrimoine local, non d’un rapport de fouilles ni d’une preuve d’occupation continue ou de caractère sacré de chaque lieu. L’absence de découverte ne prouve pas l’absence."
+        ],
+        "es": [
+          "Historia antigua de Chaam",
+          "La asociación local de patrimonio informa de hallazgos de antiguos sílex y puntas de flecha en Chaam y señala en su relato que no se han descubierto granjas de asentamiento ni monumentos funerarios en la zona baja.",
+          "Es una síntesis del patrimonio local, no un informe arqueológico ni evidencia de asentamiento continuo o carácter sagrado de todos los lugares. No descubrir algo no demuestra que no exista."
+        ],
+        "tr": [
+          "Chaam’ın eski tarihi",
+          "Yerel miras derneği Chaam’da eski çakmak taşları ve ok uçları bulunduğunu bildirir; anlatımında alçak bölgede yerleşim çiftlikleri veya mezar anıtları keşfedilmediğini belirtir.",
+          "Bu, yerel mirasın özeti olup bir kazı raporu veya her yerde kesintisiz yerleşim ya da kutsallık kanıtı değildir. Keşfedilmemiş olmak, yokluğun kanıtı değildir."
+        ],
+        "uk": [
+          "Давня історія Хама (Chaam)",
+          "Місцева асоціація спадщини повідомляє про знахідки давнього кременю та наконечників стріл у Хамі й зазначає, що в низинній місцевості не було виявлено поселень-садиб або поховальних пам’яток.",
+          "Це огляд місцевої спадщини, а не звіт про розкопки чи доказ безперервного заселення або священності кожного місця. Невиявлення не доводить відсутності."
+        ],
+        "pl": [
+          "Dawna historia Chaam",
+          "Lokalne stowarzyszenie dziedzictwa informuje o znalezieniu dawnych krzemieni i grotów strzał w Chaam oraz wskazuje, że według jego relacji na obszarze nizinnym nie odkryto zagród osadniczych ani zabytków grobowych.",
+          "To podsumowanie lokalnego dziedzictwa, nie raport z wykopalisk ani dowód ciągłego zasiedlenia lub świętości każdego miejsca. Nieodkrycie nie dowodzi nieobecności."
+        ],
+        "he": [
+          "ההיסטוריה הקדומה של Chaam",
+          "אגודת המורשת המקומית מדווחת על ממצאי צור קדום וראשי חצים ב-Chaam ומציינת שבאזור הנמוך לא התגלו משקי התיישבות או מצבות קבורה.",
+          "זוהי סקירת מורשת מקומית, לא דו״ח חפירה או הוכחה ליישוב רציף או לקדושת כל מקום. אי-גילוי אינו הוכחה להעדר."
+        ],
+        "fa": [
+          "تاریخ کهن Chaam",
+          "انجمن میراث محلی از یافته‌های سنگ چخماق و سرپیکان‌های کهن در Chaam خبر می‌دهد و در روایت خود می‌گوید در منطقه پست هیچ مزرعه مسکونی یا یادمان تدفینی کشف نشده است.",
+          "این خلاصه میراث محلی است، نه گزارش حفاری یا مدرک سکونت پیوسته یا تقدس همه مکان‌ها. کشف‌نشدن دلیل بر نبودن نیست."
+        ],
+        "hi": [
+          "Chaam का प्राचीन इतिहास",
+          "स्थानीय विरासत संघ Chaam में प्राचीन चकमक पत्थर और तीरों की नोक मिलने की सूचना देता है और अपने विवरण में बताता है कि निचले क्षेत्र में कोई आवासीय खेत या दफ़न स्मारक नहीं मिला।",
+          "यह स्थानीय विरासत का सार है, खुदाई रिपोर्ट या निरंतर बसावट या हर स्थान की पवित्रता का प्रमाण नहीं। न मिलना अनुपस्थिति का प्रमाण नहीं है।"
+        ],
+        "id": [
+          "Sejarah kuno Chaam",
+          "Asosiasi warisan lokal melaporkan temuan batu api dan mata panah kuno di Chaam serta menyatakan bahwa menurut catatannya belum ditemukan kompleks pertanian permukiman atau monumen makam di daerah dataran rendah.",
+          "Ini merupakan ringkasan warisan lokal, bukan laporan penggalian atau bukti permukiman berkelanjutan maupun kesakralan setiap lokasi. Tidak ditemukan bukan berarti terbukti tidak ada."
+        ],
+        "zh": [
+          "Chaam的古代历史",
+          "当地遗产协会报告在Chaam发现古代燧石和箭头，并在其叙述中指出，低洼地区未发现居住农庄或墓葬纪念物。",
+          "这是当地遗产概述，而非发掘报告，也不能证明持续定居或每处地点的神圣性。未发现不等于不存在。"
+        ],
+        "pt": [
+          "História antiga de Chaam",
+          "A associação de património local relata achados de sílex e pontas de flecha antigos em Chaam e refere no seu relato que não foram descobertas quintas de povoamento nem monumentos funerários na zona baixa.",
+          "É um resumo do património local, não um relatório de escavação nem prova de povoamento contínuo ou da sacralidade de todos os locais. Não descobrir algo não prova a sua ausência."
+        ],
+        "sw": [
+          "Historia ya kale ya Chaam",
+          "Chama cha urithi wa eneo kinaripoti kupatikana kwa mawe ya gumegume na vichwa vya mishale vya kale huko Chaam na kinaeleza kuwa mashamba ya makazi au makaburi ya kumbukumbu hayajagunduliwa katika eneo la chini.",
+          "Huu ni muhtasari wa urithi wa eneo, si ripoti ya uchimbaji wala uthibitisho wa makazi endelevu au utakatifu wa kila sehemu. Kutogundua hakuthibitishi kutokuwepo."
+        ],
+        "ku": [
+          "Dîroka kevn a Chaam",
+          "Komeleya mîrasa herêmî behsa dîtina kevirên çaxmaq û serên tîrên kevn li Chaam dike û di vegotina xwe de dibêje li devera nizm cotgehên niştecihî an abîdeyên goristanê nehatine keşifkirin.",
+          "Ev kurteya mîrasa herêmî ye, ne rapora kolandinê an delîla niştecihbûna domdar an pîroziya her cihî. Nedîtin delîla nebûnê nîne."
+        ],
+        "jv": [
+          "Sejarah kuna Chaam",
+          "Paguyuban warisan lokal nglaporake temuan watu geni lan pucuk panah kuna ing Chaam, lan ing katrangane nyebut durung tinemu omah tetanen pamukiman utawa monumen kuburan ing wilayah dhataran ngisor.",
+          "Iki ringkesan warisan lokal, dudu laporan penggalian utawa bukti pamukiman terus-terusan utawa kasucen saben papan. Ora tinemu ora mbuktekake ora ana."
+        ]
+      },
+      "anchorSources": [
+        "https://alphenserfgoed.nl/chaamprehistorietotmiddeleeuwen/"
+      ]
+    },
+    "praxis-kintsugi.html": {
+      "claimIndex": 0,
+      "anchorClaim": "The Smithsonian documents lacquer and gold powder in Japanese ceramic repair that highlights the mend.",
+      "anchorScope": "Psychological meaning inspired by the craft is a metaphor, not a proven treatment.",
+      "translations": {
+        "ar": [
+          "كينتسوغي",
+          "يوثق متحف سميثسونيان استخدام الورنيش ومسحوق الذهب في ترميم الخزف الياباني وإبراز أثر الإصلاح.",
+          "المعنى النفسي المستلهم من الحرفة استعارة لا علاج مثبت."
+        ],
+        "en": [
+          "Kintsugi",
+          "The Smithsonian documents lacquer and gold powder in Japanese ceramic repair that highlights the mend.",
+          "Psychological meaning inspired by the craft is a metaphor, not a proven treatment."
+        ],
+        "nl": [
+          "Kintsugi",
+          "Het Smithsonian documenteert lak en goudpoeder bij Japans keramiekherstel dat de reparatie zichtbaar maakt.",
+          "Psychologische betekenis ontleend aan het ambacht is een metafoor, geen bewezen behandeling."
+        ],
+        "de": [
+          "Kintsugi",
+          "Das Smithsonian dokumentiert den Einsatz von Lack und Goldpulver bei der japanischen Keramikreparatur, die die ausgebesserte Stelle hervorhebt.",
+          "Die daraus abgeleitete psychologische Bedeutung ist eine Metapher, keine nachgewiesene Behandlung."
+        ],
+        "fr": [
+          "Kintsugi",
+          "Le Smithsonian documente l’emploi de la laque et de la poudre d’or dans la réparation japonaise de céramiques, qui met en valeur la partie réparée.",
+          "La signification psychologique inspirée de cet artisanat est une métaphore, et non un traitement démontré."
+        ],
+        "es": [
+          "Kintsugi",
+          "El Smithsonian documenta el uso de laca y polvo de oro en la reparación japonesa de cerámica que resalta la parte reparada.",
+          "El significado psicológico inspirado en esta artesanía es una metáfora, no un tratamiento demostrado."
+        ],
+        "tr": [
+          "Kintsugi",
+          "Smithsonian, onarılan yeri belirginleştiren Japon seramik onarımında vernik ve altın tozu kullanımını belgeler.",
+          "Bu zanaattan esinlenen psikolojik anlam bir metafordur, kanıtlanmış bir tedavi değildir."
+        ],
+        "uk": [
+          "Кінцуґі",
+          "Смітсонівський інститут документує використання лаку й золотого порошку в японському ремонті кераміки, що підкреслює місце відновлення.",
+          "Психологічний зміст, навіяний цим ремеслом, є метафорою, а не доведеним методом лікування."
+        ],
+        "pl": [
+          "Kintsugi",
+          "Smithsonian dokumentuje użycie laki i złotego proszku w japońskiej naprawie ceramiki, która uwydatnia miejsce naprawy.",
+          "Psychologiczne znaczenie inspirowane tym rzemiosłem jest metaforą, nie udowodnioną metodą leczenia."
+        ],
+        "he": [
+          "קינטסוגי",
+          "הסמית'סוניאן מתעד שימוש בלכה ובאבקת זהב בתיקון קרמיקה יפנית המדגיש את מקום התיקון.",
+          "המשמעות הפסיכולוגית בהשראת המלאכה היא מטפורה, לא טיפול מוכח."
+        ],
+        "fa": [
+          "کینتسوگی",
+          "اسمیتسونین استفاده از لاک و پودر طلا در ترمیم سرامیک ژاپنی را که محل ترمیم را برجسته می‌کند، مستند کرده است.",
+          "معنای روان‌شناختی الهام‌گرفته از این هنر استعاره است، نه درمان اثبات‌شده."
+        ],
+        "hi": [
+          "किंत्सुगी",
+          "स्मिथसोनियन जापानी सिरेमिक मरम्मत में लाह और सोने के चूर्ण के उपयोग का दस्तावेज़ीकरण करता है, जिससे मरम्मत का स्थान उभरता है।",
+          "इस कला से प्रेरित मनोवैज्ञानिक अर्थ एक रूपक है, सिद्ध उपचार नहीं।"
+        ],
+        "id": [
+          "Kintsugi",
+          "Smithsonian mendokumentasikan penggunaan lak dan bubuk emas dalam perbaikan keramik Jepang yang menonjolkan bagian yang diperbaiki.",
+          "Makna psikologis yang terinspirasi dari kerajinan ini adalah metafora, bukan pengobatan yang terbukti."
+        ],
+        "zh": [
+          "金缮",
+          "史密森尼学会记录了日本陶瓷修复中使用漆和金粉突出修补处的做法。",
+          "由这项工艺引申的心理意义是一种隐喻，并非得到证实的治疗方法。"
+        ],
+        "pt": [
+          "Kintsugi",
+          "O Smithsonian documenta o uso de laca e pó de ouro na reparação japonesa de cerâmica que destaca a zona reparada.",
+          "O significado psicológico inspirado neste ofício é uma metáfora, não um tratamento comprovado."
+        ],
+        "sw": [
+          "Kintsugi",
+          "Smithsonian inaandika matumizi ya laki na unga wa dhahabu katika ukarabati wa kauri wa Kijapani unaoonyesha sehemu iliyotengenezwa.",
+          "Maana ya kisaikolojia inayotokana na ufundi huu ni sitiari, si tiba iliyothibitishwa."
+        ],
+        "ku": [
+          "Kintsugi",
+          "Smithsonian bikaranîna lak û toza zêr di tamîrkirina seramîka Japonî de, ku cihê tamîrê eşkere dike, belge dike.",
+          "Wateya psîkolojîk a ji vê hunerê îlhambûyî mecaz e, ne dermankirineke îspatkirî."
+        ],
+        "jv": [
+          "Kintsugi",
+          "Smithsonian nyathet panggunaan lak lan bubuk emas ing ndandani keramik Jepang sing ngetokake cetha bagean sing didandani.",
+          "Makna psikologis sing dijupuk saka kerajinan iki minangka metafora, dudu pangobatan sing wis kabukten."
+        ]
+      },
+      "anchorSources": [
+        "https://asia.si.edu/explore-art-culture/art-stories/materials-techniques/gold/"
+      ],
+      "translationStage": 30,
+      "readingEdition": {
+        "stage": 31,
+        "translations": {
+          "ar": [
+            "كينتسوغي (金継ぎ) حرفة يابانية لترميم الخزف تُظهر موضع الكسر بدلاً من إخفائه. في بعض الأعمال يبرز الذهب أثر الإصلاح؛ وتبقى المادة وطريقة التنفيذ موضوعين للدراسة من خلال القطع ومراجع المتاحف.",
+            "نستخدم الحرفة في لوكسدوت استعارةً للإصلاح الذي يعترف بالضرر ولا يمحو تاريخه. هذا تأويل فلسفي لا دليل على فاعلية علاجية، ولا وصفة للترميم المنزلي. ينبغي الفصل بين الحرفة الأصلية وبين المعاني الحديثة المستوحاة منها.",
+            "كيف تطوّر المصطلح الياباني وأساليب العمل؟ ما الذي تثبته القطع المؤرخة والمصادر الأولية مقارنة بالتفسيرات الحديثة؟ نبحث عن صور مرخصة وأفلام موثقة، وعن أمثلة آمنة وحدود نقل المعنى إلى مجالات أخرى."
+          ],
+          "en": [
+            "Kintsugi (金継ぎ) is a Japanese ceramic-repair craft that makes the fracture visible rather than concealing it. In some works gold highlights the mend; the materials and methods can be studied through the objects and museum records.",
+            "LuxDot uses the craft as a metaphor for repair that acknowledges damage without erasing its history. This is a philosophical reading, not evidence of therapeutic effectiveness or a home-repair recipe. The original craft must be distinguished from modern meanings inspired by it.",
+            "How did the Japanese term and techniques develop? What do dated objects and primary sources establish compared with modern interpretations? Seek licensed images, documented films, safe examples and limits on applying the metaphor elsewhere."
+          ],
+          "nl": [
+            "Kintsugi (金継ぎ) is een Japans ambacht voor keramiekherstel dat de breuk zichtbaar maakt in plaats van verbergt. Bij sommige werken benadrukt goud de reparatie; materialen en technieken zijn te bestuderen aan de hand van voorwerpen en museumbronnen.",
+            "LuxDot gebruikt het ambacht als metafoor voor herstel dat schade erkent zonder de geschiedenis ervan uit te wissen. Dit is een filosofische lezing, geen bewijs voor therapeutische werking of een doe-het-zelfrecept. Onderscheid het oorspronkelijke ambacht van de moderne betekenissen die het inspireert.",
+            "Hoe ontwikkelden de Japanse term en technieken zich? Wat tonen gedateerde voorwerpen en primaire bronnen in vergelijking met moderne interpretaties? Zoek gelicentieerde beelden, gedocumenteerde films, veilige voorbeelden en grenzen aan toepassing elders."
+          ],
+          "de": [
+            "Kintsugi (金継ぎ) ist ein japanisches Handwerk der Keramikreparatur, bei dem der Bruch sichtbar bleibt, statt verdeckt zu werden. Bei manchen Werken hebt Gold die Reparatur hervor; Materialien und Methoden lassen sich anhand von Objekten und Museumsquellen untersuchen.",
+            "LuxDot verwendet das Handwerk als Metapher für eine Reparatur, die Schäden anerkennt, ohne ihre Geschichte auszulöschen. Das ist eine philosophische Lesart, kein Nachweis therapeutischer Wirkung und keine Anleitung zur Reparatur zu Hause. Das ursprüngliche Handwerk ist von modernen Deutungen zu unterscheiden.",
+            "Wie entwickelten sich der japanische Begriff und die Techniken? Was belegen datierte Objekte und Primärquellen im Vergleich zu modernen Deutungen? Gesucht werden lizenzierte Bilder, dokumentierte Filme, sichere Beispiele und Grenzen der Übertragung."
+          ],
+          "fr": [
+            "Le kintsugi (金継ぎ) est un artisanat japonais de réparation de la céramique qui rend la cassure visible au lieu de la dissimuler. Dans certaines œuvres, l’or souligne la réparation ; les objets et archives des musées permettent d’étudier les matériaux et méthodes.",
+            "LuxDot utilise cet artisanat comme métaphore d’une réparation qui reconnaît le dommage sans effacer son histoire. Il s’agit d’une lecture philosophique, non d’une preuve d’efficacité thérapeutique ni d’un mode d’emploi domestique. Il faut distinguer l’artisanat original des significations modernes qu’il inspire.",
+            "Comment le terme japonais et les techniques ont-ils évolué ? Qu’établissent les objets datés et les sources primaires face aux interprétations modernes ? Rechercher des images sous licence, des films documentés, des exemples sûrs et les limites de la transposition."
+          ],
+          "es": [
+            "El kintsugi (金継ぎ) es un arte japonés de reparación de cerámica que hace visible la fractura en vez de ocultarla. En algunas piezas, el oro resalta la reparación; los objetos y registros de museos permiten estudiar materiales y métodos.",
+            "LuxDot emplea este arte como metáfora de una reparación que reconoce el daño sin borrar su historia. Es una lectura filosófica, no evidencia de eficacia terapéutica ni una receta doméstica. Hay que distinguir la práctica original de los significados modernos que inspira.",
+            "¿Cómo evolucionaron el término japonés y las técnicas? ¿Qué establecen los objetos fechados y las fuentes primarias frente a las interpretaciones modernas? Buscar imágenes con licencia, películas documentadas, ejemplos seguros y límites de aplicación."
+          ],
+          "tr": [
+            "Kintsugi (金継ぎ), kırığı gizlemek yerine görünür kılan Japon seramik onarım sanatıdır. Bazı eserlerde altın onarımı vurgular; malzeme ve yöntemler eserler ve müze kayıtları üzerinden incelenebilir.",
+            "LuxDot bu sanatı, zararı kabul eden ama geçmişini silmeyen bir onarım metaforu olarak kullanır. Bu felsefi bir yorumdur; terapötik etkililiğin kanıtı veya evde onarım tarifi değildir. Özgün zanaat, ondan esinlenen modern anlamlardan ayrılmalıdır.",
+            "Japonca terim ve teknikler nasıl gelişti? Tarihlendirilmiş nesneler ve birincil kaynaklar modern yorumlara kıyasla neyi ortaya koyuyor? Lisanslı görseller, belgelenmiş filmler, güvenli örnekler ve başka alanlara aktarmanın sınırları araştırılmalıdır."
+          ],
+          "uk": [
+            "Кінцуґі (金継ぎ) — японське ремесло ремонту кераміки, яке підкреслює тріщину замість того, щоб приховувати її. У деяких виробах золото виділяє місце ремонту; матеріали й методи можна вивчати за предметами та музейними записами.",
+            "LuxDot використовує ремесло як метафору відновлення, що визнає пошкодження, не стираючи його історії. Це філософське прочитання, а не доказ лікувальної ефективності чи рецепт домашнього ремонту. Первісне ремесло слід відрізняти від сучасних смислів, які воно надихає.",
+            "Як розвивалися японський термін і техніки? Що встановлюють датовані предмети та первинні джерела порівняно з сучасними тлумаченнями? Шукаємо ліцензовані зображення, документовані фільми, безпечні приклади й межі перенесення метафори."
+          ],
+          "pl": [
+            "Kintsugi (金継ぎ) to japońskie rzemiosło naprawy ceramiki, które uwidacznia pęknięcie zamiast je ukrywać. W niektórych dziełach złoto podkreśla naprawę; materiały i metody można badać na podstawie przedmiotów i zapisów muzealnych.",
+            "LuxDot używa tego rzemiosła jako metafory naprawy uznającej szkodę bez wymazywania jej historii. Jest to interpretacja filozoficzna, nie dowód skuteczności terapeutycznej ani przepis na domową naprawę. Należy odróżniać pierwotne rzemiosło od inspirowanych nim współczesnych znaczeń.",
+            "Jak rozwijały się japoński termin i techniki? Co ustalają datowane obiekty i źródła pierwotne w porównaniu ze współczesnymi interpretacjami? Poszukujemy licencjonowanych obrazów, udokumentowanych filmów, bezpiecznych przykładów i granic przenoszenia metafory."
+          ],
+          "he": [
+            "קינטסוגי (金継ぎ) היא מלאכת תיקון קרמיקה יפנית המדגישה את השבר במקום להסתירו. ביצירות מסוימות הזהב מדגיש את התיקון; אפשר לחקור את החומרים והשיטות באמצעות החפצים ורישומי המוזיאונים.",
+            "LuxDot משתמש במלאכה כמטפורה לתיקון המכיר בנזק בלי למחוק את ההיסטוריה שלו. זו קריאה פילוסופית, לא הוכחה ליעילות טיפולית ולא מתכון לתיקון ביתי. יש להבחין בין המלאכה המקורית למשמעויות מודרניות בהשראתה.",
+            "כיצד התפתחו המונח היפני והטכניקות? מה מבססים פריטים מתוארכים ומקורות ראשוניים לעומת פרשנויות מודרניות? נחפש תמונות מורשות, סרטים מתועדים, דוגמאות בטוחות וגבולות להעברת המטפורה לתחומים אחרים."
+          ],
+          "fa": [
+            "کینتسوگی (金継ぎ) هنر ژاپنی ترمیم سفالینه است که شکستگی را به جای پنهان کردن آشکار می‌کند. در برخی آثار طلا محل ترمیم را برجسته می‌کند؛ می‌توان مواد و روش‌ها را از طریق اشیا و اسناد موزه‌ای بررسی کرد.",
+            "لوکس‌دات این هنر را استعاره‌ای از ترمیمی می‌داند که آسیب را می‌پذیرد و تاریخ آن را پاک نمی‌کند. این خوانشی فلسفی است، نه شاهد اثربخشی درمانی یا دستور ترمیم خانگی. باید میان هنر اصلی و معناهای امروزی الهام‌گرفته از آن تمایز گذاشت.",
+            "اصطلاح ژاپنی و شیوه‌های کار چگونه تحول یافتند؟ اشیای تاریخ‌گذاری‌شده و منابع اولیه در قیاس با تفسیرهای جدید چه چیزی را اثبات می‌کنند؟ تصاویر دارای مجوز، فیلم‌های مستند، نمونه‌های ایمن و محدودیت انتقال استعاره بررسی شوند."
+          ],
+          "hi": [
+            "किंत्सुगी (金継ぎ) जापान की चीनी मिट्टी के बर्तन सुधारने की कला है, जिसमें टूटने की जगह छिपाने के बजाय दिखाई जाती है। कुछ कृतियों में सोना मरम्मत को उभारता है; सामग्री और तरीकों का अध्ययन वस्तुओं और संग्रहालय अभिलेखों से किया जा सकता है।",
+            "LuxDot इस कला को ऐसी मरम्मत के रूपक के तौर पर पढ़ता है जो क्षति को स्वीकार करती है और उसका इतिहास नहीं मिटाती। यह दार्शनिक व्याख्या है, उपचार की प्रभावशीलता का प्रमाण या घरेलू मरम्मत का नुस्खा नहीं। मूल शिल्प और उससे प्रेरित आधुनिक अर्थ अलग रखें।",
+            "जापानी शब्द और तकनीकें कैसे विकसित हुईं? दिनांकित वस्तुएँ और प्राथमिक स्रोत आधुनिक व्याख्याओं की तुलना में क्या स्थापित करते हैं? अनुमति प्राप्त चित्र, प्रलेखित फ़िल्में, सुरक्षित उदाहरण और रूपक के दूसरे क्षेत्रों में प्रयोग की सीमाएँ खोजें।"
+          ],
+          "id": [
+            "Kintsugi (金継ぎ) adalah kerajinan reparasi keramik Jepang yang menampakkan patahan alih-alih menyembunyikannya. Pada beberapa karya, emas menonjolkan bagian yang diperbaiki; bahan dan metode dapat diteliti melalui benda serta catatan museum.",
+            "LuxDot menggunakan kerajinan itu sebagai metafora pemulihan yang mengakui kerusakan tanpa menghapus sejarahnya. Ini pembacaan filosofis, bukan bukti efektivitas terapi atau petunjuk reparasi rumahan. Bedakan kerajinan asli dari makna modern yang terinspirasi olehnya.",
+            "Bagaimana istilah Jepang dan tekniknya berkembang? Apa yang ditetapkan benda bertanggal dan sumber primer dibandingkan penafsiran modern? Cari gambar berlisensi, film terdokumentasi, contoh aman, dan batas penerapan metafora di bidang lain."
+          ],
+          "zh": [
+            "金缮（Kintsugi，金継ぎ）是一种日本陶瓷修复工艺，它让裂痕可见，而不是将其隐藏。在部分作品中，金突出修补处；可通过器物与博物馆记录研究材料和方法。",
+            "LuxDot 将这种工艺视为一种隐喻：修复承认损伤，却不抹去其历史。这是哲学解读，而非疗效证据或家庭修理配方。原始工艺与受其启发的现代含义应当区分。",
+            "日语术语与工艺如何演变？与当代解释相比，有年代记录的器物和一手来源可以证实什么？寻找获授权的图片、有记录的影片、安全示例，以及将隐喻推广至其他领域的限度。"
+          ],
+          "pt": [
+            "O kintsugi (金継ぎ) é um ofício japonês de reparação de cerâmica que torna a fratura visível em vez de a ocultar. Em certas obras, o ouro realça a reparação; os objetos e registos de museus permitem estudar materiais e métodos.",
+            "O LuxDot utiliza o ofício como metáfora de uma reparação que reconhece o dano sem apagar a sua história. É uma leitura filosófica, não evidência de eficácia terapêutica nem receita de reparação doméstica. Importa distinguir o ofício original dos significados modernos por ele inspirados.",
+            "Como evoluíram o termo japonês e as técnicas? O que estabelecem os objetos datados e as fontes primárias face às interpretações modernas? Procurar imagens licenciadas, filmes documentados, exemplos seguros e limites da aplicação da metáfora."
+          ],
+          "sw": [
+            "Kintsugi (金継ぎ) ni ufundi wa Kijapani wa kukarabati vyombo vya kauri kwa kuonyesha sehemu iliyovunjika badala ya kuificha. Katika baadhi ya kazi, dhahabu huangazia ukarabati; nyenzo na mbinu zinaweza kuchunguzwa kwa kutumia vitu na kumbukumbu za makumbusho.",
+            "LuxDot hutumia ufundi huu kama sitiari ya ukarabati unaotambua uharibifu bila kufuta historia yake. Huu ni ufafanuzi wa kifalsafa, si ushahidi wa ufanisi wa tiba wala mwongozo wa ukarabati nyumbani. Tofautisha ufundi asili na maana za kisasa zilizochochewa nao.",
+            "Neno la Kijapani na mbinu zilikua vipi? Vitu vyenye tarehe na vyanzo vya msingi vinathibitisha nini ikilinganishwa na tafsiri za kisasa? Tafuta picha zenye leseni, filamu zenye nyaraka, mifano salama na mipaka ya kutumia sitiari mahali pengine."
+          ],
+          "ku": [
+            "Kintsugi (金継ぎ) hunera Japonî ya tamîrkirina seramîkê ye ku şikestinê nîşan dide, li şûna veşartina wê. Di hin berheman de zêr cihê tamîrê diyar dike; materyal û rêbaz bi berhem û tomarên muzeyan dikarin bên lêkolîn.",
+            "LuxDot vê hunerê wekî mecaza tamîrkirinê bi kar tîne ku zirarê qebûl dike bêyî ku dîroka wê jê bibe. Ev şîroveyeke felsefî ye, ne delîla bandora tedawiyê û ne rêbernameya tamîrkirina malê ye. Hunera orîjînal ji wateyên nû yên ji wê hatine îlhamkirin cuda bikin.",
+            "Peyva Japonî û rêbaz çawa pêş ketin? Berhemên bi tarîx û çavkaniyên destpêkê li hember şîroveyên nû çi didin zanîn? Li wêneyên bi destûr, fîlmên belgekirî, mînakên ewle û sînorên bikaranîna mecazê li qadên din bigerin."
+          ],
+          "jv": [
+            "Kintsugi (金継ぎ) iku seni ndandani keramik Jepang sing nuduhake retakan, dudu ndhelikake. Ing sawetara karya, emas nandheske perangan sing didandani; bahan lan cara bisa ditliti liwat barang lan cathetan museum.",
+            "LuxDot nggunakake seni iki minangka metafora ndandani sing ngakoni karusakan tanpa mbusak sejarahe. Iki pamacan filosofis, dudu bukti khasiat terapi utawa resep ndandani ing omah. Bedakake kerajinan asli karo makna modern sing diilhami saka iku.",
+            "Kepiye istilah Jepang lan teknike berkembang? Apa sing ditetepake barang kanthi tanggal lan sumber primer dibandhingake tafsir modern? Goleki gambar berlisensi, film sing kacathet, tuladha aman lan wates nggunakake metafora ing bidang liyane."
+          ]
+        }
+      }
+    },
+    "abulafia-comparative-lab.html": {
+      "claimIndex": 0,
+      "anchorClaim": "Harvard’s Center for the Study of World Religions describes Abulafia’s prophetic Kabbalah, letter combinations and Maimonidean influence.",
+      "anchorScope": "This is a historical description of a mystical practice and its beliefs, not an empirical test for prophecy or identity.",
+      "translations": {
+        "ar": [
+          "أبراهام أبو العافية والقبّالاه النبوية",
+          "يصف مركز هارفارد لدراسة الأديان منهجه في القبّالة النبوية القائم على تركيبات الحروف وموروث ابن ميمون.",
+          "هذا وصف تاريخي لتقنية صوفية ومعتقداتها؛ لا يتحول إلى اختبار تجريبي للنبوة أو هوية الشخص."
+        ],
+        "en": [
+          "Abraham Abulafia and prophetic Kabbalah",
+          "Harvard’s Center for the Study of World Religions describes Abulafia’s prophetic Kabbalah, letter combinations and Maimonidean influence.",
+          "This is a historical description of a mystical practice and its beliefs, not an empirical test for prophecy or identity."
+        ],
+        "nl": [
+          "Abraham Abulafia en profetische kabbala",
+          "Harvards centrum voor religiestudies beschrijft Abulafia’s profetische kabbala, lettercombinaties en invloed van Maimonides.",
+          "Dit is een historische beschrijving van mystieke praktijken en overtuigingen, geen empirische toets voor profetie of identiteit."
+        ],
+        "de": [
+          "Abraham Abulafia und prophetische Kabbala",
+          "Das Zentrum für das Studium der Weltreligionen in Harvard beschreibt Abulafias prophetische Kabbala, Buchstabenkombinationen und den Einfluss des Maimonides.",
+          "Dies ist eine historische Beschreibung mystischer Praxis und ihrer Überzeugungen, kein empirischer Test für Prophetie oder Identität."
+        ],
+        "fr": [
+          "Abraham Aboulafia et la Kabbale prophétique",
+          "Le Centre d’étude des religions du monde de Harvard décrit la Kabbale prophétique d’Aboulafia, les combinaisons de lettres et l’influence de Maïmonide.",
+          "C’est une description historique d’une pratique mystique et de ses croyances, non un test empirique de prophétie ou d’identité."
+        ],
+        "es": [
+          "Abraham Abulafia y la cábala profética",
+          "El Centro para el Estudio de las Religiones del Mundo de Harvard describe la cábala profética de Abulafia, las combinaciones de letras y la influencia de Maimónides.",
+          "Es una descripción histórica de una práctica mística y sus creencias, no una prueba empírica de profecía o identidad."
+        ],
+        "tr": [
+          "Abraham Abulafia ve peygamberlik Kabala'sı",
+          "Harvard Dünya Dinleri Araştırma Merkezi, Abulafia'nın peygamberlik Kabala'sını, harf birleştirmelerini ve İbn Meymun'un etkisini açıklar.",
+          "Bu, mistik bir uygulamanın ve inançlarının tarihsel tasviridir; peygamberlik veya kimliğe dair ampirik bir test değildir."
+        ],
+        "uk": [
+          "Авраам Абулафія та пророча кабала",
+          "Гарвардський центр вивчення світових релігій описує пророчу кабалу Абулафії, комбінації літер і вплив Маймоніда.",
+          "Це історичний опис містичної практики та її вірувань, а не емпірична перевірка пророцтва чи ідентичності."
+        ],
+        "pl": [
+          "Abraham Abulafia i kabała prorocka",
+          "Harvardzkie Centrum Badań nad Religiami Świata opisuje kabałę prorocką Abulafii, kombinacje liter i wpływ Majmonidesa.",
+          "To historyczny opis praktyki mistycznej i jej wierzeń, a nie empiryczny test proroctwa czy tożsamości."
+        ],
+        "he": [
+          "אברהם אבולעפיה וקבלה נבואית",
+          "המרכז לחקר דתות העולם בהרווארד מתאר את הקבלה הנבואית של אבולעפיה, צירופי האותיות והשפעת הרמב\"ם.",
+          "זהו תיאור היסטורי של פרקטיקה מיסטית ואמונותיה, ולא מבחן אמפירי לנבואה או לזהות."
+        ],
+        "fa": [
+          "ابراهام ابوالعافیه و کابالای نبوی",
+          "مرکز مطالعه ادیان جهان در هاروارد کابالای نبوی ابوالعافیه، ترکیب حروف و تأثیر ابن میمون را توصیف می‌کند.",
+          "این توصیف تاریخی یک روش عرفانی و باورهای آن است، نه آزمون تجربی نبوت یا هویت."
+        ],
+        "hi": [
+          "अब्राहम अबुलाफ़िया और भविष्यवाणी संबंधी कब्बाला",
+          "हार्वर्ड का विश्व धर्म अध्ययन केंद्र अबुलाफ़िया की भविष्यवाणी संबंधी कब्बाला, अक्षर संयोजन और मैमोनिडीज़ के प्रभाव का वर्णन करता है।",
+          "यह रहस्यवादी अभ्यास और उसकी मान्यताओं का ऐतिहासिक विवरण है, भविष्यवाणी या पहचान का अनुभवजन्य परीक्षण नहीं।"
+        ],
+        "id": [
+          "Abraham Abulafia dan Kabbalah profetik",
+          "Pusat Studi Agama Dunia Harvard menguraikan Kabbalah profetik Abulafia, kombinasi huruf, dan pengaruh Maimonides.",
+          "Ini adalah deskripsi historis praktik mistik dan kepercayaannya, bukan uji empiris atas kenabian atau identitas."
+        ],
+        "zh": [
+          "亚伯拉罕·阿布拉菲亚与先知式卡巴拉",
+          "哈佛大学世界宗教研究中心描述了阿布拉菲亚的先知式卡巴拉、字母组合以及迈蒙尼德的影响。",
+          "这是对神秘主义实践及其信仰的历史描述，并非检验预言或身份的实证测试。"
+        ],
+        "pt": [
+          "Abraão Abuláfia e a Cabala profética",
+          "O Centro de Estudos das Religiões do Mundo de Harvard descreve a Cabala profética de Abuláfia, as combinações de letras e a influência de Maimónides.",
+          "É uma descrição histórica de uma prática mística e das suas crenças, não um teste empírico de profecia ou identidade."
+        ],
+        "sw": [
+          "Abraham Abulafia na Kabala ya kinabii",
+          "Kituo cha Harvard cha Utafiti wa Dini za Dunia kinaeleza Kabala ya kinabii ya Abulafia, michanganyiko ya herufi na ushawishi wa Maimonides.",
+          "Haya ni maelezo ya kihistoria ya desturi ya kimafumbo na imani zake, si jaribio la kisayansi la unabii au utambulisho."
+        ],
+        "ku": [
+          "Abraham Abulafia û Kabala pêxemberî",
+          "Navenda Harvard a Lêkolîna Olên Cîhanê Kabala pêxemberî ya Abulafia, kombînasyonên tîpan û bandora Maimonides vedibêje.",
+          "Ev danasîna dîrokî ya pratîkeke mistîk û baweriyên wê ye, ne ceribandineke ezmûnî ji bo pêxemberîtî an nasnameyê."
+        ],
+        "jv": [
+          "Abraham Abulafia lan Kabala kenabian",
+          "Pusat Kajian Agama Donya Harvard nerangake Kabala kenabian Abulafia, gabungan aksara lan pengaruh Maimonides.",
+          "Iki katrangan sejarah saka praktik mistik lan kapercayane, dudu uji empiris babagan kenabian utawa identitas."
+        ]
+      },
+      "anchorSources": [
+        "https://cswr.hds.harvard.edu/news/2026/07/02/abraham-abulafias-mystical-technique"
+      ],
+      "translationStage": 30,
+      "readingEdition": {
+        "stage": 31,
+        "translations": {
+          "ar": [
+            "يدرس هذا الملف منهج أبي العافية (Abraham Abulafia) في القبّالة النبوية اليهودية. يشير تركيب الحروف (צירוף، Tzeruf) إلى إعادة ترتيبها وتأملها، وليس إلى جمع قيمها العددية وحده. وتُقرأ الجيماتريا والأسماء الإلهية ضمن سياق الممارسة الديني، لا بوصفها رموزاً مستقلة عن النص.",
+            "يفصل البحث المقارن بين الجفر في تقاليده المتعددة، والحروفية بوصفها مذهباً ذا تصورات عن الكون والإنسان، ومنهج أبي العافية بما يشمله من تركيب الحروف والتأمل. دراسة أثر ابن ميمون وكتاب دلالة الحائرين تساعد في فهم السياق الفكري، لكن التشابه بين التقاليد لا يثبت وحدة المنشأ أو وحدة المعتقد.",
+            "ما الذي تسنده نصوص أبي العافية والدراسات التاريخية عن الحروف والأسماء والأعداد والتصور النبوي؟ كيف نميز بين النص المنسوب، والنص المحقق، والحساب، والتفسير؟ تُدرس المعاني الأخروية داخل تراثها؛ ولا تُستخدم الممارسة أو المصادفات العددية لإثبات هوية نبوية معاصرة."
+          ],
+          "en": [
+            "This dossier studies Abraham Abulafia’s method within Jewish prophetic Kabbalah. Letter combination (צירוף, Tzeruf) concerns rearranging letters and contemplating them, not only adding their numerical values. Gematria and divine names are read within the religious context of the practice, not as symbols detached from texts.",
+            "The comparative study distinguishes diverse Jafr traditions, Hurufism with its conceptions of cosmos and humanity, and Abulafia’s method of letter combination and contemplation. Studying Maimonides and the Guide of the Perplexed helps contextualize the intellectual background; resemblance between traditions does not establish common origin or identical beliefs.",
+            "What do Abulafia’s texts and historical studies support about letters, names, numbers and prophetic concepts? How can we distinguish attributed text, critically established text, calculation and interpretation? Eschatological meanings belong in their own traditions; practices or numerical coincidences do not establish contemporary prophetic identity."
+          ],
+          "nl": [
+            "Dit dossier onderzoekt Abraham Abulafia’s methode binnen de joodse profetische kabbala. Lettercombinatie (צירוף, Tzeruf) gaat over het herschikken en overdenken van letters, niet alleen over het optellen van getalswaarden. Gematria en goddelijke namen worden binnen de religieuze context gelezen, niet als symbolen los van teksten.",
+            "De vergelijkende studie onderscheidt diverse Jafr-tradities, het hurufisme met opvattingen over kosmos en mens, en Abulafia’s methode van lettercombinatie en contemplatie. Studie van Maimonides en de Gids der verdoolden helpt de intellectuele achtergrond te begrijpen; gelijkenis bewijst geen gemeenschappelijke oorsprong of identieke overtuigingen.",
+            "Wat ondersteunen de teksten van Abulafia en historische studies over letters, namen, getallen en profetische begrippen? Hoe onderscheiden we toegeschreven tekst, kritisch vastgestelde tekst, berekening en interpretatie? Eschatologische betekenissen horen thuis in hun eigen tradities; praktijken of numerieke toevalligheden bewijzen geen hedendaagse profetische identiteit."
+          ],
+          "de": [
+            "Dieses Dossier untersucht Abraham Abulafias Methode innerhalb der jüdischen prophetischen Kabbala. Buchstabenkombination (צירוף, Tzeruf) umfasst die Umordnung und Betrachtung von Buchstaben, nicht nur das Addieren ihrer Zahlenwerte. Gematrie und Gottesnamen werden im religiösen Zusammenhang der Praxis gelesen, nicht als vom Text gelöste Symbole.",
+            "Die vergleichende Studie unterscheidet vielfältige Dschafr-Traditionen, den Hurufismus mit Vorstellungen über Kosmos und Mensch und Abulafias Methode der Buchstabenkombination und Kontemplation. Die Beschäftigung mit Maimonides und dem Führer der Unschlüssigen hilft, den geistigen Hintergrund einzuordnen; Ähnlichkeiten belegen weder gemeinsamen Ursprung noch identische Überzeugungen.",
+            "Was stützen Abulafias Texte und historische Studien über Buchstaben, Namen, Zahlen und prophetische Vorstellungen? Wie unterscheiden wir zugeschriebenen Text, kritisch gesicherten Text, Berechnung und Deutung? Eschatologische Bedeutungen gehören in ihre jeweiligen Traditionen; Praktiken oder Zahlenzufälle belegen keine heutige prophetische Identität."
+          ],
+          "fr": [
+            "Ce dossier étudie la méthode d’Abraham Aboulafia dans la kabbale prophétique juive. La combinaison des lettres (צירוף, Tzeruf) porte sur leur réagencement et leur contemplation, et non seulement sur l’addition de leurs valeurs numériques. La guématrie et les noms divins sont lus dans leur contexte religieux, non comme des symboles détachés des textes.",
+            "L’étude comparative distingue les diverses traditions du jafr, le hurufisme et ses conceptions du cosmos et de l’humanité, ainsi que la méthode d’Aboulafia fondée sur les combinaisons de lettres et la contemplation. Étudier Maïmonide et le Guide des égarés éclaire le contexte intellectuel ; la ressemblance ne prouve ni une origine commune ni des croyances identiques.",
+            "Que confirment les textes d’Aboulafia et les études historiques à propos des lettres, noms, nombres et conceptions de la prophétie ? Comment distinguer attribution, texte établi de façon critique, calcul et interprétation ? Les significations eschatologiques appartiennent à leurs traditions ; les pratiques ou coïncidences numériques n’établissent pas une identité prophétique contemporaine."
+          ],
+          "es": [
+            "Este expediente estudia el método de Abraham Abulafia dentro de la cábala profética judía. La combinación de letras (צירוף, Tzeruf) implica reordenarlas y contemplarlas, no solo sumar sus valores numéricos. La gematría y los nombres divinos se leen en su contexto religioso, no como símbolos separados de los textos.",
+            "El estudio comparativo distingue las diversas tradiciones del jafr, el hurufismo con sus concepciones del cosmos y del ser humano, y el método de combinación y contemplación de letras de Abulafia. Estudiar a Maimónides y la Guía de perplejos ayuda a contextualizar el trasfondo intelectual; la semejanza no prueba un origen común ni creencias idénticas.",
+            "¿Qué sustentan los textos de Abulafia y los estudios históricos sobre letras, nombres, números y concepciones proféticas? ¿Cómo distinguir atribución, texto establecido críticamente, cálculo e interpretación? Los significados escatológicos pertenecen a sus tradiciones; las prácticas o coincidencias numéricas no demuestran una identidad profética contemporánea."
+          ],
+          "tr": [
+            "Bu dosya Abraham Abulafia’nın Yahudi peygamberlik Kabala’sı içindeki yöntemini inceler. Harf birleştirme (צירוף, Tzeruf), yalnızca sayısal değerleri toplamak değil, harfleri yeniden düzenleyip tefekkür etmekle ilgilidir. Gematria ve ilahî isimler, metinlerden koparılmış semboller olarak değil, uygulamanın dinî bağlamında okunur.",
+            "Karşılaştırmalı çalışma çeşitli cefr geleneklerini, evren ve insan anlayışlarıyla Hurufiliği ve Abulafia’nın harf birleştirme ile tefekkür yöntemini birbirinden ayırır. İbn Meymun ve Delâletü’l-hâirîn üzerine çalışma düşünsel arka planı anlamaya yardım eder; benzerlik ortak kökeni veya aynı inancı kanıtlamaz.",
+            "Abulafia’nın metinleri ve tarihsel araştırmalar harfler, isimler, sayılar ve peygamberlik anlayışları hakkında neyi destekler? Atfedilen metin, eleştirel olarak belirlenmiş metin, hesap ve yorum nasıl ayrılır? Eskatolojik anlamlar kendi gelenekleri içinde değerlendirilir; uygulamalar veya sayısal rastlantılar çağdaş peygamberlik kimliğini kanıtlamaz."
+          ],
+          "uk": [
+            "Це досьє вивчає метод Авраама Абулафії в єврейській пророчій кабалі. Комбінація літер (צירוף, Tzeruf) передбачає їх перестановку та споглядання, а не лише додавання числових значень. Гематрію та божественні імена розглядають у релігійному контексті практики, не як символи, відірвані від текстів.",
+            "Порівняльне дослідження розрізняє різні традиції джафру, хуруфізм з його уявленнями про космос і людину та метод комбінації літер і споглядання Абулафії. Вивчення Маймоніда й Путівника розгублених допомагає зрозуміти інтелектуальний контекст; подібність не доводить спільного походження чи тотожних переконань.",
+            "Що тексти Абулафії та історичні дослідження підтверджують щодо літер, імен, чисел і пророчих уявлень? Як відрізняти приписуваний текст, критично встановлений текст, обчислення й тлумачення? Есхатологічні смисли належать відповідним традиціям; практики або числові збіги не встановлюють сучасної пророчої ідентичності."
+          ],
+          "pl": [
+            "Dossier bada metodę Abrahama Abulafii w żydowskiej kabale proroczej. Kombinacja liter (צירוף, Tzeruf) dotyczy ich przestawiania i kontemplacji, nie tylko dodawania wartości liczbowych. Gematrię i imiona Boże odczytuje się w kontekście religijnym praktyki, a nie jako symbole oderwane od tekstów.",
+            "Badanie porównawcze rozróżnia różnorodne tradycje dżafr, hurufizm z jego koncepcjami kosmosu i człowieka oraz metodę kombinacji liter i kontemplacji Abulafii. Badanie Majmonidesa i Przewodnika błądzących pomaga zrozumieć tło intelektualne; podobieństwo nie dowodzi wspólnego pochodzenia ani identycznych przekonań.",
+            "Co teksty Abulafii i badania historyczne wspierają w kwestii liter, imion, liczb i koncepcji proroctwa? Jak odróżniać tekst przypisywany autorowi, tekst krytycznie ustalony, obliczenia oraz interpretację? Znaczenia eschatologiczne należą do własnych tradycji; praktyki lub zbieżności liczbowe nie dowodzą współczesnej tożsamości proroczej."
+          ],
+          "he": [
+            "תיק זה חוקר את שיטת אברהם אבולעפיה במסגרת הקבלה הנבואית היהודית. צירוף אותיות (Tzeruf) עוסק בסידורן מחדש ובהתבוננות בהן, ולא רק בחיבור ערכיהן המספריים. גימטרייה ושמות אלוהיים נקראים בהקשר הדתי של העיסוק, ולא כסמלים המנותקים מן הטקסטים.",
+            "המחקר ההשוואתי מבחין בין מסורות הג׳פר השונות, החורופיות על תפיסותיה בדבר העולם והאדם, ושיטת צירוף האותיות וההתבוננות של אבולעפיה. עיון ברמב״ם ובמורה נבוכים מסייע בהבנת הרקע הרעיוני; דמיון אינו מוכיח מוצא משותף או אמונות זהות.",
+            "מה מבססים כתבי אבולעפיה והמחקר ההיסטורי לגבי אותיות, שמות, מספרים ותפיסות נבואיות? כיצד נבחין בין טקסט מיוחס, טקסט שנקבע בביקורת מדעית, חישוב ופרשנות? משמעויות אסכטולוגיות שייכות למסורותיהן; פרקטיקות או צירופי מקרים מספריים אינם הוכחה לזהות נבואית עכשווית."
+          ],
+          "fa": [
+            "این پرونده روش ابراهیم ابوالعافیه را در قبالای نبوی یهودی بررسی می‌کند. ترکیب حروف (צירוף، Tzeruf) به جابه‌جایی و تأمل در حروف می‌پردازد، نه صرفاً جمع ارزش‌های عددی آنها. گماتریا و نام‌های الهی در بافت دینی این عمل خوانده می‌شوند، نه به‌عنوان نمادهایی جدا از متن.",
+            "پژوهش تطبیقی میان سنت‌های گوناگون جفر، حروفیه با تصوراتش از جهان و انسان، و روش ترکیب حروف و تأمل ابوالعافیه تمایز می‌گذارد. مطالعه ابن میمون و دلالة الحائرین به فهم زمینه فکری کمک می‌کند؛ شباهت میان سنت‌ها منشأ مشترک یا باور یکسان را اثبات نمی‌کند.",
+            "متون ابوالعافیه و پژوهش تاریخی درباره حروف، نام‌ها، اعداد و مفاهیم نبوت چه چیزی را پشتیبانی می‌کنند؟ چگونه متن منسوب، متن تصحیح‌شده انتقادی، محاسبه و تفسیر را از هم جدا کنیم؟ معانی آخرالزمانی در سنت خود بررسی می‌شوند؛ اعمال یا تصادف‌های عددی هویت نبوی معاصر را اثبات نمی‌کنند."
+          ],
+          "hi": [
+            "यह शोध फ़ाइल यहूदी पैगंबरी कब्बाला में अब्राहम अबुलाफ़िया की पद्धति का अध्ययन करती है। अक्षर संयोजन (צירוף, Tzeruf) में अक्षरों को फिर से व्यवस्थित करना और उन पर चिंतन करना शामिल है, केवल उनके संख्यात्मक मूल्यों को जोड़ना नहीं। गेमात्रिया और ईश्वरीय नामों को धार्मिक संदर्भ में पढ़ा जाता है, ग्रंथों से अलग प्रतीकों की तरह नहीं।",
+            "तुलनात्मक अध्ययन जफ़्र की विविध परंपराओं, ब्रह्मांड और मनुष्य संबंधी हुरूफ़ी विचारों तथा अबुलाफ़िया की अक्षर संयोजन और चिंतन पद्धति में भेद करता है। मैमोनिडीज़ और गाइड ऑफ़ द परप्लेक्स्ड का अध्ययन बौद्धिक पृष्ठभूमि समझने में सहायक है; समानता साझा उत्पत्ति या एक जैसे विश्वास सिद्ध नहीं करती।",
+            "अबुलाफ़िया के ग्रंथ और ऐतिहासिक अध्ययन अक्षरों, नामों, संख्याओं और पैगंबरी अवधारणाओं के बारे में क्या समर्थन करते हैं? आरोपित पाठ, आलोचनात्मक रूप से स्थापित पाठ, गणना और व्याख्या में भेद कैसे करें? अंतकालीन अर्थ अपनी परंपराओं में पढ़े जाएँ; अभ्यास या संख्यात्मक संयोग समकालीन पैगंबरी पहचान सिद्ध नहीं करते।"
+          ],
+          "id": [
+            "Berkas ini mempelajari metode Abraham Abulafia dalam Kabbalah profetik Yahudi. Kombinasi huruf (צירוף, Tzeruf) berkaitan dengan menyusun ulang dan merenungkan huruf, bukan hanya menjumlahkan nilai numeriknya. Gematria dan nama-nama ilahi dibaca dalam konteks religius praktik itu, bukan sebagai simbol yang terlepas dari teks.",
+            "Studi komparatif membedakan beragam tradisi Jafr, Hurufisme dengan gagasannya tentang kosmos dan manusia, serta metode kombinasi huruf dan kontemplasi Abulafia. Mempelajari Maimonides dan Guide of the Perplexed membantu memahami latar intelektual; kemiripan tidak membuktikan asal yang sama atau keyakinan identik.",
+            "Apa yang didukung oleh teks Abulafia dan kajian historis tentang huruf, nama, angka, dan konsep kenabian? Bagaimana membedakan teks yang dinisbatkan, teks yang ditetapkan secara kritis, perhitungan, dan penafsiran? Makna eskatologis berada dalam tradisinya masing-masing; praktik atau kebetulan numerik tidak membuktikan identitas kenabian masa kini."
+          ],
+          "zh": [
+            "本档案研究亚伯拉罕·阿布拉菲亚在犹太预言卡巴拉传统中的方法。字母组合（צירוף，Tzeruf）涉及字母的重新排列和观想，而不只是将其数值相加。字母数值术（Gematria）和神圣名字应在实践的宗教语境中阅读，而非作为脱离文本的符号。",
+            "比较研究区分多样的贾弗尔（Jafr）传统、具有宇宙与人类观念的胡鲁菲主义（Hurufism），以及阿布拉菲亚的字母组合与观想方法。研究迈蒙尼德和《迷途指津》有助于理解思想背景；相似性并不能证明同源或信仰相同。",
+            "阿布拉菲亚的文本和历史研究对字母、名字、数字与预言概念提供了哪些支持？如何区分归名文本、经文献校勘确定的文本、计算和解释？末世论意义应置于各自传统中研究；实践或数字巧合不能证明当代个人具有先知身份。"
+          ],
+          "pt": [
+            "Este dossiê estuda o método de Abraham Abulafia na cabala profética judaica. A combinação de letras (צירוף, Tzeruf) envolve a sua reorganização e contemplação, não apenas a soma dos valores numéricos. A gematria e os nomes divinos são lidos no contexto religioso da prática, não como símbolos separados dos textos.",
+            "O estudo comparativo distingue as diversas tradições do jafr, o hurufismo com as suas conceções do cosmos e do ser humano, e o método de combinação de letras e contemplação de Abulafia. Estudar Maimónides e o Guia dos Perplexos ajuda a compreender o contexto intelectual; semelhanças não demonstram origem comum nem crenças idênticas.",
+            "O que sustentam os textos de Abulafia e os estudos históricos sobre letras, nomes, números e conceitos proféticos? Como distinguir texto atribuído, texto estabelecido criticamente, cálculo e interpretação? Os sentidos escatológicos pertencem às respetivas tradições; práticas ou coincidências numéricas não estabelecem identidade profética contemporânea."
+          ],
+          "sw": [
+            "Jalada hili linachunguza mbinu ya Abraham Abulafia katika Kabbala ya kinabii ya Kiyahudi. Mchanganyiko wa herufi (צירוף, Tzeruf) unahusu kuzipanga upya na kuzitafakari, si kujumlisha thamani zake za nambari pekee. Gematria na majina ya kimungu husomwa katika muktadha wa kidini wa desturi, si kama alama zilizotenganishwa na maandiko.",
+            "Utafiti wa kulinganisha unatofautisha mapokeo mbalimbali ya Jafr, Hurufism yenye mitazamo kuhusu ulimwengu na binadamu, na mbinu ya Abulafia ya kuchanganya herufi na kutafakari. Kusoma Maimonides na Guide of the Perplexed husaidia kuelewa muktadha wa kiakili; kufanana hakuthibitishi asili moja au imani zinazofanana kabisa.",
+            "Maandiko ya Abulafia na tafiti za kihistoria zinaunga mkono nini kuhusu herufi, majina, nambari na dhana za unabii? Tunawezaje kutofautisha maandiko yanayohusishwa na mwandishi, maandiko yaliyohakikiwa kitaalamu, hesabu na tafsiri? Maana za nyakati za mwisho ni za mapokeo yake; desturi au sadfa za nambari hazithibitishi utambulisho wa kinabii wa sasa."
+          ],
+          "ku": [
+            "Ev dosya rêbaza Abraham Abulafia di Kabbalaya pêxemberî ya Cihûyan de lêkolîn dike. Tevlîhevkirina tîpan (צירוף, Tzeruf) li ser ji nû ve rêzkirina tîpan û ramana li ser wan e, ne tenê komkirina nirxên wan ên hejmarî. Gematria û navên Xwedê di çarçoveya olî ya pratîkê de tên xwendin, ne wekî sembolên ji nivîsan qetandî.",
+            "Lêkolîna berawirdî kevneşopiyên cuda yên Jafr, Hurufîtiyê bi têgihiştinên wê yên gerdûn û mirov, û rêbaza Abulafia ya tevlîhevkirina tîpan û ramanê ji hev cuda dike. Xwendina Maimonides û Guide of the Perplexed alîkar e ji bo têgihiştina paşxaneya fikrî; wekhevî eslê hevpar an bawerîyên yek napejirîne.",
+            "Nivîsên Abulafia û lêkolînên dîrokî li ser tîp, nav, hejmar û têgehên pêxemberî çi piştgirî dikin? Em çawa nivîsa ku ji kesekî re tê nisbetkirin, nivîsa bi rexneya zanistî hatî tesbîtkirin, hesab û şîroveyê ji hev cuda bikin? Wateyên dawiya demê di kevneşopiyên xwe de tên xwendin; pratîk an rastketinên hejmarî nasnameya pêxemberî ya îroyîn îspat nakin."
+          ],
+          "jv": [
+            "Berkas iki nyinaoni cara Abraham Abulafia ing Kabbalah kenabian Yahudi. Kombinasi aksara (צירוף, Tzeruf) gegayutan karo ngatur aksara maneh lan ngrenungake, ora mung njumlahake nilai angkane. Gematria lan asma ilahi diwaca ing konteks agama praktik kasebut, dudu simbol sing kapisah saka teks.",
+            "Panaliten perbandingan mbedakake tradhisi Jafr sing maneka warna, Hurufisme kanthi gagasan babagan jagad lan manungsa, lan cara Abulafia nggabungake aksara lan kontemplasi. Sinau Maimonides lan Guide of the Perplexed mbantu mangerteni latar pamikiran; pepadhan ora mbuktekake asal-usul utawa kapercayan sing padha.",
+            "Apa sing disengkuyung teks Abulafia lan panaliten sejarah babagan aksara, asma, angka lan konsep kenabian? Kepiye mbedakake teks sing dinisbatake, teks sing ditemtokake kanthi kritik ilmiah, petungan lan tafsir? Makna jaman pungkasan diwaca ing tradhisine dhewe; praktik utawa kebeneran angka ora mbuktekake identitas kenabian jaman saiki."
+          ]
+        }
+      }
+    },
+    "savior-atlas.html": {
+      "claimIndex": 0,
+      "anchorClaim": "Maimonides’ Kings and Wars 11 treats a Jewish messianic expectation associated with kingship; John 14:26 presents the Paraclete in relation to the Holy Spirit; Iranica examines the term Mahdi in Islamic tradition.",
+      "anchorScope": "These are examples from distinct sources and traditions, not evidence of one individual or the fulfillment of a contemporary prophecy. Analysis must respect internal interpretation and diversity within each tradition.",
+      "translations": {
+        "ar": [
+          "أطلس تصورات المخلّص",
+          "يعالج موسى بن ميمون في أحكام الملوك 11 تصوراً يهودياً للمسيح المنتظر مرتبطاً بالملوكية، ويعرض يوحنا 14:26 البارقليط في سياق الروح القدس، وتدرس Iranica مصطلح المهدي في التراث الإسلامي.",
+          "هذه أمثلة من مصادر وتقاليد مختلفة وليست دليلاً على شخصية واحدة أو تحقيق نبوءة معاصرة. يقتضي التحليل احترام التفسير الداخلي وتنوع القراءات داخل كل تقليد."
+        ],
+        "en": [
+          "Atlas of savior concepts",
+          "Maimonides’ Kings and Wars 11 treats a Jewish messianic expectation associated with kingship; John 14:26 presents the Paraclete in relation to the Holy Spirit; Iranica examines the term Mahdi in Islamic tradition.",
+          "These are examples from distinct sources and traditions, not evidence of one individual or the fulfillment of a contemporary prophecy. Analysis must respect internal interpretation and diversity within each tradition."
+        ],
+        "nl": [
+          "Atlas van verlossersvoorstellingen",
+          "Maimonides behandelt in Koningen en Oorlogen 11 een Joodse messiaanse verwachting verbonden met koningschap; Johannes 14:26 plaatst de Parakleet in verband met de Heilige Geest; Iranica onderzoekt de term Mahdi in islamitische traditie.",
+          "Dit zijn voorbeelden uit onderscheiden bronnen en tradities, geen bewijs voor één persoon of vervulling van een hedendaagse profetie. Analyse respecteert interne interpretatie en diversiteit binnen elke traditie."
+        ],
+        "de": [
+          "Atlas der Erlöservorstellungen",
+          "Maimonides’ Könige und Kriege 11 behandelt eine jüdische messianische Erwartung im Zusammenhang mit dem Königtum; Johannes 14:26 stellt den Parakleten in Beziehung zum Heiligen Geist; Iranica untersucht den Begriff Mahdi in der islamischen Tradition.",
+          "Dies sind Beispiele aus unterschiedlichen Quellen und Traditionen, keine Belege für eine einzige Person oder die Erfüllung einer zeitgenössischen Prophezeiung. Die Analyse muss Auslegung und Vielfalt innerhalb jeder Tradition respektieren."
+        ],
+        "fr": [
+          "Atlas des figures du salut",
+          "Le chapitre 11 des Rois et leurs guerres de Maïmonide traite d’une attente messianique juive associée à la royauté ; Jean 14:26 présente le Paraclet en relation avec l’Esprit Saint ; Iranica examine le terme Mahdi dans la tradition islamique.",
+          "Ces exemples viennent de sources et traditions distinctes, et ne prouvent ni l’existence d’une seule personne derrière ces concepts ni l’accomplissement d’une prophétie contemporaine. L’analyse doit respecter les interprétations internes et la diversité de chaque tradition."
+        ],
+        "es": [
+          "Atlas de figuras de salvación",
+          "El capítulo 11 de Reyes y guerras de Maimónides trata una expectativa mesiánica judía asociada a la realeza; Juan 14:26 presenta al Paráclito en relación con el Espíritu Santo; Iranica examina el término Mahdi en la tradición islámica.",
+          "Son ejemplos de tradiciones y fuentes distintas, no pruebas de una sola persona ni del cumplimiento de una profecía contemporánea. El análisis debe respetar la interpretación interna y la diversidad de cada tradición."
+        ],
+        "tr": [
+          "Kurtarıcı anlayışları atlası",
+          "İbn Meymun'un Krallar ve Savaşlar eserinin 11. bölümü krallıkla ilişkili Yahudi mesih beklentisini ele alır; Yuhanna 14:26 Paraklit'i Kutsal Ruh ile ilişkilendirir; Iranica İslam geleneğindeki Mehdi terimini inceler.",
+          "Bunlar farklı kaynak ve geleneklerden örneklerdir; tek bir kişiye veya güncel bir kehanetin gerçekleşmesine kanıt değildir. İnceleme her geleneğin kendi yorumuna ve çeşitliliğine saygı göstermelidir."
+        ],
+        "uk": [
+          "Атлас уявлень про спасителя",
+          "У розділі 11 «Царі та війни» Маймонід розглядає юдейське месіанське очікування, пов’язане з царюванням; Івана 14:26 представляє Параклета у зв’язку зі Святим Духом; Iranica досліджує термін Махді в ісламській традиції.",
+          "Це приклади з різних джерел і традицій, а не докази однієї особи чи справдження сучасного пророцтва. Аналіз має поважати внутрішні тлумачення та різноманітність кожної традиції."
+        ],
+        "pl": [
+          "Atlas wyobrażeń o zbawicielu",
+          "Rozdział 11 „Królowie i wojny” Majmonidesa omawia żydowskie oczekiwanie mesjańskie związane z królowaniem; J 14:26 przedstawia Parakleta w związku z Duchem Świętym; Iranica analizuje termin Mahdi w tradycji islamskiej.",
+          "To przykłady z odrębnych źródeł i tradycji, nie dowód na jedną osobę ani spełnienie współczesnego proroctwa. Analiza powinna szanować wewnętrzną interpretację i różnorodność każdej tradycji."
+        ],
+        "he": [
+          "אטלס תפיסות המושיע",
+          "הלכות מלכים ומלחמותיהם פרק 11 של הרמב\"ם עוסק בציפייה משיחית יהודית הקשורה למלוכה; יוחנן 14:26 מציג את הפרקליט בזיקה לרוח הקודש; איראניקה בוחנת את המונח מהדי במסורת האסלאמית.",
+          "אלו דוגמאות ממקורות וממסורות נפרדים, לא ראיות לאדם אחד או להתגשמות נבואה בת זמננו. יש לכבד את הפרשנות הפנימית והמגוון בכל מסורת."
+        ],
+        "fa": [
+          "اطلس دیدگاه‌های نجات‌بخش",
+          "فصل ۱۱ پادشاهان و جنگ‌های ابن میمون به انتظار مسیحایی یهودی مرتبط با پادشاهی می‌پردازد؛ یوحنا ۱۴:۲۶ پاراکلیت را در ارتباط با روح‌القدس معرفی می‌کند؛ ایرانیکا اصطلاح مهدی را در سنت اسلامی بررسی می‌کند.",
+          "اینها نمونه‌هایی از منابع و سنت‌های متمایزند، نه شاهدی بر یک فرد یا تحقق پیشگویی معاصر. تحلیل باید به تفسیر درونی و تنوع هر سنت احترام بگذارد."
+        ],
+        "hi": [
+          "उद्धारक संबंधी धारणाओं का एटलस",
+          "मैमोनिडीज़ के Kings and Wars का अध्याय 11 राजत्व से जुड़ी यहूदी मसीहाई अपेक्षा पर चर्चा करता है; यूहन्ना 14:26 पैराक्लीट को पवित्र आत्मा से जोड़कर प्रस्तुत करता है; ईरानिका इस्लामी परंपरा में महदी शब्द की पड़ताल करता है।",
+          "ये भिन्न स्रोतों और परंपराओं के उदाहरण हैं, किसी एक व्यक्ति या समकालीन भविष्यवाणी के पूरा होने के प्रमाण नहीं। विश्लेषण में प्रत्येक परंपरा की आंतरिक व्याख्या और विविधता का सम्मान होना चाहिए।"
+        ],
+        "id": [
+          "Atlas konsep penyelamat",
+          "Bab 11 Kings and Wars karya Maimonides membahas harapan mesianik Yahudi terkait kerajaan; Yohanes 14:26 menyajikan Parakletos dalam kaitannya dengan Roh Kudus; Iranica mengkaji istilah Mahdi dalam tradisi Islam.",
+          "Ini contoh dari sumber dan tradisi berbeda, bukan bukti satu individu atau pemenuhan nubuat masa kini. Analisis harus menghormati penafsiran internal dan keragaman setiap tradisi."
+        ],
+        "zh": [
+          "救世观念图谱",
+          "迈蒙尼德《君王与战争》第11章讨论与王权相关的犹太弥赛亚期待；《约翰福音》14:26将保惠师与圣灵联系起来；《伊朗百科全书》研究伊斯兰传统中的马赫迪一词。",
+          "这些是来自不同来源和传统的例子，并非某一个人或当代预言实现的证据。分析必须尊重各传统内部的诠释与多样性。"
+        ],
+        "pt": [
+          "Atlas de conceções do salvador",
+          "O capítulo 11 de Reis e Guerras de Maimónides trata de uma expectativa messiânica judaica ligada à realeza; João 14:26 apresenta o Paráclito em relação ao Espírito Santo; Iranica examina o termo Mahdi na tradição islâmica.",
+          "São exemplos de fontes e tradições distintas, não evidência de um único indivíduo nem do cumprimento de uma profecia contemporânea. A análise deve respeitar as interpretações internas e a diversidade de cada tradição."
+        ],
+        "sw": [
+          "Atlasi ya dhana za mwokozi",
+          "Sura ya 11 ya Kings and Wars ya Maimonides inajadili matarajio ya Kiyahudi ya Masihi yanayohusiana na ufalme; Yohana 14:26 inawasilisha Parakleti kwa uhusiano na Roho Mtakatifu; Iranica inachunguza neno Mahdi katika mapokeo ya Kiislamu.",
+          "Hii ni mifano ya vyanzo na mapokeo tofauti, si ushahidi wa mtu mmoja au kutimia kwa unabii wa sasa. Uchambuzi lazima uheshimu tafsiri za ndani na utofauti wa kila mapokeo."
+        ],
+        "ku": [
+          "Atlasa têgehên rizgarkerê",
+          "Beşa 11 a Kings and Wars ya Maimonides hêviya Mesîhî ya Cihûyan a bi padîşahiyê re têkildar vedikole; Yûhenna 14:26 Paraklet bi Ruhê Pîroz re têkildar dike; Iranica têgeha Mehdî di kevneşopiya Îslamî de vedikole.",
+          "Ev mînakên ji çavkanî û kevneşopiyên cuda ne, ne delîla yek kesî an pêkanîna pêşbîniyeke serdemî. Analîz divê rêzê li şîroveya hundirîn û cihêrengiya her kevneşopiyê bigire."
+        ],
+        "jv": [
+          "Atlas gagasan juru slamet",
+          "Bab 11 Kings and Wars karya Maimonides ngrembug pangarep-arep Mesias Yahudi sing gegandhengan karo karajan; Yohanes 14:26 nerangake Parakletos gegandhengan karo Roh Suci; Iranica nliti istilah Mahdi ing tradhisi Islam.",
+          "Iki tuladha saka sumber lan tradhisi kang béda, dudu bukti siji wong utawa kawujudane ramalan jaman saiki. Analisis kudu ngajeni tafsir internal lan keragaman saben tradhisi."
+        ]
+      },
+      "anchorSources": [
+        "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.11",
+        "https://www.biblegateway.com/passage/?search=John+14%3A26%2C+16%3A13&version=NIV",
+        "https://www.iranicaonline.org/articles/mahdi/"
+      ],
+      "translationStage": 30
+    },
+    "ancient-megastructures-rockcut-axis.html": {
+      "claimIndex": 0,
+      "anchorClaim": "UNESCO documents rock-cut sites at Petra and Abu Simbel.",
+      "anchorScope": "Similar material or technique does not establish a single civilizational origin.",
+      "translations": {
+        "ar": [
+          "المنشآت الصخرية الضخمة",
+          "توثق اليونسكو مواقع منحوتة في الصخر في البتراء وأبو سمبل.",
+          "التشابه في المادة أو التقنية لا يثبت أصلاً حضارياً واحداً."
+        ],
+        "en": [
+          "Rock-cut megastructures",
+          "UNESCO documents rock-cut sites at Petra and Abu Simbel.",
+          "Similar material or technique does not establish a single civilizational origin."
+        ],
+        "nl": [
+          "Uit de rots gehouwen megastructuren",
+          "UNESCO documenteert uit rots gehouwen locaties in Petra en Abu Simbel.",
+          "Gelijke materialen of technieken bewijzen geen gemeenschappelijke beschavingsoorsprong."
+        ],
+        "de": [
+          "In Fels gehauene Megastrukturen",
+          "Die UNESCO dokumentiert die in Fels gehauenen Stätten in Petra und Abu Simbel.",
+          "Ähnliches Material oder eine ähnliche Technik belegt keinen gemeinsamen zivilisatorischen Ursprung."
+        ],
+        "fr": [
+          "Mégastructures taillées dans la roche",
+          "L’UNESCO documente les sites rupestres de Pétra et d’Abou Simbel.",
+          "Une similitude de matériau ou de technique n’établit pas une origine civilisationnelle unique."
+        ],
+        "es": [
+          "Megaestructuras excavadas en roca",
+          "La UNESCO documenta los sitios excavados en roca de Petra y Abu Simbel.",
+          "La semejanza de material o técnica no establece un origen civilizatorio único."
+        ],
+        "tr": [
+          "Kayaya oyulmuş büyük yapılar",
+          "UNESCO, Petra ve Ebu Simbel'deki kayaya oyulmuş alanları belgeler.",
+          "Benzer malzeme veya teknik, tek bir uygarlık kökenini kanıtlamaz."
+        ],
+        "uk": [
+          "Мегаструктури, вирубані в скелі",
+          "ЮНЕСКО документує скельні пам’ятки Петри й Абу-Сімбела.",
+          "Подібний матеріал або техніка не доводять єдиного цивілізаційного походження."
+        ],
+        "pl": [
+          "Megastruktury wykute w skale",
+          "UNESCO dokumentuje obiekty wykute w skale w Petrze i Abu Simbel.",
+          "Podobny materiał lub technika nie dowodzą jednego pochodzenia cywilizacyjnego."
+        ],
+        "he": [
+          "מבנים גדולים חצובים בסלע",
+          "אונסק\"ו מתעד את האתרים החצובים בסלע בפטרה ובאבו סימבל.",
+          "חומר או טכניקה דומים אינם מוכיחים מקור תרבותי אחד."
+        ],
+        "fa": [
+          "کلان‌سازه‌های تراشیده در سنگ",
+          "یونسکو مکان‌های تراشیده‌شده در سنگ در پترا و ابوسمبل را مستند می‌کند.",
+          "شباهت مصالح یا فن ساخت منشأ تمدنی واحد را اثبات نمی‌کند."
+        ],
+        "hi": [
+          "चट्टान काटकर बनाई गई विशाल संरचनाएँ",
+          "यूनेस्को पेट्रा और अबू सिम्बल में चट्टान काटकर बनाए गए स्थलों का दस्तावेज़ीकरण करता है।",
+          "समान सामग्री या तकनीक एक ही सभ्यतागत मूल को सिद्ध नहीं करती।"
+        ],
+        "id": [
+          "Megastruktur pahatan batu",
+          "UNESCO mendokumentasikan situs pahatan batu di Petra dan Abu Simbel.",
+          "Kesamaan bahan atau teknik tidak membuktikan satu asal peradaban."
+        ],
+        "zh": [
+          "岩石开凿巨型建筑",
+          "联合国教科文组织记录了佩特拉和阿布辛贝的岩石开凿遗址。",
+          "材料或工艺相似不能证明单一文明起源。"
+        ],
+        "pt": [
+          "Megaestruturas escavadas na rocha",
+          "A UNESCO documenta os sítios escavados na rocha de Petra e Abu Simbel.",
+          "Materiais ou técnicas semelhantes não estabelecem uma única origem civilizacional."
+        ],
+        "sw": [
+          "Miundo mikubwa iliyochongwa kwenye mwamba",
+          "UNESCO inaandika maeneo yaliyochongwa kwenye mwamba huko Petra na Abu Simbel.",
+          "Kufanana kwa nyenzo au mbinu hakuthibitishi asili moja ya ustaarabu."
+        ],
+        "ku": [
+          "Avahiyên mezin ên di zinar de hatine kolan",
+          "UNESCO cihên di zinar de hatine kolan li Petra û Abu Simbel belge dike.",
+          "Materyal an teknîka wekhev esleke yekane ya şaristaniyê naîspatîne."
+        ],
+        "jv": [
+          "Megastruktur pahatan watu",
+          "UNESCO nyathet situs pahatan watu ing Petra lan Abu Simbel.",
+          "Bahan utawa teknik sing padha ora mbuktekake asal peradaban siji."
+        ]
+      },
+      "anchorSources": [
+        "https://whc.unesco.org/en/list/326",
+        "https://whc.unesco.org/en/list/88/"
+      ],
+      "translationStage": 30,
+      "readingEdition": {
+        "stage": 32,
+        "translations": {
+          "ar": [
+            "يقارن هذا المحور بين المواقع الصخرية، وفي مقدمها البتراء وأبو سمبل والحِجر، ويستعين بمراجع التراث الأثري. يدرس النحت في الصخر والمقابر والواجهات وإدارة المياه ضمن سياق كل موقع.",
+            "التشابه في المادة أو الشكل ليس دليلاً على أصل حضاري واحد. نفصل ما توثقه الآثار والنقوش عن فرضيات المراحل الأقدم، ولا نستخدم الضخامة وحدها لتغيير التأريخ أو لإثبات تقنية مجهولة.",
+            "نجمع لكل موقع سجل الحفريات والتأريخ والنقوش والسياق الجغرافي. ما المقارنات التي يمكن اختبارها؟ وما الدليل الذي قد يناقض الفرضية؟ تُسجّل الإجابات والشكوك لكل موقع على حدة."
+          ],
+          "en": [
+            "This comparative axis examines rock-cut sites, especially Petra, Abu Simbel and Hegra, using archaeological heritage references. It studies carving, tombs, façades and water management in the context of each location.",
+            "Similarity of material or shape is not proof of a single civilizational origin. We distinguish archaeology and inscriptions from hypotheses about older phases; monumental size alone cannot revise dating or establish unknown technology.",
+            "For each site, assemble excavation records, dating, inscriptions and geographical context. Which comparisons can be tested, and what evidence could contradict a hypothesis? Record answers and uncertainties separately for each site."
+          ],
+          "nl": [
+            "Deze vergelijkende as onderzoekt in rotsen uitgehouwen locaties, vooral Petra, Abu Simbel en Hegra, aan de hand van archeologische erfgoedbronnen. Uithakken, graven, gevels en waterbeheer worden binnen de context van elke locatie bestudeerd.",
+            "Overeenkomst in materiaal of vorm bewijst geen gemeenschappelijke beschavingsoorsprong. We onderscheiden archeologie en inscripties van hypothesen over oudere fasen; omvang alleen kan geen dateringen herzien of onbekende technologie aantonen.",
+            "Verzamel per locatie opgravingsgegevens, dateringen, inscripties en geografische context. Welke vergelijkingen zijn toetsbaar en welk bewijs kan een hypothese tegenspreken? Noteer antwoorden en onzekerheden afzonderlijk per locatie."
+          ],
+          "de": [
+            "Diese Vergleichsachse untersucht Felsanlagen, besonders Petra, Abu Simbel und Hegra, anhand archäologischer Kulturerbequellen. Felsbearbeitung, Gräber, Fassaden und Wasserwirtschaft werden im Kontext des jeweiligen Ortes betrachtet.",
+            "Ähnliches Material oder ähnliche Formen beweisen keinen gemeinsamen Ursprung einer Zivilisation. Archäologie und Inschriften unterscheiden wir von Hypothesen über ältere Phasen; Größe allein kann weder Datierungen ändern noch unbekannte Technik belegen.",
+            "Sammle für jeden Ort Grabungsberichte, Datierungen, Inschriften und geografischen Kontext. Welche Vergleiche sind prüfbar, und welche Belege könnten eine Hypothese widerlegen? Antworten und Unsicherheiten werden je Ort getrennt dokumentiert."
+          ],
+          "fr": [
+            "Cet axe comparatif examine les sites rupestres, notamment Pétra, Abou Simbel et Hégra, à l’aide de références du patrimoine archéologique. Il étudie la taille de la roche, les tombes, les façades et la gestion de l’eau dans le contexte de chaque lieu.",
+            "La similitude des matériaux ou des formes ne prouve pas une origine civilisationnelle commune. Nous distinguons l’archéologie et les inscriptions des hypothèses sur des phases plus anciennes ; les dimensions seules ne révisent pas les datations et ne prouvent pas une technique inconnue.",
+            "Réunir pour chaque site les rapports de fouilles, datations, inscriptions et contexte géographique. Quelles comparaisons sont testables ? Quelles preuves pourraient contredire une hypothèse ? Consigner réponses et incertitudes site par site."
+          ],
+          "es": [
+            "Este eje comparativo examina lugares excavados en roca, especialmente Petra, Abu Simbel y Hegra, mediante referencias del patrimonio arqueológico. Estudia la talla, las tumbas, las fachadas y la gestión del agua en el contexto de cada lugar.",
+            "La semejanza de materiales o formas no prueba un origen civilizatorio común. Distinguimos la arqueología y las inscripciones de las hipótesis sobre fases anteriores; el tamaño monumental por sí solo no revisa la datación ni demuestra tecnología desconocida.",
+            "Reunir para cada lugar informes de excavación, dataciones, inscripciones y contexto geográfico. ¿Qué comparaciones pueden comprobarse y qué pruebas podrían contradecir una hipótesis? Registrar respuestas e incertidumbres por separado."
+          ],
+          "tr": [
+            "Bu karşılaştırmalı eksen özellikle Petra, Ebu Simbel ve Hegra gibi kayaya oyulmuş alanları arkeolojik miras kaynaklarıyla inceler. Oyma, mezarlar, cepheler ve su yönetimi her alanın kendi bağlamında ele alınır.",
+            "Malzeme veya biçim benzerliği ortak bir uygarlık kökenini kanıtlamaz. Arkeoloji ve yazıtları daha eski evrelere ilişkin hipotezlerden ayırırız; anıtsal boyut tek başına tarihlendirmeyi değiştiremez veya bilinmeyen teknolojiyi kanıtlayamaz.",
+            "Her alan için kazı raporlarını, tarihlendirmeleri, yazıtları ve coğrafi bağlamı toplayın. Hangi karşılaştırmalar sınanabilir ve hangi kanıt hipotezle çelişebilir? Yanıtlar ve belirsizlikler ayrı ayrı kaydedilir."
+          ],
+          "uk": [
+            "Цей порівняльний напрям досліджує висічені в скелях пам’ятки, зокрема Петру, Абу-Сімбел і Хегру, за джерелами археологічної спадщини. Розглядає різьблення, гробниці, фасади й водне господарство в контексті кожного місця.",
+            "Подібність матеріалу чи форми не доводить спільного цивілізаційного походження. Археологію та написи відрізняємо від гіпотез про давніші фази; сам масштаб не змінює датування й не доводить невідомої технології.",
+            "Для кожного місця зберемо звіти розкопок, датування, написи та географічний контекст. Які порівняння можна перевірити і які докази могли б спростувати гіпотезу? Відповіді й невизначеність фіксуємо окремо."
+          ],
+          "pl": [
+            "Ten kierunek porównawczy bada obiekty wykute w skale, zwłaszcza Petrę, Abu Simbel i Hegrę, korzystając ze źródeł dziedzictwa archeologicznego. Analizuje rzeźbienie, grobowce, fasady i gospodarowanie wodą w kontekście każdego miejsca.",
+            "Podobieństwo materiału lub kształtu nie dowodzi wspólnego pochodzenia cywilizacyjnego. Odróżniamy archeologię i inskrypcje od hipotez o starszych fazach; sama wielkość nie zmienia datowania ani nie potwierdza nieznanej technologii.",
+            "Dla każdego miejsca zbierz raporty wykopaliskowe, datowania, inskrypcje i kontekst geograficzny. Które porównania są sprawdzalne i jaki dowód mógłby zaprzeczyć hipotezie? Odpowiedzi i niepewności zapisuj oddzielnie."
+          ],
+          "he": [
+            "ציר השוואתי זה בוחן אתרים חצובים בסלע, במיוחד פטרה, אבו סימבל וחגרה, באמצעות מקורות של מורשת ארכאולוגית. הוא חוקר חציבה, קברים, חזיתות וניהול מים בהקשר של כל אתר.",
+            "דמיון בחומר או בצורה אינו הוכחה למוצא תרבותי משותף. אנו מבחינים בין ארכאולוגיה וכתובות לבין השערות על שלבים קדומים יותר; הגודל לבדו אינו משנה תיארוך ואינו מוכיח טכנולוגיה בלתי מוכרת.",
+            "נאסוף לכל אתר דוחות חפירה, תיארוך, כתובות והקשר גאוגרפי. אילו השוואות ניתנות לבדיקה ואילו ראיות עשויות לסתור השערה? נתעד תשובות ואי־ודאות בנפרד לכל אתר."
+          ],
+          "fa": [
+            "این محور تطبیقی محوطه‌های صخره‌تراش، به‌ویژه پترا، ابوسمبل و حِجر را با منابع میراث باستان‌شناسی بررسی می‌کند. تراش سنگ، آرامگاه‌ها، نماها و مدیریت آب در زمینه هر مکان مطالعه می‌شوند.",
+            "شباهت در ماده یا شکل اثبات خاستگاه تمدنی مشترک نیست. باستان‌شناسی و کتیبه‌ها را از فرضیه‌های دوره‌های کهن‌تر جدا می‌کنیم؛ بزرگی بنا به‌تنهایی تاریخ‌گذاری را تغییر نمی‌دهد و فناوری ناشناخته را اثبات نمی‌کند.",
+            "برای هر مکان گزارش کاوش، تاریخ‌گذاری، کتیبه‌ها و زمینه جغرافیایی جمع‌آوری شود. کدام مقایسه‌ها آزمودنی‌اند و چه شواهدی می‌تواند فرضیه را رد کند؟ پاسخ‌ها و عدم قطعیت‌ها جداگانه ثبت شوند."
+          ],
+          "hi": [
+            "यह तुलनात्मक अध्ययन पुरातात्त्विक विरासत के स्रोतों से चट्टान काटकर बनाए गए स्थलों, विशेषकर पेट्रा, अबू सिंबल और हेग्रा को देखता है। नक्काशी, समाधियों, मुखभाग और जल प्रबंधन को हर स्थल के संदर्भ में पढ़ता है।",
+            "सामग्री या आकार की समानता एक साझा सभ्यतागत उत्पत्ति का प्रमाण नहीं है। पुरातत्त्व और अभिलेखों को पुराने चरणों की परिकल्पनाओं से अलग रखते हैं; विशाल आकार अकेले तारीख़ या अज्ञात तकनीक सिद्ध नहीं करता।",
+            "हर स्थल के उत्खनन अभिलेख, काल निर्धारण, शिलालेख और भौगोलिक संदर्भ एकत्र करें। कौन-सी तुलनाएँ जाँची जा सकती हैं और कौन-सा प्रमाण परिकल्पना को चुनौती देगा? उत्तर और अनिश्चितताएँ अलग दर्ज करें।"
+          ],
+          "id": [
+            "Poros perbandingan ini mengkaji situs pahatan batu, terutama Petra, Abu Simbel dan Hegra, menggunakan rujukan warisan arkeologis. Pahatan, makam, fasad dan pengelolaan air dipelajari dalam konteks tiap lokasi.",
+            "Kesamaan bahan atau bentuk bukan bukti asal peradaban yang sama. Arkeologi dan prasasti dibedakan dari hipotesis fase lebih tua; ukuran monumental saja tidak mengubah penanggalan atau membuktikan teknologi yang tak dikenal.",
+            "Kumpulkan laporan penggalian, penanggalan, prasasti dan konteks geografis tiap situs. Perbandingan mana yang bisa diuji dan bukti apa yang dapat membantah hipotesis? Catat jawaban serta ketidakpastian secara terpisah."
+          ],
+          "zh": [
+            "本比较专题利用考古遗产资料研究岩石开凿遗址，重点是佩特拉、阿布辛拜勒和黑格拉。雕刻、墓葬、立面和水资源管理均置于各遗址的具体背景中考察。",
+            "材料或形式相似并非文明同源的证据。我们区分考古与铭文证据和对更早阶段的假说；宏大的尺度本身不能改变年代判断或证明未知技术的存在。",
+            "为每个遗址汇集发掘记录、年代资料、铭文和地理背景。哪些比较可以检验？什么证据可能推翻假说？分别记录各遗址的答案和不确定性。"
+          ],
+          "pt": [
+            "Este eixo comparativo examina sítios escavados na rocha, sobretudo Petra, Abu Simbel e Hegra, através de referências do património arqueológico. Estuda a escultura, os túmulos, as fachadas e a gestão da água no contexto de cada local.",
+            "A semelhança de material ou forma não prova uma origem civilizacional comum. Distinguimos a arqueologia e as inscrições de hipóteses sobre fases anteriores; a dimensão monumental, isoladamente, não altera datações nem comprova tecnologia desconhecida.",
+            "Reunir para cada sítio relatórios de escavação, datações, inscrições e contexto geográfico. Que comparações são testáveis e que evidência poderia contrariar uma hipótese? Registar respostas e incertezas separadamente."
+          ],
+          "sw": [
+            "Mhimili huu wa kulinganisha unachunguza maeneo yaliyochongwa mwambani, hasa Petra, Abu Simbel na Hegra, kupitia marejeo ya urithi wa akiolojia. Uchongaji, makaburi, facade na usimamizi wa maji huchunguzwa katika muktadha wa kila eneo.",
+            "Kufanana kwa nyenzo au umbo si ushahidi wa asili moja ya ustaarabu. Tunatenganisha akiolojia na maandishi ya kale na nadharia za awamu za zamani zaidi; ukubwa pekee haubadilishi tarehe wala kuthibitisha teknolojia isiyojulikana.",
+            "Kusanya ripoti za uchimbaji, tarehe, maandishi na muktadha wa kijiografia kwa kila eneo. Ni ulinganisho gani unaoweza kupimwa? Ushahidi gani unaweza kupinga dhana? Andika majibu na mashaka kwa kila eneo kivyake."
+          ],
+          "ku": [
+            "Ev eksena berawirdî cihên di zinar de hatine kolandin, bi taybetî Petra, Abu Simbel û Hegra, bi çavkaniyên mîrata arkeolojîk dinirxîne. Kolandin, gor, rûyên avahiyan û rêvebirina avê di çarçoveya her cihî de tên lêkolîn.",
+            "Wekheviya materyal an şêweyê delîla eslê şaristaniyek hevpar nîne. Em arkeolojî û nivîsên kevin ji hîpotezên qonaxên kevintir cuda dikin; mezinahî bi tenê demjimêrê naguherîne û teknolojiya nenas îspat nake.",
+            "Ji bo her cihî raporên kolandinê, tarîxkirin, nivîsên kevin û çarçoveya erdnîgarî kom bikin. Kîjan berawird dikare were ceribandin û kîjan delîl dikare hîpotezê red bike? Bersiv û nediyarbûnan cuda tomar bikin."
+          ],
+          "jv": [
+            "Poros perbandingan iki nliti papan sing dipahat ing watu, utamane Petra, Abu Simbel lan Hegra, liwat rujukan warisan arkeologi. Pahatan, makam, fasad lan tata banyu ditliti miturut konteks saben papan.",
+            "Pepadhan bahan utawa wujud dudu bukti asal peradaban sing padha. Arkeologi lan prasasti dibedakake saka hipotesis tahap sing luwih kuna; ukuran raseksa wae ora bisa ngowahi tanggal utawa mbuktekake teknologi sing durung dikenal.",
+            "Kumpulake laporan panggalian, pananggalan, prasasti lan konteks geografis saben papan. Perbandingan endi sing bisa diuji lan bukti apa sing bisa mbantah hipotesis? Cathet jawaban lan kahanan durung mesthi kanthi kapisah."
+          ]
+        }
+      }
+    },
+    "templars-master.html": {
+      "claimIndex": 0,
+      "anchorClaim": "Middle Temple's archive describes the Knights Templar as a religious military order that originated in the twelfth-century Jerusalem pilgrimage context.",
+      "anchorScope": "This is institutional historical context, not evidence of links to modern secret groups or undocumented secrets.",
+      "translations": {
+        "ar": [
+          "فرسان الهيكل",
+          "تصف وثائق ميدل تمبل فرسان الهيكل كجماعة دينية عسكرية نشأت في سياق الحج إلى القدس في القرن الثاني عشر.",
+          "هذا سياق تاريخي مؤسسي؛ لا يثبت صلة بجماعات سرية معاصرة أو أسرار غير موثقة."
+        ],
+        "en": [
+          "Knights Templar",
+          "Middle Temple's archive describes the Knights Templar as a religious military order that originated in the twelfth-century Jerusalem pilgrimage context.",
+          "This is institutional historical context, not evidence of links to modern secret groups or undocumented secrets."
+        ],
+        "nl": [
+          "Tempeliers",
+          "Het archief van Middle Temple beschrijft de Tempeliers als een religieuze militaire orde uit de twaalfde-eeuwse bedevaartscontext van Jeruzalem.",
+          "Dit is institutionele historische context, geen bewijs voor verbanden met hedendaagse geheime groepen of onbewezen geheimen."
+        ],
+        "de": [
+          "Der Templerorden",
+          "Das Archiv von Middle Temple beschreibt die Tempelritter als religiösen Militärorden, der im Kontext der Jerusalemer Pilgerfahrten des 12. Jahrhunderts entstand.",
+          "Dies ist institutionell dokumentierter historischer Kontext, kein Beleg für Verbindungen zu modernen Geheimgesellschaften oder undokumentierte Geheimnisse."
+        ],
+        "fr": [
+          "L’ordre des Templiers",
+          "Les archives de Middle Temple décrivent les Templiers comme un ordre religieux militaire né au XIIe siècle dans le contexte des pèlerinages à Jérusalem.",
+          "Il s’agit d’un contexte historique institutionnel, non d’une preuve de liens avec des groupes secrets modernes ou de secrets non documentés."
+        ],
+        "es": [
+          "Los caballeros templarios",
+          "El archivo de Middle Temple describe a los templarios como una orden religiosa militar surgida en el contexto de la peregrinación a Jerusalén en el siglo XII.",
+          "Es contexto histórico institucional, no evidencia de vínculos con grupos secretos modernos ni de secretos sin documentación."
+        ],
+        "tr": [
+          "Tapınak Şövalyeleri",
+          "Middle Temple arşivi, Tapınak Şövalyelerini 12. yüzyılda Kudüs'e hac bağlamında ortaya çıkan dinî bir askerî tarikat olarak tanımlar.",
+          "Bu, kurumsal tarihsel bağlamdır; günümüz gizli gruplarıyla bağlantıların veya belgesiz sırların kanıtı değildir."
+        ],
+        "uk": [
+          "Орден тамплієрів",
+          "Архів Middle Temple описує тамплієрів як релігійний військовий орден, що виник у XII столітті в контексті паломництва до Єрусалима.",
+          "Це інституційний історичний контекст, а не доказ зв’язків із сучасними таємними групами чи недокументованих таємниць."
+        ],
+        "pl": [
+          "Zakon templariuszy",
+          "Archiwum Middle Temple opisuje templariuszy jako religijny zakon rycerski, który powstał w XII wieku w kontekście pielgrzymek do Jerozolimy.",
+          "Jest to instytucjonalny kontekst historyczny, nie dowód powiązań ze współczesnymi tajnymi grupami ani nieudokumentowanych sekretów."
+        ],
+        "he": [
+          "מסדר הטמפלרים",
+          "ארכיון Middle Temple מתאר את הטמפלרים כמסדר צבאי דתי שנוצר במאה ה־12 בהקשר העלייה לרגל לירושלים.",
+          "זהו הקשר היסטורי מוסדי, לא ראיה לקשרים עם קבוצות סודיות מודרניות או לסודות שאינם מתועדים."
+        ],
+        "fa": [
+          "شوالیه‌های معبد",
+          "آرشیو میدل تمپل شوالیه‌های معبد را سازمانی نظامی-دینی می‌داند که در قرن دوازدهم در زمینه زیارت اورشلیم شکل گرفت.",
+          "این زمینه تاریخی نهادی است، نه مدرکی برای ارتباط با گروه‌های مخفی کنونی یا اسرار مستندنشده."
+        ],
+        "hi": [
+          "टेम्पलर शूरवीरों का संघ",
+          "मिडिल टेम्पल अभिलेखागार टेम्पलर शूरवीरों को एक धार्मिक सैन्य संघ बताता है जिसका उदय बारहवीं सदी में यरूशलम की तीर्थयात्रा के संदर्भ में हुआ।",
+          "यह संस्थागत ऐतिहासिक संदर्भ है, आधुनिक गुप्त समूहों से संबंध या अदस्तावेज़ीकृत रहस्यों का प्रमाण नहीं।"
+        ],
+        "id": [
+          "Kesatria Templar",
+          "Arsip Middle Temple menggambarkan Kesatria Templar sebagai ordo militer religius yang muncul pada abad ke-12 dalam konteks ziarah ke Yerusalem.",
+          "Ini adalah konteks sejarah kelembagaan, bukan bukti hubungan dengan kelompok rahasia modern atau rahasia tak terdokumentasi."
+        ],
+        "zh": [
+          "圣殿骑士团",
+          "中殿律师学院档案将圣殿骑士团描述为十二世纪在耶路撒冷朝圣背景下兴起的宗教军事组织。",
+          "这是机构提供的历史背景，并非与现代秘密团体有联系或存在未记载秘密的证据。"
+        ],
+        "pt": [
+          "Cavaleiros Templários",
+          "O arquivo de Middle Temple descreve os Cavaleiros Templários como uma ordem religiosa militar originada no contexto da peregrinação a Jerusalém no século XII.",
+          "É contexto histórico institucional, não prova de ligações a grupos secretos modernos nem de segredos não documentados."
+        ],
+        "sw": [
+          "Mashujaa wa Templar",
+          "Hifadhi ya nyaraka ya Middle Temple inawaeleza Knights Templar kama shirika la kidini la kijeshi lililoanzia karne ya kumi na mbili katika muktadha wa hija ya Yerusalemu.",
+          "Huu ni muktadha wa kihistoria wa taasisi, si ushahidi wa uhusiano na makundi ya siri ya sasa au siri zisizoandikwa."
+        ],
+        "ku": [
+          "Şovaleyên Perestgehê",
+          "Arşîva Middle Temple Şovaleyên Perestgehê wek rêxistineke leşkerî ya olî ku di sedsala diwanzdehan de di çarçoveya hecê Qudsê de çêbû, bi nav dike.",
+          "Ev çarçoveya dîrokî ya sazûmanî ye, ne delîla girêdan bi komên veşartî yên modern an razên bêbelge."
+        ],
+        "jv": [
+          "Kesatria Templar",
+          "Arsip Middle Temple nerangake Kesatria Templar minangka ordo militèr agama sing muncul ing abad kaping rolas ing konteks ziarah menyang Yerusalem.",
+          "Iki konteks sejarah lembaga, dudu bukti sesambungan karo kelompok rahasia modern utawa rahasia sing ora didokumentasi."
+        ]
+      },
+      "anchorSources": [
+        "https://www.middletemple.org.uk/archive/history/knights-templar"
+      ],
+      "translationStage": 30
+    },
+    "kevelaer-chaam-timeline.html": {
+      "claimIndex": 0,
+      "anchorClaim": "Kevelaer’s municipal guide recounts the Hendrik Busmann tradition and the installation of the devotional image in 1642; Breda’s heritage archive lists a Kevelaer procession in 1719.",
+      "anchorScope": "The guide recounts an origin tradition, not independent verification of a supernatural event; a Breda procession does not prove Chaam participated in any given year without separate records.",
+      "translations": {
+        "ar": [
+          "كيفلاير وشام",
+          "يسرد دليل بلدية كيفلاير التقليد المتعلق بهندريك بوسمان ووضع الصورة التعبدية سنة 1642؛ ويسجل موقع تراث بريدا موكباً إلى كيفلاير سنة 1719.",
+          "الدليل المحلي يروي تقليد نشأة الحج، وليس تحققاً مستقلاً من حدث خارق؛ ووجود موكب من بريدا لا يثبت مشاركة شام في أي سنة دون سجل منفصل."
+        ],
+        "en": [
+          "Kevelaer and Chaam",
+          "Kevelaer’s municipal guide recounts the Hendrik Busmann tradition and the installation of the devotional image in 1642; Breda’s heritage archive lists a Kevelaer procession in 1719.",
+          "The guide recounts an origin tradition, not independent verification of a supernatural event; a Breda procession does not prove Chaam participated in any given year without separate records."
+        ],
+        "nl": [
+          "Kevelaer en Chaam",
+          "De gemeentelijke gids van Kevelaer vertelt de Hendrik Busmann-overlevering en plaatsing van het genadebeeld in 1642; Erfgoedweb Breda vermeldt een processie naar Kevelaer in 1719.",
+          "De gids vertelt een oorsprongstraditie, geen onafhankelijke verificatie van een bovennatuurlijke gebeurtenis; een processie uit Breda bewijst deelname van Chaam in een bepaald jaar niet."
+        ],
+        "de": [
+          "Kevelaer und Chaam",
+          "Der Stadtführer von Kevelaer erzählt die Hendrik-Busmann-Tradition und die Aufstellung des Gnadenbildes 1642; das Bredaer Kulturerbe-Archiv verzeichnet eine Kevelaer-Prozession von 1719.",
+          "Der Führer gibt eine Ursprungstradition wieder, keine unabhängige Bestätigung eines übernatürlichen Geschehens; eine Bredaer Prozession beweist ohne gesonderte Belege keine Teilnahme von Chaam in einem bestimmten Jahr."
+        ],
+        "fr": [
+          "Kevelaer et Chaam",
+          "Le guide municipal de Kevelaer relate la tradition de Hendrik Busmann et l’installation de l’image de dévotion en 1642 ; les archives du patrimoine de Breda recensent une procession de Kevelaer en 1719.",
+          "Le guide rapporte une tradition des origines, sans vérification indépendante d’un événement surnaturel ; une procession de Breda ne prouve pas la participation de Chaam une année donnée sans documents distincts."
+        ],
+        "es": [
+          "Kevelaer y Chaam",
+          "La guía municipal de Kevelaer relata la tradición de Hendrik Busmann y la instalación de la imagen devocional en 1642; el archivo patrimonial de Breda registra una procesión de Kevelaer de 1719.",
+          "La guía recoge una tradición de origen, no una verificación independiente de un suceso sobrenatural; una procesión de Breda no demuestra la participación de Chaam en un año dado sin registros separados."
+        ],
+        "tr": [
+          "Kevelaer ve Chaam",
+          "Kevelaer belediye rehberi Hendrik Busmann geleneğini ve ibadet resminin 1642'de yerleştirilmesini anlatır; Breda miras arşivi 1719'da bir Kevelaer alayını kaydeder.",
+          "Rehber köken geleneğini aktarır, doğaüstü olayın bağımsız doğrulaması değildir; Breda alayı, ayrı belgeler olmadan Chaam'ın belirli bir yılda katıldığını kanıtlamaz."
+        ],
+        "uk": [
+          "Кевелар і Chaam",
+          "Муніципальний путівник Кевелара розповідає про традицію Гендріка Бусманна й встановлення образу для вшанування у 1642 році; архів спадщини Бреди згадує процесію до Кевелара 1719 року.",
+          "Путівник переказує традицію походження, а не незалежну перевірку надприродної події; процесія в Бреді не доводить участі Chaam певного року без окремих документів."
+        ],
+        "pl": [
+          "Kevelaer i Chaam",
+          "Przewodnik miejski Kevelaer przytacza tradycję Hendrika Busmanna i umieszczenie obrazu dewocyjnego w 1642 roku; archiwum dziedzictwa Bredy odnotowuje procesję do Kevelaer w 1719 roku.",
+          "Przewodnik relacjonuje tradycję początków, nie niezależne potwierdzenie zdarzenia nadprzyrodzonego; procesja z Bredy nie dowodzi udziału Chaam w danym roku bez odrębnych dokumentów."
+        ],
+        "he": [
+          "קבלאאר ושאם (Chaam)",
+          "המדריך העירוני של קבלאאר מספר על מסורת הנדריק בוסמן והצבת תמונת הפולחן ב־1642; ארכיון המורשת של ברדה מונה תהלוכה לקבלאאר בשנת 1719.",
+          "המדריך מספר מסורת מקור, לא אימות עצמאי של אירוע על־טבעי; תהלוכה מברדה אינה מוכיחה השתתפות של Chaam בשנה מסוימת ללא תיעוד נפרד."
+        ],
+        "fa": [
+          "کیولار و شام (Chaam)",
+          "راهنمای شهرداری کیولار روایت هندریک بوسمان و نصب تصویر عبادی در ۱۶۴۲ را بازگو می‌کند؛ آرشیو میراث بردا مراسم راهپیمایی زیارتی به کیولار در ۱۷۱۹ را ثبت کرده است.",
+          "راهنما روایت منشأ را بیان می‌کند، نه تأیید مستقل رویدادی فراطبیعی؛ راهپیمایی بردا بدون اسناد جداگانه مشارکت شام را در سالی معین اثبات نمی‌کند."
+        ],
+        "hi": [
+          "केवेलार और Chaam",
+          "केवेलार नगरपालिका की मार्गदर्शिका हेंड्रिक बुसमान की परंपरा और 1642 में भक्तिपरक चित्र की स्थापना बताती है; ब्रेडा का विरासत अभिलेखागार 1719 में केवेलार की एक तीर्थयात्रा जुलूस दर्ज करता है।",
+          "मार्गदर्शिका उद्गम की परंपरा बताती है, किसी अलौकिक घटना का स्वतंत्र सत्यापन नहीं; अलग अभिलेखों के बिना ब्रेडा का जुलूस किसी निश्चित वर्ष में Chaam की भागीदारी सिद्ध नहीं करता।"
+        ],
+        "id": [
+          "Kevelaer dan Chaam",
+          "Panduan pemerintah kota Kevelaer menceritakan tradisi Hendrik Busmann dan pemasangan citra devosi pada 1642; arsip warisan Breda mencatat prosesi Kevelaer pada 1719.",
+          "Panduan tersebut mengisahkan tradisi asal-usul, bukan verifikasi independen atas peristiwa supernatural; prosesi Breda tidak membuktikan keikutsertaan Chaam pada tahun tertentu tanpa catatan tersendiri."
+        ],
+        "zh": [
+          "凯沃拉尔与Chaam",
+          "凯沃拉尔市政指南讲述亨德里克·布斯曼的传统与1642年敬奉圣像的安置；布雷达遗产档案记载1719年的凯沃拉尔朝圣游行。",
+          "指南讲述起源传统，并非对超自然事件的独立验证；若无单独记录，布雷达的游行不能证明Chaam在某年参加了活动。"
+        ],
+        "pt": [
+          "Kevelaer e Chaam",
+          "O guia municipal de Kevelaer relata a tradição de Hendrik Busmann e a instalação da imagem devocional em 1642; o arquivo patrimonial de Breda regista uma procissão de Kevelaer em 1719.",
+          "O guia relata uma tradição de origem, não uma verificação independente de um acontecimento sobrenatural; sem registos separados, uma procissão de Breda não prova a participação de Chaam num dado ano."
+        ],
+        "sw": [
+          "Kevelaer na Chaam",
+          "Mwongozo wa manispaa ya Kevelaer unasimulia mapokeo ya Hendrik Busmann na kuwekwa kwa picha ya ibada mwaka 1642; hifadhi ya urithi ya Breda inaorodhesha maandamano ya hija ya Kevelaer mwaka 1719.",
+          "Mwongozo unasimulia mapokeo ya asili, si uthibitisho huru wa tukio la kimiujiza; maandamano ya Breda hayathibitishi ushiriki wa Chaam mwaka fulani bila rekodi tofauti."
+        ],
+        "ku": [
+          "Kevelaer û Chaam",
+          "Rêbernameya şaredariya Kevelaer kevneşopiya Hendrik Busmann û danîna wêneya ibadetê di 1642 de vedibêje; arşîva mîrasa Breda meşeke ziyareta Kevelaer di 1719 de tomar dike.",
+          "Rêbername kevneşopiya eslê vedibêje, ne piştrastkirina serbixwe ya bûyereke serxwezayî; meşa Breda bê belgeyên cuda beşdariya Chaam di saleke taybet de naîspatîne."
+        ],
+        "jv": [
+          "Kevelaer lan Chaam",
+          "Pandhuan kotamadya Kevelaer nyritakake tradhisi Hendrik Busmann lan dipasange gambar devosi taun 1642; arsip warisan Breda nyathet prosesi Kevelaer taun 1719.",
+          "Pandhuan nyritakake tradhisi asal, dudu verifikasi mandiri kedadeyan gaib; prosesi Breda ora mbuktekake Chaam melu ing taun tartamtu tanpa cathetan kapisah."
+        ]
+      },
+      "anchorSources": [
+        "https://www.kevelaer.de/dokumente/bildung-und-soziales/jugendamt/fruehe-hilfen-graf-para-kinderstadtplan/kinderstadtplan-2025.pdf?cid=k5v#page=1",
+        "https://erfgoed.breda.nl/erfgoed/archief?tag=processie"
+      ],
+      "translationStage": 30
+    },
+    "num-606.html": {
+      "claimIndex": 0,
+      "anchorClaim": "Under conventional Hebrew letter values, רות adds to 200 + 6 + 400 = 606.",
+      "anchorScope": "The arithmetic is reproducible for the stated system and spelling; it does not establish a causal or identity connection to other names.",
+      "translations": {
+        "ar": [
+          "الرقم 606",
+          "وفق القيم الأبجدية العبرية التقليدية، الاسم רות يساوي 200 + 6 + 400 = 606.",
+          "الحساب قابل للإعادة ضمن النظام والتهجئة المذكورين؛ لا يثبت صلة سببية أو تطابقاً في الهوية بين أسماء أخرى."
+        ],
+        "en": [
+          "The number 606",
+          "Under conventional Hebrew letter values, רות adds to 200 + 6 + 400 = 606.",
+          "The arithmetic is reproducible for the stated system and spelling; it does not establish a causal or identity connection to other names."
+        ],
+        "nl": [
+          "Het getal 606",
+          "Volgens de conventionele Hebreeuwse letterwaarden telt רות op tot 200 + 6 + 400 = 606.",
+          "De berekening is reproduceerbaar voor dit systeem en deze spelling; zij bewijst geen oorzakelijk of identiteitsverband met andere namen."
+        ],
+        "de": [
+          "Die Zahl 606",
+          "Nach den herkömmlichen hebräischen Buchstabenwerten ergibt רות die Summe 200 + 6 + 400 = 606.",
+          "Die Rechnung ist für das angegebene System und die Schreibweise reproduzierbar; sie belegt keinen ursächlichen oder identitätsbezogenen Zusammenhang mit anderen Namen."
+        ],
+        "fr": [
+          "Le nombre 606",
+          "Selon les valeurs conventionnelles des lettres hébraïques, רות donne 200 + 6 + 400 = 606.",
+          "Le calcul est reproductible pour le système et l’orthographe indiqués ; il n’établit aucun lien causal ni identitaire avec d’autres noms."
+        ],
+        "es": [
+          "El número 606",
+          "Según los valores convencionales de las letras hebreas, רות suma 200 + 6 + 400 = 606.",
+          "El cálculo es reproducible para el sistema y la grafía indicados; no establece una conexión causal o de identidad con otros nombres."
+        ],
+        "tr": [
+          "606 sayısı",
+          "Geleneksel İbrani harf değerlerine göre רות, 200 + 6 + 400 = 606 eder.",
+          "Belirtilen sistem ve yazım için hesap tekrarlanabilir; diğer adlarla nedensel veya kimliğe dayalı bağlantı kurmaz."
+        ],
+        "uk": [
+          "Число 606",
+          "За традиційними числовими значеннями єврейських літер רות дорівнює 200 + 6 + 400 = 606.",
+          "Обчислення відтворюване для зазначеної системи й написання; воно не встановлює причинного зв’язку чи тотожності з іншими іменами."
+        ],
+        "pl": [
+          "Liczba 606",
+          "Według konwencjonalnych wartości liter hebrajskich רות daje 200 + 6 + 400 = 606.",
+          "Obliczenie jest odtwarzalne dla wskazanego systemu i zapisu; nie ustala związku przyczynowego ani tożsamości z innymi imionami."
+        ],
+        "he": [
+          "המספר 606",
+          "לפי ערכי האותיות העבריות המקובלים, רות שווה 200 + 6 + 400 = 606.",
+          "החישוב ניתן לשחזור בשיטה ובכתיב המצוינים; הוא אינו קובע קשר סיבתי או זהותי לשמות אחרים."
+        ],
+        "fa": [
+          "عدد ۶۰۶",
+          "بر پایه ارزش‌های متعارف حروف عبری، רות برابر 200 + 6 + 400 = 606 است.",
+          "محاسبه برای نظام و املای مشخص‌شده بازتولیدپذیر است؛ ارتباط علّی یا هویتی با نام‌های دیگر را اثبات نمی‌کند."
+        ],
+        "hi": [
+          "संख्या 606",
+          "हिब्रू अक्षरों के परंपरागत मानों के अनुसार רות का योग 200 + 6 + 400 = 606 है।",
+          "गणना बताए गए सिस्टम और वर्तनी के लिए दोहराई जा सकती है; यह अन्य नामों से कारणात्मक या पहचान संबंधी जुड़ाव सिद्ध नहीं करती।"
+        ],
+        "id": [
+          "Angka 606",
+          "Menurut nilai huruf Ibrani konvensional, רות berjumlah 200 + 6 + 400 = 606.",
+          "Perhitungan dapat direproduksi untuk sistem dan ejaan yang disebutkan; hal ini tidak menetapkan kaitan kausal atau identitas dengan nama lain."
+        ],
+        "zh": [
+          "数字606",
+          "按传统希伯来字母数值，רות 的总和为 200 + 6 + 400 = 606。",
+          "在所述系统和拼写下，该计算可重复；它不能确立与其他名字的因果联系或身份联系。"
+        ],
+        "pt": [
+          "O número 606",
+          "Segundo os valores convencionais das letras hebraicas, רות soma 200 + 6 + 400 = 606.",
+          "O cálculo é reproduzível no sistema e na grafia indicados; não estabelece uma relação causal ou de identidade com outros nomes."
+        ],
+        "sw": [
+          "Nambari 606",
+          "Kwa thamani za kawaida za herufi za Kiebrania, רות inajumlisha 200 + 6 + 400 = 606.",
+          "Hesabu inaweza kurudiwa kwa mfumo na tahajia iliyotajwa; haithibitishi uhusiano wa kisababishi au wa utambulisho na majina mengine."
+        ],
+        "ku": [
+          "Hejmara 606",
+          "Li gorî nirxên kevneşopî yên tîpên Îbranî, רות dibe 200 + 6 + 400 = 606.",
+          "Hesab di sîstem û nivîsîna diyarkirî de dubarebar e; girêdaneke sedemî an nasnameyî bi navên din re naîspatîne."
+        ],
+        "jv": [
+          "Angka 606",
+          "Miturut nilai aksara Ibrani konvensional, רות jumlahe 200 + 6 + 400 = 606.",
+          "Itungan bisa dibaleni miturut sistem lan ejaan sing disebutake; ora mbuktekake gegandhengan sebab utawa identitas karo jeneng liyane."
+        ]
+      },
+      "anchorSources": [
+        "https://www.chabad.org/library/article_cdo/aid/2836850/jewish/Reading-Megillat-Ruth-on-Shavuot.htm"
+      ],
+      "translationStage": 30,
+      "readingEdition": {
+        "stage": 32,
+        "translations": {
+          "ar": [
+            "يدرس ملف 606 اسم راعوث في النص العبري وحساب قيم حروفه، إلى جانب التفسير الديني والرياضيات والتاريخ. حسب النظام المبيّن: ⁦⁧ר⁩ = 200⁩، ⁦⁧ו⁩ = 6⁩، ⁦⁧ת⁩ = 400⁩. النتيجة حساب للاسم وليست رقماً صريحاً في قصة راعوث.",
+            "تُفصل القراءة الحاخامية لعيد شفوعوت وسلسلة النسب في السفر عن الحساب العددي، كما تُفصل عن استخدام العدد في سياقات أخرى مثل الضوء. تطابق القيمة لا يثبت نسباً أو هوية أو تنبؤاً معاصراً.",
+            "نحدد الهجاء والنظام وقواعد الحركات قبل إجراء المقارنة، ونوثّق جميع النتائج بما فيها غير المتطابقة. هل يستمر النمط تحت قواعد ثابتة وعند مقارنة أمثلة ضابطة؟ وما الذي يذكره النص نفسه؟"
+          ],
+          "en": [
+            "The 606 dossier studies Ruth’s Hebrew name and letter values alongside religious interpretation, mathematics and history. In the stated system, ⁦⁧ר⁩ = 200⁩, ⁦⁧ו⁩ = 6⁩, ⁦⁧ת⁩ = 400⁩. This is a calculation of the name, not an explicit numeral in Ruth’s story.",
+            "Distinguish the rabbinic reading for Shavuot and the book’s genealogy from numerical calculation and other uses of the number such as light. A matching value does not establish ancestry, identity or a contemporary prediction.",
+            "Specify spelling, system and vocalization rules before comparing names, and record all results including non-matches. Does a pattern persist under fixed rules and control examples? What does the actual text say?"
+          ],
+          "nl": [
+            "Het dossier 606 bestudeert de Hebreeuwse naam Ruth en letterwaarden naast religieuze interpretatie, wiskunde en geschiedenis. In het aangegeven systeem geldt ⁦⁧ר⁩ = 200⁩, ⁦⁧ו⁩ = 6⁩, ⁦⁧ת⁩ = 400⁩. Dit is een berekening van de naam, geen expliciet getal in het verhaal van Ruth.",
+            "Onderscheid de rabbijnse lezing voor Sjavoeot en de genealogie in het boek van de getalsberekening en ander gebruik van het getal, bijvoorbeeld bij licht. Een overeenkomstige waarde bewijst geen afkomst, identiteit of hedendaagse voorspelling.",
+            "Leg spelling, systeem en klinkertekenregels vast vóór vergelijking van namen en noteer alle uitkomsten, ook niet-overeenkomsten. Blijft een patroon bestaan bij vaste regels en controlevoorbeelden? Wat zegt de tekst zelf?"
+          ],
+          "de": [
+            "Das Dossier 606 untersucht Ruths hebräischen Namen und Buchstabenwerte neben religiöser Auslegung, Mathematik und Geschichte. Im angegebenen System gilt ⁦⁧ר⁩ = 200⁩, ⁦⁧ו⁩ = 6⁩, ⁦⁧ת⁩ = 400⁩. Das ist eine Namensberechnung, keine ausdrückliche Zahl in Ruths Geschichte.",
+            "Die rabbinische Lesung zu Schawuot und die Genealogie des Buchs sind von der Zahlenberechnung und anderen Verwendungen der Zahl, etwa beim Licht, zu unterscheiden. Ein gleicher Zahlenwert belegt weder Abstammung noch Identität oder heutige Vorhersagen.",
+            "Lege Schreibweise, System und Regeln für Vokalzeichen vor dem Namensvergleich fest und erfasse alle Ergebnisse, auch Nichtübereinstimmungen. Bleibt ein Muster bei festen Regeln und Kontrollbeispielen bestehen? Was steht tatsächlich im Text?"
+          ],
+          "fr": [
+            "Le dossier 606 étudie le nom hébreu de Ruth et la valeur de ses lettres, ainsi que l’interprétation religieuse, les mathématiques et l’histoire. Dans le système indiqué, ⁦⁧ר⁩ = 200⁩, ⁦⁧ו⁩ = 6⁩, ⁦⁧ת⁩ = 400⁩. Il s’agit d’un calcul du nom, non d’un nombre explicite dans le récit de Ruth.",
+            "Distinguer la lecture rabbinique de Chavouot et la généalogie du livre du calcul numérique et d’autres usages du nombre, par exemple dans la lumière. Une valeur identique ne démontre ni ascendance, ni identité, ni prédiction contemporaine.",
+            "Fixer l’orthographe, le système et les règles de vocalisation avant de comparer les noms, et consigner tous les résultats, y compris les non-correspondances. Le motif persiste-t-il avec des règles fixes et des exemples témoins ? Que dit le texte lui-même ?"
+          ],
+          "es": [
+            "El expediente 606 estudia el nombre hebreo de Rut y el valor de sus letras, junto con la interpretación religiosa, las matemáticas y la historia. En el sistema indicado: ⁦⁧ר⁩ = 200⁩, ⁦⁧ו⁩ = 6⁩, ⁦⁧ת⁩ = 400⁩. Es un cálculo del nombre, no un número explícito en el relato de Rut.",
+            "Distinguir la lectura rabínica de Shavuot y la genealogía del libro del cálculo numérico y de otros usos del número, como la luz. Una coincidencia de valores no demuestra ascendencia, identidad ni predicción contemporánea.",
+            "Fijar la ortografía, el sistema y las reglas de vocalización antes de comparar nombres y registrar todos los resultados, incluso los que no coincidan. ¿Persiste un patrón con reglas fijas y ejemplos de control? ¿Qué dice el propio texto?"
+          ],
+          "tr": [
+            "606 dosyası Rut'un İbranice adını ve harf değerlerini dinî yorum, matematik ve tarihle birlikte inceler. Belirtilen sistemde ⁦⁧ר⁩ = 200⁩, ⁦⁧ו⁩ = 6⁩, ⁦⁧ת⁩ = 400⁩. Bu, adın hesaplanan değeridir; Rut anlatısında açıkça geçen bir sayı değildir.",
+            "Şavuot için haham geleneğindeki okuma ve kitaptaki soy kütüğü, sayısal hesaplamadan ve sayının ışık gibi başka kullanımlarından ayrılmalıdır. Aynı değerin çıkması soy, kimlik veya çağdaş bir öngörüyü kanıtlamaz.",
+            "Adları karşılaştırmadan önce yazımı, sistemi ve sesli işaret kurallarını belirleyin; uyuşmayanlar dahil tüm sonuçları kaydedin. Örüntü sabit kurallar ve kontrol örnekleri altında sürüyor mu? Metnin kendisi ne diyor?"
+          ],
+          "uk": [
+            "Досьє 606 досліджує єврейське ім’я Рут і числові значення літер поряд із релігійним тлумаченням, математикою та історією. У зазначеній системі ⁦⁧ר⁩ = 200⁩, ⁦⁧ו⁩ = 6⁩, ⁦⁧ת⁩ = 400⁩. Це обчислення імені, а не число, прямо назване в оповіді про Рут.",
+            "Відрізняємо рабинське читання на Шавуот і родовід книги від числового обчислення та інших застосувань числа, наприклад щодо світла. Збіг значень не доводить походження, ідентичність чи сучасне передбачення.",
+            "До порівняння імен визначаємо написання, систему та правила вокалізації; записуємо всі результати, зокрема незбіги. Чи зберігається закономірність за фіксованих правил і контрольних прикладів? Що сказано в самому тексті?"
+          ],
+          "pl": [
+            "Dossier 606 bada hebrajskie imię Rut i wartości liter obok interpretacji religijnej, matematyki i historii. W podanym systemie ⁦⁧ר⁩ = 200⁩, ⁦⁧ו⁩ = 6⁩, ⁦⁧ת⁩ = 400⁩. To obliczona wartość imienia, a nie liczba wprost wymieniona w historii Rut.",
+            "Odróżniamy rabiniczne czytanie na Szawuot i genealogię księgi od obliczeń oraz innych zastosowań liczby, np. w kontekście światła. Zgodność wartości nie dowodzi pochodzenia, tożsamości ani współczesnej przepowiedni.",
+            "Przed porównaniem imion ustal pisownię, system i zasady wokalizacji; zapisuj wszystkie wyniki, także niezgodne. Czy wzorzec utrzymuje się przy stałych zasadach i przykładach kontrolnych? Co mówi sam tekst?"
+          ],
+          "he": [
+            "תיק 606 עוסק בשם העברי רות ובערכי אותיותיו לצד פרשנות דתית, מתמטיקה והיסטוריה. בשיטה המצוינת ⁦⁧ר⁩ = 200⁩, ⁦⁧ו⁩ = 6⁩, ⁦⁧ת⁩ = 400⁩. זהו חישוב של השם, לא מספר מפורש בסיפור רות.",
+            "יש להבחין בין הקריאה הרבנית בשבועות וייחוס המשפחה במגילה לבין חישוב מספרי ושימושים אחרים במספר, כגון בהקשר של אור. התאמת ערכים אינה מוכיחה מוצא, זהות או ניבוי עכשווי.",
+            "נגדיר כתיב, שיטה וכללי ניקוד לפני השוואת שמות, ונתעד את כל התוצאות, לרבות אי־התאמות. האם הדפוס נשמר בכללים קבועים ובדוגמאות ביקורת? מה מוסר הטקסט עצמו?"
+          ],
+          "fa": [
+            "پرونده ۶۰۶ نام عبری روت و ارزش حروف آن را در کنار تفسیر دینی، ریاضیات و تاریخ بررسی می‌کند. در نظام مشخص‌شده، ⁦⁧ר⁩ = 200⁩، و حرف ⁦⁧ו⁩ = 6⁩، و حرف ⁦⁧ת⁩ = 400⁩ است. این محاسبه نام است، نه عددی صریح در روایت روت.",
+            "قرائت ربانی برای شاووعوت و نسب‌نامه کتاب را باید از محاسبه عددی و کاربردهای دیگر عدد مانند نور جدا کرد. برابری ارزش عددی، تبار، هویت یا پیشگویی معاصر را اثبات نمی‌کند.",
+            "پیش از مقایسه نام‌ها، املا، نظام و قواعد نشانه‌های واکه را تعیین و همه نتایج از جمله موارد نامنطبق را ثبت کنیم. آیا الگو با قواعد ثابت و نمونه‌های کنترل باقی می‌ماند؟ خود متن چه می‌گوید؟"
+          ],
+          "hi": [
+            "606 की शोध फ़ाइल रूत के हिब्रू नाम और अक्षर-मूल्यों को धार्मिक व्याख्या, गणित तथा इतिहास के साथ पढ़ती है। निर्धारित पद्धति में ⁦⁧ר⁩ = 200⁩, ⁦⁧ו⁩ = 6⁩, ⁦⁧ת⁩ = 400⁩। यह नाम की गणना है, रूत की कथा में प्रत्यक्ष लिखी संख्या नहीं।",
+            "शावुओत की रब्बी परंपरा में पठन और ग्रंथ की वंशावली को संख्यात्मक गणना तथा प्रकाश जैसे अन्य प्रयोगों से अलग रखें। समान मूल्य किसी वंश, पहचान या आज की भविष्यवाणी को सिद्ध नहीं करता।",
+            "नामों की तुलना से पहले वर्तनी, पद्धति और स्वरचिह्नों के नियम निर्धारित करें; सभी परिणाम, असमान परिणाम भी दर्ज करें। क्या निश्चित नियम और नियंत्रण उदाहरणों पर पैटर्न बना रहता है? मूल ग्रंथ क्या कहता है?"
+          ],
+          "id": [
+            "Berkas 606 meneliti nama Ibrani Rut dan nilai hurufnya bersama tafsir agama, matematika dan sejarah. Dalam sistem yang dinyatakan, ⁦⁧ר⁩ = 200⁩, ⁦⁧ו⁩ = 6⁩, ⁦⁧ת⁩ = 400⁩. Ini perhitungan nama, bukan angka yang disebutkan secara eksplisit dalam kisah Rut.",
+            "Bedakan pembacaan rabinik untuk Shavuot dan silsilah dalam kitab dari perhitungan angka serta penggunaan angka lain, seperti cahaya. Nilai yang sama tidak membuktikan keturunan, identitas, atau prediksi masa kini.",
+            "Tetapkan ejaan, sistem dan aturan tanda vokal sebelum membandingkan nama; catat semua hasil, termasuk yang tidak cocok. Apakah pola bertahan dengan aturan tetap dan contoh kontrol? Apa yang dikatakan teks itu sendiri?"
+          ],
+          "zh": [
+            "606 档案研究路得的希伯来语名字和字母数值，并涉及宗教解释、数学与历史。在所述体系中，⁦⁧ר⁩ = 200⁩，⁦⁧ו⁩ = 6⁩，⁦⁧ת⁩ = 400⁩。这是对名字的计算值，不是路得故事中明文出现的数字。",
+            "应区分七七节的拉比传统诵读、经卷中的家谱、数字计算，以及这一数字在光等其他领域的用法。数值相同不能证明血统、个人身份或当代预言。",
+            "比较名字前先规定拼写、计算体系和元音符号规则，并记录所有结果，包括不匹配的结果。在固定规则和对照样本下，这一模式是否仍然存在？原文本身说了什么？"
+          ],
+          "pt": [
+            "O dossiê 606 estuda o nome hebraico de Rute e os valores das letras, juntamente com a interpretação religiosa, a matemática e a história. No sistema indicado, ⁦⁧ר⁩ = 200⁩, ⁦⁧ו⁩ = 6⁩, ⁦⁧ת⁩ = 400⁩. É um cálculo do nome, não um número explícito na narrativa de Rute.",
+            "Distinguir a leitura rabínica para Shavuot e a genealogia do livro do cálculo numérico e de outros usos do número, como a luz. Um valor coincidente não demonstra ascendência, identidade ou previsão contemporânea.",
+            "Definir grafia, sistema e regras de vocalização antes de comparar nomes; registar todos os resultados, incluindo os que não coincidem. O padrão persiste com regras fixas e exemplos de controlo? O que diz o próprio texto?"
+          ],
+          "sw": [
+            "Jalada la 606 linachunguza jina la Kiebrania la Ruthu na thamani za herufi pamoja na tafsiri za kidini, hisabati na historia. Katika mfumo uliotajwa, ⁦⁧ר⁩ = 200⁩, ⁦⁧ו⁩ = 6⁩, ⁦⁧ת⁩ = 400⁩. Hii ni hesabu ya jina, si nambari iliyotajwa wazi katika simulizi la Ruthu.",
+            "Tenganisha usomaji wa kirabi wa Shavuot na nasaba katika kitabu na hesabu ya nambari pamoja na matumizi mengine kama mwanga. Thamani inayolingana haithibitishi ukoo, utambulisho au utabiri wa wakati huu.",
+            "Weka kanuni za tahajia, mfumo na alama za irabu kabla ya kulinganisha majina; rekodi matokeo yote hata yasiyolingana. Je, muundo unaendelea chini ya kanuni thabiti na mifano ya udhibiti? Maandiko yenyewe yanasema nini?"
+          ],
+          "ku": [
+            "Dosyaya 606 navê îbranî yê Rutê û nirxên tîpan bi şîroveya olî, matematîk û dîrokê re dinirxîne. Di sîstema diyarkirî de ⁦⁧ר⁩ = 200⁩, ⁦⁧ו⁩ = 6⁩, ⁦⁧ת⁩ = 400⁩. Ev hesabkirina navê ye, ne hejmareke eşkere di çîroka Rutê de.",
+            "Xwendina rabînî ya Şavuot û rêza malbatê di pirtûkê de ji hesabê hejmarî û bikaranînên din, wek ronahî, cuda bikin. Nirxê wekhev esl, nasname an pêşbîniya îroyîn îspat nake.",
+            "Berî berawirdkirina navan rastnivîs, sîstem û rêzikên nîşanên dengdêr diyar bikin; hemû encam, yên ne li hev jî, tomar bikin. Ma nimûne bi rêzikên sabît û mînakên kontrolê dimîne? Nivîs bi xwe çi dibêje?"
+          ],
+          "jv": [
+            "Berkas 606 nliti jeneng Ibrani Rut lan nilai aksarane bebarengan karo tafsir agama, matematika lan sejarah. Ing sistem sing kasebut, ⁦⁧ר⁩ = 200⁩, ⁦⁧ו⁩ = 6⁩, ⁦⁧ת⁩ = 400⁩. Iki petungan jeneng, dudu angka sing kasebut kanthi cetha ing crita Rut.",
+            "Bedakake wacan rabinik kanggo Shavuot lan silsilah ing kitab saka petungan angka lan panggunaan liyane, kayata cahya. Nilai sing padha ora mbuktekake keturunan, identitas utawa ramalan jaman saiki.",
+            "Temtokake ejaan, sistem lan aturan tandha vokal sadurunge mbandhingake jeneng; cathet kabeh asil, kalebu sing ora cocog. Apa pola tetep ana kanthi aturan ajeg lan tuladha kontrol? Apa sing dicritakake teks asline?"
+          ]
+        }
+      }
+    },
+    "human-systems-lab.html": {
+      "claimIndex": 0,
+      "anchorClaim": "The OECD presents systems approaches to interrelated public-sector challenges.",
+      "anchorScope": "Does not validate LuxDot’s nine-system model.",
+      "translations": {
+        "ar": [
+          "مختبر الأنظمة الإنسانية",
+          "تعرض منظمة التعاون الاقتصادي والتنمية أمثلة على استخدام التفكير النظمي في تحديات مترابطة للقطاع العام.",
+          "لا يثبت صحة نموذج لوكسدوت ذي الأنظمة التسعة."
+        ],
+        "en": [
+          "Human systems lab",
+          "The OECD presents systems approaches to interrelated public-sector challenges.",
+          "Does not validate LuxDot’s nine-system model."
+        ],
+        "nl": [
+          "Laboratorium voor menselijke systemen",
+          "De OESO beschrijft systeembenaderingen voor samenhangende uitdagingen in de publieke sector.",
+          "Valideert het negen-systemenmodel van LuxDot niet."
+        ],
+        "de": [
+          "Labor für menschliche Systeme",
+          "Die OECD stellt systemische Ansätze für miteinander verflochtene Herausforderungen des öffentlichen Sektors vor.",
+          "Dies validiert nicht das Neun-Systeme-Modell von LuxDot."
+        ],
+        "fr": [
+          "Laboratoire des systèmes humains",
+          "L’OCDE présente des approches systémiques face à des défis interdépendants du secteur public.",
+          "Cela ne valide pas le modèle à neuf systèmes de LuxDot."
+        ],
+        "es": [
+          "Laboratorio de sistemas humanos",
+          "La OCDE presenta enfoques sistémicos para retos interrelacionados del sector público.",
+          "Esto no valida el modelo de nueve sistemas de LuxDot."
+        ],
+        "tr": [
+          "İnsan sistemleri laboratuvarı",
+          "OECD, birbirine bağlı kamu sektörü sorunlarına yönelik sistem yaklaşımlarını sunar.",
+          "Bu, LuxDot'un dokuz sistemli modelini doğrulamaz."
+        ],
+        "uk": [
+          "Лабораторія людських систем",
+          "ОЕСР представляє системні підходи до взаємопов’язаних проблем державного сектору.",
+          "Це не підтверджує дев’ятисистемну модель LuxDot."
+        ],
+        "pl": [
+          "Laboratorium systemów ludzkich",
+          "OECD przedstawia podejścia systemowe do wzajemnie powiązanych wyzwań sektora publicznego.",
+          "Nie potwierdza to modelu dziewięciu systemów LuxDot."
+        ],
+        "he": [
+          "מעבדת מערכות אנושיות",
+          "ה־OECD מציג גישות מערכתיות לאתגרים הקשורים זה בזה במגזר הציבורי.",
+          "הדבר אינו מאמת את מודל תשע המערכות של LuxDot."
+        ],
+        "fa": [
+          "آزمایشگاه نظام‌های انسانی",
+          "سازمان همکاری و توسعه اقتصادی رویکردهای نظام‌مند به چالش‌های به‌هم‌پیوسته بخش عمومی ارائه می‌دهد.",
+          "این امر مدل نه‌نظامی لوکسدوت را تأیید نمی‌کند."
+        ],
+        "hi": [
+          "मानव प्रणालियों की प्रयोगशाला",
+          "ओईसीडी सार्वजनिक क्षेत्र की परस्पर जुड़ी चुनौतियों के लिए प्रणालीगत दृष्टिकोण प्रस्तुत करता है।",
+          "यह LuxDot के नौ-प्रणाली मॉडल को प्रमाणित नहीं करता।"
+        ],
+        "id": [
+          "Laboratorium sistem manusia",
+          "OECD menyajikan pendekatan sistem terhadap tantangan sektor publik yang saling terkait.",
+          "Ini tidak memvalidasi model sembilan sistem LuxDot."
+        ],
+        "zh": [
+          "人类系统实验室",
+          "经合组织介绍了处理公共部门相互关联挑战的系统方法。",
+          "这并不验证LuxDot的九系统模型。"
+        ],
+        "pt": [
+          "Laboratório de sistemas humanos",
+          "A OCDE apresenta abordagens sistémicas para desafios interligados do setor público.",
+          "Isto não valida o modelo de nove sistemas do LuxDot."
+        ],
+        "sw": [
+          "Maabara ya mifumo ya binadamu",
+          "OECD inaonyesha mikabala ya kimfumo kwa changamoto zinazohusiana katika sekta ya umma.",
+          "Hii haithibitishi modeli ya mifumo tisa ya LuxDot."
+        ],
+        "ku": [
+          "Laboratuwara sîstemên mirovî",
+          "OECD nêzîkatiyên sîstemî ji bo astengiyên bi hev ve girêdayî yên sektora giştî pêşkêş dike.",
+          "Ev modela neh sîsteman a LuxDot piştrast nake."
+        ],
+        "jv": [
+          "Laboratorium sistem manungsa",
+          "OECD nyuguhake pendekatan sistem kanggo tantangan sektor publik sing gegandhengan.",
+          "Iki ora mbenerake model sangang sistem LuxDot."
+        ]
+      },
+      "anchorSources": [
+        "https://doi.org/10.1787/9789264279865-en",
+        "https://www.gov.uk/government/publications/systems-thinking-for-civil-servants/introduction"
+      ],
+      "translationStage": 30
+    },
+    "edith-stein.html": {
+      "claimIndex": 0,
+      "anchorClaim": "Edith Stein’s work on empathy was published in 1917 and examines understanding another person’s experience as their own.",
+      "anchorScope": "This is philosophical analysis, not a psychometric assessment of individuals.",
+      "translations": {
+        "ar": [
+          "إديث شتاين والتعاطف",
+          "نُشرت دراسة إديث شتاين عن التعاطف عام 1917؛ وتتناول فهم تجربة شخص آخر بوصفها تجربته.",
+          "هذه قراءة فلسفية؛ ليست مقياساً تجريبياً لنفسية الأشخاص."
+        ],
+        "en": [
+          "Edith Stein and empathy",
+          "Edith Stein’s work on empathy was published in 1917 and examines understanding another person’s experience as their own.",
+          "This is philosophical analysis, not a psychometric assessment of individuals."
+        ],
+        "nl": [
+          "Edith Stein en empathie",
+          "Edith Steins werk over empathie verscheen in 1917 en onderzoekt begrip van de ervaring van een ander als diens eigen ervaring.",
+          "Dit is filosofische analyse, geen psychometrische beoordeling van personen."
+        ],
+        "de": [
+          "Edith Stein und Einfühlung",
+          "Edith Steins Arbeit über Einfühlung erschien 1917 und untersucht, wie die Erfahrung eines anderen als dessen eigene verstanden werden kann.",
+          "Dies ist philosophische Analyse, keine psychometrische Bewertung von Personen."
+        ],
+        "fr": [
+          "Edith Stein et l’empathie",
+          "Publié en 1917, le travail d’Edith Stein sur l’empathie examine la compréhension de l’expérience d’autrui comme étant celle de cette personne.",
+          "C’est une analyse philosophique, non une évaluation psychométrique des individus."
+        ],
+        "es": [
+          "Edith Stein y la empatía",
+          "La obra de Edith Stein sobre la empatía se publicó en 1917 y estudia la comprensión de la experiencia de otra persona como propia de esa persona.",
+          "Es un análisis filosófico, no una evaluación psicométrica de individuos."
+        ],
+        "tr": [
+          "Edith Stein ve empati",
+          "Edith Stein'ın empati üzerine çalışması 1917'de yayımlandı ve başka bir kişinin deneyimini o kişiye ait olarak anlamayı inceler.",
+          "Bu, felsefî çözümlemedir, bireylerin psikometrik değerlendirmesi değildir."
+        ],
+        "uk": [
+          "Едіт Штайн і емпатія",
+          "Праця Едіт Штайн про емпатію опублікована 1917 року й досліджує розуміння переживання іншої людини як належного саме їй.",
+          "Це філософський аналіз, а не психометрична оцінка людей."
+        ],
+        "pl": [
+          "Edyta Stein i empatia",
+          "Praca Edyty Stein o empatii została opublikowana w 1917 roku i bada rozumienie doświadczenia innej osoby jako jej własnego.",
+          "Jest to analiza filozoficzna, nie ocena psychometryczna jednostek."
+        ],
+        "he": [
+          "אדית שטיין ואמפתיה",
+          "עבודתה של אדית שטיין על אמפתיה פורסמה ב־1917 ובוחנת הבנה של חוויית הזולת כחוויה השייכת לו.",
+          "זהו ניתוח פילוסופי, ולא הערכה פסיכומטרית של אנשים."
+        ],
+        "fa": [
+          "ادیت اشتاین و همدلی",
+          "اثر ادیت اشتاین درباره همدلی در سال ۱۹۱۷ منتشر شد و فهم تجربه فرد دیگر به‌عنوان تجربه خود او را بررسی می‌کند.",
+          "این تحلیل فلسفی است، نه ارزیابی روان‌سنجی افراد."
+        ],
+        "hi": [
+          "एडिथ स्टाइन और सहानुभूति",
+          "सहानुभूति पर एडिथ स्टाइन का कार्य 1917 में प्रकाशित हुआ और यह दूसरे व्यक्ति के अनुभव को उसी व्यक्ति का अनुभव समझने की पड़ताल करता है।",
+          "यह दार्शनिक विश्लेषण है, व्यक्तियों का मनोमितीय आकलन नहीं।"
+        ],
+        "id": [
+          "Edith Stein dan empati",
+          "Karya Edith Stein mengenai empati diterbitkan pada 1917 dan mengkaji pemahaman pengalaman orang lain sebagai milik orang tersebut.",
+          "Ini analisis filosofis, bukan penilaian psikometrik terhadap individu."
+        ],
+        "zh": [
+          "伊迪丝·施泰因与同理心",
+          "伊迪丝·施泰因关于同理心的著作于1917年发表，研究如何理解他人的体验为其自身的体验。",
+          "这是哲学分析，并非对个人的心理测量评估。"
+        ],
+        "pt": [
+          "Edith Stein e empatia",
+          "O trabalho de Edith Stein sobre empatia foi publicado em 1917 e examina a compreensão da experiência de outra pessoa como sendo dessa pessoa.",
+          "É análise filosófica, não avaliação psicométrica de indivíduos."
+        ],
+        "sw": [
+          "Edith Stein na uelewa wa hisia za wengine",
+          "Kazi ya Edith Stein kuhusu uelewa wa hisia za wengine ilichapishwa mwaka 1917 na inachunguza kuelewa uzoefu wa mtu mwingine kama uzoefu wake mwenyewe.",
+          "Huu ni uchambuzi wa kifalsafa, si tathmini ya kisaikometria ya watu binafsi."
+        ],
+        "ku": [
+          "Edith Stein û empatî",
+          "Xebata Edith Stein li ser empatî di 1917 de weşiya û famkirina ezmûna kesekî din wek ezmûna wî kesî vedikole.",
+          "Ev analîza felsefî ye, ne nirxandina psîkometrîk a kesan."
+        ],
+        "jv": [
+          "Edith Stein lan empati",
+          "Karya Edith Stein babagan empati diterbitake ing 1917 lan nliti mangerteni pengalaman wong liya minangka pengalamané wong kasebut dhewe.",
+          "Iki analisis filosofis, dudu pambiji psikometrik kanggo individu."
+        ]
+      },
+      "anchorSources": [
+        "https://plato.stanford.edu/entries/stein/"
+      ],
+      "translationStage": 30,
+      "readingEdition": {
+        "stage": 32,
+        "translations": {
+          "ar": [
+            "إديث شتاين (1891–1942) فيلسوفة درست الظاهراتية والتعاطف، ثم راهبة كرملية. يدعونا بحثها عن الآخر إلى التمييز بين خبرتنا الشخصية وإدراكنا أن للآخر خبرته الخاصة؛ فلا يتحول إنسان إلى مجرد تصنيف.",
+            "يربط لوكسدوت قراءة التعاطف بالذاكرة الإنسانية: الإصغاء للشهادة واحترام الخصوصية والتمييز بين الخبرة المروية والتفسير الذي نضيفه إليها. لا يعني التعاطف قبول كل ادعاء دون تحقق أو تشخيص صاحب الشهادة.",
+            "نقارن نصها الفلسفي ودراسات سيرتها بمناهج توثيق الشهادات. كيف نحفظ صوت الشخص ونحترم إرادته وحدود ما نعرفه؟ وما الفرق بين وصف تجربة وفهمها وإثبات أحداثها تاريخياً؟"
+          ],
+          "en": [
+            "Edith Stein (1891–1942) was a philosopher of phenomenology and empathy who later became a Carmelite nun. Her inquiry into others invites us to distinguish personal experience from acknowledging another person’s own experience, rather than reducing a person to a label.",
+            "LuxDot connects this reading of empathy to human memory: listen to testimony, respect privacy, and distinguish narrated experience from our interpretation. Empathy does not mean accepting every claim without verification or diagnosing the witness.",
+            "Compare Stein’s philosophical text and biographical studies with testimony-documentation methods. How can we preserve someone’s voice, respect their wishes and acknowledge limits of knowledge? What distinguishes describing, understanding and historically establishing an experience?"
+          ],
+          "nl": [
+            "Edith Stein (1891–1942) was een filosofe van fenomenologie en empathie, die later karmelietes werd. Haar onderzoek naar de ander nodigt uit om eigen ervaring te onderscheiden van erkenning van andermans eigen ervaring, in plaats van iemand tot een label te herleiden.",
+            "LuxDot verbindt deze lezing van empathie met menselijk geheugen: luister naar getuigenissen, respecteer privacy en onderscheid vertelde ervaring van onze interpretatie. Empathie betekent niet dat elke bewering zonder controle wordt aanvaard of dat de getuige wordt gediagnosticeerd.",
+            "Vergelijk Steins filosofische tekst en biografische studies met methoden voor getuigenisdocumentatie. Hoe bewaren we iemands stem, respecteren we diens wensen en erkennen we de grenzen van kennis? Wat onderscheidt beschrijving, begrip en historische vaststelling van een ervaring?"
+          ],
+          "de": [
+            "Edith Stein (1891–1942) war Philosophin der Phänomenologie und Einfühlung und wurde später Karmelitin. Ihre Untersuchung des Anderen lädt dazu ein, eigene Erfahrung von der Anerkennung der Erfahrung eines anderen Menschen zu unterscheiden, statt ihn auf ein Etikett zu reduzieren.",
+            "LuxDot verbindet diese Lesart der Einfühlung mit menschlichem Gedächtnis: Zeugnisse anhören, Privatsphäre achten und erzählte Erfahrung von unserer Deutung trennen. Einfühlung bedeutet weder ungeprüfte Annahme jeder Behauptung noch Diagnose des Zeugen.",
+            "Vergleiche Steins philosophischen Text und biografische Studien mit Methoden der Zeugnisdokumentation. Wie bewahren wir die Stimme, achten Wünsche und erkennen Wissensgrenzen an? Was unterscheidet Beschreibung, Verständnis und historische Feststellung einer Erfahrung?"
+          ],
+          "fr": [
+            "Edith Stein (1891–1942) était une philosophe de la phénoménologie et de l’empathie, devenue carmélite. Sa réflexion sur autrui invite à distinguer notre expérience propre de la reconnaissance de l’expérience d’autrui, sans réduire la personne à une étiquette.",
+            "LuxDot relie cette lecture de l’empathie à la mémoire humaine : écouter les témoignages, respecter la vie privée et distinguer l’expérience racontée de notre interprétation. L’empathie ne signifie ni accepter toute affirmation sans vérification, ni diagnostiquer le témoin.",
+            "Comparer le texte philosophique de Stein et les études biographiques aux méthodes de documentation des témoignages. Comment préserver la voix, respecter les volontés et reconnaître les limites du savoir ? Qu’est-ce qui distingue décrire, comprendre et établir historiquement une expérience ?"
+          ],
+          "es": [
+            "Edith Stein (1891–1942) fue filósofa de la fenomenología y la empatía, y después carmelita. Su investigación del otro invita a distinguir la experiencia propia del reconocimiento de la experiencia ajena sin reducir a la persona a una etiqueta.",
+            "LuxDot relaciona esta lectura de la empatía con la memoria humana: escuchar testimonios, respetar la privacidad y distinguir la experiencia narrada de nuestra interpretación. La empatía no supone aceptar toda afirmación sin verificarla ni diagnosticar al testigo.",
+            "Comparar el texto filosófico de Stein y los estudios biográficos con métodos de documentación de testimonios. ¿Cómo conservar la voz, respetar la voluntad y reconocer los límites del saber? ¿Qué distingue describir, comprender y establecer históricamente una experiencia?"
+          ],
+          "tr": [
+            "Edith Stein (1891–1942) fenomenoloji ve empati üzerine çalışan, daha sonra Karmelit rahibesi olan bir filozoftu. Başkalarına yönelik araştırması, insanı bir etikete indirgemek yerine kendi deneyimimizi başkasının deneyimini tanımaktan ayırmaya çağırır.",
+            "LuxDot bu empati okumasını insan belleğiyle ilişkilendirir: tanıklıkları dinlemek, mahremiyete saygı göstermek ve anlatılan deneyimi kendi yorumumuzdan ayırmak. Empati her iddiayı doğrulamadan kabul etmek veya tanığa tanı koymak değildir.",
+            "Stein'ın felsefi metnini ve biyografi çalışmalarını tanıklık belgeleme yöntemleriyle karşılaştırın. Birinin sesini, isteklerini ve bilgi sınırlarını nasıl koruyabiliriz? Bir deneyimi betimlemek, anlamak ve tarihsel olarak belgelemek nasıl ayrılır?"
+          ],
+          "uk": [
+            "Едіт Штайн (1891–1942) була філософинею феноменології та емпатії, згодом кармеліткою. Її дослідження іншого спонукає відрізняти власний досвід від визнання досвіду іншої людини, не зводячи особу до ярлика.",
+            "LuxDot пов’язує це прочитання емпатії з людською пам’яттю: слухати свідчення, поважати приватність і відрізняти розказане переживання від нашого тлумачення. Емпатія не означає прийняття всіх тверджень без перевірки або діагностування свідка.",
+            "Порівнюємо філософський текст Штайн і біографічні студії з методами документування свідчень. Як зберегти голос людини, поважати її волю й визнавати межі знання? Що відрізняє опис, розуміння й історичне встановлення досвіду?"
+          ],
+          "pl": [
+            "Edyta Stein (1891–1942) była filozofką fenomenologii i empatii, później karmelitanką. Jej badanie drugiego człowieka skłania do odróżniania własnego doświadczenia od uznania doświadczenia innej osoby, zamiast sprowadzania jej do etykiety.",
+            "LuxDot łączy to ujęcie empatii z ludzką pamięcią: słuchać świadectw, szanować prywatność i odróżniać opowiedziane przeżycie od naszej interpretacji. Empatia nie oznacza przyjmowania każdego twierdzenia bez weryfikacji ani diagnozowania świadka.",
+            "Porównaj tekst filozoficzny Stein i opracowania biograficzne z metodami dokumentowania świadectw. Jak zachować czyjś głos, uszanować wolę i uznać granice wiedzy? Co odróżnia opis, rozumienie i historyczne ustalenie doświadczenia?"
+          ],
+          "he": [
+            "אדית שטיין (1891–1942) הייתה פילוסופית של פנומנולוגיה ואמפתיה, ובהמשך נזירה כרמליתית. חקירתה את הזולת מזמינה להבחין בין חווייתנו שלנו לבין ההכרה בחוויה של אדם אחר, במקום לצמצמו לתווית.",
+            "LuxDot קושר קריאה זו של אמפתיה לזיכרון האנושי: להקשיב לעדויות, לכבד פרטיות ולהבחין בין החוויה המסופרת לפרשנות שלנו. אמפתיה אינה קבלת כל טענה ללא בדיקה ואינה אבחון העד.",
+            "נשווה את הטקסט הפילוסופי של שטיין ואת מחקרי חייה לשיטות תיעוד עדויות. כיצד שומרים על קול האדם, מכבדים את רצונו ומכירים בגבולות הידע? מה ההבדל בין תיאור חוויה, הבנתה וביסוסה ההיסטורי?"
+          ],
+          "fa": [
+            "ادیت اشتاین (۱۸۹۱–۱۹۴۲) فیلسوف پدیدارشناسی و همدلی بود که بعدها راهبه کرملی شد. پژوهش او درباره دیگری ما را دعوت می‌کند تجربه خود را از به‌رسمیت‌شناختن تجربه دیگری متمایز کنیم، نه اینکه انسان را به برچسبی فروبکاهیم.",
+            "لوکس‌دات این خوانش همدلی را به حافظه انسانی پیوند می‌دهد: شنیدن شهادت، احترام به حریم خصوصی و تفکیک تجربه روایت‌شده از تفسیر ما. همدلی به معنی پذیرش هر ادعا بدون بررسی یا تشخیص‌گذاری بر شاهد نیست.",
+            "متن فلسفی اشتاین و پژوهش‌های زندگی‌نامه‌ای را با روش‌های ثبت شهادت مقایسه کنیم. چگونه صدای فرد، خواست او و حدود دانسته‌های ما حفظ شوند؟ توصیف، فهم و اثبات تاریخی یک تجربه چه تفاوتی دارند؟"
+          ],
+          "hi": [
+            "एडिथ श्टाइन (1891–1942) प्रघटनाविज्ञान और सहानुभूति की दार्शनिक थीं, जो बाद में कार्मेलाइट साध्वी बनीं। दूसरे व्यक्ति पर उनकी खोज अपने अनुभव और दूसरे के अपने अनुभव को पहचानने के बीच अंतर करने को आमंत्रित करती है, न कि उसे किसी लेबल तक सीमित करने को।",
+            "LuxDot सहानुभूति के इस पठन को मानवीय स्मृति से जोड़ता है: गवाही सुनें, निजता का सम्मान करें और वर्णित अनुभव को अपनी व्याख्या से अलग रखें। सहानुभूति हर दावे को बिना सत्यापन स्वीकार करना या गवाह का निदान करना नहीं है।",
+            "श्टाइन के दार्शनिक लेखन और जीवनी अध्ययनों की तुलना गवाही प्रलेखन के तरीकों से करें। व्यक्ति की आवाज़, इच्छा और ज्ञान की सीमाएँ कैसे सुरक्षित रखें? अनुभव का वर्णन, समझ और ऐतिहासिक स्थापना कैसे अलग हैं?"
+          ],
+          "id": [
+            "Edith Stein (1891–1942) adalah filsuf fenomenologi dan empati yang kemudian menjadi biarawati Karmelit. Penelitiannya tentang orang lain mengajak kita membedakan pengalaman pribadi dari pengakuan atas pengalaman orang lain, bukan mereduksi seseorang menjadi label.",
+            "LuxDot menghubungkan pembacaan empati ini dengan ingatan manusia: dengarkan kesaksian, hormati privasi, dan bedakan pengalaman yang diceritakan dari interpretasi kita. Empati bukan menerima setiap klaim tanpa verifikasi atau mendiagnosis saksi.",
+            "Bandingkan teks filosofis Stein dan studi biografinya dengan metode dokumentasi kesaksian. Bagaimana menjaga suara seseorang, menghormati kehendaknya, dan mengakui batas pengetahuan? Apa perbedaan menggambarkan, memahami, dan membuktikan pengalaman secara historis?"
+          ],
+          "zh": [
+            "伊迪丝·施泰因（1891–1942）是研究现象学和移情的哲学家，后来成为加尔默罗会修女。她对他者的探讨提醒我们区分自己的经验和对他人自身经验的承认，而不是把人简化为标签。",
+            "LuxDot 将这种移情理解与人类记忆相联系：倾听证词、尊重隐私，区分叙述的经历与我们的解释。移情不意味着未经核实便接受所有主张，也不意味着对证人作出诊断。",
+            "将施泰因的哲学文本及生平研究与证词记录方法比较。如何保留当事人的声音、尊重其意愿，并承认知识的边界？描述、理解和从历史角度证实一段经历有何区别？"
+          ],
+          "pt": [
+            "Edith Stein (1891–1942) foi filósofa da fenomenologia e da empatia, tornando-se depois carmelita. A sua investigação sobre o outro convida a distinguir a experiência própria do reconhecimento da experiência de outra pessoa, sem a reduzir a um rótulo.",
+            "LuxDot liga esta leitura da empatia à memória humana: escutar testemunhos, respeitar a privacidade e distinguir a experiência narrada da nossa interpretação. Empatia não significa aceitar toda afirmação sem verificação nem diagnosticar a testemunha.",
+            "Comparar o texto filosófico de Stein e os estudos biográficos com métodos de documentação de testemunhos. Como preservar a voz da pessoa, respeitar a sua vontade e reconhecer os limites do conhecimento? O que distingue descrição, compreensão e comprovação histórica de uma experiência?"
+          ],
+          "sw": [
+            "Edith Stein (1891–1942) alikuwa mwanafalsafa wa fenomenolojia na uelewa wa hisia za wengine, baadaye mtawa wa Karmeli. Uchunguzi wake kuhusu mwingine unatualika kutofautisha uzoefu wetu na kutambua uzoefu wa mtu mwingine badala ya kumfanya lebo tu.",
+            "LuxDot inaunganisha usomaji huu wa uelewa wa wengine na kumbukumbu za binadamu: sikiliza ushuhuda, heshimu faragha na tofautisha uzoefu unaosimuliwa na tafsiri yetu. Uelewa haumaanishi kukubali kila dai bila uthibitishaji au kumpa shahidi utambuzi wa kitabibu.",
+            "Linganisha maandishi ya falsafa ya Stein na tafiti za maisha yake na mbinu za kurekodi ushuhuda. Tunawezaje kuhifadhi sauti ya mtu, kuheshimu matakwa yake na kukubali mipaka ya maarifa? Kuna tofauti gani kati ya kueleza, kuelewa na kuthibitisha uzoefu kihistoria?"
+          ],
+          "ku": [
+            "Edith Stein (1891–1942) fîlozofeke fenomenolojî û empatî bû, paşê rahîbeya Karmelî bû. Lêkolîna wê li ser kesê din me vedixwîne ku ezmûna xwe ji pejirandina ezmûna kesê din cuda bikin, ne ku mirov tenê bikin etîketek.",
+            "LuxDot vê xwendina empatiyê bi bîra mirovî ve girê dide: li şahidiyan guhdarî bikin, taybetmendiya kesane biparêzin û ezmûna vegotî ji şîroveya xwe cuda bikin. Empatî ne wateya pejirandina her îdiayê bê kontrol an teşxîsa şahid e.",
+            "Nivîsa felsefî ya Stein û lêkolînên jiyana wê bi rêbazên tomarkirina şahidiyê re bidin ber hev. Em çawa dengê kesekî biparêzin, rêz li daxwaza wî bibînin û sînorên zanînê qebûl bikin? Danasîn, têgihiştin û piştrastkirina dîrokî çawa cuda ne?"
+          ],
+          "jv": [
+            "Edith Stein (1891–1942) iku filsuf fenomenologi lan empati sing banjur dadi biarawati Karmelit. Panalitene babagan wong liya ngajak kita mbedakake pengalaman dhewe lan ngakoni pengalaman wong liya, tanpa nyuda wong dadi label.",
+            "LuxDot nyambungake pamacan empati iki karo pangeling manungsa: rungokna paseksi, ajeni privasi lan bedakake pengalaman sing dicritakake saka tafsir kita. Empati ora ateges nampa saben klaim tanpa verifikasi utawa menehi diagnosis marang saksi.",
+            "Bandhingake tulisan filsafat Stein lan studi biografine karo cara nyathet paseksi. Kepiye njaga swara wong, ngajeni kekarepane lan ngakoni wates kawruh? Apa bedane njlentrehake, mangerteni lan mbuktekake pengalaman kanthi historis?"
+          ]
+        }
+      }
+    }
+  }
+}
