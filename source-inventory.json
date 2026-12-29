@@ -4765,6 +4765,14 @@
     {
       "url": "https://www.unesco.org/interculturaldialogue/en/concept-glossary",
       "class_suggestion": "Institutional glossary"
+    },
+    {
+      "url": "https://www.oas.org/DIL/1995%20Declaration%20of%20Principles%20on%20Tolerance%20UNESCO.pdf#page=2",
+      "class_suggestion": "Normative primary document"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16737372/",
+      "class_suggestion": "Peer-reviewed meta-analysis"
     }
   ],
   "value-peace.html": [
@@ -4819,6 +4827,14 @@
     {
       "url": "https://asq.org/quality-resources/pdca-cycle/",
       "class_suggestion": "Professional guide"
+    },
+    {
+      "url": "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-2-classification-components-uncertainty",
+      "class_suggestion": "Technical guideline"
+    },
+    {
+      "url": "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-7-reporting-uncertainty",
+      "class_suggestion": "Technical guideline"
     }
   ],
   "value-care.html": [
@@ -4829,6 +4845,10 @@
     {
       "url": "https://sdgs.un.org/2030agenda",
       "class_suggestion": "Normative primary document"
+    },
+    {
+      "url": "https://www.ihi.org/library/model-for-improvement",
+      "class_suggestion": "Professional guide"
     }
   ],
   "value-sustainability.html": [

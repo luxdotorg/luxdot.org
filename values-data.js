@@ -4064,8 +4064,8 @@ window.LUX_VALUES = [
     "path": "value-tolerance.html",
     "slug": "tolerance",
     "preview": {
-      "status": "concept-reading",
-      "updated": "2026-12-18",
+      "status": "expanded-reading",
+      "updated": "2026-12-29",
       "titles": [
         "التسامح",
         "Tolerance"
@@ -4100,6 +4100,26 @@ window.LUX_VALUES = [
             "دع الآراء المختلفة تُعرض بإنصاف، واستخدم معياراً واحداً للنقد دون تحقير الهوية.",
             "Represent differing views fairly and critique by consistent standards without degrading identity."
           ]
+        },
+        {
+          "title": [
+            "التسامح بين المبدأ والدليل",
+            "Tolerance: principle and evidence"
+          ],
+          "text": [
+            "تعرّف وثيقة اليونسكو لعام 1995 التسامح بوصفه احترام التنوع والحقوق، ولا تجعل منه تنازلاً عن الحقوق. وفي مراجعة تجميعية لـ515 دراسة وجد بيتيغرو وتروب (2006) أن التواصل بين المجموعات ارتبط عموماً بانخفاض التحيز. الأول معيار أخلاقي والثاني دليل تجريبي محدود بسياقات الدراسات.",
+            "UNESCO’s 1995 declaration treats tolerance as respect for diversity and rights, not surrender of rights. Pettigrew and Tropp’s 2006 meta-analysis of 515 studies found intergroup contact generally associated with reduced prejudice. The former is a normative principle; the latter is empirical evidence bounded by the study contexts."
+          ]
+        },
+        {
+          "title": [
+            "حدود الاختلاف والكرامة",
+            "Boundaries of disagreement and dignity"
+          ],
+          "text": [
+            "لا يعني الحوار إعطاء جميع الادعاءات الوزن نفسه ولا إجبار شخص على التواصل مع من يؤذيه. في نقاش خيالي عن استعمال غرفة مشتركة، اعرض الحجة المعارضة بصورة يقرّ بها صاحبها قبل النقد، من دون قبول الإهانة أو إسكات المتضرر.",
+            "Dialogue does not give every claim equal evidential weight or require contact with someone causing harm. In a fictional discussion of shared space, represent the opposing argument fairly before criticizing it, without excusing degrading language or silencing the affected party."
+          ]
         }
       ],
       "sources": [
@@ -4114,9 +4134,21 @@ window.LUX_VALUES = [
         {
           "label": "UNESCO — Intercultural Dialogue Concepts Glossary",
           "url": "https://www.unesco.org/interculturaldialogue/en/concept-glossary"
+        },
+        {
+          "label": "UNESCO — Declaration of Principles on Tolerance (1995), Article 1 (OAS copy)",
+          "url": "https://www.oas.org/DIL/1995%20Declaration%20of%20Principles%20on%20Tolerance%20UNESCO.pdf#page=2"
+        },
+        {
+          "label": "Pettigrew & Tropp (2006) — A meta-analytic test of intergroup contact theory",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16737372/"
         }
       ],
-      "full": "value-tolerance.html"
+      "full": "value-tolerance.html",
+      "media_count": {
+        "images": 0,
+        "videos": 0
+      }
     },
     "sections": [
       {
@@ -4168,6 +4200,36 @@ window.LUX_VALUES = [
           "في بحث بين الأديان، أعط كل تقليد وصفاً من مصادره، وافصل وصف معتقده عن تقييم الأدلة على ادعائه.",
           "In comparative religion, describe each tradition using its own sources, separate belief descriptions from evaluation of claims."
         ]
+      },
+      {
+        "title": [
+          "التسامح بين المبدأ والدليل",
+          "Tolerance: principle and evidence"
+        ],
+        "text": [
+          "تعرّف وثيقة اليونسكو لعام 1995 التسامح بوصفه احترام التنوع والحقوق، ولا تجعل منه تنازلاً عن الحقوق. وفي مراجعة تجميعية لـ515 دراسة وجد بيتيغرو وتروب (2006) أن التواصل بين المجموعات ارتبط عموماً بانخفاض التحيز. الأول معيار أخلاقي والثاني دليل تجريبي محدود بسياقات الدراسات.",
+          "UNESCO’s 1995 declaration treats tolerance as respect for diversity and rights, not surrender of rights. Pettigrew and Tropp’s 2006 meta-analysis of 515 studies found intergroup contact generally associated with reduced prejudice. The former is a normative principle; the latter is empirical evidence bounded by the study contexts."
+        ]
+      },
+      {
+        "title": [
+          "حدود الاختلاف والكرامة",
+          "Boundaries of disagreement and dignity"
+        ],
+        "text": [
+          "لا يعني الحوار إعطاء جميع الادعاءات الوزن نفسه ولا إجبار شخص على التواصل مع من يؤذيه. في نقاش خيالي عن استعمال غرفة مشتركة، اعرض الحجة المعارضة بصورة يقرّ بها صاحبها قبل النقد، من دون قبول الإهانة أو إسكات المتضرر.",
+          "Dialogue does not give every claim equal evidential weight or require contact with someone causing harm. In a fictional discussion of shared space, represent the opposing argument fairly before criticizing it, without excusing degrading language or silencing the affected party."
+        ]
+      },
+      {
+        "title": [
+          "تمرين ومؤشر قابل للفحص",
+          "Exercise and checkable indicator"
+        ],
+        "text": [
+          "راجع مجموعة نصوص حوار خيالية وفق معيار ثابت: هل يصف كل نص موقف الطرف الآخر دون تحريف؟ قارن عدد النصوص المستوفية بالعدد الكلي قبل تعديل تعليمات النقاش وبعده. هذا مؤشر على جودة النصوص، لا مقياس للتسامح لدى الأشخاص، ولا دليل سببي دون تصميم مناسب.",
+          "Audit fictional dialogue texts using a stable criterion: does the text describe the other position without distortion? Compare qualifying texts over total texts before and after a revised dialogue prompt. This is a text-quality proxy, not a measure of a person’s tolerance or causal proof without adequate design."
+        ]
       }
     ],
     "sources": [
@@ -4185,6 +4247,16 @@ window.LUX_VALUES = [
         "label": "UNESCO — Intercultural Dialogue Concepts Glossary",
         "url": "https://www.unesco.org/interculturaldialogue/en/concept-glossary",
         "kind": "Institutional glossary"
+      },
+      {
+        "label": "UNESCO — Declaration of Principles on Tolerance (1995), Article 1 (OAS copy)",
+        "url": "https://www.oas.org/DIL/1995%20Declaration%20of%20Principles%20on%20Tolerance%20UNESCO.pdf#page=2",
+        "kind": "Normative primary document"
+      },
+      {
+        "label": "Pettigrew & Tropp (2006) — A meta-analytic test of intergroup contact theory",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16737372/",
+        "kind": "Peer-reviewed meta-analysis"
       }
     ],
     "methods": [
@@ -4205,7 +4277,9 @@ window.LUX_VALUES = [
         ]
       }
     ],
-    "status": "concept-reviewed-v1"
+    "status": "applied-extension-v1",
+    "images": [],
+    "videos": []
   },
   {
     "ar": "السلام",
@@ -4835,8 +4909,8 @@ window.LUX_VALUES = [
     "path": "value-precision.html",
     "slug": "precision",
     "preview": {
-      "status": "concept-reading",
-      "updated": "2026-12-18",
+      "status": "expanded-reading",
+      "updated": "2026-12-29",
       "titles": [
         "الدقة",
         "Precision"
@@ -4871,6 +4945,26 @@ window.LUX_VALUES = [
             "سجل تعريف المقياس ووحدته وتاريخه ومصدره، وبيّن الحالات التي لا نملك لها بيانات.",
             "Record a metric's definition, unit, date and source, and disclose missing data."
           ]
+        },
+        {
+          "title": [
+            "من الدقة اللغوية إلى دقة القياس",
+            "From language to measurement"
+          ],
+          "text": [
+            "حدّد المقياس والوحدة والمقام وطريقة جمع البيانات قبل الحساب. يميز دليل NIST TN 1297 بين تقييم مكونات عدم اليقين بالطرق الإحصائية وبطرق أخرى؛ وينص على توضيح طريقة الإبلاغ. هذا إرشاد لقياسات فيزيائية، وليس معادلة جاهزة لليقين في البحوث الإنسانية.",
+            "Define the measure, unit, denominator and collection method before calculating. NIST TN 1297 distinguishes statistical and other evaluations of uncertainty components, and gives reporting guidance. Its scope is measurement science, not a ready-made certainty formula for human research."
+          ]
+        },
+        {
+          "title": [
+            "متى تصبح الدقة وهمية؟",
+            "When precision becomes false precision"
+          ],
+          "text": [
+            "تقرير 80% من دون توضيح العدد الكلي والمصدر وتعريف النجاح يفتقد سياقاً ضرورياً. لا تعالج الكسور العشرية عينة صغيرة أو بيانات غير ممثلة؛ ولا تحوّل الملاحظة الناقصة إلى صفر. افصل المعلومة المنقولة عن الاستنتاج والتقدير.",
+            "Reporting 80% without the sample size, source and success criterion omits essential context. Extra decimals cannot repair a small or unrepresentative sample; missing observations are not zero. Separate reported information from interpretation and estimation."
+          ]
         }
       ],
       "sources": [
@@ -4881,9 +4975,21 @@ window.LUX_VALUES = [
         {
           "label": "ASQ — Plan-Do-Check-Act",
           "url": "https://asq.org/quality-resources/pdca-cycle/"
+        },
+        {
+          "label": "NIST TN 1297 — Classification of components of uncertainty",
+          "url": "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-2-classification-components-uncertainty"
+        },
+        {
+          "label": "NIST TN 1297 — Reporting uncertainty",
+          "url": "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-7-reporting-uncertainty"
         }
       ],
-      "full": "value-precision.html"
+      "full": "value-precision.html",
+      "media_count": {
+        "images": 0,
+        "videos": 0
+      }
     },
     "sections": [
       {
@@ -4935,6 +5041,36 @@ window.LUX_VALUES = [
           "في فهرس المصادر، ميّز رابطاً يعمل عن مصدر يدعم الادعاء فعلاً، وراجع عينة للتأكد من المطابقة.",
           "In the source index, distinguish working links from sources that substantiate claims; review a sample for correspondence."
         ]
+      },
+      {
+        "title": [
+          "من الدقة اللغوية إلى دقة القياس",
+          "From language to measurement"
+        ],
+        "text": [
+          "حدّد المقياس والوحدة والمقام وطريقة جمع البيانات قبل الحساب. يميز دليل NIST TN 1297 بين تقييم مكونات عدم اليقين بالطرق الإحصائية وبطرق أخرى؛ وينص على توضيح طريقة الإبلاغ. هذا إرشاد لقياسات فيزيائية، وليس معادلة جاهزة لليقين في البحوث الإنسانية.",
+          "Define the measure, unit, denominator and collection method before calculating. NIST TN 1297 distinguishes statistical and other evaluations of uncertainty components, and gives reporting guidance. Its scope is measurement science, not a ready-made certainty formula for human research."
+        ]
+      },
+      {
+        "title": [
+          "متى تصبح الدقة وهمية؟",
+          "When precision becomes false precision"
+        ],
+        "text": [
+          "تقرير 80% من دون توضيح العدد الكلي والمصدر وتعريف النجاح يفتقد سياقاً ضرورياً. لا تعالج الكسور العشرية عينة صغيرة أو بيانات غير ممثلة؛ ولا تحوّل الملاحظة الناقصة إلى صفر. افصل المعلومة المنقولة عن الاستنتاج والتقدير.",
+          "Reporting 80% without the sample size, source and success criterion omits essential context. Extra decimals cannot repair a small or unrepresentative sample; missing observations are not zero. Separate reported information from interpretation and estimation."
+        ]
+      },
+      {
+        "title": [
+          "تمرين تدقيق بحثي",
+          "Research audit exercise"
+        ],
+        "text": [
+          "أنشئ بطاقات مصادر خيالية، وافحص وجود رابط ومؤلف أو جهة وتاريخ وحدود الادعاء وفق قائمة ثابتة. قارن نسبة البطاقات الكاملة قبل إضافة قالب التدقيق وبعده مع إبقاء المقام واضحاً. الاختبار يقيس اكتمال التوثيق لا صحة محتوى المصادر.",
+          "Create fictional source cards and check for a link, author or institution, date and claim boundary against a fixed checklist. Compare the completeness rate before and after adding the audit template, preserving denominators. The exercise measures documentation completeness, not source truth."
+        ]
       }
     ],
     "sources": [
@@ -4947,6 +5083,16 @@ window.LUX_VALUES = [
         "label": "ASQ — Plan-Do-Check-Act",
         "url": "https://asq.org/quality-resources/pdca-cycle/",
         "kind": "Professional guide"
+      },
+      {
+        "label": "NIST TN 1297 — Classification of components of uncertainty",
+        "url": "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-2-classification-components-uncertainty",
+        "kind": "Technical guideline"
+      },
+      {
+        "label": "NIST TN 1297 — Reporting uncertainty",
+        "url": "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-7-reporting-uncertainty",
+        "kind": "Technical guideline"
       }
     ],
     "methods": [
@@ -4967,7 +5113,9 @@ window.LUX_VALUES = [
         ]
       }
     ],
-    "status": "concept-reviewed-v1"
+    "status": "applied-extension-v1",
+    "images": [],
+    "videos": []
   },
   {
     "ar": "الرعاية",
@@ -4984,8 +5132,8 @@ window.LUX_VALUES = [
     "path": "value-care.html",
     "slug": "care",
     "preview": {
-      "status": "concept-reading",
-      "updated": "2026-12-18",
+      "status": "expanded-reading",
+      "updated": "2026-12-29",
       "titles": [
         "الرعاية",
         "Care"
@@ -5020,6 +5168,26 @@ window.LUX_VALUES = [
             "احفظ خطة متابعة واقعية، واطلب موافقة المعني وأحترم حدود مقدم الرعاية.",
             "Maintain a realistic follow-up plan, seek consent and respect the caregiver's limits."
           ]
+        },
+        {
+          "title": [
+            "الرعاية وفق الحاجة والكرامة",
+            "Care, need and dignity"
+          ],
+          "text": [
+            "يجعل الصليب الأحمر مبدأ الإنسانية تخفيف المعاناة واحترام الإنسان، ومبدأ عدم التحيز توجيه المساعدة بحسب الحاجة دون تمييز. هذه مبادئ عمل إنساني لا ترخيص لتدخل غير مرغوب أو أداة لاتخاذ قرارات طبية.",
+            "The ICRC’s principles of humanity and impartiality emphasize relief of suffering, respect for people and attention to need without discrimination. These are humanitarian principles, not permission for unwanted intervention or a clinical decision tool."
+          ]
+        },
+        {
+          "title": [
+            "المتابعة لا الوصاية",
+            "Follow-up without paternalism"
+          ],
+          "text": [
+            "تصميم الرعاية يبدأ بسؤال الطرف المعني عن حاجته وتفضيلاته، ويتيح رفض المساعدة. في سيناريو تطوعي خيالي، توثّق كل مهمة طلبها وموعدها ومسؤول المتابعة، ولا تسجل أسماء أو ظروفاً شخصية. تُحال المهام المتخصصة للمؤهلين.",
+            "Care starts by asking about needs and preferences; refusal must be possible. In a fictional volunteer scenario, record the requested task, due date and follow-up role, not names or private circumstances. Refer specialist tasks to qualified people."
+          ]
         }
       ],
       "sources": [
@@ -5030,9 +5198,17 @@ window.LUX_VALUES = [
         {
           "label": "United Nations — 2030 Agenda for Sustainable Development",
           "url": "https://sdgs.un.org/2030agenda"
+        },
+        {
+          "label": "IHI — Model for Improvement",
+          "url": "https://www.ihi.org/library/model-for-improvement"
         }
       ],
-      "full": "value-care.html"
+      "full": "value-care.html",
+      "media_count": {
+        "images": 0,
+        "videos": 0
+      }
     },
     "sections": [
       {
@@ -5084,6 +5260,36 @@ window.LUX_VALUES = [
           "في صيانة مساحة عامة، نظّم جولات دورية آمنة لتسجيل احتياجات الصيانة وإحالة الأعمال الخطرة للمختصين.",
           "For a public space, arrange safe periodic maintenance checks and refer hazardous tasks to qualified people."
         ]
+      },
+      {
+        "title": [
+          "الرعاية وفق الحاجة والكرامة",
+          "Care, need and dignity"
+        ],
+        "text": [
+          "يجعل الصليب الأحمر مبدأ الإنسانية تخفيف المعاناة واحترام الإنسان، ومبدأ عدم التحيز توجيه المساعدة بحسب الحاجة دون تمييز. هذه مبادئ عمل إنساني لا ترخيص لتدخل غير مرغوب أو أداة لاتخاذ قرارات طبية.",
+          "The ICRC’s principles of humanity and impartiality emphasize relief of suffering, respect for people and attention to need without discrimination. These are humanitarian principles, not permission for unwanted intervention or a clinical decision tool."
+        ]
+      },
+      {
+        "title": [
+          "المتابعة لا الوصاية",
+          "Follow-up without paternalism"
+        ],
+        "text": [
+          "تصميم الرعاية يبدأ بسؤال الطرف المعني عن حاجته وتفضيلاته، ويتيح رفض المساعدة. في سيناريو تطوعي خيالي، توثّق كل مهمة طلبها وموعدها ومسؤول المتابعة، ولا تسجل أسماء أو ظروفاً شخصية. تُحال المهام المتخصصة للمؤهلين.",
+          "Care starts by asking about needs and preferences; refusal must be possible. In a fictional volunteer scenario, record the requested task, due date and follow-up role, not names or private circumstances. Refer specialist tasks to qualified people."
+        ]
+      },
+      {
+        "title": [
+          "تمرين متابعة الالتزامات",
+          "Follow-up exercise"
+        ],
+        "text": [
+          "استخدم بطاقات مهام خيالية وافحص نسبة المهام المتفق عليها والمستحقة التي لها متابعة موثقة، قبل إضافة قائمة تذكير وبعدها. نموذج IHI للتحسين يتيح اختبار تغيير على نطاق صغير، لكن اكتمال المتابعة مؤشر إجرائي لا دليل على جودة الرعاية أو أثرها في حياة الناس.",
+          "Use fictional task cards and compare the proportion of agreed, due tasks with documented follow-up before and after a reminder checklist. IHI’s improvement model supports small tests of change; follow-up completeness is a process proxy, not evidence of care quality or impact on lives."
+        ]
       }
     ],
     "sources": [
@@ -5096,6 +5302,11 @@ window.LUX_VALUES = [
         "label": "United Nations — 2030 Agenda for Sustainable Development",
         "url": "https://sdgs.un.org/2030agenda",
         "kind": "Normative primary document"
+      },
+      {
+        "label": "IHI — Model for Improvement",
+        "url": "https://www.ihi.org/library/model-for-improvement",
+        "kind": "Professional guide"
       }
     ],
     "methods": [
@@ -5116,7 +5327,9 @@ window.LUX_VALUES = [
         ]
       }
     ],
-    "status": "concept-reviewed-v1"
+    "status": "applied-extension-v1",
+    "images": [],
+    "videos": []
   },
   {
     "ar": "الاستدامة",

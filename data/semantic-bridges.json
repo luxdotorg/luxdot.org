@@ -1,0 +1,802 @@
+{
+  "schema": "luxdot.semantic-bridges.v1",
+  "bridges": [
+    {
+      "a": "value-tolerance.html",
+      "b": "hsl-belief.html",
+      "question": [
+        "كيف يمكن تصميم حوار يحترم الاختلاف دون التساهل مع الضرر؟",
+        "How could dialogue respect difference without excusing harm?",
+        "Hoe kan dialoog verschillen respecteren zonder schade goed te praten?"
+      ],
+      "method": [
+        "راجع نصوص حوار افتراضية بمعيار الإنصاف نفسه؛ لا تفرض المشاركة.",
+        "Audit fictional dialogue against one fairness criterion; avoid compulsory participation.",
+        "Toets fictieve dialogen aan één eerlijkheidscriterium; dwing deelname niet af."
+      ]
+    },
+    {
+      "a": "value-precision.html",
+      "b": "hsl-media.html",
+      "question": [
+        "كيف يؤثر قالب التوثيق في اكتمال بطاقات المصادر الإعلامية؟",
+        "How might a documentation template affect completeness of media source cards?",
+        "Hoe kan een documentatiesjabloon de volledigheid van mediabronkaarten beïnvloeden?"
+      ],
+      "method": [
+        "قارن بطاقات خيالية قبل وبعد، مع مقام ثابت؛ الاكتمال لا يثبت الصحة.",
+        "Compare fictional cards before and after, keeping denominators clear; completeness does not prove truth.",
+        "Vergelijk fictieve kaarten vóór en na; vermeld de noemers; volledigheid bewijst geen waarheid."
+      ]
+    },
+    {
+      "a": "value-care.html",
+      "b": "hsl-governance.html",
+      "question": [
+        "كيف يمكن متابعة الالتزامات التطوعية دون وصاية؟",
+        "How could volunteer commitments be followed up without paternalism?",
+        "Hoe kunnen vrijwilligersafspraken worden opgevolgd zonder betutteling?"
+      ],
+      "method": [
+        "اختبر قائمة متابعة على مهام افتراضية فقط؛ لا بيانات شخصية ولا قرار طبي.",
+        "Test a checklist on fictional tasks only; no personal data or clinical decisions.",
+        "Test een checklist uitsluitend op fictieve taken; geen persoonsgegevens of medische beslissingen."
+      ]
+    },
+    {
+      "a": "value-precision.html",
+      "b": "phi-03.html",
+      "question": [
+        "ما الفرق بين صحة الاعتقاد ودقة التعبير عن درجة اليقين؟",
+        "What distinguishes a true belief from accurately expressing its uncertainty?",
+        "Wat onderscheidt een ware overtuiging van het nauwkeurig uitdrukken van haar onzekerheid?"
+      ],
+      "method": [
+        "قسّم أمثلة معرفية إلى مصدر، ادعاء، دليل وحدود؛ لا تجعل النسبة بديلاً عن التبرير.",
+        "Separate source, claim, evidence and limits in example statements; a percentage is not justification.",
+        "Scheid bron, bewering, bewijs en grenzen; een percentage vervangt geen rechtvaardiging."
+      ]
+    },
+    {
+      "a": "value-care.html",
+      "b": "phi-05.html",
+      "question": [
+        "أين يتعارض حسن النية مع استقلالية الشخص الذي يتلقى الرعاية؟",
+        "When might good intentions conflict with a care recipient’s autonomy?",
+        "Wanneer kunnen goede bedoelingen botsen met autonomie van een zorgontvanger?"
+      ],
+      "method": [
+        "قارن سيناريوهات أخلاقية افتراضية مع حق الرفض وغياب الإكراه.",
+        "Compare fictional ethical scenarios with the right to refuse and absence of coercion.",
+        "Vergelijk fictieve ethische scenario’s met weigeringsrecht en afwezigheid van dwang."
+      ]
+    },
+    {
+      "a": "praxis-kaizen.html",
+      "b": "human-systems-lab.html",
+      "question": [
+        "كيف يمكن اختبار تغيير صغير في نظام إنساني دون ادعاء نجاح مسبق؟",
+        "How can a small change in a human system be tested without claiming success in advance?",
+        "Hoe kan een kleine verandering in een menselijk systeem worden getest zonder vooraf succes te claimen?"
+      ],
+      "method": [
+        "حدّد هدفاً ومقياساً ونطاقاً افتراضياً؛ افصل الخطّة عن النتيجة.",
+        "Define an aim, measure and fictional scope; separate the plan from its outcome.",
+        "Bepaal doel, maatstaf en fictief bereik; scheid het plan van de uitkomst."
+      ]
+    },
+    {
+      "a": "num-606.html",
+      "b": "gematria-method-lab.html",
+      "question": [
+        "كيف نفرّق بين حساب حروف قابل للتكرار وتأويل رمزي غير محسوم؟",
+        "How can we distinguish reproducible letter arithmetic from uncertain symbolic interpretation?",
+        "Hoe onderscheiden we reproduceerbare letterberekening van onzekere symbolische interpretatie?"
+      ],
+      "method": [
+        "صرّح بالنص ونظام الحروف وقواعد الحساب، ثم افحص تفسيرات بديلة دون ادعاء ارتباط تاريخي.",
+        "Declare the text, letter system and arithmetic rules; examine alternatives without asserting historical connections.",
+        "Vermeld tekst, lettersysteem en rekenregels; onderzoek alternatieven zonder historische verbanden te veronderstellen."
+      ]
+    },
+    {
+      "a": "num-19.html",
+      "b": "num-606.html",
+      "question": [
+        "ما الشروط اللازمة لاختبار نمط عددي دون انتقاء الأمثلة الملائمة؟",
+        "What conditions help test a numerical pattern without cherry-picking examples?",
+        "Welke voorwaarden helpen een numeriek patroon te toetsen zonder selectieve voorbeelden?"
+      ],
+      "method": [
+        "حدّد مجموعة النصوص وقواعد العد قبل النظر للنتائج، وافحص حالات لا تتوافق مع النمط.",
+        "Define the corpus and counting rules before looking at results; examine counterexamples.",
+        "Definieer corpus en telregels vóór bestudering van resultaten; onderzoek tegenvoorbeelden."
+      ]
+    },
+    {
+      "a": "gothic-architecture.html",
+      "b": "sacred-verticality-atlas.html",
+      "question": [
+        "كيف نميّز التقنية المعمارية عن التأويل الديني أو الرمزي للارتفاع؟",
+        "How can we separate architectural technique from religious or symbolic interpretations of height?",
+        "Hoe scheiden we architectuurtechniek van religieuze of symbolische interpretaties van hoogte?"
+      ],
+      "method": [
+        "قارن وثائق تصميم مؤرخة ومقاسات وسياقات متنوعة؛ لا تفترض أصلاً رمزياً واحداً.",
+        "Compare dated design records, measurements and contexts; do not assume one symbolic origin.",
+        "Vergelijk gedateerde ontwerpdocumenten, afmetingen en contexten; neem geen enkele symbolische oorsprong aan."
+      ]
+    },
+    {
+      "a": "maimonides.html",
+      "b": "joseph-karo.html",
+      "question": [
+        "كيف تختلف طريقة تنظيم المعرفة الفقهية عند مؤلفين من زمنين وسياقين مختلفين؟",
+        "How do two authors from different periods and settings organize legal knowledge?",
+        "Hoe ordenen twee auteurs uit verschillende tijden en contexten juridische kennis?"
+      ],
+      "method": [
+        "قارن بنية النصوص ومقدماتها وسياقها التاريخي دون افتراض علاقة شخصية أو تأثير مباشر.",
+        "Compare textual structure, introductions and historical contexts without assuming personal contact or direct influence.",
+        "Vergelijk tekststructuur, inleidingen en historische context zonder persoonlijk contact of directe invloed te veronderstellen."
+      ]
+    },
+    {
+      "a": "human-writing-geometry-atlas.html",
+      "b": "prewriting-history.html",
+      "question": [
+        "متى يكون التشابه الشكلي بين علامتين دليلاً على انتقال ثقافي، ومتى لا يكون؟",
+        "When might formal resemblance between signs indicate cultural transmission, and when might it not?",
+        "Wanneer kan vormgelijkenis tussen tekens culturele overdracht aanduiden, en wanneer niet?"
+      ],
+      "method": [
+        "اطلب تأريخاً وسياقاً أثرياً ومساراً قابلاً للتوثيق؛ التشابه وحده غير كافٍ.",
+        "Require dating, archaeological context and a documented pathway; resemblance alone is insufficient.",
+        "Vraag om datering, archeologische context en een gedocumenteerd overdrachtspad; gelijkenis alleen volstaat niet."
+      ]
+    },
+    {
+      "a": "luxdot-hypothesis-philadelphia.html",
+      "b": "science-unknown-frontier.html",
+      "question": [
+        "كيف نفرّق بين سجل موثق وقصة منقولة وفرضية قابلة للاختبار؟",
+        "How can we distinguish a documented record, a reported story and a testable hypothesis?",
+        "Hoe onderscheiden we een gedocumenteerd feit, een overgeleverd verhaal en een toetsbare hypothese?"
+      ],
+      "method": [
+        "اطلب مصدراً أولياً وتاريخاً مستقلاً وشرطاً يمكن أن يفنّد الادعاء؛ لا تؤكد وقوع التجربة.",
+        "Require a primary source, independent dating and a falsification condition; do not assert that the experiment occurred.",
+        "Vraag een primaire bron, onafhankelijke datering en een weerleggingsvoorwaarde; beweer niet dat het experiment plaatsvond."
+      ]
+    },
+    {
+      "a": "abulafia-letters-names.html",
+      "b": "gematria-method-lab.html",
+      "question": [
+        "كيف نميّز طريقة حساب الحروف عن التأويل الصوفي؟",
+        "How do we distinguish letter calculation from mystical interpretation?",
+        "Hoe onderscheiden we letterberekening van mystieke interpretatie?"
+      ],
+      "method": [
+        "حدد النص والتهجئة وقواعد العد قبل المقارنة.",
+        "Specify text, spelling and counting rules before comparing.",
+        "Bepaal tekst, spelling en telregels vóór vergelijking."
+      ],
+      "record": "abulafia-letters-names.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "belief-violence-memory.html",
+      "b": "value-tolerance.html",
+      "question": [
+        "كيف نحمي حرية المعتقد وكرامة المختلف؟",
+        "How can freedom of belief and dignity of others be protected?",
+        "Hoe beschermen we geloofsvrijheid en menselijke waardigheid?"
+      ],
+      "method": [
+        "قارن مبادئ الحقوق في سياقات مختلفة دون تعميم على الجماعات.",
+        "Compare rights principles across contexts without generalizing about communities.",
+        "Vergelijk rechtenprincipes zonder generalisaties over gemeenschappen."
+      ],
+      "record": "belief-violence-memory.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "brother-roger-memory.html",
+      "b": "common-ground.html",
+      "question": [
+        "ما المبادئ المشتركة للحوار والمصالحة؟",
+        "What principles are shared by dialogue and reconciliation?",
+        "Welke beginselen delen dialoog en verzoening?"
+      ],
+      "method": [
+        "قارن وثائق المؤسسات مع أبحاث مستقلة؛ لا تستنتج الأثر من النوايا.",
+        "Compare institutional documents and independent research; intentions do not establish impact.",
+        "Vergelijk instellingsdocumenten en onafhankelijk onderzoek; intenties bewijzen geen effect."
+      ],
+      "record": "brother-roger-memory.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "burckhardt.html",
+      "b": "history-galaxy.html",
+      "question": [
+        "ماذا يخبرنا أدب الرحلات عن التاريخ؟",
+        "What can travel writing tell us about history?",
+        "Wat leert reisliteratuur ons over geschiedenis?"
+      ],
+      "method": [
+        "افصل المشاهدة المباشرة عن التأويل وقارن بسجلات محلية.",
+        "Separate observation from interpretation and compare local records.",
+        "Scheid waarneming van interpretatie en vergelijk lokale bronnen."
+      ],
+      "record": "burckhardt.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "chaam-midwives.html",
+      "b": "value-care.html",
+      "question": [
+        "كيف توثق الذاكرة المحلية تاريخ الرعاية؟",
+        "How can local memory document the history of care?",
+        "Hoe documenteert lokaal geheugen de geschiedenis van zorg?"
+      ],
+      "method": [
+        "راجع أرشيفات عامة مع احترام الخصوصية؛ لا تستنتج علاقات غير موثقة.",
+        "Review public archives with privacy safeguards; avoid undocumented relationships.",
+        "Raadpleeg openbare archieven met privacywaarborgen; vermijd onbewezen relaties."
+      ],
+      "record": "chaam-midwives.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "charles-darwin.html",
+      "b": "biology-animals-galaxy.html",
+      "question": [
+        "كيف تغير علم الأحياء منذ صياغة الانتخاب الطبيعي؟",
+        "How has biology developed since the formulation of natural selection?",
+        "Hoe ontwikkelde biologie zich sinds de formulering van natuurlijke selectie?"
+      ],
+      "method": [
+        "قارن النص التاريخي بدليل بيولوجي معاصر وافصل بينهما.",
+        "Compare historical text with modern biological evidence and distinguish them.",
+        "Vergelijk historische tekst met modern biologisch bewijs en houd ze gescheiden."
+      ],
+      "record": "charles-darwin.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "common-ground.html",
+      "b": "value-tolerance.html",
+      "question": [
+        "كيف نستكشف الاختلاف باحترام؟",
+        "How can we explore differences respectfully?",
+        "Hoe verkennen we verschillen respectvol?"
+      ],
+      "method": [
+        "ابدأ بأمثلة حوار طوعية ومعايير إنصاف مشتركة.",
+        "Start with voluntary dialogue examples and shared fairness criteria.",
+        "Begin met vrijwillige dialoogvoorbeelden en gedeelde eerlijkheidscriteria."
+      ],
+      "record": "common-ground.html",
+      "cycle": 14,
+      "kind": "learning-route"
+    },
+    {
+      "a": "denhaag-deportation-memory.html",
+      "b": "deportation-memory.html",
+      "question": [
+        "كيف تحافظ المؤسسات على ذاكرة الضحايا؟",
+        "How do institutions preserve victims’ memory?",
+        "Hoe bewaren instellingen de herinnering aan slachtoffers?"
+      ],
+      "method": [
+        "قارن طرق التوثيق والتكريم في الأرشيفات العامة دون مساواة السياقات.",
+        "Compare documentation and remembrance in public archives without equating contexts.",
+        "Vergelijk documentatie en herdenking in openbare archieven zonder contexten gelijk te stellen."
+      ],
+      "record": "denhaag-deportation-memory.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "deportation-memory.html",
+      "b": "value-dignity.html",
+      "question": [
+        "كيف يخدم حفظ الذاكرة كرامة الإنسان؟",
+        "How can remembrance serve human dignity?",
+        "Hoe kan herdenking menselijke waardigheid dienen?"
+      ],
+      "method": [
+        "راجع لغة التكريم وحماية حقوق الضحايا وتمييز الحقائق عن التأويل.",
+        "Review memorial language, victims’ rights and distinctions between fact and interpretation.",
+        "Toets herdenkingstaal, slachtofferrechten en onderscheid tussen feit en interpretatie."
+      ],
+      "record": "deportation-memory.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "edith-stein.html",
+      "b": "phi-06.html",
+      "question": [
+        "ما الفرق بين التعاطف الفلسفي وتقييمه تجريبياً؟",
+        "How does philosophical empathy differ from its empirical assessment?",
+        "Hoe verschilt filosofische empathie van empirische beoordeling?"
+      ],
+      "method": [
+        "قارن تعريفات النص الأصلي بأدوات البحث دون افتراض تطابقهما.",
+        "Compare original definitions with research instruments without assuming equivalence.",
+        "Vergelijk oorspronkelijke definities met onderzoeksinstrumenten zonder gelijkstelling."
+      ],
+      "record": "edith-stein.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "ghouta-chemical-memory.html",
+      "b": "research-quality.html",
+      "question": [
+        "كيف نفصل توثيق الحدث عن إسناد المسؤولية؟",
+        "How do we distinguish documenting an event from attributing responsibility?",
+        "Hoe onderscheiden we documentatie van een gebeurtenis en toeschrijving van verantwoordelijkheid?"
+      ],
+      "method": [
+        "افحص نطاق كل تقرير ومصدره من دون تفاصيل تنفيذية أو تعميمات.",
+        "Assess each report’s scope and provenance without operational detail or generalization.",
+        "Beoordeel bereik en herkomst van rapporten zonder operationele details of generalisaties."
+      ],
+      "record": "ghouta-chemical-memory.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "hank-raamsdonk-war-memory.html",
+      "b": "war-reconstruction-memory.html",
+      "question": [
+        "كيف تحفظ الشهادات المحلية ذاكرة المجتمع؟",
+        "How does local testimony preserve community memory?",
+        "Hoe bewaart lokale getuigenis gemeenschapsgeheugen?"
+      ],
+      "method": [
+        "قارن المنشور في الأرشيف العام بالشهادات المأذون بها واحترم الخصوصية.",
+        "Compare public archival records with consented testimony and respect privacy.",
+        "Vergelijk openbare archiefstukken met toegestane getuigenissen en respecteer privacy."
+      ],
+      "record": "hank-raamsdonk-war-memory.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "humanitarian-day-memory.html",
+      "b": "value-care.html",
+      "question": [
+        "كيف تصبح الرعاية الإنسانية مبدأً عملياً؟",
+        "How can humanitarian care become a practical principle?",
+        "Hoe wordt humanitaire zorg een praktisch beginsel?"
+      ],
+      "method": [
+        "راجع أهداف الأمم المتحدة ومبادئ الحياد وعدم التمييز.",
+        "Review UN objectives and principles of neutrality and non-discrimination.",
+        "Toets VN-doelen en beginselen van neutraliteit en non-discriminatie."
+      ],
+      "record": "humanitarian-day-memory.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "ibn-arabi-abulafia-comparison.html",
+      "b": "abulafia-letters-names.html",
+      "question": [
+        "ما الفروق بين منهجي التأويل عند المؤلفين؟",
+        "How do the authors’ interpretive methods differ?",
+        "Hoe verschillen de interpretatiemethoden van de auteurs?"
+      ],
+      "method": [
+        "قارن نصوصاً محددة وتواريخها دون افتراض تأثير مباشر.",
+        "Compare specified texts and dates without assuming direct influence.",
+        "Vergelijk specifieke teksten en dateringen zonder directe invloed aan te nemen."
+      ],
+      "record": "ibn-arabi-abulafia-comparison.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "indies-memory.html",
+      "b": "knowledge-timeline.html",
+      "question": [
+        "كيف نميز تواريخ الذاكرة العامة من تواريخ الأحداث؟",
+        "How can public remembrance dates be distinguished from event dates?",
+        "Hoe onderscheiden we herdenkingsdata van gebeurtenisdata?"
+      ],
+      "method": [
+        "صنف السجلات حسب نوع التاريخ ومصدره دون مساواة تجارب مختلفة.",
+        "Classify records by date type and source without equating different experiences.",
+        "Classificeer op datumtype en bron zonder verschillende ervaringen gelijk te stellen."
+      ],
+      "record": "indies-memory.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "jansen-de-koning-network.html",
+      "b": "research-quality.html",
+      "question": [
+        "كيف نتحقق من هوية أسماء متشابهة في الأرشيف؟",
+        "How do we disambiguate similar names in archives?",
+        "Hoe onderscheiden we gelijkende namen in archieven?"
+      ],
+      "method": [
+        "استخدم سجلات عامة متاحة فقط ولا تستنتج القرابة من الاسم أو بيانات أشخاص أحياء.",
+        "Use public records only; do not infer kinship from names or living persons’ data.",
+        "Gebruik alleen openbare stukken; leid geen verwantschap af uit namen of gegevens van levenden."
+      ],
+      "record": "jansen-de-koning-network.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "karo-decision-method.html",
+      "b": "joseph-karo.html",
+      "question": [
+        "ما الفرق بين وصف منهج تاريخي وتطبيقه المعاصر؟",
+        "How does describing a historical method differ from applying it today?",
+        "Hoe verschilt beschrijving van een historische methode van hedendaagse toepassing?"
+      ],
+      "method": [
+        "قارن مقدمات النصوص وحدد حدود نقل المنهج إلى سياق جديد.",
+        "Compare textual introductions and delimit transfer to a new context.",
+        "Vergelijk tekstinleidingen en begrens overdracht naar een nieuwe context."
+      ],
+      "record": "karo-decision-method.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "kevelaer-chaam-timeline.html",
+      "b": "world-knowledge-atlas.html",
+      "question": [
+        "كيف نربط السجل الزمني بالموقع بدقة؟",
+        "How can chronology be linked to place accurately?",
+        "Hoe koppelen we chronologie nauwkeurig aan plaats?"
+      ],
+      "method": [
+        "أثبت المكان والتاريخ من مصدر لكل سجل؛ لا تفترض مساراً تاريخياً.",
+        "Require a source for each place and date; do not assume a historical route.",
+        "Vereis een bron per plaats en datum; neem geen historische route aan."
+      ],
+      "record": "kevelaer-chaam-timeline.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "knowledge-explorer.html",
+      "b": "knowledge-laws-galaxy.html",
+      "question": [
+        "كيف ننتقل من الفهرس إلى استكشاف مفهوم؟",
+        "How can we move from an index to exploring a concept?",
+        "Hoe gaan we van index naar verkenning van een begrip?"
+      ],
+      "method": [
+        "اختر مفهوماً واحداً وافحص تعريفه ومصدره بدلاً من ترتيب شهرته.",
+        "Choose one concept and examine its definition and source rather than popularity.",
+        "Kies één begrip en toets definitie en bron in plaats van populariteit."
+      ],
+      "record": "knowledge-explorer.html",
+      "cycle": 14,
+      "kind": "learning-route"
+    },
+    {
+      "a": "knowledge-timeline.html",
+      "b": "world-knowledge-atlas.html",
+      "question": [
+        "كيف نقرأ الزمن والمكان معاً؟",
+        "How can we read time and place together?",
+        "Hoe lezen we tijd en plaats samen?"
+      ],
+      "method": [
+        "قارن دقة التأريخ ودقة الموقع لكل سجل قبل تفسير الخريطة.",
+        "Compare date and location precision per record before interpreting the map.",
+        "Vergelijk tijd- en plaatsnauwkeurigheid per dossier vóór kaartinterpretatie."
+      ],
+      "record": "knowledge-timeline.html",
+      "cycle": 14,
+      "kind": "learning-route"
+    },
+    {
+      "a": "luxicon.html",
+      "b": "linguistics-galaxy.html",
+      "question": [
+        "كيف نتحقق من وضوح تعريف المصطلح؟",
+        "How can we check whether a term is clearly defined?",
+        "Hoe toetsen we of een term duidelijk gedefinieerd is?"
+      ],
+      "method": [
+        "قارن التعريف والأمثلة وسياق الاستعمال في اللغات الثلاث.",
+        "Compare definitions, examples and usage in all three languages.",
+        "Vergelijk definities, voorbeelden en gebruik in drie talen."
+      ],
+      "record": "luxicon.html",
+      "cycle": 14,
+      "kind": "learning-route"
+    },
+    {
+      "a": "maximilian-kolbe.html",
+      "b": "value-dignity.html",
+      "question": [
+        "كيف تتناول الذاكرة الدينية قيمة الكرامة؟",
+        "How does religious remembrance address dignity?",
+        "Hoe behandelt religieuze herdenking waardigheid?"
+      ],
+      "method": [
+        "قارن نصوص التكريم ومصادر السيرة دون تعميم أخلاقي على المجتمعات.",
+        "Compare memorial texts and biographical sources without judging whole communities.",
+        "Vergelijk herdenkingsteksten en biografische bronnen zonder gemeenschappen te beoordelen."
+      ],
+      "record": "maximilian-kolbe.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "music-galaxy.html",
+      "b": "phi-11.html",
+      "question": [
+        "كيف تتداخل الموسيقى والتجربة الجمالية؟",
+        "How do music and aesthetic experience intersect?",
+        "Hoe kruisen muziek en esthetische ervaring elkaar?"
+      ],
+      "method": [
+        "قارن مفاهيم فلسفة الفن مع أمثلة وصفية لا تعميمات عن الذوق.",
+        "Compare art-philosophy concepts with descriptive examples, not generalized taste judgments.",
+        "Vergelijk kunstfilosofische begrippen met beschrijvende voorbeelden zonder smaakoordelen."
+      ],
+      "record": "music-galaxy.html",
+      "cycle": 14,
+      "kind": "learning-route"
+    },
+    {
+      "a": "name-date-matrix.html",
+      "b": "gematria-method-lab.html",
+      "question": [
+        "كيف نفرق بين نمط قابل للتكرار ومصادفة؟",
+        "How do we distinguish a reproducible pattern from coincidence?",
+        "Hoe onderscheiden we een reproduceerbaar patroon van toeval?"
+      ],
+      "method": [
+        "حدد قواعد العد والعينة مسبقاً وافحص أمثلة مخالفة؛ لا تستنتج هوية أو تنبؤاً.",
+        "Predefine counting rules and sample, test counterexamples; do not infer identity or prediction.",
+        "Leg telregels en steekproef vooraf vast, toets tegenvoorbeelden; leid geen identiteit of voorspelling af."
+      ],
+      "record": "name-date-matrix.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "name-truth-memory.html",
+      "b": "value-truth.html",
+      "question": [
+        "كيف يحافظ التوثيق على دقة الأسماء والوقائع؟",
+        "How does documentation preserve accuracy of names and facts?",
+        "Hoe bewaart documentatie nauwkeurigheid van namen en feiten?"
+      ],
+      "method": [
+        "راجع اختلافات التهجئة والسياق ومصادر مستقلة قبل التصحيح.",
+        "Review spelling variants, context and independent sources before correcting.",
+        "Toets spellingvarianten, context en onafhankelijke bronnen vóór correctie."
+      ],
+      "record": "name-truth-memory.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "prince-claus-bridge.html",
+      "b": "civilization-transformers-atlas.html",
+      "question": [
+        "كيف نقارن الدور الثقافي الموثق بالشخصية العامة؟",
+        "How can documented cultural work be compared with public biography?",
+        "Hoe vergelijken we gedocumenteerd cultureel werk met openbare biografie?"
+      ],
+      "method": [
+        "افصل رواية المؤسسة عن التقييم المستقل ولا تستنتج نفوذاً خفياً.",
+        "Distinguish institutional accounts from independent assessment; do not infer hidden influence.",
+        "Scheid institutionele beschrijving van onafhankelijk onderzoek; veronderstel geen verborgen invloed."
+      ],
+      "record": "prince-claus-bridge.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "red-heifer.html",
+      "b": "talmud-messiah.html",
+      "question": [
+        "كيف نفرق بين نص الطهارة والتأويلات المسيحانية؟",
+        "How can ritual purity texts be distinguished from messianic interpretations?",
+        "Hoe onderscheiden we reinheidsteksten van messiaanse interpretaties?"
+      ],
+      "method": [
+        "قارن نصوصاً محددة وسياقاتها؛ لا تحول التأويل إلى تنبؤ مؤكد.",
+        "Compare specified texts and contexts; do not turn interpretations into certain predictions.",
+        "Vergelijk specifieke teksten en contexten; maak interpretatie geen zekere voorspelling."
+      ],
+      "record": "red-heifer.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "reiderland-live.html",
+      "b": "world-knowledge-atlas.html",
+      "question": [
+        "كيف نفصل المكان الموثق عن السرد الفني؟",
+        "How can documented places be distinguished from artistic narrative?",
+        "Hoe onderscheiden we gedocumenteerde plaatsen van artistieke vertelling?"
+      ],
+      "method": [
+        "طابق الأسماء مع مصادر جغرافية مستقلة وصنف المواد الفنية منفصلة.",
+        "Match names to independent geographic sources and classify artistic material separately.",
+        "Koppel namen aan onafhankelijke geografische bronnen en classificeer kunst apart."
+      ],
+      "record": "reiderland-live.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "research-quality.html",
+      "b": "value-precision.html",
+      "question": [
+        "كيف نقرأ حالة المراجعة دون الخلط بينها وبين اليقين؟",
+        "How can we read review status without confusing it with certainty?",
+        "Hoe lezen we beoordelingsstatus zonder die met zekerheid te verwarren?"
+      ],
+      "method": [
+        "افتح مطالبة محددة وقارنها بالمصدر وحدود الاستنتاج.",
+        "Open one bounded claim and compare it with its source and limits.",
+        "Open één afgebakende bewering en vergelijk bron en beperkingen."
+      ],
+      "record": "research-quality.html",
+      "cycle": 14,
+      "kind": "learning-route"
+    },
+    {
+      "a": "saint-genis-memory.html",
+      "b": "stazzema-memory.html",
+      "question": [
+        "كيف تختلف أساليب حفظ الذاكرة بين مواقع تذكارية؟",
+        "How do remembrance practices differ across memorial sites?",
+        "Hoe verschillen herdenkingspraktijken tussen gedenkplaatsen?"
+      ],
+      "method": [
+        "قارن أهداف المؤسسات التذكارية ومصادرها مع حفظ خصوصية كل سياق.",
+        "Compare memorial institutions’ aims and sources while preserving each context.",
+        "Vergelijk doelen en bronnen van gedenkinstellingen met behoud van elke context."
+      ],
+      "record": "saint-genis-memory.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "st-bartholomew-memory.html",
+      "b": "belief-violence-memory.html",
+      "question": [
+        "كيف نسرد تاريخ التعصب دون وصم أتباع الأديان؟",
+        "How can intolerance be documented without stigmatizing believers?",
+        "Hoe documenteren we intolerantie zonder gelovigen te stigmatiseren?"
+      ],
+      "method": [
+        "راجع الأرشيفات واللغة المستخدمة وأبرز المسؤولية المحددة دون تعميم.",
+        "Review archives and language; keep responsibility specific and avoid generalization.",
+        "Toets archieven en taal; houd verantwoordelijkheid specifiek en vermijd generalisatie."
+      ],
+      "record": "st-bartholomew-memory.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "stazzema-memory.html",
+      "b": "value-peace.html",
+      "question": [
+        "كيف يمكن للذاكرة أن تدعم التربية على السلام؟",
+        "How might remembrance support peace education?",
+        "Hoe kan herdenking vredeseducatie ondersteunen?"
+      ],
+      "method": [
+        "راجع أهداف البرامج التعليمية وافصل أهدافها عن أثرها المقاس.",
+        "Review educational programme aims and distinguish them from measured impact.",
+        "Toets doelen van educatieve programma’s en onderscheid ze van gemeten effecten."
+      ],
+      "record": "stazzema-memory.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "talmud-messiah.html",
+      "b": "messianic-names-numbers-atlas.html",
+      "question": [
+        "كيف نميز سياق النص من القراءات الرمزية اللاحقة؟",
+        "How do we distinguish textual context from later symbolic readings?",
+        "Hoe onderscheiden we tekstcontext van latere symbolische lezingen?"
+      ],
+      "method": [
+        "سجل المرجع والطبعة والتفسير وافصل بينها؛ لا تؤكد نبوءة.",
+        "Record reference, edition and interpretation separately; do not affirm prophecy.",
+        "Registreer verwijzing, editie en interpretatie apart; bevestig geen voorspelling."
+      ],
+      "record": "talmud-messiah.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "totalitarian-victims-memory.html",
+      "b": "value-dignity.html",
+      "question": [
+        "ما دور الكرامة والحقوق في التذكر العام؟",
+        "What role do dignity and rights play in public remembrance?",
+        "Welke rol spelen waardigheid en rechten in publieke herdenking?"
+      ],
+      "method": [
+        "قارن وثائق التكريم وإعلانات الحقوق دون مساواة الأنظمة أو التجارب.",
+        "Compare memorial documents and rights declarations without equating regimes or experiences.",
+        "Vergelijk herdenkingsdocumenten en rechtenverklaringen zonder regimes of ervaringen gelijk te stellen."
+      ],
+      "record": "totalitarian-victims-memory.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "war-reconstruction-memory.html",
+      "b": "knowledge-timeline.html",
+      "question": [
+        "كيف نؤرخ التعافي الاجتماعي من السجلات العامة؟",
+        "How can social recovery be dated using public records?",
+        "Hoe dateren we sociaal herstel met openbare bronnen?"
+      ],
+      "method": [
+        "سجل تواريخ الوثائق المدنية ومجالها وحدود التغطية.",
+        "Record dates, scope and coverage limits of civil documentation.",
+        "Registreer data, bereik en dekkingsgrenzen van civiele documentatie."
+      ],
+      "record": "war-reconstruction-memory.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "westerweel-memory.html",
+      "b": "value-courage.html",
+      "question": [
+        "كيف توثق المؤسسات التضامن الإنساني؟",
+        "How do institutions document human solidarity?",
+        "Hoe documenteren instellingen menselijke solidariteit?"
+      ],
+      "method": [
+        "قارن الاعتراف الرسمي بالمصادر التاريخية المستقلة دون تفاصيل تنفيذية.",
+        "Compare official recognition with independent historical sources without operational details.",
+        "Vergelijk officiële erkenning met onafhankelijke historische bronnen zonder operationele details."
+      ],
+      "record": "westerweel-memory.html",
+      "cycle": 14,
+      "kind": "research-question"
+    },
+    {
+      "a": "world-knowledge-atlas.html",
+      "b": "sacred-verticality-atlas.html",
+      "question": [
+        "كيف نميز إحداثيات موقع عن التأويل الرمزي للمكان؟",
+        "How do we distinguish site coordinates from symbolic interpretations of place?",
+        "Hoe onderscheiden we locatiecoördinaten van symbolische plaatsinterpretaties?"
+      ],
+      "method": [
+        "راجع دقة الإحداثيات ومصدرها قبل مناقشة المعنى الثقافي.",
+        "Check coordinate precision and provenance before discussing cultural meaning.",
+        "Toets nauwkeurigheid en herkomst van coördinaten vóór bespreking van culturele betekenis."
+      ],
+      "record": "world-knowledge-atlas.html",
+      "cycle": 14,
+      "kind": "learning-route"
+    }
+  ]
+}
