@@ -30,6 +30,15 @@ for file in sorted(ROOT.rglob('*.html')):
         result[path]['native']=LANGS.split('|')
         result[path]['nativeEvidence']='LX28: all 23 home main labels locally translated; original text retained'
         result[path]['review']='local-translation-draft'
+    if path=='research.html' and 'luxdot-research-locales29.js' in s:
+        result[path]['localizedModules']={'research-clusters':LANGS.split('|')}
+        result[path]['moduleEvidence']='LX32: six multilingual reading editions, reading edition filter, 12 cluster names, index controls and source-anchored excerpt filter; selected dossier titles localized; other titles shown as original; legacy content not certified translated'
+    if 'data-lux-evidence29' in s:
+        result[path]['localizedModules']={'reviewed-excerpt':LANGS.split('|')}
+        result[path]['moduleEvidence']='LX29–30: first reviewed claim and its scope translated locally; source links preserved and matched against review register; remaining dossier content not certified translated'
+    if 'data-lux-reading31' in s:
+        result[path]['localizedModules']['research-reading-edition']=LANGS.split('|')
+        result[path]['moduleEvidence']='LX31–32: complete editorial reading edition (context, reviewed claim, limits, comparative interpretation, questions, sources); earlier dossier preserved separately; editorial drafts, not certified full translation of historical archive'
     if 'data-lux-profile28' in s:
         result[path]['interfaceLanguages']=LANGS.split('|')
         result[path]['interfaceEvidence']='LX28: shared profile template and category labels; original Arabic note and existing names retained'
