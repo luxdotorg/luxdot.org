@@ -24,7 +24,7 @@ class Page(HTMLParser):
     def handle_endtag(self,t):
         if t=='a' and self.active:
             u,label=self.active;self.links[u]=re.sub(r'\s+',' ',label).strip()[:180];self.active=None
-manifest=read('research-manifest.json');inv=read('source-inventory.json');manual=read('data/research-reviewed-claims.json');foundation=read('data/source-foundation.json');comparison=read('data/evidence-comparison.json')
+manifest=read('research-manifest.json');inv=read('source-inventory.json');manual=read('data/research-reviewed-claims.json');foundation=read('data/source-foundation.json');comparison=read('data/evidence-comparison.json');triage=read('data/review-triage.json')
 labels={r['href']:r.get('labels',[]) for r in read('search-index.json')}
 records={}; redirects={'research/global-savior-atlas.html':'savior-atlas.html','research/shaam-breda.html':'shaam-breda.html','sacred-25km-atlas.html':'sacred-120km-network.html'}
 for original,m in sorted(manifest.items()):
@@ -104,7 +104,7 @@ for original,m in sorted(manifest.items()):
     if claims:stage='scoped-review'
     elif old=='not-reviewed':stage='awaiting-review'
     else:stage='existing-record'
-    records[p]={'path':p,'manifest_path':original,'title':m.get('title',p),'lki':m.get('lki'),'labels':labels.get(p,[]),'legacy_status':old,'legacy_confidence':conf,'stage':stage,'page_links':onpage,'dynamic_links':len(dynamic),'listed_links':listed,'flags':flags,'sources':list(sources.values()),'claims':claims,'reviewed_on':manual_record.get('checked_on',manual['checked_on']) if claims else None,'review_cycle':manual_record.get('review_cycle'),'foundation':foundation_record,'comparison':comparison_record}
+    records[p]={'path':p,'manifest_path':original,'title':m.get('title',p),'lki':m.get('lki'),'labels':labels.get(p,[]),'legacy_status':old,'legacy_confidence':conf,'stage':stage,'page_links':onpage,'dynamic_links':len(dynamic),'listed_links':listed,'flags':flags,'sources':list(sources.values()),'claims':claims,'reviewed_on':manual_record.get('checked_on',manual['checked_on']) if claims else None,'review_cycle':manual_record.get('review_cycle'),'foundation':foundation_record,'comparison':comparison_record,'triage':triage['records'].get(p)}
 missing=set(manual['records'])-set(records)
 if missing:raise ValueError(str(missing))
 stats={'manifest_records':len(manifest),'records':len(records),'duplicate_redirect_aliases':sum(p in manifest for p in redirects.values()),'awaiting_review':sum(r['stage']=='awaiting-review' for r in records.values()),'legacy_not_reviewed':sum(r['legacy_status']=='not-reviewed' for r in records.values()),'no_listed_links':sum(not r['listed_links'] for r in records.values()),'no_html_links':sum(not r['page_links'] for r in records.values()),'unassigned_confidence':sum(r['legacy_confidence']=='not-assigned' for r in records.values()),'scoped_reviews':sum(bool(r['claims']) for r in records.values()),'reviewed_claims':sum(len(r['claims']) for r in records.values()),'listed_links':sum(r['listed_links'] for r in records.values()),'dynamic_links':sum(r['dynamic_links'] for r in records.values()),'dynamic_records':sum(bool(r['dynamic_links']) for r in records.values())}
@@ -116,9 +116,16 @@ c18=[r for r in comparison['records'].values() if r.get('review_cycle')==18]
 stats.update(comparison18_records=len(c18),comparison18_scoped=sum(r['scoped'] for r in c18),comparison18_unique_sources=len({x['url'] for r in c18 for x in r['support_sources']+r['counter_sources']}),comparison18_source_types=dict(Counter(r['memory_source_type'] for r in c18)))
 c19=[r for r in comparison['records'].values() if r.get('review_cycle')==19]
 stats.update(comparison19_records=len(c19),comparison19_scoped=sum(r['scoped'] for r in c19),comparison19_unique_sources=len({x['url'] for r in c19 for x in r['support_sources']+r['counter_sources']}),comparison19_source_types=dict(Counter(r['local_source_type'] for r in c19)),comparison19_access_limits=sum(bool(r.get('archive_access')) for r in c19))
+c20=[r for r in comparison['records'].values() if r.get('review_cycle')==20]
+stats.update(comparison20_records=len(c20),comparison20_scoped=sum(r['scoped'] for r in c20),comparison20_unique_sources=len({x['url'] for r in c20 for x in r['support_sources']+r['counter_sources']}),comparison20_source_types=dict(Counter(r['reading_source_type'] for r in c20)),comparison20_promoted_foundation=sum(p in foundation['records'] and foundation['records'][p]['kind']=='context' for p,r in comparison['records'].items() if r.get('review_cycle')==20))
+if set(triage['records'])-set(records):raise ValueError('Missing triage paths')
+for p,t in triage['records'].items():
+    if (t['state']=='scoped') != bool(records[p]['claims']):raise ValueError('Triage must be consistent with claim evidence: '+p)
+    if t['state']=='unsupported' and records[p]['comparison']['disposition']!='unsupported':raise ValueError('Unsupported disposition mismatch: '+p)
+stats.update(triage21_records=len(triage['records']),triage21_states=dict(Counter(t['state'] for t in triage['records'].values())),triage21_reviewed_on=triage['reviewed_on'])
 if set(comparison['records'])-set(records):raise ValueError('Missing comparison paths')
 payload={'schema':'luxdot.research-quality.v1','stats':stats,'records':records}
-files={'data/research-quality.json':json.dumps(payload,ensure_ascii=False,separators=(',',':'))+'\n','research-quality-routes.js':'/* Generated public research routes; load the review UI only where relevant. */\n(()=>{const paths=new Set('+json.dumps(list(records),ensure_ascii=False,separators=(',',':'))+');let p=decodeURIComponent(location.pathname).replace(/^\\//,"");if(!p.endsWith(".html"))p+=".html";if(!paths.has(p)&&p!=="research-quality.html")return;const d=document;if(d.querySelector("script[data-rq-ui]"))return;const l=d.createElement("link");l.rel="stylesheet";l.href="/research-quality.css?v=17";d.head.append(l);const s=d.createElement("script");s.src="/research-quality.js?v=cycle17";s.defer=true;s.dataset.rqUi="1";d.head.append(s)})();\n'}
+files={'data/research-quality.json':json.dumps(payload,ensure_ascii=False,separators=(',',':'))+'\n','research-quality-routes.js':'/* Generated public research routes; load the review UI only where relevant. */\n(()=>{const paths=new Set('+json.dumps(list(records),ensure_ascii=False,separators=(',',':'))+');let p=decodeURIComponent(location.pathname).replace(/^\\//,"");if(!p.endsWith(".html"))p+=".html";if(!paths.has(p)&&p!=="research-quality.html")return;const d=document;if(d.querySelector("script[data-rq-ui]"))return;const l=d.createElement("link");l.rel="stylesheet";l.href="/research-quality.css?v=21";d.head.append(l);const s=d.createElement("script");s.src="/research-quality.js?v=cycle21";s.defer=true;s.dataset.rqUi="1";d.head.append(s)})();\n'}
 for p,s in files.items():
     f=ROOT/p
     if '--check' in sys.argv:

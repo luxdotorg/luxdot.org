@@ -60,7 +60,7 @@ stats={
  'issue_records':sum(bool(r['audit']) for r in records),
  'editorial_records':len(queue),'editorial_states':dict(Counter(q['state'] for q in queue.values())),
  'finding_counts':dict(kinds),'priority_counts':dict(priority),'findings_total':sum(kinds.values()),
- 'audit':{'pages':audit['pages'],'references':audit['references'],'counts':audit['counts'],'codes':dict(Counter(i['code'] for i in audit['issues']))}
+ 'audit':{'method':audit.get('method','legacy-v1'),'pages':audit['pages'],'references':audit['references'],'counts':audit['counts'],'codes':dict(Counter(i['code'] for i in audit['issues']))}
 }
 core={'schema':'luxdot.kaizen-observatory.v1','records':records,'stats':stats,'wip_limit':2}
 hashv=hashlib.sha256(dump(core).encode()).hexdigest()

@@ -58,3 +58,9 @@ subprocess.run(["node", "tools/test_institutional_memory.cjs"], check=True)
 
 subprocess.run(["python", "tools/generate_kaizen_observatory.py", "--check"], check=True)
 subprocess.run(["node", "tools/test_kaizen_observatory.cjs"], check=True)
+
+subprocess.run(["node", "tools/test_text_method20.cjs"], check=True)
+subprocess.run(["node", "tools/test_review_triage21.cjs"], check=True)
+subprocess.run(["node", "tools/test_accessibility22.cjs"], check=True)
+subprocess.run(["python", "tools/test_reading_quality23.py"], check=True)
+subprocess.run(["node", "tools/test_locale_expansion24.cjs"], check=True)

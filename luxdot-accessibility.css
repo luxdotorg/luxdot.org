@@ -1,0 +1,88 @@
+/* LX-UX-022 — keep green / gold identity, make the shared controls usable. */
+:root{--lx-focus:#f3dda0;--lx-sticky-gap:calc(var(--lux-tree-header-height,var(--lux-header-h,60px)) + var(--lux-tree-bar-height,0px) + 10px)}
+html:has(body.lux-shell-page){scroll-padding-block-start:var(--lx-sticky-gap)}
+body.lux-shell-page :where(main,[role=main]){scroll-margin-block-start:var(--lx-sticky-gap)}
+body.lux-shell-page :where(main,[role=main]) :is(button,input,select,textarea,a,summary):focus-visible,
+header.top.lux-header-43108 :is(button,a,summary):focus-visible,
+#luxdot-route-bar :is(button,a):focus-visible,#luxdot-tree-dialog :is(button,a,input):focus-visible,
+#luxSearchOverlay :is(button,a,input):focus-visible,#lx-reading-dialog :is(button,select,input):focus-visible{outline:2px solid var(--lx-focus)!important;outline-offset:3px!important}
+.lx-skip{position:fixed!important;inset-block-start:8px;inset-inline-start:8px;z-index:2147483647!important;transform:translateY(-180%);background:#102719!important;color:#fff4cd!important;border:2px solid #f3dda0!important;padding:10px 16px!important;border-radius:8px;font:600 16px/1.5 "LuxDot Kufi",Arial,sans-serif;pointer-events:none}
+.lx-skip:focus{transform:none;pointer-events:auto}
+header.top.lux-header-43108 .lx-header-utility-menu button[data-lx-reading-open]{width:100%;display:flex;align-items:center;gap:8px;min-height:44px;background:#152b1d;border:1px solid #55725a;border-radius:8px;padding:8px 10px;text-align:start;color:#f5e1a8;font:inherit;cursor:pointer}
+#lx-reading-dialog{box-sizing:border-box;width:min(460px,calc(100% - 24px));max-width:100%;max-height:calc(100dvh - 24px);margin:auto;padding:0;border:1px solid #587b60;border-radius:16px;background:#0a1a10;color:#edf2e8;box-shadow:0 16px 70px #000b;font:16px/1.65 "LuxDot Kufi",Arial,sans-serif;color-scheme:dark;overflow:auto}
+#lx-reading-dialog::backdrop,#luxSearchOverlay::backdrop{background:#000b;backdrop-filter:blur(4px)}
+#lx-reading-dialog .lx-reading-panel{padding:18px;display:grid;gap:14px}
+#lx-reading-dialog .lx-reading-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#lx-reading-dialog h2{color:#f3dda0;font-size:1.28rem;line-height:1.45;margin:0}
+#lx-reading-dialog button,#lx-reading-dialog select{box-sizing:border-box;min-height:44px;background:#172b1c;color:#f3ead1;border:1px solid #5b795e;border-radius:8px;font:inherit;padding:8px 12px;cursor:pointer}
+#lx-reading-dialog .lx-reading-close{width:44px;padding:0;font:28px/1 Arial,sans-serif;flex:none}
+#lx-reading-dialog .lx-reading-field{display:grid;gap:6px;min-width:0}
+#lx-reading-dialog select{width:100%;font-size:16px}
+#lx-reading-dialog .lx-reading-check{display:flex;gap:12px;align-items:center;min-height:44px;padding:6px 0}
+#lx-reading-dialog input{width:22px;height:22px;accent-color:#6ed89b;flex:none}
+#lx-reading-dialog .lx-reading-note{font-size:.875rem;color:#c0d0bf;margin:0}
+#lx-reading-dialog[lang=en],#lx-reading-dialog[lang=nl]{font-family:system-ui,Arial,sans-serif}
+html[data-lx-reading-size=large] body.lux-shell-page main :is(p,li,blockquote,dd,dt){font-size:1.125rem!important;line-height:1.85!important;overflow-wrap:anywhere}
+html[data-lx-reading-size=largest] body.lux-shell-page main :is(p,li,blockquote,dd,dt){font-size:1.3rem!important;line-height:1.85!important;overflow-wrap:anywhere}
+html[data-lx-reading-size]:not([data-lx-reading-size=standard]) body.lux-shell-page main :is(.card,.cartouche,.rq-record,.panel){height:auto;max-height:none;min-width:0}
+html[data-lx-reading-contrast=high] body.lux-shell-page main :is(p,li,blockquote,dd,dt,label,small){color:#fcfcf6!important;opacity:1!important;text-shadow:none!important}
+html[data-lx-reading-contrast=high] body.lux-shell-page main :is(p,li,blockquote) a{color:#f9e69b!important;text-decoration:underline!important;text-underline-offset:.18em}
+html[data-lx-reading-contrast=high] body.lux-shell-page main :is(.card,.cartouche,.rq-record,.panel){border-color:#b4d5b8!important;background-color:#08170f!important}
+html[data-lx-reading-motion=reduce] :is(#matrix,.ghost,.belief-star,.lux-header-43108 *,#luxdot-route-bar *,#luxdot-tree-dialog *,#luxSearchOverlay *,#lx-reading-dialog *,main .card,main .cartouche){animation:none!important;transition:none!important}
+html[data-lx-reading-motion=reduce]{scroll-behavior:auto!important}
+#luxSearchOverlay{box-sizing:border-box;width:min(820px,calc(100% - 24px))!important;max-width:none!important;height:auto!important;max-height:calc(100dvh - 24px)!important;margin:auto!important;inset:0!important;padding:0!important;border:0!important;background:transparent!important;overflow:visible!important}
+#luxSearchOverlay:not([open]){display:none!important}
+#luxSearchOverlay[open]{display:block!important}
+#luxSearchOverlay .lux-search-panel{box-sizing:border-box;width:100%!important;max-width:100%!important;max-height:calc(100dvh - 24px)!important;overflow:auto;padding:14px!important;margin:0!important}
+#luxSearchOverlay .lux-search-top{align-items:center;color:#e5cc91;font-size:1.1rem}
+#luxSearchOverlay .lux-search-top button{min-width:44px;min-height:44px;color:#f5e1a8}
+#luxSearchInput{font-size:16px!important}
+#luxSearchOverlay .lux-search-results a{min-height:44px;overflow-wrap:anywhere}
+#luxSearchOverlay .lux-search-results small{font-size:.875rem!important;color:#b9c9b9!important;line-height:1.5!important}
+#luxSearchOverlay .lux-search-status{font-size:.875rem;color:#c0d0bf;margin:4px 0}
+#luxdot-tree-dialog .lux-tree-title{font-size:1.2rem!important}
+#luxdot-tree-dialog :is(.lux-tree-link,.lux-tree-group){font-size:14px!important}
+#luxdot-tree-dialog .lux-tree-expand{width:36px;height:36px;flex-basis:36px}
+#luxdot-tree-dialog .lux-tree-leaf{width:36px;flex-basis:36px}
+#luxdot-tree-dialog .lux-tree-close{min-width:44px!important;min-height:44px!important}
+#luxdot-tree-dialog .lux-tree-search{font-size:16px!important}
+#luxdot-tree-dialog :is(.lux-tree-locate,.lux-tree-collapse){min-height:44px;font-size:14px!important}
+#luxdot-tree-dialog .lux-tree-status{font-size:14px!important}
+#luxdot-route-bar .lux-route-open{min-height:40px!important}
+#luxdot-route-bar .lux-route-current{color:#f8e4a4!important}
+#rq-dashboard .rq-record-head a{overflow-wrap:anywhere}
+#rq-dashboard .rq-controls>*{min-width:0}
+#rq-dashboard .rq-controls :is(select,input){width:100%;box-sizing:border-box;max-width:100%;font-size:16px}
+@media(max-width:680px){
+ header.top.lux-header-43108 .lux-header-inner{box-sizing:border-box!important;width:100%!important;padding:4px 8px!important;gap:4px!important;justify-content:space-between!important;min-height:56px!important}
+ header.top.lux-header-43108 .lux-header-brand{font-size:13px!important;min-width:0!important;min-height:44px!important;display:flex!important;align-items:center!important;padding:4px 6px!important}
+ header.top.lux-header-43108 .lux-menu-toggle{margin-inline-start:auto!important;flex:0 0 42px!important;min-width:42px!important;height:44px!important}
+ header.top.lux-header-43108 .lx-header-utility{flex:0 0 42px!important;min-width:42px!important;max-width:42px!important}
+ header.top.lux-header-43108 .lx-header-utility>summary{width:42px!important;height:44px!important}
+ header.top.lux-header-43108 .lux-lang-btn{height:44px!important;width:50px!important;min-width:50px!important;font-size:12px!important}
+ header.top.lux-header-43108 .lux-global-search .lux-search-open,header.top.lux-header-43108 .lux-search-open{width:42px!important;height:44px!important;min-width:42px!important;min-height:44px!important}
+ header.top.lux-header-43108 .lux-bi-toggle{height:44px!important;min-width:34px!important;flex:0 0 34px!important;font-size:10px!important}
+ header.top.lux-header-43108:has(.lx-header-utility) #luxTimelineInfo{display:none!important}
+ header.top.lux-header-43108:has(.lx-header-utility) .lux-signal-strip-41832:has(.lux-search-open){flex:0 0 42px!important;min-width:42px!important;height:44px!important;max-height:44px!important;padding:0!important;margin:0!important}
+ header.top.lux-header-43108 .lx-header-utility-menu,header.top.lux-header-43108 .lux-lang-menu{position:fixed!important;inset-inline:8px!important;top:calc(var(--lux-tree-header-height,var(--lux-header-h,56px)) + 6px)!important;width:auto!important;max-width:none!important;max-height:calc(100dvh - var(--lux-tree-header-height,56px) - 14px)!important;overflow-y:auto!important;z-index:2147483647!important}
+ header.top.lux-header-43108 .lux-lang-menu button{min-height:44px!important;font-size:14px!important;white-space:normal!important;text-align:start!important}
+ header.top.lux-header-43108 .lx-header-utility-menu a{min-height:44px!important;font-size:14px!important}
+ header.top.lux-header-43108 .lux-main-nav.open{top:100%!important;max-height:calc(100dvh - var(--lux-tree-header-height,56px) - 12px)!important}
+ #luxdot-route-bar{min-height:48px!important}
+ #luxdot-route-bar .lux-route-open{min-height:44px!important;font-size:12px!important;flex:0 0 auto}
+ #luxdot-route-bar .lux-route-path{font-size:12px!important}
+ #luxdot-tree-dialog .lux-tree-expand{width:44px;height:44px;flex-basis:44px}
+ #luxdot-tree-dialog .lux-tree-leaf{width:44px;flex-basis:44px}
+ #luxdot-tree-dialog .lux-tree-row{min-height:46px}
+ #luxdot-tree-dialog .lux-tree-list:not(.lux-tree-root){margin-inline-start:5px!important;padding-inline-start:7px!important}
+ #luxdot-tree-dialog .lux-tree-list:not(.lux-tree-root)>.lux-tree-item:before{inset-inline-start:-7px;width:6px}
+ #luxdot-tree-dialog .lux-tree-panel{max-height:calc(100dvh - 20px)!important}
+ #luxdot-tree-dialog .lux-tree-body{min-height:0;max-height:none!important;flex:1 1 auto}
+ body[data-lux-home-compact] main.wrap>.cards>a.card h2{font-size:16px!important}
+ body[data-lux-home-compact] main.wrap>.cards>a.card p{font-size:14px!important;line-height:1.7!important}
+ body[data-lux-home-compact] main.wrap>.cards>a.card>small{font-size:12px!important}
+}
+@media(max-width:320px){header.top.lux-header-43108 .lux-header-inner{gap:2px!important;padding-inline:4px!important}.lux-header-brand{letter-spacing:0!important}}
+@media(max-width:294px){header.top.lux-header-43108 .lux-header-inner{flex-wrap:wrap!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.lx-skip,#luxdot-route-bar *,#luxdot-tree-dialog *,#luxSearchOverlay *,#lx-reading-dialog *{transition:none!important;animation:none!important}}
+@media print{.lx-skip,#lx-reading-dialog,#luxSearchOverlay{display:none!important}}

@@ -6,3 +6,5 @@
 .rq-hero-links{display:grid;gap:8px;flex-shrink:0;max-width:230px}
 
 .rq-comparison-sides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1rem 0}.rq-comparison-sides article{min-width:0;border:1px solid #416b52;border-radius:8px;padding:.8rem}.rq-comparison-sides article:nth-child(2){border-color:#957c48}.rq-comparison-sides a{overflow-wrap:anywhere;display:block}@media(max-width:680px){.rq-comparison-sides{grid-template-columns:1fr}}
+
+.rq-triage-actions{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center}.rq-triage-actions button{max-width:100%;white-space:normal;text-align:start}
