@@ -1,0 +1,1157 @@
+{
+  "schema": "luxdot.source-foundation.v1",
+  "cycle": 15,
+  "checked_on": "2026-12-29",
+  "baseline": {
+    "no_listed_links": 54,
+    "scoped_reviews": 17,
+    "reviewed_claims": 31
+  },
+  "records": {
+    "ancient-megastructures-rockcut-axis.html": {
+      "kind": "scoped",
+      "statement": [
+        "توثق اليونسكو مواقع منحوتة في الصخر في البتراء وأبو سمبل.",
+        "UNESCO documents rock-cut sites at Petra and Abu Simbel.",
+        "UNESCO documenteert uit rots gehouwen locaties in Petra en Abu Simbel."
+      ],
+      "scope": [
+        "التشابه في المادة أو التقنية لا يثبت أصلاً حضارياً واحداً.",
+        "Similar material or technique does not establish a single civilizational origin.",
+        "Gelijke materialen of technieken bewijzen geen gemeenschappelijke beschavingsoorsprong."
+      ],
+      "sources": [
+        {
+          "url": "https://whc.unesco.org/en/list/326",
+          "title": "UNESCO — Petra",
+          "class": "institutional"
+        },
+        {
+          "url": "https://whc.unesco.org/en/list/88/",
+          "title": "UNESCO — Nubian Monuments from Abu Simbel to Philae",
+          "class": "institutional"
+        }
+      ]
+    },
+    "biology-animals-galaxy.html": {
+      "kind": "scoped",
+      "statement": [
+        "يعرض سميثسونيان التكيفات الحيوانية من خلال الصلة بين صفات الحيوان وبيئته.",
+        "The Smithsonian teaches animal adaptations through the relationship between traits and environments.",
+        "Het Smithsonian bespreekt dierlijke aanpassingen via de relatie tussen kenmerken en omgeving."
+      ],
+      "scope": [
+        "هذا مدخل تعليمي؛ لكل نوع وتكيف بحثه الخاص.",
+        "This is an educational entry point; individual species and adaptations require their own evidence.",
+        "Dit is een educatieve ingang; elke soort en aanpassing vereist eigen bewijs."
+      ],
+      "sources": [
+        {
+          "url": "https://naturalhistory.si.edu/education/teaching-resources/life-science/explore-animal-adaptations",
+          "title": "Smithsonian — Explore Animal Adaptations",
+          "class": "institutional"
+        }
+      ]
+    },
+    "chomsky-language-mind.html": {
+      "kind": "scoped",
+      "statement": [
+        "تسجل صفحة تشومسكي في MIT النظرية اللسانية والنحو والدلالة وفلسفة اللغة ضمن اهتماماته.",
+        "MIT lists linguistic theory, syntax, semantics and philosophy of language among Chomsky's interests.",
+        "MIT vermeldt taaltheorie, syntaxis, semantiek en taalfilosofie als Chomsky's interesses."
+      ],
+      "scope": [
+        "التعريف بالمجالات لا يحسم الخلاف العلمي حول اكتساب اللغة.",
+        "The profile does not resolve debates about language acquisition.",
+        "Het profiel beslecht het debat over taalverwerving niet."
+      ],
+      "sources": [
+        {
+          "url": "https://linguistics.mit.edu/user/chomsky/",
+          "title": "MIT Linguistics — Noam Chomsky",
+          "class": "institutional"
+        }
+      ]
+    },
+    "chosen-balance.html": {
+      "kind": "context",
+      "statement": [
+        "يُستخدم مفهوم الانحياز التأكيدي لتحليل انتقاء القرائن المؤيدة وإغفال المخالفة.",
+        "Confirmation bias provides a framework for examining selective attention to supporting rather than contrary evidence.",
+        "Bevestigingsbias biedt een kader om selectieve aandacht voor bevestigend in plaats van tegenstrijdig bewijs te onderzoeken."
+      ],
+      "scope": [
+        "لا يمكن إثبات أن شخصاً مختار أو صاحب دور خارق من توافقات أو تجارب ذاتية؛ يلزم دليل مستقل قابل للفحص.",
+        "Coincidences or subjective experiences cannot establish that a person is chosen or has a supernatural role; independent testable evidence is required.",
+        "Toeval of subjectieve ervaringen bewijzen geen uitverkoren of bovennatuurlijke rol; onafhankelijk toetsbaar bewijs is nodig."
+      ],
+      "sources": [
+        {
+          "url": "https://dictionary.apa.org/confirmation-bias?campaignid=70161000001CtDhAAK&vid=1000016",
+          "title": "APA Dictionary of Psychology — Confirmation Bias",
+          "class": "scholarly-reference"
+        },
+        {
+          "url": "https://plato.stanford.edu/entries/decision-theory/",
+          "title": "Stanford Encyclopedia of Philosophy — Decision Theory",
+          "class": "scholarly-reference"
+        }
+      ]
+    },
+    "egyptology.html": {
+      "kind": "scoped",
+      "statement": [
+        "توفر مجموعة المتحف المتروبوليتان للفن المصري مواد أثرية يمكن فحصها حسب السجل المتحفي.",
+        "The Met's Egyptian art collection provides archaeological objects with museum records for examination.",
+        "De Egyptische kunstcollectie van het Met biedt archeologische objecten met museale documentatie."
+      ],
+      "scope": [
+        "وجود القطعة في المجموعة لا يحسم كل تفسير لتاريخها أو رمزيتها.",
+        "Collection membership does not establish every interpretation of an object's history or symbolism.",
+        "Opname in een collectie bewijst niet elke interpretatie van geschiedenis of symboliek."
+      ],
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/departments/egyptian-art",
+          "title": "The Met — Egyptian Art",
+          "class": "institutional"
+        }
+      ]
+    },
+    "history-galaxy.html": {
+      "kind": "context",
+      "statement": [
+        "يقدم دليل مكتبة الكونغرس طريقة للبدء بالمصادر الأولية وقراءتها في سياقها.",
+        "The Library of Congress guide introduces primary sources and analysis in context.",
+        "De Library of Congress biedt een inleiding tot primaire bronnen en contextanalyse."
+      ],
+      "scope": [
+        "يحتاج كل حدث إلى وثائقه الخاصة؛ الدليل لا يثبت صحة التسلسل التاريخي للمجرة.",
+        "Each event needs its own documentation; the guide does not validate the atlas chronology.",
+        "Elke gebeurtenis vergt eigen documentatie; de gids valideert de tijdlijn niet."
+      ],
+      "sources": [
+        {
+          "url": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/",
+          "title": "Library of Congress — Getting Started with Primary Sources",
+          "class": "institutional"
+        }
+      ]
+    },
+    "human-systems-observatory.html": {
+      "kind": "context",
+      "statement": [
+        "يتيح إطار OECD تقييم الملاءمة والاتساق والفعالية والكفاءة والأثر والاستدامة.",
+        "The OECD framework offers criteria for relevance, coherence, effectiveness, efficiency, impact and sustainability.",
+        "Het OESO-kader biedt criteria voor relevantie, coherentie, doeltreffendheid, efficiëntie, impact en duurzaamheid."
+      ],
+      "scope": [
+        "هذه معايير تصميم تقييم وليست نتائج تشغيلية مقاسة للمرصد.",
+        "These are evaluation criteria, not measured observatory outcomes.",
+        "Dit zijn evaluatiecriteria, geen gemeten resultaten van het observatorium."
+      ],
+      "sources": [
+        {
+          "url": "https://www.oecd.org/en/topics/sub-issues/development-co-operation-evaluation-and-effectiveness/evaluation-criteria.html?wcmmode=json.html%2F",
+          "title": "OECD — Evaluation Criteria",
+          "class": "institutional"
+        }
+      ]
+    },
+    "knowledge-laws-galaxy.html": {
+      "kind": "context",
+      "statement": [
+        "تقدم نظرية القرار إطاراً لمناقشة الاختيار تحت عدم اليقين.",
+        "Decision theory offers a framework for discussing choice under uncertainty.",
+        "Beslissingstheorie biedt een kader voor keuzes onder onzekerheid."
+      ],
+      "scope": [
+        "لا تمنح النظرية مقترحات لوكسدوت صفة القوانين الكونية أو النتائج المثبتة.",
+        "The theory does not establish LuxDot proposals as universal laws or verified outcomes.",
+        "De theorie maakt LuxDot-voorstellen niet tot universele wetten of bewezen uitkomsten."
+      ],
+      "sources": [
+        {
+          "url": "https://plato.stanford.edu/entries/decision-theory/",
+          "title": "Stanford Encyclopedia of Philosophy — Decision Theory",
+          "class": "scholarly-reference"
+        }
+      ]
+    },
+    "language-genealogy.html": {
+      "kind": "scoped",
+      "statement": [
+        "يفهرس Glottolog اللغات والعائلات اللغوية استناداً إلى التصنيف اللساني المتخصص.",
+        "Glottolog catalogs languages and language families using linguistic classification.",
+        "Glottolog catalogiseert talen en taalfamilies op basis van taalkundige classificatie."
+      ],
+      "scope": [
+        "التصنيف اللغوي ليس شجرة نسب جينية للبشر ولا يثبت أصل لغة غير موثقة.",
+        "Linguistic classification is not a human genetic genealogy and does not prove an undocumented language origin.",
+        "Taalclassificatie is geen menselijke genetische genealogie en bewijst geen ongedocumenteerde taaloorsprong."
+      ],
+      "sources": [
+        {
+          "url": "https://www.eva.mpg.de/linguistics/past-research-resources/typological-surveys/glottolog/",
+          "title": "Max Planck Institute — Glottolog",
+          "class": "scholarly-reference"
+        }
+      ]
+    },
+    "language-structure.html": {
+      "kind": "scoped",
+      "statement": [
+        "يعرض كتاب أساسيات اللسانيات مستويات البنية مثل الأصوات والصرف والنحو والدلالة.",
+        "Essentials of Linguistics introduces structural levels such as sounds, morphology, syntax and semantics.",
+        "Essentials of Linguistics behandelt niveaus zoals klanken, morfologie, syntaxis en semantiek."
+      ],
+      "scope": [
+        "هذه مستويات تحليل لغوي؛ ليست قالباً واحداً لجميع اللغات.",
+        "These are levels of analysis, not a single template for all languages.",
+        "Dit zijn analyseniveaus, geen uniform sjabloon voor alle talen."
+      ],
+      "sources": [
+        {
+          "url": "https://open.umn.edu/opentextbooks/01/textbooks/essentials-of-linguistics",
+          "title": "Open Textbook Library — Essentials of Linguistics, 2nd edition",
+          "class": "scholarly-reference"
+        },
+        {
+          "url": "https://pressbooks.pub/essentialsoflinguistics2cl/part/chapter-6-syntax/",
+          "title": "Essentials of Linguistics — Syntax",
+          "class": "scholarly-reference"
+        }
+      ]
+    },
+    "linguistics-galaxy.html": {
+      "kind": "context",
+      "statement": [
+        "يشكل الكتاب الجامعي المفتوح مدخلاً منظماً لفروع اللسانيات الأساسية.",
+        "The open university textbook provides a structured introduction to core linguistic fields.",
+        "Het open universitaire leerboek biedt een gestructureerde inleiding tot taalkundige kerngebieden."
+      ],
+      "scope": [
+        "تحتاج قضايا اللسانيات المتخصصة إلى مراجع وتجارب إضافية.",
+        "Specialized linguistic questions require further references and research.",
+        "Gespecialiseerde taalkundige vragen vergen aanvullende bronnen en onderzoek."
+      ],
+      "sources": [
+        {
+          "url": "https://open.umn.edu/opentextbooks/01/textbooks/essentials-of-linguistics",
+          "title": "Open Textbook Library — Essentials of Linguistics, 2nd edition",
+          "class": "scholarly-reference"
+        }
+      ]
+    },
+    "luxdot-harmonic-typography.html": {
+      "kind": "context",
+      "statement": [
+        "تحدد وثيقة W3C مسائل تشكيل النص العربي والفارسي واتجاهه وتخطيطه.",
+        "W3C describes Arabic and Persian text shaping, direction and layout considerations.",
+        "W3C beschrijft vormgeving, richting en lay-out van Arabische en Perzische tekst."
+      ],
+      "scope": [
+        "الوثيقة مرجع تقني؛ لا تثبت أن نسب لوكسدوت الجمالية مثلى لجميع القراء.",
+        "The document is a technical reference; it does not prove LuxDot's aesthetic ratios are optimal for everyone.",
+        "Het document is een technische bron; het bewijst geen optimale LuxDot-verhoudingen voor alle lezers."
+      ],
+      "sources": [
+        {
+          "url": "https://www.w3.org/International/alreq/",
+          "title": "W3C — Arabic & Persian Layout Requirements",
+          "class": "institutional"
+        }
+      ]
+    },
+    "messianic-method-comparison.html": {
+      "kind": "context",
+      "statement": [
+        "تتيح الفلسفة المقارنة للأديان دراسة أفكار الخلاص مع احترام اختلاف المقدمات الدينية.",
+        "Comparative philosophy of religion supports examining salvation across differing religious premises.",
+        "Vergelijkende godsdienstfilosofie biedt een kader om verlossing bij verschillende religieuze uitgangspunten te onderzoeken."
+      ],
+      "scope": [
+        "المقارنة لا تثبت تحقق نبوءة أو تطابق شخصيات المخلصين.",
+        "Comparison does not prove a fulfilled prophecy or identical savior figures.",
+        "Vergelijking bewijst geen vervulde profetie of identiteit van verlossersfiguren."
+      ],
+      "sources": [
+        {
+          "url": "https://plato.stanford.edu/entries/religion-comparative/",
+          "title": "Stanford Encyclopedia of Philosophy — Comparative Philosophy of Religion",
+          "class": "scholarly-reference"
+        },
+        {
+          "url": "https://plato.stanford.edu/entries/religious-pluralism/",
+          "title": "Stanford Encyclopedia of Philosophy — Religious Diversity",
+          "class": "scholarly-reference"
+        }
+      ]
+    },
+    "messianic-names-numbers-atlas.html": {
+      "kind": "context",
+      "statement": [
+        "توثق مراجع الجيماتريا إسناد قيم عددية إلى الحروف ضمن تقليد تأويلي.",
+        "Gematria references document assigning numerical values to letters within an interpretive tradition.",
+        "Gematria-bronnen documenteren getalswaarden van letters binnen een interpretatieve traditie."
+      ],
+      "scope": [
+        "توافق عددين أو اسمين لا يبرهن على هوية مشتركة أو علاقة سببية أو نبوءة.",
+        "Matching numbers or names does not prove shared identity, causation or prophecy.",
+        "Overeenkomende getallen of namen bewijzen geen gedeelde identiteit, causaliteit of profetie."
+      ],
+      "sources": [
+        {
+          "url": "https://www.jewishencyclopedia.com/articles/6571-gematria",
+          "title": "Jewish Encyclopedia — Gematria",
+          "class": "scholarly-reference"
+        },
+        {
+          "url": "https://plato.stanford.edu/entries/religion-comparative/",
+          "title": "Stanford Encyclopedia of Philosophy — Comparative Philosophy of Religion",
+          "class": "scholarly-reference"
+        }
+      ]
+    },
+    "number-letter-lab.html": {
+      "kind": "context",
+      "statement": [
+        "يمكن استخدام الجيماتريا دراسةً لقواعد تحويل الحروف، وفهارس المتتاليات لدراسة الأنماط العددية.",
+        "Gematria can be studied as letter conversion rules and sequence catalogs as tools for examining number patterns.",
+        "Gematria kan als letteromzettingsregel en reekscatalogi als hulpmiddel voor getalspatronen worden onderzocht."
+      ],
+      "scope": [
+        "يجب التصريح بنظام العد والعينة وفحص الأمثلة المخالفة؛ الحساب ليس إثباتاً رمزياً.",
+        "State the counting system and sample; test counterexamples. Arithmetic is not symbolic proof.",
+        "Vermeld het telsysteem en de steekproef; toets tegenvoorbeelden. Rekenen is geen symbolisch bewijs."
+      ],
+      "sources": [
+        {
+          "url": "https://www.jewishencyclopedia.com/articles/6571-gematria",
+          "title": "Jewish Encyclopedia — Gematria",
+          "class": "scholarly-reference"
+        },
+        {
+          "url": "https://oeis.org/",
+          "title": "On-Line Encyclopedia of Integer Sequences",
+          "class": "scholarly-reference"
+        }
+      ]
+    },
+    "numerical-atlas.html": {
+      "kind": "context",
+      "statement": [
+        "يوفر OEIS فهرساً للمتتاليات الصحيحة يمكن الاستفادة منه في تعريف الأنماط والبحث عنها.",
+        "OEIS catalogs integer sequences and helps define and search for patterns.",
+        "OEIS catalogiseert gehele-getallenrijen en helpt patronen definiëren en zoeken."
+      ],
+      "scope": [
+        "وجود نمط في الفهرس لا يثبت دلالة دينية أو قدرة تنبؤية.",
+        "A cataloged pattern does not establish religious meaning or predictive power.",
+        "Een gecatalogiseerd patroon bewijst geen religieuze betekenis of voorspellend vermogen."
+      ],
+      "sources": [
+        {
+          "url": "https://oeis.org/",
+          "title": "On-Line Encyclopedia of Integer Sequences",
+          "class": "scholarly-reference"
+        }
+      ]
+    },
+    "open-knowledge-covenant.html": {
+      "kind": "context",
+      "statement": [
+        "توفر توصية اليونسكو بشأن العلم المفتوح إطاراً مؤسسياً لمناقشة الوصول والتعاون والمعرفة المفتوحة.",
+        "UNESCO's Open Science Recommendation offers an institutional framework for access, collaboration and open knowledge.",
+        "De UNESCO-aanbeveling voor Open Science biedt een institutioneel kader voor toegang, samenwerking en open kennis."
+      ],
+      "scope": [
+        "لا تعني الاستفادة منها اعتماد اليونسكو لمشروع لوكسدوت أو مطابقته رسمياً.",
+        "Using it does not imply UNESCO endorsement or formal LuxDot compliance.",
+        "Gebruik impliceert geen UNESCO-erkenning of formele conformiteit van LuxDot."
+      ],
+      "sources": [
+        {
+          "url": "https://www.unesco.org/en/open-science/about",
+          "title": "UNESCO — Recommendation on Open Science",
+          "class": "institutional"
+        }
+      ]
+    },
+    "phonetics-phonology.html": {
+      "kind": "scoped",
+      "statement": [
+        "توفر الجمعية الدولية للصوتيات جدول IPA لتمثيل الأصوات، بينما يدرس علم الفونولوجيا تنظيمها في اللغة.",
+        "The IPA supplies a chart for representing speech sounds; phonology studies their organization in language.",
+        "De IPA biedt een tabel voor spraakklanken; fonologie bestudeert hun organisatie in taal."
+      ],
+      "scope": [
+        "رمز IPA يصف صوتاً ولا يعني أن له معنى ثابتاً في جميع اللغات.",
+        "An IPA symbol represents a sound, not a universal meaning.",
+        "Een IPA-symbool stelt een klank voor, geen universele betekenis."
+      ],
+      "sources": [
+        {
+          "url": "https://www.internationalphoneticassociation.org/content/chart",
+          "title": "International Phonetic Association — IPA Chart",
+          "class": "institutional"
+        },
+        {
+          "url": "https://pressbooks.pub/essentialsoflinguistics2cl/part/chapter-4-phonology/",
+          "title": "Essentials of Linguistics — Phonology",
+          "class": "scholarly-reference"
+        }
+      ]
+    },
+    "praxis-buen-vivir.html": {
+      "kind": "scoped",
+      "statement": [
+        "تصف دراسة نوعية في الأمازون الإكوادورية تفسيرات محلية متعددة لمفهوم سومَك كاوساي ترتبط بالمجتمع والطبيعة والتضامن.",
+        "A qualitative study in the Ecuadorian Amazon describes diverse local understandings of sumak kawsay involving community, nature and solidarity.",
+        "Een kwalitatieve studie in de Ecuadoraanse Amazone beschrijft uiteenlopende lokale interpretaties van sumak kawsay rond gemeenschap, natuur en solidariteit."
+      ],
+      "scope": [
+        "المصدر دراسة محلية؛ لا يعمم نموذجاً واحداً على الشعوب الأصلية كلها.",
+        "The study is local; it does not generalize one model to all Indigenous peoples.",
+        "De studie is lokaal; zij generaliseert geen model naar alle inheemse volken."
+      ],
+      "sources": [
+        {
+          "url": "https://journals.sagepub.com/doi/10.1177/0094582X211004913",
+          "title": "Coral-Guerrero et al. — What is Sumak Kawsay? (abstract)",
+          "class": "scholarly-reference"
+        }
+      ]
+    },
+    "praxis-dhikr.html": {
+      "kind": "scoped",
+      "statement": [
+        "يرد الذكر في القرآن 13:28 في سياق الإيمان وطمأنينة القلوب.",
+        "Quran 13:28 discusses remembrance of God in the context of faith and reassurance.",
+        "Koran 13:28 bespreekt Gods gedachtenis in de context van geloof en geruststelling."
+      ],
+      "scope": [
+        "الدلالة النصية والدينية لا تعادل إثبات أثر علاجي سريري.",
+        "Textual and religious meaning is not clinical evidence of therapeutic benefit.",
+        "Tekstuele en religieuze betekenis is geen klinisch bewijs van therapeutisch effect."
+      ],
+      "sources": [
+        {
+          "url": "https://quran.com/ar-rad/28",
+          "title": "Quran 13:28 — Quran.com",
+          "class": "primary-text"
+        }
+      ]
+    },
+    "praxis-hygge.html": {
+      "kind": "scoped",
+      "statement": [
+        "يقدم VisitDenmark الهوغه بوصفه مفهوماً ثقافياً مرتبطاً بالراحة واللحظات الاجتماعية.",
+        "VisitDenmark presents hygge as a cultural concept of comfort and shared moments.",
+        "VisitDenmark presenteert hygge als cultuurbegrip rond geborgenheid en gedeelde momenten."
+      ],
+      "scope": [
+        "هذا وصف سياحي ثقافي لا دراسة لفعالية صحية أو سعادة قومية.",
+        "This is a cultural tourism description, not a health-effect or national-happiness study.",
+        "Dit is een culturele toeristische beschrijving, geen onderzoek naar gezondheidseffecten of nationaal geluk."
+      ],
+      "sources": [
+        {
+          "url": "https://www.visitdenmark.com/denmark/things-do/traditions-lifestyle/hygge",
+          "title": "VisitDenmark — What is hygge?",
+          "class": "institutional"
+        }
+      ]
+    },
+    "praxis-ikigai.html": {
+      "kind": "scoped",
+      "statement": [
+        "يناقش فصل أكاديمي الإيكيغاي بوصفه معنى مرتبطاً بهدف الحياة ويشير إلى نقص التوحيد في تعريفه وقياسه.",
+        "An academic chapter relates ikigai to purpose in life and notes limitations in standardized definitions and measurement.",
+        "Een academisch hoofdstuk verbindt ikigai met levensdoel en wijst op beperkingen in gestandaardiseerde definities en metingen."
+      ],
+      "scope": [
+        "الارتباطات الصحية لا تُعد دليلاً على السببية أو وصفة واحدة للسعادة.",
+        "Health associations do not prove causation or a single recipe for happiness.",
+        "Gezondheidsverbanden bewijzen geen causaliteit of één recept voor geluk."
+      ],
+      "sources": [
+        {
+          "url": "https://www.cambridge.org/core/books/abs/purpose-in-life-as-ancient-but-nascent/selfcompassion-and-ikigai/C3AA1B866BEBDC0F7AD558567DA5F22B",
+          "title": "Cambridge University Press — Self-Compassion and Ikigai (summary)",
+          "class": "scholarly-reference"
+        }
+      ]
+    },
+    "praxis-karma.html": {
+      "kind": "scoped",
+      "statement": [
+        "تتناول تقاليد هندية متعددة الكارما في إطار الفعل وعواقبه الأخلاقية والدينية.",
+        "Several Indian traditions discuss karma in terms of action and moral or religious consequences.",
+        "Verschillende Indiase tradities bespreken karma in verband met handeling en morele of religieuze gevolgen."
+      ],
+      "scope": [
+        "هذا وصف عقائدي؛ لا يثبت قانوناً فيزيائياً أو أن معاناة شخص نتيجة استحقاقه.",
+        "This describes doctrine, not a physical law or proof that a person's suffering is deserved.",
+        "Dit beschrijft leerstellingen, geen natuurwet of bewijs dat iemand zijn lijden verdient."
+      ],
+      "sources": [
+        {
+          "url": "https://www.infoplease.com/encyclopedia/religion/eastern/hinduism/karma",
+          "title": "Columbia Encyclopedia — Karma",
+          "class": "scholarly-reference"
+        }
+      ]
+    },
+    "praxis-kintsugi.html": {
+      "kind": "scoped",
+      "statement": [
+        "يوثق متحف سميثسونيان استخدام الورنيش ومسحوق الذهب في ترميم الخزف الياباني وإبراز أثر الإصلاح.",
+        "The Smithsonian documents lacquer and gold powder in Japanese ceramic repair that highlights the mend.",
+        "Het Smithsonian documenteert lak en goudpoeder bij Japans keramiekherstel dat de reparatie zichtbaar maakt."
+      ],
+      "scope": [
+        "المعنى النفسي المستلهم من الحرفة استعارة لا علاج مثبت.",
+        "Psychological meaning inspired by the craft is a metaphor, not a proven treatment.",
+        "Psychologische betekenis ontleend aan het ambacht is een metafoor, geen bewezen behandeling."
+      ],
+      "sources": [
+        {
+          "url": "https://asia.si.edu/explore-art-culture/art-stories/materials-techniques/gold/",
+          "title": "Smithsonian National Museum of Asian Art — Gold",
+          "class": "institutional"
+        }
+      ]
+    },
+    "praxis-lagom.html": {
+      "kind": "scoped",
+      "statement": [
+        "يصف Visit Sweden مفهوم لاغوم من خلال الاعتدال والتوازن وما يكفي.",
+        "Visit Sweden describes lagom in terms of moderation, balance and enough.",
+        "Visit Sweden beschrijft lagom als gematigdheid, evenwicht en genoeg."
+      ],
+      "scope": [
+        "الوصف الثقافي ليس قانوناً نفسياً أو معياراً ملزماً للجميع.",
+        "A cultural description is not a psychological law or universal obligation.",
+        "Een culturele beschrijving is geen psychologische wet of verplichting voor iedereen."
+      ],
+      "sources": [
+        {
+          "url": "https://visitsweden.com/about-sweden/swedish-lagom-lifestyle/?what_to_do=4227",
+          "title": "Visit Sweden — What is lagom?",
+          "class": "institutional"
+        }
+      ]
+    },
+    "praxis-law-of-attraction-the-secret.html": {
+      "kind": "scoped",
+      "statement": [
+        "درست أبحاث نفسية الاعتقاد بالتجلي أو الجذب بوصفه اعتقاداً نفسياً يتعلق بالنجاح.",
+        "Psychological research examines manifestation as a belief related to success.",
+        "Psychologisch onderzoek bestudeert manifesteren als een overtuiging over succes."
+      ],
+      "scope": [
+        "دراسة الاعتقاد لا تثبت أن الأفكار تجذب الأحداث مادياً؛ لا تعتمد عليه لاتخاذ قرارات مالية أو صحية.",
+        "Studying belief does not establish that thoughts physically attract events; do not rely on it for financial or health decisions.",
+        "Onderzoek naar geloof bewijst niet dat gedachten gebeurtenissen aantrekken; baseer er geen financiële of gezondheidsbesluiten op."
+      ],
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37421301/",
+          "title": "Dixon et al. — The Psychology of Belief in Manifestation (abstract)",
+          "class": "scholarly-reference"
+        }
+      ]
+    },
+    "praxis-lectio-divina.html": {
+      "kind": "scoped",
+      "statement": [
+        "تعرض أبرشية لانسينغ القراءة الإلهية بوصفها قراءة مسيحية تأملية للكتاب المقدس.",
+        "The Diocese of Lansing describes lectio divina as contemplative Christian reading of scripture.",
+        "Het bisdom Lansing beschrijft lectio divina als contemplatieve christelijke Schriftlezing."
+      ],
+      "scope": [
+        "المصدر يصف ممارسة دينية لا يثبت نتيجة نفسية عامة.",
+        "The source describes religious practice, not a universal psychological outcome.",
+        "De bron beschrijft religieuze praktijk, geen algemene psychologische uitkomst."
+      ],
+      "sources": [
+        {
+          "url": "https://www.dioceseoflansing.org/general/lectio-divina-instructions",
+          "title": "Diocese of Lansing — Lectio Divina Instructions",
+          "class": "tradition-commentary"
+        }
+      ]
+    },
+    "praxis-mandala-and-yantra.html": {
+      "kind": "scoped",
+      "statement": [
+        "توثق المتاحف الماندالا واليانترَا كرسوم رمزية في سياقات دينية وتأملية محددة.",
+        "Museums document mandalas and yantras as symbolic diagrams in specific religious and contemplative contexts.",
+        "Musea documenteren mandala's en yantra's als symbolische diagrammen in specifieke religieuze en contemplatieve contexten."
+      ],
+      "scope": [
+        "لا يثبت الشكل الهندسي طاقة قابلة للقياس أو وحدة عقائد كل التقاليد.",
+        "Geometry does not establish measurable energy or doctrinal unity across traditions.",
+        "Geometrie bewijst geen meetbare energie of eenheid van alle tradities."
+      ],
+      "sources": [
+        {
+          "url": "https://rubinmuseum.org/highlights/mandala/",
+          "title": "Rubin Museum — Art of Mandala",
+          "class": "institutional"
+        },
+        {
+          "url": "https://dur.ac.uk/things-to-do/media/things-to-do/oriental-museum/visit/access/downloadable-gallery-guides-/Roberts-Gallery-of-the-Himalayas%2C-South-Asia-and-Southeast-Asia---Large-Print-Guide.pdf#page=62",
+          "title": "Durham University Oriental Museum — Yantra gallery guide",
+          "class": "institutional"
+        }
+      ]
+    },
+    "praxis-mantra-chant.html": {
+      "kind": "scoped",
+      "statement": [
+        "يعرّف متحف الفن الآسيوي المانترا بوصفها عبارة أو صوتاً مقدساً في سياق الممارسة الدينية.",
+        "The National Museum of Asian Art describes mantra as a sacred utterance in religious practice.",
+        "Het National Museum of Asian Art beschrijft mantra als een heilige uiting in religieuze praktijk."
+      ],
+      "scope": [
+        "لا يثبت تكرار صيغة أو تردد صوتي فعالية علاجية عامة.",
+        "Repeating a formula or frequency does not establish universal therapeutic efficacy.",
+        "Herhaling van een formule of frequentie bewijst geen algemene therapeutische werking."
+      ],
+      "sources": [
+        {
+          "url": "https://asia.si.edu/glossary/mantra/",
+          "title": "Smithsonian National Museum of Asian Art — Mantra",
+          "class": "institutional"
+        }
+      ]
+    },
+    "praxis-mindfulness.html": {
+      "kind": "scoped",
+      "statement": [
+        "توضح NCCIH أن أبحاث التأمل واليقظة تختلف في الجودة والنتائج.",
+        "NCCIH explains that meditation and mindfulness research varies in quality and findings.",
+        "NCCIH legt uit dat onderzoek naar meditatie en mindfulness verschilt in kwaliteit en uitkomsten."
+      ],
+      "scope": [
+        "لا يصح تحويل نتائج محددة إلى ضمان علاجي أو بديل عن الرعاية المهنية.",
+        "Specific findings do not establish guaranteed treatment or replacement of professional care.",
+        "Specifieke bevindingen garanderen geen behandeling en vervangen geen professionele zorg."
+      ],
+      "sources": [
+        {
+          "url": "https://www.nccih.nih.gov/health/tips/8-things-to-know-about-meditation-and-mindfulness",
+          "title": "NCCIH — Eight Things to Know About Meditation and Mindfulness",
+          "class": "institutional"
+        }
+      ]
+    },
+    "praxis-mottainai.html": {
+      "kind": "scoped",
+      "statement": [
+        "تربط مادة حكومية يابانية حملة موتّاي ناي بتقليل الفاقد وإعادة الاستخدام والتدوير والاحترام.",
+        "A Japanese government publication connects mottainai with reducing waste, reuse, recycling and respect.",
+        "Een Japanse overheidspublicatie verbindt mottainai met afvalvermindering, hergebruik, recycling en respect."
+      ],
+      "scope": [
+        "تقييم أثرها البيئي يحتاج قياساً محلياً للمواد المستخدمة والمهدرة.",
+        "Environmental impact requires local measurement of material use and waste.",
+        "Milieu-impact vergt lokale meting van materiaalgebruik en afval."
+      ],
+      "sources": [
+        {
+          "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/201807/201807_12_en.html",
+          "title": "Government of Japan — MOTTAINAI",
+          "class": "institutional"
+        }
+      ]
+    },
+    "praxis-muraqabah-and-muhasabah.html": {
+      "kind": "scoped",
+      "statement": [
+        "توثق دراسة أكاديمية المحاسبة في سياقات صوفية معاصرة بوصفها فحصاً للنية والقرارات والأفعال.",
+        "An academic study describes muhasaba in contemporary Sufi contexts as examining intentions, decisions and actions.",
+        "Een academische studie beschrijft muhasaba in hedendaagse soeficontexten als het onderzoeken van intenties, beslissingen en handelingen."
+      ],
+      "scope": [
+        "المصدر يدعم المحاسبة في السياق المدروس؛ تبقى تفاصيل المراقبة ومدارسها بحاجة إلى مصادر مستقلة.",
+        "The source supports muhasaba in the studied context; muraqabah and its schools need separate sources.",
+        "De bron ondersteunt muhasaba in de onderzochte context; muraqabah en haar scholen vergen aparte bronnen."
+      ],
+      "sources": [
+        {
+          "url": "https://www.db-thueringen.de/servlets/MCRFileNodeServlet/dbt_derivate_00063963/asbury_eDiss.pdf#page=384",
+          "title": "University Repository — Muhāsaba: Accounting for One’s Self (p. 384)",
+          "class": "scholarly-reference"
+        }
+      ]
+    },
+    "praxis-prana-and-chakras.html": {
+      "kind": "scoped",
+      "statement": [
+        "توثق الدراسات الدينية مفاهيم البرانا والشاكرات في نصوص وتقاليد اليوغا والتانترا.",
+        "Religious studies document prana and chakras in yoga and tantric texts and traditions.",
+        "Religiewetenschappen documenteren prana en chakra's in yoga- en tantrateksten en -tradities."
+      ],
+      "scope": [
+        "المفاهيم التقليدية لا تثبت وجود أعضاء أو طاقة فيزيائية مثبتة طبياً.",
+        "Traditional concepts do not establish medically verified organs or physical energy.",
+        "Traditionele begrippen bewijzen geen medisch vastgestelde organen of fysieke energie."
+      ],
+      "sources": [
+        {
+          "url": "https://saet.ac.uk/Hinduism/Yoga",
+          "title": "St Andrews Encyclopaedia of Theology — Yoga",
+          "class": "scholarly-reference"
+        },
+        {
+          "url": "https://academic.oup.com/reference/62357/reference-article-abstract/554519556",
+          "title": "Oxford Bibliographies — Yoga (extract)",
+          "class": "scholarly-reference"
+        }
+      ]
+    },
+    "praxis-pyramid-power.html": {
+      "kind": "context",
+      "statement": [
+        "تتناول الموسوعة البحثية ادعاءات طاقة الهرم بوصفها ادعاءات متنازعاً عليها محدودة التحقق العلمي.",
+        "The research encyclopedia discusses pyramid-power claims as disputed claims with limited scientific validation.",
+        "De onderzoeksencyclopedie bespreekt piramidekracht als betwiste claims met beperkte wetenschappelijke validatie."
+      ],
+      "scope": [
+        "لا تُعرض طاقة الهرم كواقع أو وسيلة علاجية؛ يلزم اختبار مضبوط مستقل قابل للتكرار.",
+        "Pyramid power is not presented as established or therapeutic; independent controlled reproducible tests would be needed.",
+        "Piramidekracht wordt niet als bewezen of therapeutisch gepresenteerd; onafhankelijk gecontroleerd reproduceerbaar onderzoek is nodig."
+      ],
+      "sources": [
+        {
+          "url": "https://www.ebsco.com/research-starters/literature-and-writing/pyramid-power/",
+          "title": "EBSCO Research Starters — Pyramid Power",
+          "class": "scholarly-reference"
+        },
+        {
+          "url": "https://www.nationalacademies.org/read/5787/chapter/4",
+          "title": "National Academies — Teaching About Evolution and the Nature of Science",
+          "class": "scholarly-reference"
+        }
+      ]
+    },
+    "praxis-qigong.html": {
+      "kind": "scoped",
+      "statement": [
+        "تصف NCCIH التشي غونغ كممارسة تجمع تنظيم التنفس والحركة والانتباه.",
+        "NCCIH describes qigong as combining regulation of breathing, movement and attention.",
+        "NCCIH beschrijft qigong als een combinatie van ademhaling, beweging en aandacht."
+      ],
+      "scope": [
+        "النتائج الصحية تختلف باختلاف الحالة وجودة البحث؛ ليست إثباتاً لطاقة غير مقاسة.",
+        "Health findings vary by condition and study quality; they do not prove unmeasured energy.",
+        "Gezondheidsbevindingen verschillen per aandoening en studiekwaliteit; zij bewijzen geen ongemeten energie."
+      ],
+      "sources": [
+        {
+          "url": "https://www.nccih.nih.gov/health/qigong-what-you-need-to-know",
+          "title": "NCCIH — Qigong: What You Need to Know",
+          "class": "institutional"
+        }
+      ]
+    },
+    "praxis-reiki.html": {
+      "kind": "scoped",
+      "statement": [
+        "تشير NCCIH إلى أن فعالية الريكي الصحية لم تثبت بوضوح وأن حقل الطاقة المفترض لا تدعمه أدلة علمية.",
+        "NCCIH states that Reiki's health effectiveness has not been clearly demonstrated and the proposed energy field lacks scientific support.",
+        "NCCIH stelt dat de gezondheidswerking van reiki niet duidelijk is aangetoond en het veronderstelde energieveld geen wetenschappelijke steun heeft."
+      ],
+      "scope": [
+        "لا يُنصح باعتباره علاجاً بديلاً عن الرعاية الطبية.",
+        "It should not replace medical care.",
+        "Het mag medische zorg niet vervangen."
+      ],
+      "sources": [
+        {
+          "url": "https://www.nccih.nih.gov/health/reiki?TB_iframe=true&height=512.1",
+          "title": "NCCIH — Reiki",
+          "class": "institutional"
+        }
+      ]
+    },
+    "praxis-sabbath-shabbat.html": {
+      "kind": "scoped",
+      "statement": [
+        "يرد تخصيص اليوم السابع للراحة في سفر الخروج 20 ضمن الوصايا.",
+        "Exodus 20 sets apart the seventh day for rest within the commandments.",
+        "Exodus 20 zondert de zevende dag af voor rust binnen de geboden."
+      ],
+      "scope": [
+        "المصدر نص ديني؛ لا يحسم اختلافات تطبيق السبت عبر التقاليد والعصور.",
+        "The religious text does not settle differences in Sabbath practice across traditions and eras.",
+        "De religieuze tekst beslecht geen verschillen in sabbatspraktijk tussen tradities en tijdperken."
+      ],
+      "sources": [
+        {
+          "url": "https://www.sefaria.org/Exodus.20?no_applink=1",
+          "title": "Sefaria — Exodus 20",
+          "class": "primary-text"
+        }
+      ]
+    },
+    "praxis-sacred-geometry.html": {
+      "kind": "scoped",
+      "statement": [
+        "يشرح المتروبوليتان توظيف الأنماط الهندسية القائمة على دوائر ومضلعات وتكرار في الفن الإسلامي.",
+        "The Met explains geometric patterns in Islamic art using circles, polygons and repetition.",
+        "Het Met beschrijft geometrische patronen in islamitische kunst met cirkels, veelhoeken en herhaling."
+      ],
+      "scope": [
+        "يُفصل الوصف الفني والرياضي عن التأويل الروحي والادعاء الفيزيائي.",
+        "Distinguish artistic and mathematical description from spiritual interpretation and physical claims.",
+        "Onderscheid artistieke en wiskundige beschrijving van spirituele uitleg en natuurkundige claims."
+      ],
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/essays/geometric-patterns-in-islamic-art",
+          "title": "The Met — Geometric Patterns in Islamic Art",
+          "class": "institutional"
+        }
+      ]
+    },
+    "praxis-stoic-practice.html": {
+      "kind": "scoped",
+      "statement": [
+        "تقدم موسوعة ستانفورد الرواقية بوصفها مدرسة فلسفية تهتم بالأخلاق والمنطق والطبيعة.",
+        "The Stanford Encyclopedia presents Stoicism as a philosophical school concerned with ethics, logic and nature.",
+        "De Stanford Encyclopedia presenteert stoïcisme als een filosofische school rond ethiek, logica en natuur."
+      ],
+      "scope": [
+        "المبدأ الفلسفي لا يمثل توصية علاجية أو ضماناً للرفاه.",
+        "A philosophical principle is not medical advice or a guarantee of well-being.",
+        "Een filosofisch beginsel is geen medisch advies of welzijnsgarantie."
+      ],
+      "sources": [
+        {
+          "url": "https://plato.stanford.edu/entries/stoicism/",
+          "title": "Stanford Encyclopedia of Philosophy — Stoicism",
+          "class": "scholarly-reference"
+        }
+      ]
+    },
+    "praxis-tai-chi.html": {
+      "kind": "scoped",
+      "statement": [
+        "تصف NCCIH التاي تشي بحركات لطيفة وتنفس منظم وتركيز، مع نتائج بحثية متفاوتة بحسب الحالة.",
+        "NCCIH describes tai chi as gentle movement, controlled breathing and focus, with evidence varying by condition.",
+        "NCCIH beschrijft tai chi als rustige beweging, beheerste ademhaling en aandacht, met bewijs dat per aandoening verschilt."
+      ],
+      "scope": [
+        "لا تُعمم أدلة التوازن على كل مرض أو كل شخص.",
+        "Balance findings cannot be generalized to every condition or person.",
+        "Balansbevindingen zijn niet generaliseerbaar naar elke aandoening of persoon."
+      ],
+      "sources": [
+        {
+          "url": "https://www.nccih.nih.gov/health/tai-chi-what-you-need-to-know",
+          "title": "NCCIH — Tai Chi: What You Need to Know",
+          "class": "institutional"
+        }
+      ]
+    },
+    "praxis-ubuntu.html": {
+      "kind": "scoped",
+      "statement": [
+        "يناقش فصل أكاديمي الأوبونتو ضمن تصورات الكرامة والإنسانية والعلاقات الاجتماعية في تقاليد إفريقية.",
+        "An academic chapter discusses ubuntu in terms of dignity, personhood and social relationships in African traditions.",
+        "Een academisch hoofdstuk bespreekt ubuntu als waardigheid, mens-zijn en sociale relaties in Afrikaanse tradities."
+      ],
+      "scope": [
+        "لا يختزل هذا الوصف الفلسفات الإفريقية المتنوعة في تعريف واحد.",
+        "This description does not reduce diverse African philosophies to one definition.",
+        "Deze beschrijving reduceert uiteenlopende Afrikaanse filosofieën niet tot één definitie."
+      ],
+      "sources": [
+        {
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-handbook-of-human-dignity/dignity-in-the-ubuntu-tradition/7E469F03A42867A2576D60A6C60DE10C",
+          "title": "Cambridge University Press — Dignity in the Ubuntu Tradition (summary)",
+          "class": "scholarly-reference"
+        }
+      ]
+    },
+    "praxis-vastu-shastra.html": {
+      "kind": "scoped",
+      "statement": [
+        "يعرض مرجع تعليمي هندي نصوصاً معمارية تقليدية تناقش التخطيط وتصميم المباني من منظور تاريخي.",
+        "An Indian educational reference discusses traditional architectural texts on planning and building design historically.",
+        "Een Indiase onderwijsbron bespreekt traditionele architectuurteksten over planning en gebouwontwerp vanuit historisch perspectief."
+      ],
+      "scope": [
+        "القواعد التقليدية لا تثبت تأثير اتجاه البناء في الصحة أو الحظ؛ معايير السلامة الهندسية مستقلة.",
+        "Traditional rules do not establish effects of orientation on health or luck; engineering safety standards are independent.",
+        "Traditionele regels bewijzen geen effect van oriëntatie op gezondheid of geluk; technische veiligheidsnormen staan los."
+      ],
+      "sources": [
+        {
+          "url": "https://www.cbseacademic.nic.in/web_material/doc/ktpi/6_KTPI_Architecture%281%29Early%26Classical_old.pdf#page=1",
+          "title": "CBSE — Architecture: A Survey",
+          "class": "institutional"
+        }
+      ]
+    },
+    "praxis-wabi-sabi.html": {
+      "kind": "scoped",
+      "statement": [
+        "تناقش موسوعة ستانفورد جمالية اليابان ومن ضمنها سابي المرتبط بالقدم والأثر الجمالي للزمن.",
+        "The Stanford Encyclopedia discusses Japanese aesthetics including sabi and the beauty associated with age and patina.",
+        "De Stanford Encyclopedia bespreekt Japanse esthetiek, waaronder sabi en schoonheid van ouderdom en patina."
+      ],
+      "scope": [
+        "هذه مفاهيم جمالية تاريخية وليست مقياساً موحداً للصحة النفسية.",
+        "These are historical aesthetic concepts, not standardized mental health measures.",
+        "Dit zijn historische esthetische begrippen, geen gestandaardiseerde maten voor mentale gezondheid."
+      ],
+      "sources": [
+        {
+          "url": "https://plato.stanford.edu/Entries/japanese-aesthetics/",
+          "title": "Stanford Encyclopedia of Philosophy — Japanese Aesthetics",
+          "class": "scholarly-reference"
+        }
+      ]
+    },
+    "praxis-yoga.html": {
+      "kind": "scoped",
+      "statement": [
+        "توضح NCCIH تنوع ممارسات اليوغا ووجود دراسات ذات نتائج متفاوتة حول جوانب من الصحة.",
+        "NCCIH describes varied yoga practices and studies with differing findings on aspects of health.",
+        "NCCIH beschrijft uiteenlopende yogapraktijken en studies met verschillende gezondheidsbevindingen."
+      ],
+      "scope": [
+        "النتائج تعتمد على نوع الممارسة والسكان والحالة؛ ليست بديلاً عن العلاج المهني.",
+        "Findings depend on practice, population and condition; yoga does not replace professional treatment.",
+        "Bevindingen hangen af van praktijk, populatie en aandoening; yoga vervangt geen professionele behandeling."
+      ],
+      "sources": [
+        {
+          "url": "https://www.nccih.nih.gov/health/yoga-effectiveness-and-safety/",
+          "title": "NCCIH — Yoga: Effectiveness and Safety",
+          "class": "institutional"
+        }
+      ]
+    },
+    "praxis.html": {
+      "kind": "context",
+      "statement": [
+        "يضع إطار اليونسكو للتراث غير المادي الممارسات والمعارف ضمن سياقات المجتمعات التي تحافظ عليها.",
+        "UNESCO's intangible heritage framework places practices and knowledge in the contexts of communities that sustain them.",
+        "Het UNESCO-kader voor immaterieel erfgoed plaatst praktijken en kennis in de context van gemeenschappen die ze onderhouden."
+      ],
+      "scope": [
+        "لا يعني تصنيف ممارسة ثقافية أنها مثبتة صحياً أو صالحة لكل مجتمع.",
+        "Classifying a cultural practice does not establish its health efficacy or suitability for every community.",
+        "Culturele classificatie bewijst geen gezondheidswerking of geschiktheid voor elke gemeenschap."
+      ],
+      "sources": [
+        {
+          "url": "https://www.unesco.org/en/intangible-cultural-heritage",
+          "title": "UNESCO — Intangible Cultural Heritage",
+          "class": "institutional"
+        }
+      ]
+    },
+    "prewriting-history.html": {
+      "kind": "scoped",
+      "statement": [
+        "يوثق سميثسونيان استخدام الأحافير والأدوات والآثار المادية لفهم حياة البشر قبل التدوين.",
+        "The Smithsonian documents fossils, tools and material traces as evidence of prehistoric human life.",
+        "Het Smithsonian documenteert fossielen, gereedschappen en materiële sporen als bewijs van prehistorisch mensenleven."
+      ],
+      "scope": [
+        "تعتمد دقة الاستنتاجات على التأريخ والسياق الأثري؛ الرموز ليست بالضرورة كتابة.",
+        "Accuracy depends on dating and archaeological context; marks are not necessarily writing.",
+        "Nauwkeurigheid hangt af van datering en archeologische context; tekens zijn niet noodzakelijk schrift."
+      ],
+      "sources": [
+        {
+          "url": "https://humanorigins.si.edu/evidence",
+          "title": "Smithsonian — Human Evolution Evidence",
+          "class": "institutional"
+        }
+      ]
+    },
+    "psychoactive-evidence-lab.html": {
+      "kind": "scoped",
+      "statement": [
+        "توضح منظمة الصحة العالمية أن المواد ذات التأثير النفساني تؤثر على عمليات مثل الإدراك والمزاج والوعي.",
+        "WHO explains that psychoactive substances affect processes such as perception, mood and consciousness.",
+        "De WHO legt uit dat psychoactieve stoffen processen zoals waarneming, stemming en bewustzijn beïnvloeden."
+      ],
+      "scope": [
+        "تختلف المخاطر والاستخدامات الطبية بحسب المادة والسياق؛ لا يقدم الملف توصيات استخدام أو جرعات.",
+        "Risks and medical uses differ by substance and context; this dossier gives no use or dosage advice.",
+        "Risico's en medische toepassingen verschillen per stof en context; dit dossier geeft geen gebruiks- of doseringsadvies."
+      ],
+      "sources": [
+        {
+          "url": "https://www.who.int/health-topics/drugs-psychoactive",
+          "title": "WHO — Psychoactive Drugs",
+          "class": "institutional"
+        }
+      ]
+    },
+    "sabbatai-nathan-test.html": {
+      "kind": "scoped",
+      "statement": [
+        "توثق موسوعة YIVO دور ناتان الغزي في انتشار الحركة السبتائية في القرن السابع عشر.",
+        "The YIVO Encyclopedia documents Nathan of Gaza's role in the spread of seventeenth-century Sabbatianism.",
+        "De YIVO Encyclopedie documenteert de rol van Nathan van Gaza bij de verspreiding van het zeventiende-eeuwse sabbatianisme."
+      ],
+      "scope": [
+        "توثيق حركة تاريخية لا يثبت صحة تنبؤاتها أو تماثلها مع شخصيات معاصرة.",
+        "Documenting a historical movement does not validate its predictions or identify modern parallels.",
+        "Documentatie van een historische beweging valideert haar voorspellingen of hedendaagse parallellen niet."
+      ],
+      "sources": [
+        {
+          "url": "https://encyclopedia.yivo.org/article.aspx/sabbatianism",
+          "title": "YIVO Encyclopedia — Sabbatianism",
+          "class": "scholarly-reference"
+        }
+      ]
+    },
+    "sacred-120km-network.html": {
+      "kind": "context",
+      "statement": [
+        "يوفر سجل المعالم الهولندي نقطة مرجعية للتحقق من المواقع التاريخية المسجلة.",
+        "The Dutch monument register provides a reference point for checking registered heritage sites.",
+        "Het Nederlandse rijksmonumentenregister biedt een referentiepunt voor geregistreerde erfgoedlocaties."
+      ],
+      "scope": [
+        "لا يثبت إدراج موقع وقوع علاقة هندسية أو دينية مع مواقع أخرى؛ يلزم مطابقة كل إحداثية.",
+        "Registration does not prove geometric or religious relationships; each coordinate needs verification.",
+        "Registratie bewijst geen geometrische of religieuze verbanden; elke coördinaat vereist controle."
+      ],
+      "sources": [
+        {
+          "url": "https://www.cultureelerfgoed.nl/onderwerpen/r/rijksmonumentenregister",
+          "title": "Rijksdienst voor het Cultureel Erfgoed — Rijksmonumentenregister",
+          "class": "institutional"
+        }
+      ]
+    },
+    "savior-atlas.html": {
+      "kind": "context",
+      "statement": [
+        "تفصل الفلسفة المقارنة بين مقاربات الخلاص والتعدد الديني واختلاف شروطها.",
+        "Comparative philosophy distinguishes approaches to salvation and religious diversity and their different premises.",
+        "Vergelijkende filosofie onderscheidt benaderingen van verlossing en religieuze diversiteit en hun uitgangspunten."
+      ],
+      "scope": [
+        "الاشتراك في مفردة الخلاص لا يثبت وحدة الشخصية أو تحقق نبوءة.",
+        "Shared salvation vocabulary does not prove one person or a fulfilled prophecy.",
+        "Gedeelde verlossingstaal bewijst geen enkele persoon of vervulde profetie."
+      ],
+      "sources": [
+        {
+          "url": "https://plato.stanford.edu/entries/religion-comparative/",
+          "title": "Stanford Encyclopedia of Philosophy — Comparative Philosophy of Religion",
+          "class": "scholarly-reference"
+        },
+        {
+          "url": "https://plato.stanford.edu/entries/religious-pluralism/",
+          "title": "Stanford Encyclopedia of Philosophy — Religious Diversity",
+          "class": "scholarly-reference"
+        }
+      ]
+    },
+    "science-galaxy.html": {
+      "kind": "context",
+      "statement": [
+        "يوفر مرجع الأكاديميات الوطنية مادة تعليمية عن طبيعة العلم والتمييز بين التفسيرات العلمية وغيرها.",
+        "A National Academies reference provides educational material on the nature of science and scientific explanations.",
+        "Een bron van de National Academies biedt onderwijsmateriaal over de aard van wetenschap en wetenschappelijke verklaringen."
+      ],
+      "scope": [
+        "هذا مدخل منهجي وليس تصديقاً لجميع الادعاءات المعروضة في المجرة.",
+        "This is a methodological introduction, not validation of all gallery claims.",
+        "Dit is een methodologische inleiding, geen validatie van alle beweringen in de galaxie."
+      ],
+      "sources": [
+        {
+          "url": "https://www.nationalacademies.org/read/5787/chapter/4",
+          "title": "National Academies — Teaching About Evolution and the Nature of Science",
+          "class": "scholarly-reference"
+        }
+      ]
+    },
+    "templars-master.html": {
+      "kind": "scoped",
+      "statement": [
+        "تصف وثائق ميدل تمبل فرسان الهيكل كجماعة دينية عسكرية نشأت في سياق الحج إلى القدس في القرن الثاني عشر.",
+        "Middle Temple's archive describes the Knights Templar as a religious military order that originated in the twelfth-century Jerusalem pilgrimage context.",
+        "Het archief van Middle Temple beschrijft de Tempeliers als een religieuze militaire orde uit de twaalfde-eeuwse bedevaartscontext van Jeruzalem."
+      ],
+      "scope": [
+        "هذا سياق تاريخي مؤسسي؛ لا يثبت صلة بجماعات سرية معاصرة أو أسرار غير موثقة.",
+        "This is institutional historical context, not evidence of links to modern secret groups or undocumented secrets.",
+        "Dit is institutionele historische context, geen bewijs voor verbanden met hedendaagse geheime groepen of onbewezen geheimen."
+      ],
+      "sources": [
+        {
+          "url": "https://www.middletemple.org.uk/archive/history/knights-templar",
+          "title": "Middle Temple Archive — The Knights Templar",
+          "class": "institutional"
+        }
+      ]
+    },
+    "universal-saviour.html": {
+      "kind": "context",
+      "statement": [
+        "تعرض الفلسفة المقارنة مواقف مختلفة من الخلاص والتعدد الديني دون افتراض اتفاقها العقائدي.",
+        "Comparative philosophy describes different positions on salvation and religious diversity without assuming doctrinal agreement.",
+        "Vergelijkende filosofie beschrijft verschillende opvattingen over verlossing en religieuze diversiteit zonder leerstellige overeenstemming te veronderstellen."
+      ],
+      "scope": [
+        "تبقى فرضية المخلص الواحد غير مثبتة؛ لا تصلح التشابهات أو التجارب الشخصية لتحديد هوية شخص معاصر.",
+        "The single-savior hypothesis remains unproven; similarities or personal experiences cannot identify a modern person.",
+        "De hypothese van één verlosser blijft onbewezen; gelijkenissen of persoonlijke ervaringen identificeren geen hedendaagse persoon."
+      ],
+      "sources": [
+        {
+          "url": "https://plato.stanford.edu/entries/religion-comparative/",
+          "title": "Stanford Encyclopedia of Philosophy — Comparative Philosophy of Religion",
+          "class": "scholarly-reference"
+        },
+        {
+          "url": "https://plato.stanford.edu/entries/religious-pluralism/",
+          "title": "Stanford Encyclopedia of Philosophy — Religious Diversity",
+          "class": "scholarly-reference"
+        }
+      ]
+    },
+    "universal-signals-atlas.html": {
+      "kind": "context",
+      "statement": [
+        "يميز معيار يونيكود ترميز المحارف تقنياً، بينما تدرس الأنثروبولوجيا رموز الثقافة ومعانيها الاجتماعية.",
+        "Unicode addresses character encoding, while anthropology examines symbols and their social meanings.",
+        "Unicode behandelt tekencodering, terwijl antropologie symbolen en hun sociale betekenissen onderzoekt."
+      ],
+      "scope": [
+        "تماثل الرمز بصرياً أو رقمياً لا يثبت وحدة المعنى أو رسالة خاصة أو صلة غيبية.",
+        "Visual or numerical resemblance does not establish shared meaning, a personal message or a supernatural link.",
+        "Visuele of numerieke gelijkenis bewijst geen gedeelde betekenis, persoonlijke boodschap of bovennatuurlijk verband."
+      ],
+      "sources": [
+        {
+          "url": "https://www.unicode.org/faq/basic_q.html",
+          "title": "Unicode Consortium — Basic Questions",
+          "class": "institutional"
+        },
+        {
+          "url": "https://openstax.org/books/introduction-anthropology/pages/3-4-the-aggregates-of-culture",
+          "title": "OpenStax Introduction to Anthropology — The Aggregates of Culture",
+          "class": "scholarly-reference"
+        }
+      ]
+    }
+  }
+}

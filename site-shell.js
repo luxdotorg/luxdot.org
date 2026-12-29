@@ -1,5 +1,5 @@
 /* SLS v0.2 – shared site-wide loading, guarded against duplicate inclusion. */
-(()=>{const p=location.pathname.replace(/\/+$/,"");if(!p||/\/(?:index|player-shell)(?:\.html)?$/i.test(p)||window.__luxdotSLSLoader)return;window.__luxdotSLSLoader=true;const s=document.createElement("script");s.src="/luxdot-sls-spectrum.js?v=20261220lx9";s.defer=true;s.dataset.luxSls="1";document.head.append(s)})();
+(()=>{const p=location.pathname.replace(/\/+$/,"");if(!p||/\/(?:index|player-shell)(?:\.html)?$/i.test(p)||window.__luxdotSLSLoader)return;window.__luxdotSLSLoader=true;const s=document.createElement("script");s.src="/luxdot-sls-spectrum.js?v=20261229c13";s.defer=true;s.dataset.luxSls="1";document.head.append(s)})();
 (()=>{if(!document.querySelector('link[data-lux-cleanup]')){const l=document.createElement('link');l.rel='stylesheet';l.href=(location.pathname.includes('/prophets/')?'../':'')+'luxdot-cleanup-v41814.css?v=41814';l.dataset.luxCleanup='1';document.head.appendChild(l)}})();
 /* LuxDot v4.3.113 — unified ten-language header + Media/News */
 (function(){
@@ -196,7 +196,7 @@ window.addEventListener('resize',()=>{let h=d.querySelector('.lux-header-43108')
 (()=>{if(!document.head||window.__lxCartoucheLoader)return;window.__lxCartoucheLoader=true;const l=document.createElement('link');l.rel='stylesheet';l.href='/luxdot-cartouche-art.css?v=20261227';document.head.append(l);const s=document.createElement('script');s.src='/luxdot-cartouche-art.js?v=20261227';s.defer=true;document.head.append(s)})();
 
 /* LX-RESEARCH-QUALITY-001: lazy-load only public research-record routes. */
-(()=>{if(document.querySelector('script[data-rq-routes]'))return;const s=document.createElement('script');s.src='/research-quality-routes.js?v=cycle10';s.defer=true;s.dataset.rqRoutes='1';document.head.append(s)})();
+(()=>{if(document.querySelector('script[data-rq-routes]'))return;const s=document.createElement('script');s.src='/research-quality-routes.js?v=cycle11';s.defer=true;s.dataset.rqRoutes='1';document.head.append(s)})();
 
 /* LX-PERF-001 responsive and reduced-motion safeguards */
 (()=>{if(document.querySelector('link[data-lx-perf]'))return;const l=document.createElement('link');l.rel='stylesheet';l.href='/luxdot-performance.css?v=1';l.media='(max-width:760px), (prefers-reduced-motion:reduce)';l.dataset.lxPerf='1';document.head.append(l)})();

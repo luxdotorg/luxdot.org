@@ -1,6 +1,6 @@
 {
   "schema": "luxdot.editorial.kaizen.v1",
-  "updated": "2026-12-18",
+  "updated": "2026-12-29",
   "scope": "Practice and value dossiers only, excludes the separate cross-domain queue. Status derived from indexed dossier status.",
   "wip_policy": {
     "substantial_reviews_proposed_max": 2,
@@ -282,8 +282,8 @@
     {
       "code": "FV15",
       "path": "value-tolerance.html",
-      "state": "concept-reviewed-v1",
-      "next": "deeper comparative cultural research, evidence and relevant media"
+      "state": "applied-extension-v1",
+      "next": "review applied exercise, compare sources and extend cultural context"
     },
     {
       "code": "FV16",
@@ -312,14 +312,14 @@
     {
       "code": "FV20",
       "path": "value-precision.html",
-      "state": "concept-reviewed-v1",
-      "next": "deeper comparative cultural research, evidence and relevant media"
+      "state": "applied-extension-v1",
+      "next": "review applied exercise, compare sources and extend cultural context"
     },
     {
       "code": "FV21",
       "path": "value-care.html",
-      "state": "concept-reviewed-v1",
-      "next": "deeper comparative cultural research, evidence and relevant media"
+      "state": "applied-extension-v1",
+      "next": "review applied exercise, compare sources and extend cultural context"
     },
     {
       "code": "FV22",

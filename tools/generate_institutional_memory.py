@@ -38,11 +38,16 @@ official={
 '922ffe1':(['إبراز رابط الدعم','Prominent support link','Zichtbare steunlink'],'home.html'),
 'bd3ed79':(['توحيد واجهة الموقع واللغات','Unified shell and language selector','Uniforme interface en taalkeuze'],'home.html'),
 'cd35075':(['شجرة التنقّل والسجل القانوني','Navigation tree and legal register','Navigatieboom en juridisch register'],'legal-affairs.html'),
+'d92b2ee':(['نشر مراحل التطوير 1–10','Publication of development stages 1–10','Publicatie van ontwikkelfasen 1–10'],'kaizen-observatory.html'),
 '90b5a54':(['رأس الموقع الموحّد والمضغوط','Compact shared site header','Compacte gedeelde websitekop'],'home.html'),
 '832ac9d':(['شجرة التنقّل ومسار الموقع','Navigation tree and current location','Navigatieboom en huidige locatie'],'research.html'),
 'e09dc27':(['سجل التأسيس والشؤون القانونية','Establishment and legal affairs register','Register oprichting en juridische zaken'],'legal-affairs.html')
 }
 review={
+'4b0ca49':(['المرحلة 14 — إثراء الشبكة وتدقيق المصادر','Stage 14 — Network enrichment and source review','Fase 14 — Netwerkverrijking en broncontrole'],'knowledge-graph.html'),
+'747e1c6':(['المرحلة 13 — شبكة العلاقات المعرفية','Stage 13 — Knowledge connections','Fase 13 — Kennisverbindingen'],'knowledge-graph.html'),
+'3df4170':(['المرحلة 12 — مختبر القيم والتطبيق','Stage 12 — Values in practice','Fase 12 — Waarden in de praktijk'],'values.html'),
+'709630c':(['المرحلة 11 — دورة التحسين الثانية','Stage 11 — Second improvement cycle','Fase 11 — Tweede verbetercyclus'],'kaizen-observatory.html'),
 'b5ce68a':(['معاينة شجرة التنقّل','Navigation tree review','Voorbeeld navigatieboom'],'research.html'),
 '26c26ec':(['معاينة الشؤون القانونية','Legal affairs review','Voorbeeld juridische zaken'],'legal-affairs.html'),
 '3801d7a':(['تنظيم الرموز وعناصر الواجهة','Symbol and interface refinements','Verfijning symbolen en interface'],'home.html'),

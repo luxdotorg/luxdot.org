@@ -1,6 +1,6 @@
 {
   "schema": "luxdot.scoped-claim-review.v1",
-  "checked_on": "2026-12-28",
+  "checked_on": "2026-12-29",
   "records": {
     "gothic-architecture.html": {
       "claims": [
@@ -280,6 +280,3324 @@
             "لا يدل شكل المقاطع المربعة وحده على صلة نسب بينه وبين خطوط مربعة أخرى.",
             "Square syllable blocks alone do not demonstrate genealogical ties to other square scripts.",
             "Vierkante lettergreepblokken alleen bewijzen geen verwantschap met andere vierkante schriften."
+          ]
+        }
+      ]
+    },
+    "maimonides.html": {
+      "checked_on": "2026-12-29",
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "موسى بن ميمون، المعروف بالرمبام، عالم يهودي وفيلسوف وطبيب من قرطبة استقر في مصر؛ تؤرّخه موسوعة ستانفورد بين 1138 و1204.",
+            "Moses ben Maimon (Rambam) was a Jewish scholar, philosopher and physician from Córdoba who settled in Egypt; Stanford dates his life to 1138–1204.",
+            "Mozes ben Maimon (Rambam) was een Joodse geleerde, filosoof en arts uit Córdoba die zich in Egypte vestigde; Stanford dateert zijn leven op 1138–1204."
+          ],
+          "sources": [
+            {
+              "url": "https://plato.stanford.edu/entries/maimonides/",
+              "title": "Stanford Encyclopedia of Philosophy · Maimonides",
+              "class": "scholarly-reference"
+            },
+            {
+              "url": "https://plato.stanford.edu/entries/medieval-political/",
+              "title": "Stanford Encyclopedia of Philosophy · Medieval Political Philosophy, §5",
+              "class": "scholarly-reference"
+            }
+          ],
+          "scope": [
+            "هذا إطار سيري مرجعي وليس توثيقاً لكل مراحل الرحلة أو الخلافات حول تفاصيل الميلاد.",
+            "This is a biographical frame, not documentation of every stage of his journey or disputed birth details.",
+            "Dit is een biografisch kader, geen documentatie van elke reisfase of betwiste geboortegegevens."
+          ]
+        },
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "ميشنيه توراه مؤلَّف فقهي من 14 كتاباً، بينما دليل الحائرين مؤلَّف فلسفي يناقش العلاقة بين العقل والمعرفة الدينية.",
+            "Mishneh Torah is a fourteen-book legal compendium, whereas the Guide of the Perplexed is a philosophical work examining the relationship between reason and religious knowledge.",
+            "Misjne Tora is een juridisch compendium in veertien boeken, terwijl de Gids der verdoolden een filosofisch werk is over de verhouding tussen rede en religieuze kennis."
+          ],
+          "sources": [
+            {
+              "url": "https://plato.stanford.edu/entries/maimonides/",
+              "title": "Stanford Encyclopedia of Philosophy · Maimonides",
+              "class": "scholarly-reference"
+            },
+            {
+              "url": "https://plato.stanford.edu/entries/medieval-political/",
+              "title": "Stanford Encyclopedia of Philosophy · Medieval Political Philosophy, §5",
+              "class": "scholarly-reference"
+            }
+          ],
+          "scope": [
+            "تمييز وظيفة النصين لا يثبت أن الفلسفة منفصلة تماماً عن الفقه عند المؤلف.",
+            "Distinguishing the works' functions does not establish that the author's philosophy and law are entirely separate.",
+            "Het onderscheid in functie bewijst niet dat filosofie en recht bij de auteur volledig gescheiden zijn."
+          ]
+        },
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يعرض كتاب الملوك والحروب، الفصل 11، تصوّر ابن ميمون للمشيح ضمن أحكامه الفقهية، ومنها استعادة مُلك داود وجمع المنفيين.",
+            "Chapter 11 of Kings and Wars presents Maimonides' legal account of the Messiah, including restoration of Davidic rule and gathering of the exiles.",
+            "Hoofdstuk 11 van Koningen en oorlogen bevat Maimonides' juridische uiteenzetting over de Messias, waaronder herstel van het Davidische koningschap en verzameling van de ballingen."
+          ],
+          "sources": [
+            {
+              "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.11.1/?ven=english%7CMishneh_Torah%2C_trans._by_Eliyahu_Touger._Jerusalem%2C_Moznaim_Pub._c1986-c2007&vhe=hebrew%7CTorat_Emet_363&vside=Maimonides%27_Mishneh_Torah%2C_edited_by_Philip_Birnbaum%2C_New_York%2C_1967&with=Translations",
+              "title": "Mishneh Torah · Kings and Wars 11:1",
+              "class": "primary-text"
+            },
+            {
+              "url": "https://plato.stanford.edu/entries/maimonides/",
+              "title": "Stanford Encyclopedia of Philosophy · Maimonides",
+              "class": "scholarly-reference"
+            }
+          ],
+          "scope": [
+            "هذا وصف لنص ديني تاريخي لا دليل على تحقق النبوءة أو هوية أي شخص معاصر، ولا يصح تعميمه على جميع التقاليد.",
+            "This describes a historical religious text; it is not evidence that a prophecy has occurred or that any contemporary person is the Messiah, or a universal account of all traditions.",
+            "Dit beschrijft een historische religieuze tekst: geen bewijs dat een profetie is uitgekomen of dat een hedendaagse persoon de Messias is, en geen universele opvatting van alle tradities."
+          ]
+        }
+      ]
+    },
+    "joseph-karo.html": {
+      "checked_on": "2026-12-29",
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يوسف كارو (1488–1575) من علماء اليهود الذين أعادوا بناء الحياة الدينية بعد طرد يهود إسبانيا عام 1492؛ استقر في صفد، وتبقى تفاصيل موطن ولادته غير محسومة في المراجع.",
+            "Joseph Karo (1488–1575) was among the Jewish scholars rebuilding religious life after the 1492 expulsion from Spain; he settled in Safed, while details of his birthplace remain uncertain in references.",
+            "Joseph Karo (1488–1575) behoorde tot de Joodse geleerden die het religieuze leven na de verdrijving uit Spanje in 1492 herbouwden; hij vestigde zich in Safed, terwijl zijn geboorteplaats in bronnen onzeker blijft."
+          ],
+          "sources": [
+            {
+              "url": "https://academic.oup.com/reference/62376/reference-article-abstract/554970944",
+              "title": "Oxford Bibliographies · The Shulhan Arukh and Sixteenth Century Jewish Law (introduction)",
+              "class": "scholarly-reference"
+            },
+            {
+              "url": "https://jewishvirtuallibrary.org/joseph-ben-ephraim-caro",
+              "title": "Jewish Virtual Library · Joseph ben Ephraim Caro",
+              "class": "institutional"
+            }
+          ],
+          "scope": [
+            "فصل سياق الهجرة الموثق عن تحديد بلد الميلاد بدقة.",
+            "Separate the documented migration setting from a precise birthplace assertion.",
+            "Scheid de gedocumenteerde migratiecontext van een precieze bewering over zijn geboorteplaats."
+          ]
+        },
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "بيت يوسف تعليق فقهي موسّع على أربعا توريم ليعقوب بن آشر؛ والشولحان عاروخ خلاصة عملية لأحكامه.",
+            "Beit Yosef is an extensive legal commentary on Jacob ben Asher's Arba'ah Turim; Shulchan Arukh is a practical digest of its rulings.",
+            "Beit Josef is een uitgebreid juridisch commentaar op Arba'a Turim van Jakob ben Asjer; Sjoelchan Aroech is een praktische samenvatting van de uitspraken."
+          ],
+          "sources": [
+            {
+              "url": "https://jewishvirtuallibrary.org/joseph-ben-ephraim-caro",
+              "title": "Jewish Virtual Library · Joseph ben Ephraim Caro",
+              "class": "institutional"
+            },
+            {
+              "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.303.1?lang=bi&with=About",
+              "title": "Sefaria · Shulchan Arukh, Orach Chayim (work description)",
+              "class": "institutional"
+            }
+          ],
+          "scope": [
+            "الخلاصة لا تستبدل دراسة الحجج والخلافات والمصادر التي يعرضها بيت يوسف.",
+            "The digest does not replace studying the arguments, disagreements and sources discussed in Beit Yosef.",
+            "De samenvatting vervangt de studie van argumenten, meningsverschillen en bronnen in Beit Josef niet."
+          ]
+        },
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "أضاف موسى إيسرلس حواشي إلى الشولحان عاروخ تعكس تقاليد أشكنازية، فأصبح الكتاب مرجعاً واسع الانتشار مع اختلاف التطبيق بين الجماعات.",
+            "Moses Isserles added glosses to Shulchan Arukh reflecting Ashkenazic traditions; the work became widely used with variation among communities.",
+            "Mozes Isserles voegde glossen toe aan Sjoelchan Aroech die Asjkenazische tradities weerspiegelen; het werk raakte breed in gebruik met verschillen tussen gemeenschappen."
+          ],
+          "sources": [
+            {
+              "url": "https://academic.oup.com/reference/62376/reference-article-abstract/554970944",
+              "title": "Oxford Bibliographies · The Shulhan Arukh and Sixteenth Century Jewish Law (introduction)",
+              "class": "scholarly-reference"
+            },
+            {
+              "url": "https://jewishvirtuallibrary.org/joseph-ben-ephraim-caro",
+              "title": "Jewish Virtual Library · Joseph ben Ephraim Caro",
+              "class": "institutional"
+            },
+            {
+              "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.303.1?lang=bi&with=About",
+              "title": "Sefaria · Shulchan Arukh, Orach Chayim (work description)",
+              "class": "institutional"
+            }
+          ],
+          "scope": [
+            "لا يدل اتساع قبوله على اتفاق كل الجماعات أو أن العرف المحلي فقد أهميته.",
+            "Wide acceptance does not imply universal agreement or that local custom ceased to matter.",
+            "Brede aanvaarding betekent geen universele overeenstemming of dat lokale gebruiken onbelangrijk werden."
+          ]
+        }
+      ]
+    },
+    "value-tolerance.html": {
+      "checked_on": "2026-12-29",
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "إعلان اليونسكو للتسامح لعام 1995 يربط احترام التنوع بحماية حقوق الإنسان.",
+            "UNESCO’s 1995 tolerance declaration connects respect for diversity with human rights.",
+            "De UNESCO-verklaring uit 1995 verbindt respect voor diversiteit met mensenrechten."
+          ],
+          "scope": [
+            "مبدأ معياري؛ لا يثبت أثراً سببياً.",
+            "Normative principle, not causal evidence.",
+            "Normatief beginsel, geen causaal bewijs."
+          ],
+          "sources": [
+            {
+              "url": "https://www.oas.org/DIL/1995%20Declaration%20of%20Principles%20on%20Tolerance%20UNESCO.pdf#page=2",
+              "title": "UNESCO — Declaration of Principles on Tolerance (1995), Article 1 (OAS copy)",
+              "class": "Normative primary document"
+            }
+          ]
+        },
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "وجد تحليل تجميعي شمل 515 دراسة أن التواصل بين المجموعات يرتبط عموماً بانخفاض التحيز.",
+            "A meta-analysis of 515 studies found intergroup contact generally associated with reduced prejudice.",
+            "Een meta-analyse van 515 studies vond dat contact tussen groepen doorgaans samenhing met minder vooroordelen."
+          ],
+          "scope": [
+            "لا ضمان لكل سياق ولا تبرير لفرض التواصل.",
+            "No guarantee for every setting or justification for compulsory contact.",
+            "Geen garantie voor elke context of rechtvaardiging voor gedwongen contact."
+          ],
+          "sources": [
+            {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/16737372/",
+              "title": "Pettigrew & Tropp (2006) — A meta-analytic test of intergroup contact theory",
+              "class": "Peer-reviewed meta-analysis"
+            }
+          ]
+        }
+      ]
+    },
+    "value-precision.html": {
+      "checked_on": "2026-12-29",
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يميّز دليل NIST بين طريقتين لتقييم مكونات عدم اليقين ويقدّم إرشادات للإبلاغ عنها.",
+            "NIST distinguishes two categories of uncertainty evaluation and provides reporting guidance.",
+            "NIST onderscheidt twee categorieën onzekerheidsevaluatie en geeft rapportagerichtlijnen."
+          ],
+          "scope": [
+            "نطاقه علم القياس؛ لا يحدد يقين الاستنتاجات الاجتماعية.",
+            "Applies to measurement science, not certainty of social conclusions.",
+            "Geldt voor metrologie, niet voor de zekerheid van sociale conclusies."
+          ],
+          "sources": [
+            {
+              "url": "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-2-classification-components-uncertainty",
+              "title": "NIST TN 1297 — Classification of components of uncertainty",
+              "class": "Technical guideline"
+            },
+            {
+              "url": "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-7-reporting-uncertainty",
+              "title": "NIST TN 1297 — Reporting uncertainty",
+              "class": "Technical guideline"
+            }
+          ]
+        }
+      ]
+    },
+    "value-care.html": {
+      "checked_on": "2026-12-29",
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تنص مبادئ الصليب الأحمر على الإنسانية وعدم التحيز وتوجيه المساعدة بحسب الحاجة.",
+            "ICRC principles emphasize humanity, impartiality and assistance according to need.",
+            "ICRC-beginselen benadrukken menselijkheid, onpartijdigheid en hulp naar behoefte."
+          ],
+          "scope": [
+            "مبادئ إنسانية تخص الحركة؛ ليست أداة فرز طبي.",
+            "Humanitarian movement principles, not a clinical triage tool.",
+            "Humanitaire beginselen, geen medisch triage-instrument."
+          ],
+          "sources": [
+            {
+              "url": "https://www.icrc.org/en/fundamental-principles",
+              "title": "ICRC — Fundamental Principles",
+              "class": "Institutional principles"
+            }
+          ]
+        }
+      ]
+    },
+    "human-systems-lab.html": {
+      "checked_on": "2026-12-29",
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تعرض منظمة التعاون الاقتصادي والتنمية أمثلة على استخدام التفكير النظمي في تحديات مترابطة للقطاع العام.",
+            "The OECD presents systems approaches to interrelated public-sector challenges.",
+            "De OESO beschrijft systeembenaderingen voor samenhangende uitdagingen in de publieke sector."
+          ],
+          "scope": [
+            "لا يثبت صحة نموذج لوكسدوت ذي الأنظمة التسعة.",
+            "Does not validate LuxDot’s nine-system model.",
+            "Valideert het negen-systemenmodel van LuxDot niet."
+          ],
+          "sources": [
+            {
+              "url": "https://doi.org/10.1787/9789264279865-en",
+              "title": "OECD — Systems Approaches to Public Sector Challenges (2017)",
+              "class": "Institutional research"
+            },
+            {
+              "url": "https://www.gov.uk/government/publications/systems-thinking-for-civil-servants/introduction",
+              "title": "UK Government — Systems thinking for civil servants: introduction",
+              "class": "Institutional methodology"
+            }
+          ]
+        },
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يربط نموذج IHI التحسين بتحديد الهدف والمقياس والتغيير ثم اختباره بدورات خطط–نفّذ–ادرس–تصرّف.",
+            "IHI’s model combines an aim, measures and changes with Plan–Do–Study–Act tests.",
+            "Het IHI-model koppelt doel, metingen en wijzigingen aan Plan–Do–Study–Act-tests."
+          ],
+          "scope": [
+            "اختبار تعليمي صغير؛ لا إثبات للنتائج قبل التنفيذ.",
+            "Small educational test; no outcome proven before implementation.",
+            "Kleine educatieve test; geen bewezen resultaat vóór uitvoering."
+          ],
+          "sources": [
+            {
+              "url": "https://www.ihi.org/library/model-for-improvement",
+              "title": "IHI — Model for Improvement",
+              "class": "Professional guide"
+            }
+          ]
+        },
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يعرض إطار CDC لتقييم البرامج خطوات تشمل تحديد السياق وتصميم التقييم وجمع أدلة موثوقة والعمل بالنتائج.",
+            "CDC’s framework includes assessing context, designing evaluation, gathering credible evidence and acting on findings.",
+            "Het CDC-kader omvat contextbepaling, evaluatieontwerp, geloofwaardig bewijs en handelen op bevindingen."
+          ],
+          "scope": [
+            "مقتبس تعليمياً من تقييم الصحة العامة؛ ليس نصيحة طبية أو تجربة سريرية.",
+            "Educational adaptation from public-health evaluation, not medical advice or a clinical trial.",
+            "Educatieve toepassing van volksgezondheidsevaluatie, geen medisch advies of klinische proef."
+          ],
+          "sources": [
+            {
+              "url": "https://www.cdc.gov/evaluation/php/evaluation-framework/index.html",
+              "title": "CDC — Program Evaluation Framework (2024)",
+              "class": "Institutional methodology"
+            }
+          ]
+        }
+      ]
+    },
+    "humanitarian-day-memory.html": {
+      "checked_on": "2026-12-29",
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "خصصت الجمعية العامة للأمم المتحدة 19 أغسطس يوماً عالمياً للعمل الإنساني.",
+            "The UN General Assembly designated 19 August as World Humanitarian Day.",
+            "De Algemene Vergadering van de VN heeft 19 augustus aangewezen als Wereld Humanitaire Dag."
+          ],
+          "scope": [
+            "يثبت المصدر تاريخ المناسبة وهدف التوعية لا تقييم جميع المنظمات.",
+            "The source establishes the observance and its purpose, not an assessment of all organizations.",
+            "De bron bevestigt de dag en het doel, niet een beoordeling van alle organisaties."
+          ],
+          "sources": [
+            {
+              "url": "https://www.un.org/en/observances/humanitarian-day",
+              "title": "United Nations — World Humanitarian Day",
+              "class": "institutional"
+            }
+          ]
+        }
+      ],
+      "review_cycle": 14
+    },
+    "red-heifer.html": {
+      "checked_on": "2026-12-29",
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يصف سفر العدد 19 استعمال رماد البقرة الحمراء في طقس الطهارة بعد ملامسة الموتى.",
+            "Numbers 19 describes the use of red-heifer ashes in ritual purification after contact with the dead.",
+            "Numeri 19 beschrijft het gebruik van as van de rode koe bij rituele reiniging na contact met doden."
+          ],
+          "scope": [
+            "يدعم النص الوصف الطقسي؛ لا يثبت موعداً مستقبلياً أو تأويلاً مسيحانياً بعينه.",
+            "The text supports the ritual description, not a future date or a particular messianic interpretation.",
+            "De tekst ondersteunt de rituele beschrijving, geen toekomstige datum of specifieke messiaanse uitleg."
+          ],
+          "sources": [
+            {
+              "url": "https://www.sefaria.org/Numbers.19?with=Shemot+Rabbah",
+              "title": "Sefaria — Numbers 19",
+              "class": "primary-text"
+            }
+          ]
+        }
+      ],
+      "review_cycle": 14
+    },
+    "brother-roger-memory.html": {
+      "checked_on": "2026-12-29",
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تصف جماعة تيزي تأسيس الأخ روجيه للجماعة عام 1940 وتركيزها على المصالحة المسيحية.",
+            "Taizé describes Brother Roger’s founding of the community in 1940 and its focus on Christian reconciliation.",
+            "Taizé beschrijft de stichting van de gemeenschap door broeder Roger in 1940 en haar gerichtheid op christelijke verzoening."
+          ],
+          "scope": [
+            "هذا وصف المؤسسة لتاريخها؛ لا يقيس أثر المصالحة بصورة مستقلة.",
+            "This is the community’s account of its history; it does not independently measure reconciliation outcomes.",
+            "Dit is de eigen geschiedenis van de gemeenschap; het meet verzoeningsresultaten niet onafhankelijk."
+          ],
+          "sources": [
+            {
+              "url": "https://www.taize.fr/en/brother-roger",
+              "title": "Taizé — Brother Roger",
+              "class": "institutional"
+            }
+          ]
+        }
+      ],
+      "review_cycle": 14
+    },
+    "edith-stein.html": {
+      "checked_on": "2026-12-29",
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "نُشرت دراسة إديث شتاين عن التعاطف عام 1917؛ وتتناول فهم تجربة شخص آخر بوصفها تجربته.",
+            "Edith Stein’s work on empathy was published in 1917 and examines understanding another person’s experience as their own.",
+            "Edith Steins werk over empathie verscheen in 1917 en onderzoekt begrip van de ervaring van een ander als diens eigen ervaring."
+          ],
+          "scope": [
+            "هذه قراءة فلسفية؛ ليست مقياساً تجريبياً لنفسية الأشخاص.",
+            "This is philosophical analysis, not a psychometric assessment of individuals.",
+            "Dit is filosofische analyse, geen psychometrische beoordeling van personen."
+          ],
+          "sources": [
+            {
+              "url": "https://plato.stanford.edu/entries/stein/",
+              "title": "Stanford Encyclopedia of Philosophy — Edith Stein",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ],
+      "review_cycle": 14
+    },
+    "charles-darwin.html": {
+      "checked_on": "2026-12-29",
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "توثق الجمعية اللينّية عرض مساهمتي داروين ووالاس حول الانتخاب الطبيعي عام 1858.",
+            "The Linnean Society documents the presentation of Darwin’s and Wallace’s contributions on natural selection in 1858.",
+            "De Linnean Society documenteert de presentatie van Darwins en Wallace’ bijdragen over natuurlijke selectie in 1858."
+          ],
+          "scope": [
+            "يدعم المصدر هذه المحطة التاريخية ولا يكفي لإثبات جميع الادعاءات البيولوجية المعاصرة.",
+            "The source supports this historical milestone, not every modern biological claim.",
+            "De bron ondersteunt deze historische mijlpaal, niet elke hedendaagse biologische bewering."
+          ],
+          "sources": [
+            {
+              "url": "https://www.linnean.org/news/2018/07/01/1st-july-2018-160th-anniversary-of-the-presentation-of-on-the-tendency-of-species-to-form-varieties",
+              "title": "Linnean Society — 160th anniversary of the presentation",
+              "class": "institutional"
+            }
+          ]
+        }
+      ],
+      "review_cycle": 14
+    },
+    "westerweel-memory.html": {
+      "checked_on": "2026-12-29",
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يوثق ياد فاشيم الاعتراف بيوهان وفيلهلمينا فيسترفيل ضمن الصالحين بين الأمم عام 1964.",
+            "Yad Vashem documents the recognition of Johan and Wilhelmina Westerweel as Righteous Among the Nations in 1964.",
+            "Yad Vashem documenteert de erkenning van Johan en Wilhelmina Westerweel als Rechtvaardigen onder de Volkeren in 1964."
+          ],
+          "scope": [
+            "يثبت المصدر الاعتراف الرسمي المحدد؛ لا يحسم تفاصيل السيرة كلها.",
+            "The source establishes this specific official recognition, not every biographical detail.",
+            "De bron bevestigt deze specifieke officiële erkenning, niet alle biografische details."
+          ],
+          "sources": [
+            {
+              "url": "https://wwv.yadvashem.org/yv/en/exhibitions/righteous-teachers/westerweel.asp",
+              "title": "Yad Vashem — Johan Westerweel",
+              "class": "institutional"
+            }
+          ]
+        }
+      ],
+      "review_cycle": 14
+    },
+    "ancient-megastructures-rockcut-axis.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "توثق اليونسكو مواقع منحوتة في الصخر في البتراء وأبو سمبل.",
+            "UNESCO documents rock-cut sites at Petra and Abu Simbel.",
+            "UNESCO documenteert uit rots gehouwen locaties in Petra en Abu Simbel."
+          ],
+          "scope": [
+            "التشابه في المادة أو التقنية لا يثبت أصلاً حضارياً واحداً.",
+            "Similar material or technique does not establish a single civilizational origin.",
+            "Gelijke materialen of technieken bewijzen geen gemeenschappelijke beschavingsoorsprong."
+          ],
+          "sources": [
+            {
+              "url": "https://whc.unesco.org/en/list/326",
+              "title": "UNESCO — Petra",
+              "class": "institutional"
+            },
+            {
+              "url": "https://whc.unesco.org/en/list/88/",
+              "title": "UNESCO — Nubian Monuments from Abu Simbel to Philae",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "biology-animals-galaxy.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يعرض سميثسونيان التكيفات الحيوانية من خلال الصلة بين صفات الحيوان وبيئته.",
+            "The Smithsonian teaches animal adaptations through the relationship between traits and environments.",
+            "Het Smithsonian bespreekt dierlijke aanpassingen via de relatie tussen kenmerken en omgeving."
+          ],
+          "scope": [
+            "هذا مدخل تعليمي؛ لكل نوع وتكيف بحثه الخاص.",
+            "This is an educational entry point; individual species and adaptations require their own evidence.",
+            "Dit is een educatieve ingang; elke soort en aanpassing vereist eigen bewijs."
+          ],
+          "sources": [
+            {
+              "url": "https://naturalhistory.si.edu/education/teaching-resources/life-science/explore-animal-adaptations",
+              "title": "Smithsonian — Explore Animal Adaptations",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "chomsky-language-mind.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تسجل صفحة تشومسكي في MIT النظرية اللسانية والنحو والدلالة وفلسفة اللغة ضمن اهتماماته.",
+            "MIT lists linguistic theory, syntax, semantics and philosophy of language among Chomsky's interests.",
+            "MIT vermeldt taaltheorie, syntaxis, semantiek en taalfilosofie als Chomsky's interesses."
+          ],
+          "scope": [
+            "التعريف بالمجالات لا يحسم الخلاف العلمي حول اكتساب اللغة.",
+            "The profile does not resolve debates about language acquisition.",
+            "Het profiel beslecht het debat over taalverwerving niet."
+          ],
+          "sources": [
+            {
+              "url": "https://linguistics.mit.edu/user/chomsky/",
+              "title": "MIT Linguistics — Noam Chomsky",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "egyptology.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "توفر مجموعة المتحف المتروبوليتان للفن المصري مواد أثرية يمكن فحصها حسب السجل المتحفي.",
+            "The Met's Egyptian art collection provides archaeological objects with museum records for examination.",
+            "De Egyptische kunstcollectie van het Met biedt archeologische objecten met museale documentatie."
+          ],
+          "scope": [
+            "وجود القطعة في المجموعة لا يحسم كل تفسير لتاريخها أو رمزيتها.",
+            "Collection membership does not establish every interpretation of an object's history or symbolism.",
+            "Opname in een collectie bewijst niet elke interpretatie van geschiedenis of symboliek."
+          ],
+          "sources": [
+            {
+              "url": "https://www.metmuseum.org/departments/egyptian-art",
+              "title": "The Met — Egyptian Art",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "language-genealogy.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يفهرس Glottolog اللغات والعائلات اللغوية استناداً إلى التصنيف اللساني المتخصص.",
+            "Glottolog catalogs languages and language families using linguistic classification.",
+            "Glottolog catalogiseert talen en taalfamilies op basis van taalkundige classificatie."
+          ],
+          "scope": [
+            "التصنيف اللغوي ليس شجرة نسب جينية للبشر ولا يثبت أصل لغة غير موثقة.",
+            "Linguistic classification is not a human genetic genealogy and does not prove an undocumented language origin.",
+            "Taalclassificatie is geen menselijke genetische genealogie en bewijst geen ongedocumenteerde taaloorsprong."
+          ],
+          "sources": [
+            {
+              "url": "https://www.eva.mpg.de/linguistics/past-research-resources/typological-surveys/glottolog/",
+              "title": "Max Planck Institute — Glottolog",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "language-structure.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يعرض كتاب أساسيات اللسانيات مستويات البنية مثل الأصوات والصرف والنحو والدلالة.",
+            "Essentials of Linguistics introduces structural levels such as sounds, morphology, syntax and semantics.",
+            "Essentials of Linguistics behandelt niveaus zoals klanken, morfologie, syntaxis en semantiek."
+          ],
+          "scope": [
+            "هذه مستويات تحليل لغوي؛ ليست قالباً واحداً لجميع اللغات.",
+            "These are levels of analysis, not a single template for all languages.",
+            "Dit zijn analyseniveaus, geen uniform sjabloon voor alle talen."
+          ],
+          "sources": [
+            {
+              "url": "https://open.umn.edu/opentextbooks/01/textbooks/essentials-of-linguistics",
+              "title": "Open Textbook Library — Essentials of Linguistics, 2nd edition",
+              "class": "scholarly-reference"
+            },
+            {
+              "url": "https://pressbooks.pub/essentialsoflinguistics2cl/part/chapter-6-syntax/",
+              "title": "Essentials of Linguistics — Syntax",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "phonetics-phonology.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "توفر الجمعية الدولية للصوتيات جدول IPA لتمثيل الأصوات، بينما يدرس علم الفونولوجيا تنظيمها في اللغة.",
+            "The IPA supplies a chart for representing speech sounds; phonology studies their organization in language.",
+            "De IPA biedt een tabel voor spraakklanken; fonologie bestudeert hun organisatie in taal."
+          ],
+          "scope": [
+            "رمز IPA يصف صوتاً ولا يعني أن له معنى ثابتاً في جميع اللغات.",
+            "An IPA symbol represents a sound, not a universal meaning.",
+            "Een IPA-symbool stelt een klank voor, geen universele betekenis."
+          ],
+          "sources": [
+            {
+              "url": "https://www.internationalphoneticassociation.org/content/chart",
+              "title": "International Phonetic Association — IPA Chart",
+              "class": "institutional"
+            },
+            {
+              "url": "https://pressbooks.pub/essentialsoflinguistics2cl/part/chapter-4-phonology/",
+              "title": "Essentials of Linguistics — Phonology",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "praxis-buen-vivir.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تصف دراسة نوعية في الأمازون الإكوادورية تفسيرات محلية متعددة لمفهوم سومَك كاوساي ترتبط بالمجتمع والطبيعة والتضامن.",
+            "A qualitative study in the Ecuadorian Amazon describes diverse local understandings of sumak kawsay involving community, nature and solidarity.",
+            "Een kwalitatieve studie in de Ecuadoraanse Amazone beschrijft uiteenlopende lokale interpretaties van sumak kawsay rond gemeenschap, natuur en solidariteit."
+          ],
+          "scope": [
+            "المصدر دراسة محلية؛ لا يعمم نموذجاً واحداً على الشعوب الأصلية كلها.",
+            "The study is local; it does not generalize one model to all Indigenous peoples.",
+            "De studie is lokaal; zij generaliseert geen model naar alle inheemse volken."
+          ],
+          "sources": [
+            {
+              "url": "https://journals.sagepub.com/doi/10.1177/0094582X211004913",
+              "title": "Coral-Guerrero et al. — What is Sumak Kawsay? (abstract)",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "praxis-dhikr.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يرد الذكر في القرآن 13:28 في سياق الإيمان وطمأنينة القلوب.",
+            "Quran 13:28 discusses remembrance of God in the context of faith and reassurance.",
+            "Koran 13:28 bespreekt Gods gedachtenis in de context van geloof en geruststelling."
+          ],
+          "scope": [
+            "الدلالة النصية والدينية لا تعادل إثبات أثر علاجي سريري.",
+            "Textual and religious meaning is not clinical evidence of therapeutic benefit.",
+            "Tekstuele en religieuze betekenis is geen klinisch bewijs van therapeutisch effect."
+          ],
+          "sources": [
+            {
+              "url": "https://quran.com/ar-rad/28",
+              "title": "Quran 13:28 — Quran.com",
+              "class": "primary-text"
+            }
+          ]
+        }
+      ]
+    },
+    "praxis-hygge.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يقدم VisitDenmark الهوغه بوصفه مفهوماً ثقافياً مرتبطاً بالراحة واللحظات الاجتماعية.",
+            "VisitDenmark presents hygge as a cultural concept of comfort and shared moments.",
+            "VisitDenmark presenteert hygge als cultuurbegrip rond geborgenheid en gedeelde momenten."
+          ],
+          "scope": [
+            "هذا وصف سياحي ثقافي لا دراسة لفعالية صحية أو سعادة قومية.",
+            "This is a cultural tourism description, not a health-effect or national-happiness study.",
+            "Dit is een culturele toeristische beschrijving, geen onderzoek naar gezondheidseffecten of nationaal geluk."
+          ],
+          "sources": [
+            {
+              "url": "https://www.visitdenmark.com/denmark/things-do/traditions-lifestyle/hygge",
+              "title": "VisitDenmark — What is hygge?",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "praxis-ikigai.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يناقش فصل أكاديمي الإيكيغاي بوصفه معنى مرتبطاً بهدف الحياة ويشير إلى نقص التوحيد في تعريفه وقياسه.",
+            "An academic chapter relates ikigai to purpose in life and notes limitations in standardized definitions and measurement.",
+            "Een academisch hoofdstuk verbindt ikigai met levensdoel en wijst op beperkingen in gestandaardiseerde definities en metingen."
+          ],
+          "scope": [
+            "الارتباطات الصحية لا تُعد دليلاً على السببية أو وصفة واحدة للسعادة.",
+            "Health associations do not prove causation or a single recipe for happiness.",
+            "Gezondheidsverbanden bewijzen geen causaliteit of één recept voor geluk."
+          ],
+          "sources": [
+            {
+              "url": "https://www.cambridge.org/core/books/abs/purpose-in-life-as-ancient-but-nascent/selfcompassion-and-ikigai/C3AA1B866BEBDC0F7AD558567DA5F22B",
+              "title": "Cambridge University Press — Self-Compassion and Ikigai (summary)",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "praxis-karma.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تتناول تقاليد هندية متعددة الكارما في إطار الفعل وعواقبه الأخلاقية والدينية.",
+            "Several Indian traditions discuss karma in terms of action and moral or religious consequences.",
+            "Verschillende Indiase tradities bespreken karma in verband met handeling en morele of religieuze gevolgen."
+          ],
+          "scope": [
+            "هذا وصف عقائدي؛ لا يثبت قانوناً فيزيائياً أو أن معاناة شخص نتيجة استحقاقه.",
+            "This describes doctrine, not a physical law or proof that a person's suffering is deserved.",
+            "Dit beschrijft leerstellingen, geen natuurwet of bewijs dat iemand zijn lijden verdient."
+          ],
+          "sources": [
+            {
+              "url": "https://www.infoplease.com/encyclopedia/religion/eastern/hinduism/karma",
+              "title": "Columbia Encyclopedia — Karma",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "praxis-kintsugi.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يوثق متحف سميثسونيان استخدام الورنيش ومسحوق الذهب في ترميم الخزف الياباني وإبراز أثر الإصلاح.",
+            "The Smithsonian documents lacquer and gold powder in Japanese ceramic repair that highlights the mend.",
+            "Het Smithsonian documenteert lak en goudpoeder bij Japans keramiekherstel dat de reparatie zichtbaar maakt."
+          ],
+          "scope": [
+            "المعنى النفسي المستلهم من الحرفة استعارة لا علاج مثبت.",
+            "Psychological meaning inspired by the craft is a metaphor, not a proven treatment.",
+            "Psychologische betekenis ontleend aan het ambacht is een metafoor, geen bewezen behandeling."
+          ],
+          "sources": [
+            {
+              "url": "https://asia.si.edu/explore-art-culture/art-stories/materials-techniques/gold/",
+              "title": "Smithsonian National Museum of Asian Art — Gold",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "praxis-lagom.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يصف Visit Sweden مفهوم لاغوم من خلال الاعتدال والتوازن وما يكفي.",
+            "Visit Sweden describes lagom in terms of moderation, balance and enough.",
+            "Visit Sweden beschrijft lagom als gematigdheid, evenwicht en genoeg."
+          ],
+          "scope": [
+            "الوصف الثقافي ليس قانوناً نفسياً أو معياراً ملزماً للجميع.",
+            "A cultural description is not a psychological law or universal obligation.",
+            "Een culturele beschrijving is geen psychologische wet of verplichting voor iedereen."
+          ],
+          "sources": [
+            {
+              "url": "https://visitsweden.com/about-sweden/swedish-lagom-lifestyle/?what_to_do=4227",
+              "title": "Visit Sweden — What is lagom?",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "praxis-law-of-attraction-the-secret.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "درست أبحاث نفسية الاعتقاد بالتجلي أو الجذب بوصفه اعتقاداً نفسياً يتعلق بالنجاح.",
+            "Psychological research examines manifestation as a belief related to success.",
+            "Psychologisch onderzoek bestudeert manifesteren als een overtuiging over succes."
+          ],
+          "scope": [
+            "دراسة الاعتقاد لا تثبت أن الأفكار تجذب الأحداث مادياً؛ لا تعتمد عليه لاتخاذ قرارات مالية أو صحية.",
+            "Studying belief does not establish that thoughts physically attract events; do not rely on it for financial or health decisions.",
+            "Onderzoek naar geloof bewijst niet dat gedachten gebeurtenissen aantrekken; baseer er geen financiële of gezondheidsbesluiten op."
+          ],
+          "sources": [
+            {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/37421301/",
+              "title": "Dixon et al. — The Psychology of Belief in Manifestation (abstract)",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "praxis-lectio-divina.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تعرض أبرشية لانسينغ القراءة الإلهية بوصفها قراءة مسيحية تأملية للكتاب المقدس.",
+            "The Diocese of Lansing describes lectio divina as contemplative Christian reading of scripture.",
+            "Het bisdom Lansing beschrijft lectio divina als contemplatieve christelijke Schriftlezing."
+          ],
+          "scope": [
+            "المصدر يصف ممارسة دينية لا يثبت نتيجة نفسية عامة.",
+            "The source describes religious practice, not a universal psychological outcome.",
+            "De bron beschrijft religieuze praktijk, geen algemene psychologische uitkomst."
+          ],
+          "sources": [
+            {
+              "url": "https://www.dioceseoflansing.org/general/lectio-divina-instructions",
+              "title": "Diocese of Lansing — Lectio Divina Instructions",
+              "class": "tradition-commentary"
+            }
+          ]
+        }
+      ]
+    },
+    "praxis-mandala-and-yantra.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "توثق المتاحف الماندالا واليانترَا كرسوم رمزية في سياقات دينية وتأملية محددة.",
+            "Museums document mandalas and yantras as symbolic diagrams in specific religious and contemplative contexts.",
+            "Musea documenteren mandala's en yantra's als symbolische diagrammen in specifieke religieuze en contemplatieve contexten."
+          ],
+          "scope": [
+            "لا يثبت الشكل الهندسي طاقة قابلة للقياس أو وحدة عقائد كل التقاليد.",
+            "Geometry does not establish measurable energy or doctrinal unity across traditions.",
+            "Geometrie bewijst geen meetbare energie of eenheid van alle tradities."
+          ],
+          "sources": [
+            {
+              "url": "https://rubinmuseum.org/highlights/mandala/",
+              "title": "Rubin Museum — Art of Mandala",
+              "class": "institutional"
+            },
+            {
+              "url": "https://dur.ac.uk/things-to-do/media/things-to-do/oriental-museum/visit/access/downloadable-gallery-guides-/Roberts-Gallery-of-the-Himalayas%2C-South-Asia-and-Southeast-Asia---Large-Print-Guide.pdf#page=62",
+              "title": "Durham University Oriental Museum — Yantra gallery guide",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "praxis-mantra-chant.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يعرّف متحف الفن الآسيوي المانترا بوصفها عبارة أو صوتاً مقدساً في سياق الممارسة الدينية.",
+            "The National Museum of Asian Art describes mantra as a sacred utterance in religious practice.",
+            "Het National Museum of Asian Art beschrijft mantra als een heilige uiting in religieuze praktijk."
+          ],
+          "scope": [
+            "لا يثبت تكرار صيغة أو تردد صوتي فعالية علاجية عامة.",
+            "Repeating a formula or frequency does not establish universal therapeutic efficacy.",
+            "Herhaling van een formule of frequentie bewijst geen algemene therapeutische werking."
+          ],
+          "sources": [
+            {
+              "url": "https://asia.si.edu/glossary/mantra/",
+              "title": "Smithsonian National Museum of Asian Art — Mantra",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "praxis-mindfulness.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "توضح NCCIH أن أبحاث التأمل واليقظة تختلف في الجودة والنتائج.",
+            "NCCIH explains that meditation and mindfulness research varies in quality and findings.",
+            "NCCIH legt uit dat onderzoek naar meditatie en mindfulness verschilt in kwaliteit en uitkomsten."
+          ],
+          "scope": [
+            "لا يصح تحويل نتائج محددة إلى ضمان علاجي أو بديل عن الرعاية المهنية.",
+            "Specific findings do not establish guaranteed treatment or replacement of professional care.",
+            "Specifieke bevindingen garanderen geen behandeling en vervangen geen professionele zorg."
+          ],
+          "sources": [
+            {
+              "url": "https://www.nccih.nih.gov/health/tips/8-things-to-know-about-meditation-and-mindfulness",
+              "title": "NCCIH — Eight Things to Know About Meditation and Mindfulness",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "praxis-mottainai.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تربط مادة حكومية يابانية حملة موتّاي ناي بتقليل الفاقد وإعادة الاستخدام والتدوير والاحترام.",
+            "A Japanese government publication connects mottainai with reducing waste, reuse, recycling and respect.",
+            "Een Japanse overheidspublicatie verbindt mottainai met afvalvermindering, hergebruik, recycling en respect."
+          ],
+          "scope": [
+            "تقييم أثرها البيئي يحتاج قياساً محلياً للمواد المستخدمة والمهدرة.",
+            "Environmental impact requires local measurement of material use and waste.",
+            "Milieu-impact vergt lokale meting van materiaalgebruik en afval."
+          ],
+          "sources": [
+            {
+              "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/201807/201807_12_en.html",
+              "title": "Government of Japan — MOTTAINAI",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "praxis-muraqabah-and-muhasabah.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "توثق دراسة أكاديمية المحاسبة في سياقات صوفية معاصرة بوصفها فحصاً للنية والقرارات والأفعال.",
+            "An academic study describes muhasaba in contemporary Sufi contexts as examining intentions, decisions and actions.",
+            "Een academische studie beschrijft muhasaba in hedendaagse soeficontexten als het onderzoeken van intenties, beslissingen en handelingen."
+          ],
+          "scope": [
+            "المصدر يدعم المحاسبة في السياق المدروس؛ تبقى تفاصيل المراقبة ومدارسها بحاجة إلى مصادر مستقلة.",
+            "The source supports muhasaba in the studied context; muraqabah and its schools need separate sources.",
+            "De bron ondersteunt muhasaba in de onderzochte context; muraqabah en haar scholen vergen aparte bronnen."
+          ],
+          "sources": [
+            {
+              "url": "https://www.db-thueringen.de/servlets/MCRFileNodeServlet/dbt_derivate_00063963/asbury_eDiss.pdf#page=384",
+              "title": "University Repository — Muhāsaba: Accounting for One’s Self (p. 384)",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "praxis-prana-and-chakras.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "توثق الدراسات الدينية مفاهيم البرانا والشاكرات في نصوص وتقاليد اليوغا والتانترا.",
+            "Religious studies document prana and chakras in yoga and tantric texts and traditions.",
+            "Religiewetenschappen documenteren prana en chakra's in yoga- en tantrateksten en -tradities."
+          ],
+          "scope": [
+            "المفاهيم التقليدية لا تثبت وجود أعضاء أو طاقة فيزيائية مثبتة طبياً.",
+            "Traditional concepts do not establish medically verified organs or physical energy.",
+            "Traditionele begrippen bewijzen geen medisch vastgestelde organen of fysieke energie."
+          ],
+          "sources": [
+            {
+              "url": "https://saet.ac.uk/Hinduism/Yoga",
+              "title": "St Andrews Encyclopaedia of Theology — Yoga",
+              "class": "scholarly-reference"
+            },
+            {
+              "url": "https://academic.oup.com/reference/62357/reference-article-abstract/554519556",
+              "title": "Oxford Bibliographies — Yoga (extract)",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "praxis-qigong.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تصف NCCIH التشي غونغ كممارسة تجمع تنظيم التنفس والحركة والانتباه.",
+            "NCCIH describes qigong as combining regulation of breathing, movement and attention.",
+            "NCCIH beschrijft qigong als een combinatie van ademhaling, beweging en aandacht."
+          ],
+          "scope": [
+            "النتائج الصحية تختلف باختلاف الحالة وجودة البحث؛ ليست إثباتاً لطاقة غير مقاسة.",
+            "Health findings vary by condition and study quality; they do not prove unmeasured energy.",
+            "Gezondheidsbevindingen verschillen per aandoening en studiekwaliteit; zij bewijzen geen ongemeten energie."
+          ],
+          "sources": [
+            {
+              "url": "https://www.nccih.nih.gov/health/qigong-what-you-need-to-know",
+              "title": "NCCIH — Qigong: What You Need to Know",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "praxis-reiki.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تشير NCCIH إلى أن فعالية الريكي الصحية لم تثبت بوضوح وأن حقل الطاقة المفترض لا تدعمه أدلة علمية.",
+            "NCCIH states that Reiki's health effectiveness has not been clearly demonstrated and the proposed energy field lacks scientific support.",
+            "NCCIH stelt dat de gezondheidswerking van reiki niet duidelijk is aangetoond en het veronderstelde energieveld geen wetenschappelijke steun heeft."
+          ],
+          "scope": [
+            "لا يُنصح باعتباره علاجاً بديلاً عن الرعاية الطبية.",
+            "It should not replace medical care.",
+            "Het mag medische zorg niet vervangen."
+          ],
+          "sources": [
+            {
+              "url": "https://www.nccih.nih.gov/health/reiki?TB_iframe=true&height=512.1",
+              "title": "NCCIH — Reiki",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "praxis-sabbath-shabbat.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يرد تخصيص اليوم السابع للراحة في سفر الخروج 20 ضمن الوصايا.",
+            "Exodus 20 sets apart the seventh day for rest within the commandments.",
+            "Exodus 20 zondert de zevende dag af voor rust binnen de geboden."
+          ],
+          "scope": [
+            "المصدر نص ديني؛ لا يحسم اختلافات تطبيق السبت عبر التقاليد والعصور.",
+            "The religious text does not settle differences in Sabbath practice across traditions and eras.",
+            "De religieuze tekst beslecht geen verschillen in sabbatspraktijk tussen tradities en tijdperken."
+          ],
+          "sources": [
+            {
+              "url": "https://www.sefaria.org/Exodus.20?no_applink=1",
+              "title": "Sefaria — Exodus 20",
+              "class": "primary-text"
+            }
+          ]
+        }
+      ]
+    },
+    "praxis-sacred-geometry.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يشرح المتروبوليتان توظيف الأنماط الهندسية القائمة على دوائر ومضلعات وتكرار في الفن الإسلامي.",
+            "The Met explains geometric patterns in Islamic art using circles, polygons and repetition.",
+            "Het Met beschrijft geometrische patronen in islamitische kunst met cirkels, veelhoeken en herhaling."
+          ],
+          "scope": [
+            "يُفصل الوصف الفني والرياضي عن التأويل الروحي والادعاء الفيزيائي.",
+            "Distinguish artistic and mathematical description from spiritual interpretation and physical claims.",
+            "Onderscheid artistieke en wiskundige beschrijving van spirituele uitleg en natuurkundige claims."
+          ],
+          "sources": [
+            {
+              "url": "https://www.metmuseum.org/essays/geometric-patterns-in-islamic-art",
+              "title": "The Met — Geometric Patterns in Islamic Art",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "praxis-stoic-practice.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تقدم موسوعة ستانفورد الرواقية بوصفها مدرسة فلسفية تهتم بالأخلاق والمنطق والطبيعة.",
+            "The Stanford Encyclopedia presents Stoicism as a philosophical school concerned with ethics, logic and nature.",
+            "De Stanford Encyclopedia presenteert stoïcisme als een filosofische school rond ethiek, logica en natuur."
+          ],
+          "scope": [
+            "المبدأ الفلسفي لا يمثل توصية علاجية أو ضماناً للرفاه.",
+            "A philosophical principle is not medical advice or a guarantee of well-being.",
+            "Een filosofisch beginsel is geen medisch advies of welzijnsgarantie."
+          ],
+          "sources": [
+            {
+              "url": "https://plato.stanford.edu/entries/stoicism/",
+              "title": "Stanford Encyclopedia of Philosophy — Stoicism",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "praxis-tai-chi.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تصف NCCIH التاي تشي بحركات لطيفة وتنفس منظم وتركيز، مع نتائج بحثية متفاوتة بحسب الحالة.",
+            "NCCIH describes tai chi as gentle movement, controlled breathing and focus, with evidence varying by condition.",
+            "NCCIH beschrijft tai chi als rustige beweging, beheerste ademhaling en aandacht, met bewijs dat per aandoening verschilt."
+          ],
+          "scope": [
+            "لا تُعمم أدلة التوازن على كل مرض أو كل شخص.",
+            "Balance findings cannot be generalized to every condition or person.",
+            "Balansbevindingen zijn niet generaliseerbaar naar elke aandoening of persoon."
+          ],
+          "sources": [
+            {
+              "url": "https://www.nccih.nih.gov/health/tai-chi-what-you-need-to-know",
+              "title": "NCCIH — Tai Chi: What You Need to Know",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "praxis-ubuntu.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يناقش فصل أكاديمي الأوبونتو ضمن تصورات الكرامة والإنسانية والعلاقات الاجتماعية في تقاليد إفريقية.",
+            "An academic chapter discusses ubuntu in terms of dignity, personhood and social relationships in African traditions.",
+            "Een academisch hoofdstuk bespreekt ubuntu als waardigheid, mens-zijn en sociale relaties in Afrikaanse tradities."
+          ],
+          "scope": [
+            "لا يختزل هذا الوصف الفلسفات الإفريقية المتنوعة في تعريف واحد.",
+            "This description does not reduce diverse African philosophies to one definition.",
+            "Deze beschrijving reduceert uiteenlopende Afrikaanse filosofieën niet tot één definitie."
+          ],
+          "sources": [
+            {
+              "url": "https://www.cambridge.org/core/books/abs/cambridge-handbook-of-human-dignity/dignity-in-the-ubuntu-tradition/7E469F03A42867A2576D60A6C60DE10C",
+              "title": "Cambridge University Press — Dignity in the Ubuntu Tradition (summary)",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "praxis-vastu-shastra.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يعرض مرجع تعليمي هندي نصوصاً معمارية تقليدية تناقش التخطيط وتصميم المباني من منظور تاريخي.",
+            "An Indian educational reference discusses traditional architectural texts on planning and building design historically.",
+            "Een Indiase onderwijsbron bespreekt traditionele architectuurteksten over planning en gebouwontwerp vanuit historisch perspectief."
+          ],
+          "scope": [
+            "القواعد التقليدية لا تثبت تأثير اتجاه البناء في الصحة أو الحظ؛ معايير السلامة الهندسية مستقلة.",
+            "Traditional rules do not establish effects of orientation on health or luck; engineering safety standards are independent.",
+            "Traditionele regels bewijzen geen effect van oriëntatie op gezondheid of geluk; technische veiligheidsnormen staan los."
+          ],
+          "sources": [
+            {
+              "url": "https://www.cbseacademic.nic.in/web_material/doc/ktpi/6_KTPI_Architecture%281%29Early%26Classical_old.pdf#page=1",
+              "title": "CBSE — Architecture: A Survey",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "praxis-wabi-sabi.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تناقش موسوعة ستانفورد جمالية اليابان ومن ضمنها سابي المرتبط بالقدم والأثر الجمالي للزمن.",
+            "The Stanford Encyclopedia discusses Japanese aesthetics including sabi and the beauty associated with age and patina.",
+            "De Stanford Encyclopedia bespreekt Japanse esthetiek, waaronder sabi en schoonheid van ouderdom en patina."
+          ],
+          "scope": [
+            "هذه مفاهيم جمالية تاريخية وليست مقياساً موحداً للصحة النفسية.",
+            "These are historical aesthetic concepts, not standardized mental health measures.",
+            "Dit zijn historische esthetische begrippen, geen gestandaardiseerde maten voor mentale gezondheid."
+          ],
+          "sources": [
+            {
+              "url": "https://plato.stanford.edu/Entries/japanese-aesthetics/",
+              "title": "Stanford Encyclopedia of Philosophy — Japanese Aesthetics",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "praxis-yoga.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "توضح NCCIH تنوع ممارسات اليوغا ووجود دراسات ذات نتائج متفاوتة حول جوانب من الصحة.",
+            "NCCIH describes varied yoga practices and studies with differing findings on aspects of health.",
+            "NCCIH beschrijft uiteenlopende yogapraktijken en studies met verschillende gezondheidsbevindingen."
+          ],
+          "scope": [
+            "النتائج تعتمد على نوع الممارسة والسكان والحالة؛ ليست بديلاً عن العلاج المهني.",
+            "Findings depend on practice, population and condition; yoga does not replace professional treatment.",
+            "Bevindingen hangen af van praktijk, populatie en aandoening; yoga vervangt geen professionele behandeling."
+          ],
+          "sources": [
+            {
+              "url": "https://www.nccih.nih.gov/health/yoga-effectiveness-and-safety/",
+              "title": "NCCIH — Yoga: Effectiveness and Safety",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "prewriting-history.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يوثق سميثسونيان استخدام الأحافير والأدوات والآثار المادية لفهم حياة البشر قبل التدوين.",
+            "The Smithsonian documents fossils, tools and material traces as evidence of prehistoric human life.",
+            "Het Smithsonian documenteert fossielen, gereedschappen en materiële sporen als bewijs van prehistorisch mensenleven."
+          ],
+          "scope": [
+            "تعتمد دقة الاستنتاجات على التأريخ والسياق الأثري؛ الرموز ليست بالضرورة كتابة.",
+            "Accuracy depends on dating and archaeological context; marks are not necessarily writing.",
+            "Nauwkeurigheid hangt af van datering en archeologische context; tekens zijn niet noodzakelijk schrift."
+          ],
+          "sources": [
+            {
+              "url": "https://humanorigins.si.edu/evidence",
+              "title": "Smithsonian — Human Evolution Evidence",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "psychoactive-evidence-lab.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "توضح منظمة الصحة العالمية أن المواد ذات التأثير النفساني تؤثر على عمليات مثل الإدراك والمزاج والوعي.",
+            "WHO explains that psychoactive substances affect processes such as perception, mood and consciousness.",
+            "De WHO legt uit dat psychoactieve stoffen processen zoals waarneming, stemming en bewustzijn beïnvloeden."
+          ],
+          "scope": [
+            "تختلف المخاطر والاستخدامات الطبية بحسب المادة والسياق؛ لا يقدم الملف توصيات استخدام أو جرعات.",
+            "Risks and medical uses differ by substance and context; this dossier gives no use or dosage advice.",
+            "Risico's en medische toepassingen verschillen per stof en context; dit dossier geeft geen gebruiks- of doseringsadvies."
+          ],
+          "sources": [
+            {
+              "url": "https://www.who.int/health-topics/drugs-psychoactive",
+              "title": "WHO — Psychoactive Drugs",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "sabbatai-nathan-test.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "توثق موسوعة YIVO دور ناتان الغزي في انتشار الحركة السبتائية في القرن السابع عشر.",
+            "The YIVO Encyclopedia documents Nathan of Gaza's role in the spread of seventeenth-century Sabbatianism.",
+            "De YIVO Encyclopedie documenteert de rol van Nathan van Gaza bij de verspreiding van het zeventiende-eeuwse sabbatianisme."
+          ],
+          "scope": [
+            "توثيق حركة تاريخية لا يثبت صحة تنبؤاتها أو تماثلها مع شخصيات معاصرة.",
+            "Documenting a historical movement does not validate its predictions or identify modern parallels.",
+            "Documentatie van een historische beweging valideert haar voorspellingen of hedendaagse parallellen niet."
+          ],
+          "sources": [
+            {
+              "url": "https://encyclopedia.yivo.org/article.aspx/sabbatianism",
+              "title": "YIVO Encyclopedia — Sabbatianism",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "templars-master.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 15,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تصف وثائق ميدل تمبل فرسان الهيكل كجماعة دينية عسكرية نشأت في سياق الحج إلى القدس في القرن الثاني عشر.",
+            "Middle Temple's archive describes the Knights Templar as a religious military order that originated in the twelfth-century Jerusalem pilgrimage context.",
+            "Het archief van Middle Temple beschrijft de Tempeliers als een religieuze militaire orde uit de twaalfde-eeuwse bedevaartscontext van Jeruzalem."
+          ],
+          "scope": [
+            "هذا سياق تاريخي مؤسسي؛ لا يثبت صلة بجماعات سرية معاصرة أو أسرار غير موثقة.",
+            "This is institutional historical context, not evidence of links to modern secret groups or undocumented secrets.",
+            "Dit is institutionele historische context, geen bewijs voor verbanden met hedendaagse geheime groepen of onbewezen geheimen."
+          ],
+          "sources": [
+            {
+              "url": "https://www.middletemple.org.uk/archive/history/knights-templar",
+              "title": "Middle Temple Archive — The Knights Templar",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "quantum-entanglement.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 16,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "توثّق مواد جائزة نوبل تجارب انتهاك متباينات بيل باستخدام فوتونات متشابكة.",
+            "The Nobel material documents Bell inequality violations using entangled photons.",
+            "Het Nobel-materiaal documenteert schendingen van Bell-ongelijkheden met verstrengelde fotonen."
+          ],
+          "scope": [
+            "الارتباطات الكمية لا تتيح نقل معلومات أسرع من الضوء ولا تثبت التخاطر أو الرسائل الشخصية.",
+            "Quantum correlations do not allow faster-than-light information transfer or establish telepathy or personal messages.",
+            "Kwantumcorrelaties laten geen informatieoverdracht sneller dan licht toe en bewijzen geen telepathie of persoonlijke boodschappen."
+          ],
+          "sources": [
+            {
+              "url": "https://www.nobelprize.org/uploads/2022/10/popular-physicsprize2022-2.pdf#page=6",
+              "title": "Royal Swedish Academy — Physics Nobel 2022: Bell inequalities",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "genetics-memory-hypothesis.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 16,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تصف مراجعة علمية أدلة غير مباشرة على آثار عابرة للأجيال في البشر.",
+            "A scientific review describes indirect evidence of intergenerational effects in humans.",
+            "Een wetenschappelijk overzicht beschrijft indirect bewijs voor effecten over generaties bij mensen."
+          ],
+          "scope": [
+            "تؤكد مراجعة أخرى صعوبة فصل التعرض المباشر والوراثة الجينية عن الوراثة اللاجينية العابرة للأجيال. لا يثبت ذلك انتقال ذكريات أحداث بعينها.",
+            "Another review stresses difficulty distinguishing direct exposure and genetic inheritance from transgenerational epigenetics. This does not establish inheritance of event-specific memories.",
+            "Een ander overzicht benadrukt hoe moeilijk directe blootstelling en genetische overerving te onderscheiden zijn van transgenerationele epigenetica. Dit bewijst geen overerving van specifieke herinneringen."
+          ],
+          "sources": [
+            {
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6172332/",
+              "title": "Epigenetic Inheritance: Concepts, Mechanisms and Perspectives",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "luxdot-hypothesis-philadelphia.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 16,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يحتفظ الأرشيف البحري الأمريكي بسجلات السفينة المذكورة في الرواية، وقد راجعها.",
+            "The US naval archive holds and has reviewed records for the ship named in the story.",
+            "Het Amerikaanse marinearchief bewaart en onderzocht documenten van het genoemde schip."
+          ],
+          "scope": [
+            "تذكر مراجعة الأرشيف عدم العثور على سجل يؤكد الحدث المزعوم أو محاولة تحقيقه؛ توجد معارضة وثائقية للرواية، وليس مجرد غياب في فهرس المشروع.",
+            "The archive reports finding no document confirming the alleged event or an attempt to achieve it. This is documentary opposition to the story, not merely a missing LuxDot reference.",
+            "Het archief meldt geen document te hebben gevonden dat de beweerde gebeurtenis of een poging daartoe bevestigt. Dit is documentair tegenbewijs, niet alleen een ontbrekende LuxDot-bron."
+          ],
+          "sources": [
+            {
+              "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/p/philadelphia-experiment.html",
+              "title": "Naval History and Heritage Command — Philadelphia Experiment",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "science-unknown-frontier.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 16,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "لدى ناسا برنامج لدراسة الظواهر الشاذة غير المحددة وتحسين البيانات اللازمة.",
+            "NASA has a programme for studying unidentified anomalous phenomena and improving relevant data.",
+            "NASA heeft een programma voor onderzoek naar ongeïdentificeerde afwijkende verschijnselen en betere gegevens."
+          ],
+          "scope": [
+            "عدم تحديد المنشأ لا يثبت منشأ خارج الأرض؛ تشير ناسا إلى عدم وجود دليل علمي حاسم على ذلك.",
+            "An unidentified origin does not establish extraterrestrial origin; NASA reports no conclusive evidence for it.",
+            "Een ongeïdentificeerde oorsprong bewijst geen buitenaardse oorsprong; NASA meldt geen overtuigend bewijs daarvoor."
+          ],
+          "sources": [
+            {
+              "url": "https://science.nasa.gov/uap/faqs/",
+              "title": "NASA — UAP FAQs",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "gematria-method-lab.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 16,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يوثق المرجع التاريخي أكثر من طريقة لإسناد القيم العددية للكلمات.",
+            "The historical reference documents multiple ways to assign numerical values to words.",
+            "Het historische naslagwerk beschrijft meerdere manieren om woorden numerieke waarden te geven."
+          ],
+          "scope": [
+            "تغيير طريقة الحساب أو التهجئة بعد رؤية النتيجة يزيد فرص التطابق العرضي؛ التطابق ليس دليلاً على هوية أو نبوءة.",
+            "Changing method or spelling after seeing results increases opportunities for chance matches; a match does not establish an identity or prophecy.",
+            "De methode of spelling achteraf wijzigen vergroot toevallige overeenkomsten; een overeenkomst bewijst geen identiteit of profetie."
+          ],
+          "sources": [
+            {
+              "url": "https://www.jewishencyclopedia.com/articles/6571-gematria",
+              "title": "Jewish Encyclopedia — Gematria",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "maimonides-messiah-test.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 16,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يورد مشناه توراه، أحكام الملوك 11، معايير دينية وأفعالاً عامة في التصور اليهودي الذي يعرضه المؤلف.",
+            "Mishneh Torah, Kings and Wars 11, sets out religious criteria and public actions in the author’s Jewish framework.",
+            "Mishneh Torah, Koningen en Oorlogen 11, geeft religieuze criteria en openbare handelingen binnen het joodse kader van de auteur."
+          ],
+          "scope": [
+            "هذا نص معياري ديني لا أداة علمية لتعيين هوية شخص؛ كما يحذر الفصل التالي من حساب موعد النهاية.",
+            "This is a normative religious text, not a scientific instrument for identifying a person; the following chapter also cautions against calculating the end.",
+            "Dit is een normatieve religieuze tekst, geen wetenschappelijk middel om een persoon te identificeren; het volgende hoofdstuk waarschuwt ook voor het berekenen van het einde."
+          ],
+          "sources": [
+            {
+              "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.11",
+              "title": "Mishneh Torah, Kings and Wars 11",
+              "class": "primary-text"
+            }
+          ]
+        }
+      ]
+    },
+    "talmud-messiah.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 16,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يسجل سنهدرين 97ب نقاشات عن الأزمنة المسيحانية، ومنها قول يحذر من حساب نهاية الأيام.",
+            "Sanhedrin 97b records debates about messianic times, including a warning against calculating the end of days.",
+            "Sanhedrin 97b bevat debatten over messiaanse tijden, waaronder een waarschuwing tegen het berekenen van het einde."
+          ],
+          "scope": [
+            "تعدد الأقوال والتأويلات لا يعطي تاريخاً تحقق تجريبياً ولا يثبت أن حدثاً معاصراً يطابقه.",
+            "Multiple views and interpretations do not yield an empirically verified date or establish a match to a contemporary event.",
+            "Meerdere opvattingen en interpretaties leveren geen empirisch bevestigde datum of overeenkomst met een hedendaagse gebeurtenis."
+          ],
+          "sources": [
+            {
+              "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.12.2?with=Sanhedrin",
+              "title": "Mishneh Torah 12:2 and Sanhedrin 97b",
+              "class": "primary-text"
+            }
+          ]
+        }
+      ]
+    },
+    "mahdi-matrix.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 16,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يميز مرجع إيرانكا بين تطور مفهوم المهدي في التقليد السني والإمامي الاثني عشري.",
+            "Iranica distinguishes the development of Mahdi concepts in Sunni and Twelver Shiite traditions.",
+            "Iranica onderscheidt de ontwikkeling van Mahdi-opvattingen in soennitische en twaalver-sjiitische tradities."
+          ],
+          "scope": [
+            "اختلاف التاريخ والعقائد لا يبرر جمعها في معيار تعيين موحد، ولا يشكل دليلاً على هوية معاصرة.",
+            "Different histories and doctrines cannot justify a unified identification test or establish a contemporary identity.",
+            "Verschillende geschiedenissen en doctrines rechtvaardigen geen uniforme identificatietoets en bewijzen geen hedendaagse identiteit."
+          ],
+          "sources": [
+            {
+              "url": "https://www.iranicaonline.org/articles/islam-in-iran-vi-the-concept-of-mahdi-in-sunni-islam/",
+              "title": "Encyclopaedia Iranica — Mahdi in Sunni Islam",
+              "class": "scholarly-reference"
+            },
+            {
+              "url": "https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/",
+              "title": "Encyclopaedia Iranica — Mahdi in Twelver Shiism",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "abulafia-comparative-lab.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 16,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يصف مركز هارفارد لدراسة الأديان منهجه في القبّالة النبوية القائم على تركيبات الحروف وموروث ابن ميمون.",
+            "Harvard’s Center for the Study of World Religions describes Abulafia’s prophetic Kabbalah, letter combinations and Maimonidean influence.",
+            "Harvards centrum voor religiestudies beschrijft Abulafia’s profetische kabbala, lettercombinaties en invloed van Maimonides."
+          ],
+          "scope": [
+            "هذا وصف تاريخي لتقنية صوفية ومعتقداتها؛ لا يتحول إلى اختبار تجريبي للنبوة أو هوية الشخص.",
+            "This is a historical description of a mystical practice and its beliefs, not an empirical test for prophecy or identity.",
+            "Dit is een historische beschrijving van mystieke praktijken en overtuigingen, geen empirische toets voor profetie of identiteit."
+          ],
+          "sources": [
+            {
+              "url": "https://cswr.hds.harvard.edu/news/2026/07/02/abraham-abulafias-mystical-technique",
+              "title": "Harvard CSWR — Abraham Abulafia’s Mystical Technique",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "ibn-arabi-abulafia-comparison.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 16,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تصف المراجع عالمين من تقاليد صوفية وفكرية مختلفة، وتوضح مكانة الرموز أو اللغة في فكرهما.",
+            "The references describe two thinkers in different mystical and intellectual traditions and the role of symbols or language in their thought.",
+            "De bronnen beschrijven twee denkers uit verschillende mystieke en intellectuele tradities en de rol van symbolen of taal in hun denken."
+          ],
+          "scope": [
+            "التوازي المفاهيمي لا يثبت انتقالاً مباشراً؛ يلزم دليل تاريخي على اتصال أو اقتباس.",
+            "Conceptual parallels do not prove direct transmission; historical evidence of contact or borrowing is required.",
+            "Conceptuele parallellen bewijzen geen directe overdracht; historisch bewijs van contact of ontlening is vereist."
+          ],
+          "sources": [
+            {
+              "url": "https://plato.stanford.edu/entries/ibn-arabi/",
+              "title": "Stanford Encyclopedia of Philosophy — Ibn Arabi",
+              "class": "scholarly-reference"
+            },
+            {
+              "url": "https://cswr.hds.harvard.edu/news/2026/07/02/abraham-abulafias-mystical-technique",
+              "title": "Harvard CSWR — Abraham Abulafia’s Mystical Technique",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "jafr-ilm-huruf.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 16,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "توثق إيرانكا الجفر بوصفه تقليداً عرافياً ذا أدبيات تاريخية منذ العصور الإسلامية المبكرة.",
+            "Iranica documents jafr as a divinatory tradition with historical literature from early Islamic periods.",
+            "Iranica documenteert jafr als een waarzeggerijtraditie met historische literatuur uit vroege islamitische perioden."
+          ],
+          "scope": [
+            "توثيق وجود الأدبيات لا يثبت تحقق تنبؤاتها؛ التأويل بعد الأحداث لا يقوم مقام الاختبار المسبق.",
+            "Documenting a literature does not establish its predictions; retrospective interpretation is not prospective testing.",
+            "Documentatie van literatuur bewijst geen voorspellingen; interpretatie achteraf vervangt geen vooraf geplande toets."
+          ],
+          "sources": [
+            {
+              "url": "https://www.iranicaonline.org/articles/jafr/",
+              "title": "Encyclopaedia Iranica — Jafr",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "abraham-maimonides-sufi-bridge.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 16,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يصف ملخص روتليدج إبراهيم بن ميمون وممارسات التقوى اليهودية التي استلهمت التصوف الإسلامي.",
+            "Routledge’s article summary describes Abraham Maimonides and Jewish pietistic practices inspired by Islamic mysticism.",
+            "De samenvatting van Routledge beschrijft Abraham Maimonides en joodse piëtistische praktijken geïnspireerd door islamitische mystiek."
+          ],
+          "scope": [
+            "هذه حالة تأثر تاريخي محددة وليست برهاناً على تطابق كل التقاليد أو وحدة جميع العقائد.",
+            "This is a specific historical influence, not proof that all traditions or doctrines are identical.",
+            "Dit is een specifieke historische invloed, geen bewijs dat alle tradities of doctrines identiek zijn."
+          ],
+          "sources": [
+            {
+              "url": "https://www.rep.routledge.com/articles/biographical/maimonides-abraham-ben-moses-1186-1237/",
+              "title": "Routledge Encyclopedia — Abraham Maimonides (article summary)",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "tongerlo-fourteen-churches.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 16,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يصف الدير أرشيفاً تاريخياً يمتد من تأسيسه في القرن الثاني عشر إلى إيقافه المؤقت في القرن الثامن عشر.",
+            "The abbey describes a historical archive from its twelfth-century foundation to its temporary eighteenth-century suppression.",
+            "De abdij beschrijft een historisch archief vanaf haar twaalfde-eeuwse stichting tot de tijdelijke opheffing in de achttiende eeuw."
+          ],
+          "scope": [
+            "وجود الأرشيف ووجود كنيسة مسجلة في شام لا يثبتان القائمة أو العدد 14 أو نوع التبعية.",
+            "An archive and a registered church in Chaam do not establish the proposed list, the count of fourteen or the kind of affiliation.",
+            "Een archief en een geregistreerde kerk in Chaam bewijzen de voorgestelde lijst, het aantal veertien of het soort band niet."
+          ],
+          "sources": [
+            {
+              "url": "https://www.tongerlo.org/~/tongerlo/erfgoedhuis/",
+              "title": "Tongerlo Abbey — historical archive",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "verwithagen-erasmus.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 16,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يفهرس مركز تاريخ العائلة الهولندي ملفات وبحوث الأنساب حسب الأسماء.",
+            "The Dutch Centre for Family History catalogues genealogical files and studies by surname.",
+            "Het Centrum voor familiegeschiedenis catalogiseert genealogische dossiers en onderzoeken op familienaam."
+          ],
+          "scope": [
+            "يشير المركز إلى إمكان وجود عائلات متعددة غير مثبتة الصلة في الملف نفسه، وإلى ضرورة مراجعة الدقة.",
+            "The centre notes that multiple families may share a file and that accuracy needs checking.",
+            "Het centrum merkt op dat meerdere families in één dossier kunnen staan en dat juistheid moet worden gecontroleerd."
+          ],
+          "sources": [
+            {
+              "url": "https://cbg.nl/bronnen/familiedossier/",
+              "title": "CBG — Family dossiers",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "research/savior/bahai.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 17,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يصف الموقع الرسمي البهائي ظهور رسل الوحي في عصور متعاقبة، ويضع الباب وبهاء الله ضمن هذا التسلسل الديني.",
+            "The official Bahá’í site describes divine messengers appearing across ages and includes the Báb and Bahá’u’lláh in that religious account.",
+            "De officiële bahá’í-site beschrijft goddelijke boodschappers door de eeuwen heen en plaatst de Báb en Bahá’u’lláh in die religieuze opvatting."
+          ],
+          "scope": [
+            "هذا عرض ذاتي لعقيدة دينية، وليس إثباتاً مستقلاً لصدق الوحي أو أن جميع الأديان تشير إلى هوية واحدة.",
+            "This is a tradition’s account of its own doctrine, not independent proof of revelation or that all religions refer to one identity.",
+            "Dit is de eigen geloofsopvatting, geen onafhankelijk bewijs voor openbaring of één identiteit achter alle religies."
+          ],
+          "sources": [
+            {
+              "url": "https://www.bahai.org/beliefs/god-his-creation/revelation",
+              "title": "Bahá’í International Community — Revelation",
+              "class": "tradition-commentary"
+            }
+          ]
+        }
+      ]
+    },
+    "research/savior/buddhism.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 17,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يصف القسم الثامن من الخطاب الطويل 26 في ترجمة سوتا سنترال ظهور بوذا مستقبلي اسمه ميتّيا، وهو مايتريا بالسنسكريتية.",
+            "Section 8 of Dīgha Nikāya 26 in SuttaCentral’s translation describes a future Buddha named Metteyya (Sanskrit Maitreya).",
+            "Sectie 8 van Dīgha Nikāya 26 in de SuttaCentral-vertaling beschrijft een toekomstige Boeddha met de naam Metteyya (Sanskriet Maitreya)."
+          ],
+          "scope": [
+            "النص شاهد على تقليد ديني، لا تاريخ متحقق تجريبياً ولا معيار لتعيين شخص معاصر. مفهوم بوذا ليس مرادفاً لكل تصور للمخلص.",
+            "The text attests a religious tradition, not an empirically verified date or a test for identifying someone today. A Buddha is not synonymous with every savior concept.",
+            "De tekst getuigt van een religieuze traditie, niet van een empirisch bevestigde datum of identificatietoets. Een Boeddha is niet hetzelfde als elk verlossersbegrip."
+          ],
+          "sources": [
+            {
+              "url": "https://suttacentral.net/dn26/en/sujato",
+              "title": "Dīgha Nikāya 26, section 8 — Bhikkhu Sujato translation",
+              "class": "primary-text"
+            }
+          ]
+        }
+      ]
+    },
+    "research/savior/confucian-daoist.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 17,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يدرس بحث أكاديمي مفهوم داتونغ في النص الكونفوشيوسي لي يون بوصفه مثالاً لنظام اجتماعي قائم على الكفاءة والفضيلة والتضامن.",
+            "An academic article examines datong in the Confucian Li Yun text as an ideal social order grounded in virtue, merit and solidarity.",
+            "Een academisch artikel bespreekt datong in de confucianistische Li Yun als ideaal van een samenleving gebaseerd op deugd, verdienste en solidariteit."
+          ],
+          "scope": [
+            "هذا المثال الكونفوشيوسي ليس بذاته نبوءة عن شخص بعينه، ولا يجوز تعميمه على جميع التيارات الطاوية.",
+            "This Confucian ideal is not itself a prophecy about a specific person and cannot be generalized to all Daoist movements.",
+            "Dit confucianistische ideaal is op zichzelf geen profetie over een bepaald persoon en geldt niet automatisch voor alle taoïstische stromingen."
+          ],
+          "sources": [
+            {
+              "url": "https://ctext.org/liji/li-yun",
+              "title": "Chinese Text Project — Liji, Li Yun",
+              "class": "primary-text"
+            },
+            {
+              "url": "https://jcpc.skku.edu/_common/do.php?a=full&aidx=41779&b=22&bidx=3789",
+              "title": "Journal of Confucian Philosophy and Culture — Great Unity",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "research/savior/caodai.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 17,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يشرح المجلس الديني للكاو داي اسم هذا التقليد على أنه الطريق العظيم للعفو الكوني الثالث؛ ويؤرخ تقرير مؤسسي مستقل نشأته إلى 1926 في فيتنام.",
+            "The Cao Dai religious council explains its name as the great way of the Third Universal Amnesty; an independent institutional report dates its founding to 1926 in Vietnam.",
+            "De religieuze raad verklaart de naam als de grote weg van de Derde Universele Amnestie; een onafhankelijk institutioneel rapport dateert de stichting in Vietnam in 1926."
+          ],
+          "scope": [
+            "توثيق اسم الحركة ونشأتها لا يثبت صحة معتقداتها أو مساواتها بمفاهيم الخلاص في جميع التقاليد.",
+            "Documenting a movement’s name and origin does not prove its beliefs or equate them with every other salvation tradition.",
+            "Documentatie van naam en oorsprong bewijst de geloofsopvattingen niet en stelt ze niet gelijk aan alle andere verlossingstradities."
+          ],
+          "sources": [
+            {
+              "url": "https://caodai.com.vn/en/news-detail/brief-outline-of-history-and-philosophy-of-caodaism.html",
+              "title": "Sacerdotal Council of Caodaism — History and Philosophy",
+              "class": "tradition-commentary"
+            },
+            {
+              "url": "https://www.uscirf.gov/sites/default/files/2024-09/2024%20USCIRF%20State%20Controlled%20Religion%20in%20Vietnam.pdf#page=17",
+              "title": "USCIRF — State-Controlled Religion and Religious Freedom in Vietnam, p. 17",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "research/savior/daesoon.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 17,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يسرد الموقع الرسمي مبادئ الانسجام وحل المظالم لتحقيق المنفعة المتبادلة؛ وتصف دراسة تاريخية صلة الحركة بتعاليم كانغ جونغسان.",
+            "The official site lists harmony and resolution of grievances for mutual benefit; a historical study describes the movement’s connection with Kang Jeungsan.",
+            "De officiële site noemt harmonie en het oplossen van grieven voor wederzijds welzijn; een historische studie beschrijft de band met Kang Jeungsan."
+          ],
+          "scope": [
+            "هذه عقيدة حركة محددة ذات سياق كوري، وليست معياراً عاماً لتحديد هوية دينية في تقاليد أخرى.",
+            "These teachings belong to a specific Korean religious movement, not a universal test of religious identity.",
+            "Deze leer behoort tot een specifieke Koreaanse religieuze beweging, niet tot een universele toets van religieuze identiteit."
+          ],
+          "sources": [
+            {
+              "url": "https://eng.daesoon.org/en/teachings/doctrines",
+              "title": "Daesoon Jinrihoe — Overview of Doctrines",
+              "class": "tradition-commentary"
+            },
+            {
+              "url": "https://cesnur.net/wp-content/uploads/2018/09/tjoc_2_5_4_introvigne.pdf#page=1",
+              "title": "The Journal of CESNUR — Daesoon Jinrihoe (abstract)",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "research/savior/hinduism.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 17,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تصف ترجمة فيشنوية للفصل 12.2 ظهور كالكي ضمن إطار تجسدات فيشنو، وتذكر شامبالا في الآية 18.",
+            "A Vaishnava translation of chapter 12.2 places Kalki in the framework of Vishnu’s incarnations and names Shambhala in verse 18.",
+            "Een vaishnavistische vertaling van hoofdstuk 12.2 plaatst Kalki binnen Vishnu’s incarnaties en noemt Shambhala in vers 18."
+          ],
+          "scope": [
+            "هذا توثيق لمضمون نص وترجمته في تقليد مخصوص؛ الشبه بين أسماء أماكن أو أشخاص لا يثبت علاقة تاريخية أو تحقق النبوءة.",
+            "This documents a text and translation within one tradition; similarity between place or personal names does not establish historical connection or prophetic fulfillment.",
+            "Dit documenteert tekst en vertaling binnen één traditie; gelijkende plaats- of persoonsnamen bewijzen geen historische band of vervulde profetie."
+          ],
+          "sources": [
+            {
+              "url": "https://vedabase.io/en/library/sb/12/2/",
+              "title": "Bhāgavata Purāṇa 12.2, verses 17–18 — Vaishnava translation",
+              "class": "primary-text"
+            }
+          ]
+        }
+      ]
+    },
+    "research/savior/islam-sunni.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 17,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يرد في سنن أبي داود حديث 4284 يربط المهدي بأهل بيت النبي من ذرية فاطمة؛ ويعرض مرجع إيرانكا تاريخ تنوع الروايات السنية.",
+            "Sunan Abī Dāwūd 4284 links the Mahdi to Muhammad’s family through Fatimah; Iranica examines the history and diversity of Sunni accounts.",
+            "Sunan Abī Dāwūd 4284 verbindt de Mahdi via Fatima met de familie van Mohammed; Iranica behandelt geschiedenis en verscheidenheid van soennitische overleveringen."
+          ],
+          "scope": [
+            "وجود الرواية في مجموعة حديثية لا يحسم درجتها عند جميع العلماء أو معنى تطبيقها. لا يثبت الاسم أو النسب المزعوم أو الحساب العددي هوية معاصرة.",
+            "Presence in a hadith collection does not settle grading or interpretation among all scholars. Names, asserted descent and numerical matches do not establish contemporary identity.",
+            "Aanwezigheid in een hadithcollectie bepaalt niet de waardering of interpretatie van alle geleerden. Namen, beweerde afstamming en getalsverbanden bewijzen geen hedendaagse identiteit."
+          ],
+          "sources": [
+            {
+              "url": "https://sunnah.com/abudawud%3A4284",
+              "title": "Sunan Abī Dāwūd, hadith 4284",
+              "class": "primary-text"
+            },
+            {
+              "url": "https://www.iranicaonline.org/articles/islam-in-iran-vi-the-concept-of-mahdi-in-sunni-islam/",
+              "title": "Encyclopaedia Iranica — Mahdi in Sunni Islam",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "research/savior/islam-twelver.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 17,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يشرح مرجع إيرانكا أن الاثني عشرية تربط المهدي بالإمام الثاني عشر وغيبته وعودته في عقيدتها، وتدرس نشأة هذه العقيدة تاريخياً.",
+            "Iranica describes the Twelver identification of the Mahdi with the twelfth Imam, occultation and return, and examines the doctrine’s historical development.",
+            "Iranica beschrijft de twaalver-sjiitische identificatie van de Mahdi met de twaalfde imam, zijn verborgenheid en terugkeer, en onderzoekt de historische ontwikkeling."
+          ],
+          "scope": [
+            "عرض العقيدة لا يعني إثبات وقوع العودة؛ والاختلاف مع التقاليد السنية لا يسمح بتحويل النصوص إلى قائمة صفات عامة لشخص مجهول.",
+            "Describing the doctrine does not prove the return has occurred; differences from Sunni accounts do not justify reducing the sources to generic personal traits.",
+            "Beschrijving van de leer bewijst geen plaatsgevonden terugkeer; verschillen met soennitische opvattingen rechtvaardigen geen reductie tot algemene persoonskenmerken."
+          ],
+          "sources": [
+            {
+              "url": "https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/",
+              "title": "Encyclopaedia Iranica — Mahdi in Twelver Shiism",
+              "class": "scholarly-reference"
+            },
+            {
+              "url": "https://www.iranicaonline.org/articles/islam-in-iran-vi-the-concept-of-mahdi-in-sunni-islam/",
+              "title": "Encyclopaedia Iranica — Mahdi in Sunni Islam",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "research/savior/jainism.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 17,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يشرح جاينبيديا أن التيرثنكارا يقود الطريق إلى التحرر من دورة الولادة الجديدة ليتمكن الآخرون من اتباعه، في إطار التحرر من الكارما.",
+            "Jainpedia describes Tirthankaras as showing the path to liberation from rebirth for others to follow, within a framework of release from karma.",
+            "Jainpedia beschrijft Tirthankara’s als wegwijzers naar bevrijding uit wedergeboorte die anderen kunnen volgen, binnen bevrijding van karma."
+          ],
+          "scope": [
+            "إظهار الطريق ليس مفهوماً مطابقاً لفداء شخصي في تقاليد أخرى؛ لا يثبت وجود وظيفة نبوئية مشتركة.",
+            "Showing a path is distinct from other traditions’ concepts of personal redemption; it does not establish a shared prophetic office.",
+            "Een weg wijzen verschilt van begrippen van persoonlijke verlossing in andere tradities; het bewijst geen gemeenschappelijk profetisch ambt."
+          ],
+          "sources": [
+            {
+              "url": "https://jainpedia.org/article/themes/principles/jain-beliefs/cycle-of-rebirth/",
+              "title": "Jainpedia — Cycle of rebirth",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "research/savior/javanese.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 17,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يدرس مقال لمحمد فاتخان تصور راتو أديل في الروايات المنسوبة إلى جايابايا، بوصفه تصوراً لعدالة مأمولة في سياقات اجتماعية وسياسية.",
+            "Muh Fatkhan’s article studies Ratu Adil in traditions attributed to Jayabaya as a conception of hoped-for justice in social and political contexts.",
+            "Het artikel van Muh Fatkhan onderzoekt Ratu Adil in aan Jayabaya toegeschreven tradities als een voorstelling van verwachte rechtvaardigheid in sociale en politieke contexten."
+          ],
+          "scope": [
+            "هذا ملخص دراسة لفولكلور سياسي وديني، ولا يثبت صحة نسبة كل نص إلى الملك التاريخي أو تحقق توقع معاصر.",
+            "This is an abstract of a study of political and religious folklore, not authentication of every text attributed to the historical king or validation of a present prediction.",
+            "Dit is de samenvatting van onderzoek naar politiek-religieuze folklore, geen authenticatie van iedere tekst toegeschreven aan de historische koning of bevestiging van een huidige voorspelling."
+          ],
+          "sources": [
+            {
+              "url": "https://ejournal.uin-suka.ac.id/ushuluddin/ref/article/view/1902-07",
+              "title": "Muh Fatkhan — Sosok Ratu Adil dalam Ramalan Jayabaya (abstract)",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "research/savior/judaism.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 17,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يجمع إشعياء 11:1–5 بين صورة نسل يسى والحكم بالعدل، فيما يعرض ابن ميمون في أحكام الملوك 11 تصوراً فقهياً مسيحانياً لاحقاً.",
+            "Isaiah 11:1–5 joins the image of Jesse’s lineage with just judgment; Maimonides’ Kings and Wars 11 presents a later legal-religious messianic formulation.",
+            "Jesaja 11:1–5 verbindt het beeld van Isaï’s geslacht met rechtvaardig oordeel; Maimonides’ Koningen en Oorlogen 11 biedt een latere juridisch-religieuze messiaanse formulering."
+          ],
+          "scope": [
+            "الفرق بين النص النبوي والصياغة الفقهية مهم؛ لا يثبت التشابه القيمي أو اللغوي نسباً أو هوية دينية لشخص معاصر.",
+            "The prophetic text and legal formulation differ in genre; ethical or linguistic resemblance does not establish ancestry or contemporary religious identity.",
+            "Profetische tekst en juridische formulering verschillen van genre; morele of taalkundige overeenkomsten bewijzen geen afstamming of hedendaagse religieuze identiteit."
+          ],
+          "sources": [
+            {
+              "url": "https://www.sefaria.org/Isaiah.11.1-5?lang=en",
+              "title": "Isaiah 11:1–5 — Sefaria, revised JPS translation",
+              "class": "primary-text"
+            },
+            {
+              "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.11",
+              "title": "Mishneh Torah, Kings and Wars 11",
+              "class": "primary-text"
+            }
+          ]
+        }
+      ]
+    },
+    "research/savior/secular-humanism.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 17,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يضع إعلان الإنسانية لعام 2022 الأخلاق في القدرة البشرية على المعاناة والازدهار والتعاطف والعقل دون اشتراط مصدر خارق.",
+            "The 2022 Declaration of Modern Humanism grounds morality in human capacities for suffering, flourishing, reason and compassion without requiring a supernatural source.",
+            "De Verklaring van Modern Humanisme uit 2022 grondvest moraal in menselijk lijden, floreren, rede en mededogen zonder bovennatuurlijke bron te vereisen."
+          ],
+          "scope": [
+            "هذا إطار أخلاقي مدني وليس نصاً نبوئياً أو منصب خلاص ديني؛ تقاس المشروعات بنتائجها الفعلية لا بالهوية المقدسة.",
+            "This is a civic ethical framework, not a prophecy or religious savior office; projects are evaluated by actual outcomes, not sacred identity.",
+            "Dit is een burgerlijk ethisch kader, geen profetie of religieus verlossersambt; projecten worden beoordeeld op concrete uitkomsten, niet heilige identiteit."
+          ],
+          "sources": [
+            {
+              "url": "https://humanists.international/policy/declaration-of-modern-humanism/",
+              "title": "Humanists International — Declaration of Modern Humanism (2022)",
+              "class": "primary-text"
+            }
+          ]
+        }
+      ]
+    },
+    "research/savior/sikhism.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 17,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يضع ميثاق سيخ رهت مريادا الغورو العشرة وغورو غرانث وتعاليم الغورو في مركز المرجعية الدينية، ويرفض الاعتقاد بالطوالع والمنجمين.",
+            "The Sikh Rehat Maryada centers the ten Gurus, Guru Granth and their teachings as religious authorities and rejects reliance on omens and astrology.",
+            "De Sikh Rehat Maryada stelt de tien goeroes, Guru Granth en hun leer centraal en wijst geloof in voortekenen en astrologie af."
+          ],
+          "scope": [
+            "هذا ميثاق معياري داخل السيخية؛ لا يصح تحويله إلى توقعات عن مخلص بشري مجهول أو استخدام الأرقام لتعيين شخص.",
+            "This is a normative code within Sikhism, not a prediction of an unidentified human savior or a basis for numerical identification.",
+            "Dit is een normatieve gedragscode binnen het sikhisme, geen voorspelling van een onbekende menselijke verlosser of basis voor numerieke identificatie."
+          ],
+          "sources": [
+            {
+              "url": "https://sgpc.net/storage/2025/06/Sikh-Rehat-Maryada-English-n.pdf#page=36",
+              "title": "SGPC — Sikh Rehat Maryada, p. 36",
+              "class": "tradition-commentary"
+            }
+          ]
+        }
+      ]
+    },
+    "research/savior/zoroastrianism.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 17,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يوضح مرجع إيرانكا تحول دلالة ساوشيانت من المعين أو المحسن في طبقات أفستية إلى معنى أخروي متأخر، مع استعمال بهلوي أكثر تخصيصاً.",
+            "Iranica describes the development of Saošyant from benefactor or helper in Avestan layers toward later eschatological usage, with a more specific Pahlavi use.",
+            "Iranica beschrijft de ontwikkeling van Saošyant van weldoener of helper in Avestische lagen naar eschatologisch gebruik, met specifieker Pahlavi-gebruik."
+          ],
+          "scope": [
+            "الترجمة العامة بكلمة المخلّص قد تخفي تطور المصطلح، ولا تثبت وجود شخصية واحدة خلف جميع المفاهيم أو تحققاً معاصراً.",
+            "A generic translation as savior may conceal semantic development; it does not establish one person behind all concepts or a contemporary fulfillment.",
+            "Een algemene vertaling als verlosser kan betekenisontwikkeling verhullen; zij bewijst geen persoon achter alle begrippen of actuele vervulling."
+          ],
+          "sources": [
+            {
+              "url": "https://www.iranicaonline.org/articles/saosyant/",
+              "title": "Encyclopaedia Iranica — Saošyant",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "research/savior/christianity.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 17,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "ينسب التعليم الكاثوليكي 680–682 وإقرار الإيمان البلجيكي المادة 37 المجيء والدينونة إلى يسوع المسيح نفسه في تصور كل منهما.",
+            "Catholic Catechism 680–682 and Belgic Confession Article 37 attribute the coming and judgment to Jesus Christ himself within their respective doctrines.",
+            "Katholieke Catechismus 680–682 en Nederlandse Geloofsbelijdenis artikel 37 schrijven de komst en het oordeel toe aan Jezus Christus zelf binnen hun respectieve leer."
+          ],
+          "scope": [
+            "الاشتراك في هذه النقطة لا يلغي الاختلافات اللاهوتية بين الكنائس ولا يثبت وقوع المجيء أو هوية شخص معاصر.",
+            "Agreement on this point does not eliminate theological differences between churches or establish that the coming has occurred or a contemporary person’s identity.",
+            "Overeenstemming op dit punt heft theologische verschillen tussen kerken niet op en bewijst geen plaatsgevonden wederkomst of identiteit van een hedendaags persoon."
+          ],
+          "sources": [
+            {
+              "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_two/article_7/in_brief.html",
+              "title": "Catechism of the Catholic Church, 680–682",
+              "class": "tradition-commentary"
+            },
+            {
+              "url": "https://www.crcna.org/sites/default/files/BelgicConfession.pdf#page=42",
+              "title": "Belgic Confession, Article 37",
+              "class": "primary-text"
+            }
+          ]
+        }
+      ]
+    },
+    "chaam-deep-history.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 17,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يذكر مركز التراث المحلي كارل دي روي العثور على صوان ورؤوس سهام قديمة في شام، ويشير إلى غياب آثار مزارع أو مدافن مكتشفة في المنطقة المنخفضة بحسب عرضه.",
+            "The local heritage association reports finds of ancient flint and arrowheads in Chaam and, in its account, notes no discovered settlement farms or burial monuments in the low-lying area.",
+            "De lokale heemkundekring vermeldt oude vuurstenen en pijlpunten in Chaam en signaleert in haar overzicht geen gevonden boerderijen of grafmonumenten in het laaggelegen gebied."
+          ],
+          "scope": [
+            "هذا ملخص تراثي محلي، لا تقرير تنقيب أصلي ولا برهان على استمرارية سكن كل موضع أو قدسيته. عدم العثور ليس دليلاً على عدم الوجود.",
+            "This is a local heritage summary, not an excavation report or proof of continuous settlement or sacredness at every location. Non-discovery is not proof of absence.",
+            "Dit is een lokaal erfgoedoverzicht, geen opgravingsrapport of bewijs van continue bewoning of heiligheid op elke locatie. Niet vinden bewijst geen afwezigheid."
+          ],
+          "sources": [
+            {
+              "url": "https://alphenserfgoed.nl/chaamprehistorietotmiddeleeuwen/",
+              "title": "Heemkundekring Carel de Roy — Chaam prehistory to Middle Ages",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "chaam-sacred-memory.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 17,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يصنف السجل الوطني الكنيسة القوطية في شام أثراً محمياً من القرن السادس عشر ويذكر تضرر البرج والجزء الغربي سنة 1944. ويذكر دليل التراث المحلي تأكيد الرعية سنة 1463.",
+            "The national register describes Chaam’s Gothic church as a sixteenth-century monument and records damage to the tower and west end in 1944. The local heritage guide records confirmation of a parish in 1463.",
+            "Het rijksregister beschrijft de gotische kerk in Chaam als zestiende-eeuws monument en vermeldt schade aan toren en westelijk deel in 1944. De lokale erfgoedgids vermeldt de bevestiging van een parochie in 1463."
+          ],
+          "scope": [
+            "تاريخ الرعية وتاريخ البناء الباقي والجرس والترميم مراحل مختلفة، ولا يجب دمجها في تاريخ تأسيس واحد. الروايات المحلية عن أصل الجرس تحتاج وثائق مستقلة.",
+            "Parish date, surviving fabric, bell and restoration are distinct phases, not one founding date. Local accounts of the bell’s origin need independent documents.",
+            "Parochiedatum, resterend gebouw, klok en restauratie zijn afzonderlijke fasen, geen enkele stichtingsdatum. Lokale verhalen over de herkomst van de klok vergen onafhankelijke stukken."
+          ],
+          "sources": [
+            {
+              "url": "https://monumentenregister.cultureelerfgoed.nl/monumenten/11479",
+              "title": "Dutch Cultural Heritage Agency — monument 11479",
+              "class": "institutional"
+            },
+            {
+              "url": "https://www.alphenserfgoed.nl/wp-content/uploads/Erfgoed-architectuur-2025.pdf#page=18",
+              "title": "Heemkundekring — Erfgoed & Architectuur 2025, Chaam",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "willibrord-echternach.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 17,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تؤرخ دراسة أرنود يان بايسترفلد انتقال حقوق في كنيسة ألفن إلى الرهبان سنة 1175، ثم نقل مزرعة سنة 1205 مقابل أداء سنوي.",
+            "Arnoud-Jan Bijsterveld’s regional study dates church rights in Alphen to 1175 and the transfer of a farm in 1205 against an annual payment.",
+            "De streekhistorische studie van Arnoud-Jan Bijsterveld dateert kerkelijke rechten in Alphen op 1175 en overdracht van een hoeve tegen jaarlijkse betaling op 1205."
+          ],
+          "scope": [
+            "هذه الدراسة التاريخية ليست نسخة مباشرة من جميع المواثيق؛ لا يثبت انتقال حق كنسي انتقال كل الأراضي والعوائد أو حدود بلدية حديثة.",
+            "The historical study is not a direct copy of every charter; transfer of church rights does not prove transfer of all land, revenues or modern municipal boundaries.",
+            "De historische studie is geen directe kopie van alle oorkonden; overdracht van kerkrechten bewijst geen overdracht van alle grond, inkomsten of moderne gemeentegrenzen."
+          ],
+          "sources": [
+            {
+              "url": "https://deoranjeboom.nl/wp-content/uploads/2015/02/Jb-43-1990-04.pdf#page=1",
+              "title": "Arnoud-Jan Bijsterveld — Alphen van Echternachs domein tot Bredase heerlijkheid (1990), p. 1",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "hoogstraten.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 17,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يوثق سجل التراث الفلمنكي كنيسة القديسة كاترينا أثراً محمياً منذ 1936؛ ويصف معرض المتحف المحلي قصة الدم المقدس في بوكستل صراحةً كأسطورة متوارثة.",
+            "The Flemish heritage register documents St Catherine’s church as a protected monument since 1936; the local museum exhibition explicitly presents the Holy Blood story in Boxtel as a traditional legend.",
+            "Het Vlaamse erfgoedregister documenteert de Sint-Catharinakerk als beschermd monument sinds 1936; de lokale museumexpo presenteert het Heilig Bloedverhaal in Boxtel uitdrukkelijk als overgeleverde legende."
+          ],
+          "scope": [
+            "وجود الكنيسة وتوثيق الممارسة التعبدية حقائق من نوع مختلف عن إثبات وقوع معجزة. لا يعد وصف المعرض شهادة تجريبية على المعجزة.",
+            "The church’s existence and documented devotional practice differ from proof of a miracle. The exhibition account is not empirical testimony of the miracle.",
+            "Het bestaan van de kerk en gedocumenteerde devotie verschillen van bewijs voor een wonder. De expo vormt geen empirisch getuigenis van het wonder."
+          ],
+          "sources": [
+            {
+              "url": "https://inventaris.onroerenderfgoed.be/aanduidingsobjecten/4743",
+              "title": "Flemish Heritage Inventory — Sint-Catharina church, 4743",
+              "class": "institutional"
+            },
+            {
+              "url": "https://visithoogstraten.be/blog/expo-heylig-bloet/",
+              "title": "Visit Hoogstraten — Heylig Bloet exhibition (local tradition)",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "kevelaer-chaam-timeline.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 17,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يسرد دليل بلدية كيفلاير التقليد المتعلق بهندريك بوسمان ووضع الصورة التعبدية سنة 1642؛ ويسجل موقع تراث بريدا موكباً إلى كيفلاير سنة 1719.",
+            "Kevelaer’s municipal guide recounts the Hendrik Busmann tradition and the installation of the devotional image in 1642; Breda’s heritage archive lists a Kevelaer procession in 1719.",
+            "De gemeentelijke gids van Kevelaer vertelt de Hendrik Busmann-overlevering en plaatsing van het genadebeeld in 1642; Erfgoedweb Breda vermeldt een processie naar Kevelaer in 1719."
+          ],
+          "scope": [
+            "الدليل المحلي يروي تقليد نشأة الحج، وليس تحققاً مستقلاً من حدث خارق؛ ووجود موكب من بريدا لا يثبت مشاركة شام في أي سنة دون سجل منفصل.",
+            "The guide recounts an origin tradition, not independent verification of a supernatural event; a Breda procession does not prove Chaam participated in any given year without separate records.",
+            "De gids vertelt een oorsprongstraditie, geen onafhankelijke verificatie van een bovennatuurlijke gebeurtenis; een processie uit Breda bewijst deelname van Chaam in een bepaald jaar niet."
+          ],
+          "sources": [
+            {
+              "url": "https://www.kevelaer.de/dokumente/bildung-und-soziales/jugendamt/fruehe-hilfen-graf-para-kinderstadtplan/kinderstadtplan-2025.pdf?cid=k5v#page=1",
+              "title": "Kevelaer municipality — local pilgrimage history",
+              "class": "institutional"
+            },
+            {
+              "url": "https://erfgoed.breda.nl/erfgoed/archief?tag=processie",
+              "title": "Erfgoedweb Breda — procession archive entries",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "prince-claus-bridge.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 17,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تذكر السيرة الرسمية زواج الأمير كلاوس من الأميرة بياتريكس في 10 مارس 1966 ووفاته في 6 أكتوبر 2002.",
+            "The official biography records Prince Claus’s marriage to Princess Beatrix on 10 March 1966 and his death on 6 October 2002.",
+            "De officiële biografie vermeldt het huwelijk van prins Claus met prinses Beatrix op 10 maart 1966 en zijn overlijden op 6 oktober 2002."
+          ],
+          "scope": [
+            "البيانات تثبت معالم السيرة بحسب مصدر مؤسسي؛ وصف الجسر استعارة تحليلية وليس دليلاً على صلة رمزية أو نبوئية بين حياتين أو أحداث.",
+            "The data document biographical milestones in an institutional source; bridge is an analytical metaphor, not proof of a symbolic or prophetic connection between lives or events.",
+            "De gegevens documenteren biografische mijlpalen volgens een institutionele bron; brug is een analytische metafoor, geen bewijs voor een symbolische of profetische verbinding tussen levens of gebeurtenissen."
+          ],
+          "sources": [
+            {
+              "url": "https://www.royal-house.nl/members-royal-house/in-memoriam/prince-claus",
+              "title": "Royal House of the Netherlands — Prince Claus biography",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "druze-hikma.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 17,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يعرض فهرس التراث المشترك للمكتبة الوطنية الفرنسية مجموعة الرسائل بوصفها 111 رسالة من القرن الحادي عشر، ويصف مخطوطات درزية من قرون لاحقة.",
+            "The French National Library’s shared heritage portal describes the corpus as 111 epistles from the eleventh century and catalogs Druze manuscripts from later centuries.",
+            "Het gedeelde erfgoedportaal van de Franse nationale bibliotheek beschrijft het corpus als 111 brieven uit de elfde eeuw en vermeldt Druzenhandschriften uit latere eeuwen."
+          ],
+          "scope": [
+            "المصدر فهرس مؤسسي عام، لا قراءة كاملة لصفحات مخطوطة معينة. إثبات وجود مجموعة رسائل لا يحسم تأويل كل عنوان ولا يثبت وحدة هوية دينية مع تقليد آخر.",
+            "This source is an institutional overview, not a full reading of particular manuscript folios. Attesting a corpus does not settle each title’s meaning or establish identity across traditions.",
+            "Dit is een institutioneel overzicht, geen volledige lezing van afzonderlijke folia. Het bestaan van een corpus bepaalt niet de betekenis van elke titel of identiteit tussen tradities."
+          ],
+          "sources": [
+            {
+              "url": "https://heritage.bnf.fr/bibliothequesorient/druzes",
+              "title": "Bibliothèque nationale de France — Druzes, manuscript collection",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "hallaj.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 17,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يصف جويد مجددي في إيرانكا الحلاج متصوفاً ناطقاً بالعربية من فارس، ويرى أن إرثه وإعدامه مثّلا منعطفاً مهماً في تاريخ التصوف.",
+            "Jawid Mojaddedi’s Iranica entry describes al-Hallaj as an Arabic-speaking mystic from Fars whose legacy and execution were considered an important turning point in Islamic mysticism.",
+            "Jawid Mojaddedi’s Iranica-bijdrage beschrijft Al-Hallaj als Arabischtalige mysticus uit Fars, wiens nalatenschap en executie als belangrijk keerpunt in de islamitische mystiek worden beschouwd."
+          ],
+          "scope": [
+            "التاريخ والتلقي الصوفي لا يثبتان كل رواية أو عبارة منسوبة إليه، ولا يمكن اعتبار التجارب الصوفية دليلاً لتعيين شخص.",
+            "Historical reception does not authenticate every attributed saying or story; mystical experiences do not establish a person’s extraordinary identity.",
+            "Historische receptie authenticeert niet elke toegeschreven uitspraak of elk verhaal; mystieke ervaringen bewijzen geen buitengewone identiteit."
+          ],
+          "sources": [
+            {
+              "url": "https://www.iranicaonline.org/articles/hallaj/",
+              "title": "Jawid Mojaddedi — Ḥallāj, Encyclopaedia Iranica",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "hurufism-fazlallah-nasimi.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 17,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يقدم معهد الدراسات الإسماعيلية كتاب كلمات القوة لأورخان مير قاسموف بوصفه دراسة لحياة فضل الله وتعاليم الحروفية وسياقاتها الشيعية والصوفية.",
+            "The Institute of Ismaili Studies presents Orkhan Mir-Kasimov’s Words of Power as a study of Fazlallah, Hurufi teachings and their Shiite and Sufi contexts.",
+            "Het Institute of Ismaili Studies presenteert Words of Power van Orkhan Mir-Kasimov als studie van Fazlallah, hurufitische leer en sjiitische en soefi-contexten."
+          ],
+          "scope": [
+            "المصدر تعريف بالكتاب لا مراجعته كاملة؛ يوثق موضوع البحث وتاريخه الفكري لا صلاحية التأويل العددي كتنبؤ أو معيار هوية.",
+            "The source is a book description, not a full review; it documents an intellectual-historical subject rather than validating numeric interpretation as prediction or identity test.",
+            "De bron is een boekbeschrijving, geen volledige bespreking; zij documenteert een ideeënhistorisch onderwerp en valideert geen getalsinterpretatie als voorspelling of identificatie."
+          ],
+          "sources": [
+            {
+              "url": "https://www.iis.ac.uk/news/2015/may/iis-publishes-a-monograph-on-the-hurufis/",
+              "title": "Institute of Ismaili Studies — Words of Power, publication summary",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "ismaili-qaim-mahdi.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 17,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يذكر مقالة إسماعيل بونوالا في إيرانكا أن الدعوة الإسماعيلية قبل الفاطميين تضمنت انتظار المهدي والقائم واستعادة العدل.",
+            "Ismail Poonawala’s Iranica article describes pre-Fatimid Ismaili missionary activity as including expectation of the Mahdi and Qa’im and the restoration of justice.",
+            "Ismail Poonawala’s Iranica-artikel beschrijft dat de pre-Fatimidische ismaïlitische missie de verwachting van Mahdi en Qa’im en herstel van rechtvaardigheid omvatte."
+          ],
+          "scope": [
+            "هذا وصف لحقبة تاريخية محددة، وليس تعريفاً لجميع المدارس الإسماعيلية في كل العصور ولا دليلاً على تحقق الانتظار في شخص معاصر.",
+            "This describes a particular historical period, not every Ismaili school across time or evidence of contemporary fulfillment.",
+            "Dit beschrijft een bepaalde historische periode, niet elke ismaïlitische stroming door de eeuwen heen of bewijs van actuele vervulling."
+          ],
+          "sources": [
+            {
+              "url": "https://www.iranicaonline.org/articles/ismailism-xi-ismaili-jurisprudence/",
+              "title": "Ismail K. Poonawala — Ismaili jurisprudence, Encyclopaedia Iranica",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "genealogy-reader.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 17,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يعرض مدخل ستانفورد كتاب في جينيالوجيا الأخلاق في ثلاث مقالات تستكشف التكوين النفسي والتاريخي لمفاهيم أخلاقية مركزية، ومنها اختلاف نمطي الخير والشر والجيد والسيئ.",
+            "The Stanford entry describes On the Genealogy of Morality as three essays investigating the psychological and historical formation of core moral ideas, including good/evil and good/bad patterns.",
+            "Het Stanford-lemma beschrijft Genealogie van de moraal als drie essays over de psychologische en historische vorming van centrale morele ideeën, waaronder goed/kwaad en goed/slecht."
+          ],
+          "scope": [
+            "هذا وصف لمشروع فلسفي وحججه لا إثبات تجريبي لكل فرضية تاريخية أو رفض آلي لكل قيمة بسبب أصلها.",
+            "This describes a philosophical project and its arguments, not empirical proof of every historical hypothesis or automatic rejection of a value because of its origin.",
+            "Dit beschrijft een filosofisch project en argumenten, geen empirisch bewijs van elke historische hypothese of automatische verwerping van een waarde vanwege haar oorsprong."
+          ],
+          "sources": [
+            {
+              "url": "https://plato.stanford.edu/Entries/nietzsche/",
+              "title": "Stanford Encyclopedia of Philosophy — Friedrich Nietzsche",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "belief-violence-memory.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 18,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تضع اليونسكو الوقاية من التطرف العنيف ضمن جهود بناء السلام والتسامح، وتؤكد أهمية الوقاية لا المواجهة وحدها.",
+            "UNESCO frames prevention of violent extremism as part of peace and tolerance work, emphasizing prevention rather than response alone.",
+            "UNESCO plaatst preventie van gewelddadig extremisme binnen vrede en verdraagzaamheid en benadrukt preventie naast reactie."
+          ],
+          "scope": [
+            "لا تبرر هذه المقاربة تعميم المسؤولية على دين أو جماعة، ولا تحدد دوافع حادثة بعينها.",
+            "This approach does not justify collective blame toward a religion or community, or establish motives in a specific event.",
+            "Deze benadering rechtvaardigt geen collectieve schuld van een religie of gemeenschap en stelt geen motieven bij een specifiek geval vast."
+          ],
+          "sources": [
+            {
+              "url": "https://www.unesco.org/en/preventing-violent-extremism",
+              "title": "UNESCO — Preventing violent extremism",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "denhaag-deportation-memory.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 18,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تدرج بلدية لاهاي النصب اليهودي ضمن أماكن إحياء ذكرى اضطهاد اليهود في الحرب العالمية الثانية.",
+            "The Hague municipality identifies the Jewish Monument as a place commemorating the persecution of Jews during the Second World War.",
+            "De gemeente Den Haag vermeldt het Joods Monument als plaats ter herdenking van de Jodenvervolging tijdens de Tweede Wereldoorlog."
+          ],
+          "scope": [
+            "وجود النصب يثبت سياق الإحياء المحلي؛ التفاصيل الفردية تُراجع عبر سجلات الأرشيف ولا تُستنتج من النصب وحده.",
+            "The monument establishes the local commemorative context; individual histories require archival records and cannot be inferred from the monument alone.",
+            "Het monument bevestigt de lokale herdenkingscontext; individuele geschiedenissen vragen archiefstukken en volgen niet uit het monument alleen."
+          ],
+          "sources": [
+            {
+              "url": "https://www.denhaag.nl/nl/stadsdelen/centrum/nieuws-en-activiteiten/activiteitenkalender/herdenking-4-mei-joods-monument/",
+              "title": "Gemeente Den Haag — Joods Monument",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "deportation-memory.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 18,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يتيح أرشيف أرولسن البحث في وثائق الاضطهاد النازي، ويتيح متحف الهولوكوست الأمريكي مدخلاً إلى مجموعات التاريخ الشفهي.",
+            "Arolsen Archives provides searchable records of Nazi persecution, and the US Holocaust Memorial Museum provides access information for oral-history collections.",
+            "Arolsen Archives biedt doorzoekbare documenten over naziververvolging; het US Holocaust Memorial Museum biedt toegangsinformatie voor mondelinge geschiedenis."
+          ],
+          "scope": [
+            "تختلف سجلات الإدارة عن شهادة إنسان عاش التجربة؛ لا يجوز استنتاج قصة فردية من تطابق اسم فقط.",
+            "Administrative records differ from lived testimony; a name match alone cannot establish an individual history.",
+            "Administratieve stukken verschillen van doorleefde getuigenissen; een naamsovereenkomst alleen bewijst geen individuele geschiedenis."
+          ],
+          "sources": [
+            {
+              "url": "https://arolsen-archives.org/en/archive/online-search/",
+              "title": "Arolsen Archives — Online Search",
+              "class": "institutional"
+            },
+            {
+              "url": "https://www.ushmm.org/research/collections/oral-history",
+              "title": "USHMM — Oral History",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "hank-raamsdonk-war-memory.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 18,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يسجل دليل اللجنة الوطنية الهولندية لإحياء الذكرى نصباً للحرب في هانك ونصباً قرب الكنيسة الإصلاحية في رامسدونك.",
+            "The Dutch national remembrance committee lists a war monument in Hank and a memorial near the Reformed church in Raamsdonk.",
+            "Het Nationaal Comité 4 en 5 mei registreert een oorlogsmonument in Hank en een monument bij de hervormde kerk in Raamsdonk."
+          ],
+          "scope": [
+            "يوثق الدليل المكان وموضوع الذكرى، وليس جميع الروابط العائلية أو الروايات المرتبطة به.",
+            "The register documents locations and remembrance themes, not every family connection or associated account.",
+            "Het register documenteert locaties en herdenkingsthema’s, niet alle familieverbanden of bijbehorende verhalen."
+          ],
+          "sources": [
+            {
+              "url": "https://www.4en5mei.nl/oorlogsmonumenten/zoeken/1590/hank-oorlogsmonument",
+              "title": "Nationaal Comité 4 en 5 mei — Hank",
+              "class": "institutional"
+            },
+            {
+              "url": "https://www.4en5mei.nl/oorlogsmonumenten/zoeken/2810/raamsdonk-monument-bij-de-n-h-kerk",
+              "title": "Nationaal Comité 4 en 5 mei — Raamsdonk",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "indies-memory.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 18,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تشرح مؤسسة إحياء الذكرى الوطنية لجزر الهند الشرقية الهولندية غاية الإحياء وتدرج نصب الهند الشرقية في بريدا ضمن دليل النصب.",
+            "The National Remembrance foundation explains the purpose of commemoration for the former Dutch East Indies and lists Breda’s Indië Monument.",
+            "De stichting Nationale Herdenking legt het doel van de herdenking van voormalig Nederlands-Indië uit en registreert het Indië Monument in Breda."
+          ],
+          "scope": [
+            "إحياء الذكرى مدخل للبحث وليس بديلاً عن توثيق التجارب المختلفة للسكان في الحرب وفترة إنهاء الاستعمار.",
+            "Commemoration is a starting point, not a substitute for documenting the varied experiences of people during war and decolonization.",
+            "Herdenking is een vertrekpunt, geen vervanging van documentatie van uiteenlopende ervaringen tijdens oorlog en dekolonisatie."
+          ],
+          "sources": [
+            {
+              "url": "https://15augustus1945.nl/en/why-remember/",
+              "title": "Nationale Herdenking — Why remember?",
+              "class": "institutional"
+            },
+            {
+              "url": "https://15augustus1945.nl/herdenkingen-en-monumenten/monument-breda/",
+              "title": "Nationale Herdenking — Breda Indië Monument",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "maximilian-kolbe.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 18,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "ينشر متحف أوشفيتز–بيركيناو مادة تذكارية عن الأب الفرنسيسكاني ماكسيميليان كولبه مرتبطة بذاكرة المعتقلين في المعسكر.",
+            "The Auschwitz-Birkenau Museum publishes commemorative material about the Franciscan priest Maximilian Kolbe within the memory of prisoners at the camp.",
+            "Het Auschwitz-Birkenau Museum publiceert herdenkingsmateriaal over franciscaan Maximilian Kolbe binnen de herinnering aan gevangenen van het kamp."
+          ],
+          "scope": [
+            "هذا يوثق الإحياء المؤسسي؛ ويجب فصل تاريخ الشخص المثبت في السجلات عن التأويل الديني أو روايات لاحقة.",
+            "This documents institutional remembrance; distinguish recorded biography from religious interpretation or later stories.",
+            "Dit documenteert institutionele herdenking; onderscheid vastgelegde biografie van religieuze interpretaties en latere verhalen."
+          ],
+          "sources": [
+            {
+              "url": "https://www.auschwitz.org/en/museum/news/85th-anniversary-of-the-death-of-father-maximilian-kolbe%2C1855.html",
+              "title": "Auschwitz-Birkenau Memorial and Museum — Maximilian Kolbe",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "name-truth-memory.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 18,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يعرض متحف الهولوكوست الأمريكي مادة أرشيفية من صحيفة تايمز وشرحاً يوضح أن بروتوكولات حكماء صهيون نص مزوّر استُخدم لنشر معاداة اليهود.",
+            "The US Holocaust Memorial Museum presents a Times archival item and explains that the Protocols of the Elders of Zion is a forgery used to spread antisemitism.",
+            "Het US Holocaust Memorial Museum toont een archiefstuk uit The Times en legt uit dat de Protocollen van de Wijzen van Zion een vervalsing zijn die antisemitisme verspreidde."
+          ],
+          "scope": [
+            "هذا يخص وثيقة تاريخية محددة، ولا يثبت أي علاقة رمزية أو معاصرة بين الوقائع أو الأشخاص المرتبطين بأسماء وتواريخ متشابهة.",
+            "This concerns a specific historical document, not a symbolic or contemporary connection among events or people sharing names and dates.",
+            "Dit betreft een specifiek historisch document, geen symbolische of hedendaagse verbinding tussen gebeurtenissen of personen met gelijke namen en data."
+          ],
+          "sources": [
+            {
+              "url": "https://encyclopedia.ushmm.org/content/en/gallery/the-times-august-17-1921",
+              "title": "USHMM — The Times archival item",
+              "class": "institutional"
+            },
+            {
+              "url": "https://encyclopedia.ushmm.org/content/en/article/protocols-of-the-elders-of-zion?parent=en%2F76463",
+              "title": "USHMM — An Antisemitic Conspiracy: The Protocols of the Elders of Zion",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "saint-genis-memory.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 18,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تتيح بلدية سان جيني لافال صفحتين رسميتين للأرشيف البلدي وإحياء الذكرى، وتقدم بذلك مدخلاً مؤسسياً للبحث المحلي.",
+            "Saint-Genis-Laval municipality maintains official municipal archives and commemoration pages, providing an institutional starting point for local research.",
+            "De gemeente Saint-Genis-Laval beheert officiële pagina’s voor gemeentearchief en herdenkingen, een institutioneel vertrekpunt voor lokaal onderzoek."
+          ],
+          "scope": [
+            "هذه إحالة إلى مؤسسات الذاكرة لا مراجعة كاملة لمحتوى وثائق الواقعة أو الشهادات الفردية.",
+            "This identifies memory institutions, not a complete review of event records or individual testimonies.",
+            "Dit verwijst naar herinneringsinstellingen, geen volledige controle van gebeurtenisdossiers of individuele getuigenissen."
+          ],
+          "sources": [
+            {
+              "url": "https://www.saintgenislaval.fr/ma-ville/histoire-et-patrimoine/archives-municipales",
+              "title": "Ville de Saint-Genis-Laval — Archives municipales",
+              "class": "institutional"
+            },
+            {
+              "url": "https://www.saintgenislaval.fr/ma-vie-citoyenne/commemorations",
+              "title": "Ville de Saint-Genis-Laval — Commémorations",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "st-bartholomew-memory.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 18,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تدرس أبحاث كامبريدج وساينس بو النزاعات الدينية في فرنسا في سياق التوترات الدينية والاجتماعية وتاريخ العنف، لا بوصفها نتيجة حتمية لاختلاف المعتقد.",
+            "Cambridge scholarship and Sciences Po examine French religious conflicts through religious and social tensions and the history of violence, not as an inevitable result of differing beliefs.",
+            "Onderzoek van Cambridge en Sciences Po bestudeert Franse godsdienstconflicten in het kader van religieuze en sociale spanningen en de geschiedenis van geweld, niet als onvermijdelijk gevolg van geloofsverschillen."
+          ],
+          "scope": [
+            "المرجع سياق تاريخي عام؛ لا يحمّل جماعة دينية معاصرة مسؤولية جماعية، ولا يحسم كل سؤال حول الوقائع الفردية.",
+            "This is general historical context; it does not assign collective blame to a present-day religious community or settle every individual historical question.",
+            "Dit is algemene historische context; het kent geen collectieve schuld toe aan een huidige geloofsgemeenschap en beslecht niet iedere historische vraag."
+          ],
+          "sources": [
+            {
+              "url": "https://www.cambridge.org/core/books/abs/french-wars-of-religion-15621629/popular-disorder-and-religious-tensions/CE79F6081B86D809299B1137AE25AA4E",
+              "title": "Cambridge — Popular Disorder and Religious Tensions",
+              "class": "scholarly-reference"
+            },
+            {
+              "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/massacres-during-wars-religion.html",
+              "title": "Sciences Po — Wars of Religion",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "stazzema-memory.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 18,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يدرج النظام المتحفي لمقاطعة لوكا المتحف التاريخي في سانت آنا دي ستاتزيما ضمن مؤسساته، بوصفه مكاناً للذاكرة التاريخية.",
+            "The provincial museum network of Lucca lists the Historical Museum of Sant’Anna di Stazzema as a place of historical remembrance.",
+            "Het museumnetwerk van de provincie Lucca registreert het historisch museum van Sant’Anna di Stazzema als plaats van historische herinnering."
+          ],
+          "scope": [
+            "يثبت الدليل وجود مؤسسة للذاكرة؛ ولا يغني عن مراجعة فهارسها ومصادرها الأصلية لتوثيق أي تجربة فردية.",
+            "The listing establishes a memory institution; it does not replace consultation of its catalogues and original sources for individual experiences.",
+            "De vermelding bevestigt een herinneringsinstelling; zij vervangt raadpleging van catalogi en originele bronnen voor individuele ervaringen niet."
+          ],
+          "sources": [
+            {
+              "url": "https://www.vivimusei.it/en/musei/historical-museum-santanna-di-stazzema",
+              "title": "Sistema Museale Provinciale Lucca — Historical Museum of Sant’Anna di Stazzema",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "totalitarian-victims-memory.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 18,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تشرح الشبكة الأوروبية للذاكرة والتضامن مبادرة «تذكّر» المخصصة لإحياء ذكرى ضحايا الأنظمة الشمولية.",
+            "The European Network Remembrance and Solidarity explains its Remember initiative dedicated to victims of totalitarian regimes.",
+            "Het European Network Remembrance and Solidarity licht het initiatief Remember toe ter nagedachtenis aan slachtoffers van totalitaire regimes."
+          ],
+          "scope": [
+            "الإحياء المشترك لا يعني مساواة كل التجارب التاريخية أو اختزالها في ترتيب رقمي؛ لكل سياق وثائقه وضحاياه.",
+            "Shared remembrance does not equate every historical experience or reduce them to numerical rankings; each context has its own records and victims.",
+            "Gezamenlijke herdenking stelt niet alle historische ervaringen gelijk en reduceert ze niet tot ranglijsten; elk heeft eigen documentatie en slachtoffers."
+          ],
+          "sources": [
+            {
+              "url": "https://enrs.eu/august23",
+              "title": "European Network Remembrance and Solidarity — Remember",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "totalitarianism-reader.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 18,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يعرّف مدخل موسوعة ستانفورد بالفكر السياسي لحنّة آرنت وكتاب أصول الشمولية، في إطار دراسة معاداة السامية والإمبريالية والشمولية.",
+            "The Stanford Encyclopedia introduces Hannah Arendt’s political thought and The Origins of Totalitarianism in the context of antisemitism, imperialism and totalitarianism.",
+            "De Stanford Encyclopedia introduceert Hannah Arendts politieke denken en The Origins of Totalitarianism in het kader van antisemitisme, imperialisme en totalitarisme."
+          ],
+          "scope": [
+            "دراسة حجة فلسفية وتاريخية لا تثبت تلقائياً كل تطبيق معاصر؛ تُقارن المفاهيم بمصادر تاريخية مستقلة.",
+            "Studying a philosophical and historical argument does not automatically establish every contemporary application; compare concepts with independent historical sources.",
+            "Een filosofisch-historisch betoog bestuderen bewijst niet automatisch iedere hedendaagse toepassing; vergelijk begrippen met onafhankelijke historische bronnen."
+          ],
+          "sources": [
+            {
+              "url": "https://plato.stanford.edu/entries/arendt/",
+              "title": "Stanford Encyclopedia of Philosophy — Hannah Arendt",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "war-reconstruction-memory.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 18,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تنشر جمعية التراث المحلية Carel de Roy مواد منفصلة عن شام خلال الحرب العالمية الثانية وعن البلدة في أعقابها.",
+            "Local heritage association Carel de Roy publishes separate materials about Chaam during the Second World War and the town afterward.",
+            "Heemkundekring Carel de Roy publiceert afzonderlijke materialen over Chaam tijdens de Tweede Wereldoorlog en in de periode erna."
+          ],
+          "scope": [
+            "هذه مواد تراثية محلية ذات قيمة؛ تعتمد مراجعة الوقائع الخاصة بمبنى أو عائلة على مطابقة سجلات البلدية والصور المؤرخة والوثائق الأصلية.",
+            "These are valuable local heritage materials; claims about a building or family require municipal records, dated photographs and original documents.",
+            "Dit zijn waardevolle lokale erfgoedbronnen; beweringen over een gebouw of familie vragen gemeentelijke stukken, gedateerde foto’s en originele documenten."
+          ],
+          "sources": [
+            {
+              "url": "https://alphenserfgoed.nl/chaam-in-wo2/",
+              "title": "Heemkundekring Carel de Roy — Chaam in WO2",
+              "class": "institutional"
+            },
+            {
+              "url": "https://alphenserfgoed.nl/chaam-na-wo2/",
+              "title": "Heemkundekring Carel de Roy — Chaam after WO2",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "chaam-genealogy.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 18,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يقدم الأرشيف الإقليمي في تيلبورخ دليلاً للمصادر الرقمية المتعلقة بشام، بما فيها سجلات التعميد والزواج والدفن، كما يقدم الأرشيف الوطني أدلة للبحث العائلي.",
+            "The Tilburg Regional Archive offers a guide to digitized Chaam sources including baptism, marriage and burial registers; the National Archives provides family-history research guides.",
+            "Regionaal Archief Tilburg biedt een gids met digitale bronnen voor Chaam, waaronder doop-, trouw- en begraafregisters; het Nationaal Archief biedt zoekhulpen voor familiegeschiedenis."
+          ],
+          "scope": [
+            "وجود هذه السجلات لا يثبت نسباً بعينه؛ التشابه في الاسم أو المنطقة لا يكفي، ويجب احترام خصوصية الأحياء.",
+            "The existence of these registers does not establish a particular lineage; matching names or locations are insufficient, and living persons’ privacy must be respected.",
+            "Het bestaan van deze registers bewijst geen specifieke afstamming; gelijke namen of plaatsen zijn onvoldoende en de privacy van levenden moet worden gerespecteerd."
+          ],
+          "sources": [
+            {
+              "url": "https://www.regionaalarchieftilburg.nl/kennisbank/informatiebeheer/stamboom-onderzoek-digitaal-beschikbare-bronnen/",
+              "title": "Regionaal Archief Tilburg — Genealogical sources",
+              "class": "institutional"
+            },
+            {
+              "url": "https://www.nationaalarchief.nl/onderzoeken/zoekhulpen/familiegeschiedenis",
+              "title": "Nationaal Archief — Familiegeschiedenis",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "brabant-research-architecture.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 19,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يفهرس حوليّا De Oranjeboom لعامي 1990 و1991 دراسة من جزأين عن انتقال ألفن من مجال دير إخترناخ إلى سيادة بريدا، وتكوّن أملاك تونخرلو وعلاقات الحقوق المحلية.",
+            "The 1990 and 1991 De Oranjeboom yearbooks index a two-part study of Alphen’s transition from the Echternach domain toward Breda lordship, including Tongerlo property and local legal relationships.",
+            "De jaarboeken van De Oranjeboom uit 1990 en 1991 ontsluiten een tweedelige studie over Alphen van Echternachs domein tot Bredase heerlijkheid, met Tongerlose bezittingen en plaatselijke rechtsverhoudingen."
+          ],
+          "scope": [
+            "يفصل البحث بين مؤسسات وعلاقات قانونية عبر مراحل مختلفة. لا يصح تحويل الارتباطات الجغرافية إلى ملكية متصلة أو شبكة نفوذ معاصرة.",
+            "The study distinguishes institutions and legal relationships across periods. Geographic overlap does not establish continuous ownership or a contemporary influence network.",
+            "De studie onderscheidt instellingen en rechtsverhoudingen door de tijd. Geografische samenloop bewijst geen doorlopend eigendom of hedendaags invloedsnetwerk."
+          ],
+          "sources": [
+            {
+              "url": "https://deoranjeboom.nl/43-8/",
+              "title": "De Oranjeboom, Jaarboek 43 (1990), pp. 77–111",
+              "class": "scholarly-reference"
+            },
+            {
+              "url": "https://deoranjeboom.nl/44-7/",
+              "title": "De Oranjeboom, Jaarboek 44 (1991), pp. 110–149",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "burial-settlement-layers.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 19,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تتيح البلدية قائمة بالنصب الأثرية، وتعرض جمعية التراث المحلية القبر التلي في كفالبورخ بوصفه موقعاً خضع لتحقيق أثري، مع مواد عن تلال الدفن وحقول الجرار.",
+            "The municipality publishes an archaeological monument list; the local heritage association describes the Kwaalburg burial mound as an investigated archaeological site alongside material on burial mounds and urnfields.",
+            "De gemeente publiceert een lijst archeologische monumenten; de heemkundekring beschrijft de grafheuvel van Kwaalburg als onderzochte archeologische locatie naast materiaal over grafheuvels en urnenvelden."
+          ],
+          "scope": [
+            "الأثر المادي يوثق استخداماً تاريخياً للموقع؛ لا يثبت نسب السكان الحاليين أو استمرار معتقد أو وجود اتصال بمواقع أخرى.",
+            "Material remains document historical use of a site; they do not establish present inhabitants’ descent, continuity of belief, or links to other places.",
+            "Materiële resten documenteren historisch gebruik; zij bewijzen geen afstamming van huidige bewoners, geloofscontinuïteit of verband met andere plaatsen."
+          ],
+          "sources": [
+            {
+              "url": "https://www.alphen-chaam.nl/archeologische-monumenten",
+              "title": "Gemeente Alphen-Chaam — Archeologische monumenten",
+              "class": "institutional"
+            },
+            {
+              "url": "https://alphenserfgoed.nl/grafheuvel-kwaalburg/",
+              "title": "Heemkundekring Carel de Roy — Grafheuvel Kwaalburg",
+              "class": "institutional"
+            },
+            {
+              "url": "https://alphenserfgoed.nl/prehistorie/",
+              "title": "Heemkundekring Carel de Roy — Prehistorie",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "chaam-midwives.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 19,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يعرض فهرس Open Archives قيداً باسم فرانسينا باربييرز ضمن سجل سكان شام للفترة 1900–1923، ويحيل إلى الورقة 62 من الجرد 014 في أرشيف تيلبورخ الإقليمي.",
+            "Open Archives indexes an entry for Francina Barbiers in the Chaam population register for 1900–1923 and identifies folio 62 of inventory 014 at the Tilburg Regional Archive.",
+            "Open Archieven indexeert een registratie van Francina Barbiers in het bevolkingsregister van Chaam 1900–1923 en verwijst naar folio 62 van inventaris 014 bij Regionaal Archief Tilburg."
+          ],
+          "scope": [
+            "القيد يثبت وجود إدراج أرشيفي باسمها، لا مهنتها أو كل تفاصيل سيرتها؛ لم تُراجع صورة الورقة الأصلية ولا القيد الثاني في هذه الجولة.",
+            "The entry establishes an indexed archival record in her name, not her occupation or entire biography; the original folio image and the second record were not reviewed in this round.",
+            "De registratie bevestigt een geïndexeerd archiefstuk op haar naam, niet haar beroep of volledige biografie; de oorspronkelijke folioafbeelding en tweede registratie zijn in deze ronde niet gecontroleerd."
+          ],
+          "sources": [
+            {
+              "url": "https://www.openarchieven.nl/rat%3Aea46aac8-0243-978d-f70f-373efb311659",
+              "title": "Open Archives / Regionaal Archief Tilburg — Bevolkingsregister Chaam, folio 62",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "historic-brabant-crossborder.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 19,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تضم جردة التراث الفلمنكي مداخل لهوخسترات وميرله وبارله هيرتوخ، وتشرح البنية التاريخية لمنطقة هوخسترات ووضع بارله الحدودي المعقد.",
+            "The Flemish heritage inventory includes entries for Hoogstraten, Meerle and Baarle-Hertog, describing historical Hoogstraten and the complex border geography of Baarle.",
+            "De Vlaamse erfgoedinventaris bevat vermeldingen voor Hoogstraten, Meerle en Baarle-Hertog met de historische regio Hoogstraten en de complexe grensgeografie van Baarle."
+          ],
+          "scope": [
+            "تُقرأ الحدود الحالية والحقوق التاريخية بحسب زمنها؛ لا يدل وجود بلدتين في منطقة تاريخية واحدة على استمرار نظام إداري واحد.",
+            "Current borders and historic rights must be read in their own periods; belonging to one historical region does not establish continued administration under one authority.",
+            "Huidige grenzen en historische rechten horen bij hun eigen periode; één historische regio bewijst geen doorlopend gezamenlijk bestuur."
+          ],
+          "sources": [
+            {
+              "url": "https://inventaris.onroerenderfgoed.be/themas/14403",
+              "title": "Agentschap Onroerend Erfgoed — Hoogstraten",
+              "class": "institutional"
+            },
+            {
+              "url": "https://inventaris.onroerenderfgoed.be/themas/14407",
+              "title": "Agentschap Onroerend Erfgoed — Meerle",
+              "class": "institutional"
+            },
+            {
+              "url": "https://inventaris.onroerenderfgoed.be/themas/14404",
+              "title": "Agentschap Onroerend Erfgoed — Baarle-Hertog",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "jan-van-velthoven.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 19,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "ينسب سجل التراث الفلمنكي المذبح الخشبي للقديس كيرينوس، المؤرخ في السجل بعام 1545 والموجود في كنيسة لونهاوت، إلى يان فان فيلتهوفن.",
+            "The Flemish heritage inventory attributes a wooden Saint Quirinus altarpiece, dated 1545 in the record and kept in the Loenhout church, to Jan van Velthoven.",
+            "De Vlaamse erfgoedinventaris schrijft een houten Sint-Quirinusretabel, gedateerd 1545 in de inventaris en bewaard in de kerk van Loenhout, toe aan Jan van Velthoven."
+          ],
+          "scope": [
+            "التعبير «منسوب إلى» يحافظ على درجة اليقين الواردة في المصدر؛ لا يثبت كل الأعمال الأخرى ولا نسب الفنان إلى أشخاص معاصرين.",
+            "Attribution preserves the source’s level of certainty; it does not establish every other artwork or the artist’s descent links to contemporary people.",
+            "Een toeschrijving behoudt de onzekerheid van de bron; zij bewijst geen andere kunstwerken of afstammingsbanden met hedendaagse personen."
+          ],
+          "sources": [
+            {
+              "url": "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/14494",
+              "title": "Agentschap Onroerend Erfgoed — Sint-Petrus en Sint-Paulus, Loenhout",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "jochem-van-velthoven.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 19,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "نشرت أبرشية بريدا مقابلة رسمية عن رسامة يوخيم فان فيلتهوفن الكهنوتية في عام 2015.",
+            "The Diocese of Breda published an official interview relating to Jochem van Velthoven’s priestly ordination in 2015.",
+            "Het Bisdom Breda publiceerde een officieel interview over de priesterwijding van Jochem van Velthoven in 2015."
+          ],
+          "scope": [
+            "يتعلق هذا بسيرته المهنية العامة فقط؛ لا يثبت صلة عائلية بالشخص التاريخي الذي يحمل اللقب نفسه، ولا يبرر جمع بيانات شخصية غير منشورة.",
+            "This concerns his public professional biography only; it does not establish kinship with a historical namesake or justify collecting non-public personal information.",
+            "Dit betreft uitsluitend zijn openbare beroepsbiografie; het bewijst geen verwantschap met een historische naamgenoot en rechtvaardigt geen verzameling van niet-openbare persoonsgegevens."
+          ],
+          "sources": [
+            {
+              "url": "https://bisdombreda.nl/algemeen/interview-jochem-van-velthoven-priesterwijding/",
+              "title": "Bisdom Breda — Jochem van Velthoven",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "shaam-breda.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 19,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تقدم Ledevaertkerk في شام كتيباً عن تاريخها، وتقدم مؤسسة Grote Kerk Breda تاريخ الكنيسة، بينما يسجل موقع تراث بريدا تاريخ Duivelsbrug في خينكن.",
+            "Chaam’s Ledevaertkerk provides a historical booklet, the Grote Kerk Breda provides its church history, and Breda’s heritage website documents the Duivelsbrug in Ginneken.",
+            "De Ledevaertkerk in Chaam biedt een historische brochure, de Grote Kerk Breda presenteert haar kerkgeschiedenis en Erfgoedweb Breda documenteert de Duivelsbrug in het Ginneken."
+          ],
+          "scope": [
+            "هذه مصادر لثلاثة مواقع منفصلة؛ المقارنة الموضوعية والتقارب المكاني لا يثبتان صلة تاريخية خاصة أو سلسلة رمزية.",
+            "These are sources for three separate sites; thematic comparison and proximity do not prove a specific historical linkage or symbolic chain.",
+            "Dit zijn bronnen voor drie afzonderlijke locaties; thematische vergelijking en nabijheid bewijzen geen bijzondere historische relatie of symbolische keten."
+          ],
+          "sources": [
+            {
+              "url": "https://ledevaertkerk.nl/documenten/infofolderChaam2014.pdf",
+              "title": "Ledevaertkerk — Historical information booklet",
+              "class": "institutional"
+            },
+            {
+              "url": "https://www.grotekerkbreda.nl/en/about-the-church/history",
+              "title": "Grote Kerk Breda — History",
+              "class": "institutional"
+            },
+            {
+              "url": "https://erfgoed.breda.nl/erfgoed/archief/duivelsbrug-ginneken",
+              "title": "Erfgoedweb Breda — Duivelsbrug, Ginneken",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "shaam-brabant-network.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 19,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تعرض جمعية التراث المحلية دراسة عن تحول شام إلى كيان محلي مستقل في القرن الخامس عشر، وتضع نشأتها المحتملة في سياق الاستصلاح المرتبط بألفن ومؤسسات المنطقة.",
+            "The local heritage association presents a study of Chaam becoming a separate local entity in the fifteenth century and places its possible origins in land development linked to Alphen and regional institutions.",
+            "De heemkundekring beschrijft het zelfstandig worden van Chaam in de vijftiende eeuw en plaatst het mogelijke ontstaan in ontginning vanuit Alphen en regionale instellingen."
+          ],
+          "scope": [
+            "إن وصف النشأة بوصفها احتمالاً في المرجع لا يثبت أصلاً وحيداً للبلدة؛ ولا يعني استمرارية تلك الحقوق حتى اليوم.",
+            "The source phrases the origin as a possibility, not proof of a single origin; this does not establish the continuation of those rights today.",
+            "De bron formuleert het ontstaan als mogelijkheid, geen bewijs van één oorsprong; dit toont geen voortbestaan van die rechten tot vandaag aan."
+          ],
+          "sources": [
+            {
+              "url": "https://alphenserfgoed.nl/chaamzelfstandig/",
+              "title": "Heemkundekring Carel de Roy — Chaam wordt zelfstandig",
+              "class": "institutional"
+            },
+            {
+              "url": "https://deoranjeboom.nl/43-8/",
+              "title": "De Oranjeboom, Jaarboek 43 (1990), pp. 77–111",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "van-velthoven-grote-kerk.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 19,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تعرض دراسة فان فيزل في فهرس عصر النهضة رأي فان هويدونك الذي اقترح نسبة حاجز جوقة الكنيسة إلى يان فان فيلتهوفن، ثم تناقش الدراسة اعتراضات تتعلق بالتمويل والمقارنة الأسلوبية.",
+            "Van Wezel’s Renaissance catalogue presents Van Hooydonk’s proposed attribution of the choir enclosure to Jan van Velthoven, then discusses objections concerning funding and stylistic comparison.",
+            "Van Wezels renaissancecatalogus behandelt Van Hooydonks voorgestelde toeschrijving van het koorhek aan Jan van Velthoven en bespreekt bezwaren over financiering en stilistische vergelijking."
+          ],
+          "scope": [
+            "الاسم وارد في فهرس الدراسة، لكن هذا لا يثبت صنع الحاجز. كما لا يثبت أي استمرار عائلي من القرن السادس عشر إلى اليوم.",
+            "The name appears in the book’s index, but authorship of the enclosure is not established, nor is family continuity from the sixteenth century to today.",
+            "De naam staat in het register, maar het makerschap van het koorhek is niet vastgesteld, evenmin familiecontinuïteit vanaf de zestiende eeuw."
+          ],
+          "sources": [
+            {
+              "url": "https://www.dbnl.org/tekst/weze009onze01_01/weze009onze01_01_0012.php",
+              "title": "G.W.C. van Wezel — Catalogus Renaissance, DBNL",
+              "class": "scholarly-reference"
+            },
+            {
+              "url": "https://www.dbnl.org/tekst/weze009onze01_01/weze009onze01_01_0018.php",
+              "title": "G.W.C. van Wezel — Registers, DBNL",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "withagen-jansen-dekoning.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 19,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يسجل فهرس Open Archives المنشور من بيانات أرشيف غرب برابانت زواج أدريانوس دانييل فيتخاخن وإليزابيث يوهانا دي كونينغ في بيرخن أوب زوم بتاريخ 5 أكتوبر 1922، القيد 116.",
+            "Open Archives, using West-Brabants Archief data, indexes the marriage of Adrianus Daniel Withagen and Elisabeth Johanna de Koning in Bergen op Zoom on 5 October 1922, entry 116.",
+            "Open Archieven indexeert op basis van gegevens van het West-Brabants Archief het huwelijk van Adrianus Daniel Withagen en Elisabeth Johanna de Koning in Bergen op Zoom op 5 oktober 1922, akte 116."
+          ],
+          "scope": [
+            "يثبت الفهرس صلة الزواج المذكورة لا الصلات الأخرى مع يانسن أو فروعاً معاصرة. لم تُقرأ صورة القيد الأصلي في هذه الجولة.",
+            "The index supports the stated marriage, not additional Jansen relationships or contemporary branches. The original entry image was not examined in this round.",
+            "De index ondersteunt het genoemde huwelijk, niet aanvullende banden met Jansen of hedendaagse takken. De originele akteafbeelding is in deze ronde niet bekeken."
+          ],
+          "sources": [
+            {
+              "url": "https://www.openarchieven.nl/wba%3Ae542ffdc-eeae-d346-ce40-6d595fb1bef2/en",
+              "title": "Open Archives / West-Brabants Archief — Huwelijksregister 1922, akte 116",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "shaam-chaam-textual-review.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 19,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تتضمن مقالة تاريخية في حولية De Oranjeboom عام 1956 نقاشاً في تفسير اسم Chaam وأشكاله اللفظية المحلية.",
+            "A historical article in the 1956 De Oranjeboom yearbook discusses the explanation of the name Chaam and its local spoken forms.",
+            "Een historisch artikel in het jaarboek De Oranjeboom uit 1956 bespreekt de verklaring van de naam Chaam en lokale uitspraakvormen."
+          ],
+          "scope": [
+            "النقاش التاريخي لا يحسم الاشتقاق اللغوي ولا يقدم دليلاً على أصل مشترك مع كلمة الشام العربية؛ يلزم تسلسل لأقدم الشواهد وقواعد التحول الصوتي.",
+            "The historical discussion does not settle the etymology or establish a common origin with Arabic al-Sham; early attestations and regular sound correspondences are needed.",
+            "De historische bespreking beslecht de etymologie niet en bewijst geen gedeelde oorsprong met Arabisch al-Sham; vroege attestaties en regelmatige klankovereenkomsten zijn nodig."
+          ],
+          "sources": [
+            {
+              "url": "https://deoranjeboom.nl/wp-content/uploads/2015/02/Jb-09-1956-08.pdf#page=1",
+              "title": "De Oranjeboom 9 (1956) — Sanders van Chaam",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "brabant-sacred-memory-atlas.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 19,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يوفر سجل التراث الفلمنكي وصفاً مؤسسياً لكنيسة القديسين بطرس وبولس في لونهاوت، ويوفر تراث بريدا وصفاً للكنيسة الكبرى يستند إلى تاريخها وأبحاث أثرية.",
+            "The Flemish heritage inventory documents the church of Saints Peter and Paul in Loenhout; Breda’s heritage portal describes the Grote Kerk using its history and archaeological research.",
+            "De Vlaamse erfgoedinventaris documenteert de Sint-Petrus-en-Pauluskerk in Loenhout; Erfgoedweb Breda beschrijft de Grote Kerk met historische en archeologische gegevens."
+          ],
+          "scope": [
+            "التصنيف المشترك بصفتهما تراثاً دينياً لا يثبت علاقة وظيفية أو اتصالاً روحياً خاصاً بين الموقعين.",
+            "Shared classification as religious heritage establishes neither a functional connection nor a special spiritual link.",
+            "De gezamenlijke classificatie als religieus erfgoed bewijst geen functionele of bijzondere spirituele verbinding tussen de plekken."
+          ],
+          "sources": [
+            {
+              "url": "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/14494",
+              "title": "Agentschap Onroerend Erfgoed — Sint-Petrus en Sint-Paulus, Loenhout",
+              "class": "institutional"
+            },
+            {
+              "url": "https://erfgoed.breda.nl/erfgoed/archief/grote-of-onze-lieve-vrouwekerk/",
+              "title": "Erfgoedweb Breda — Grote of Onze Lieve Vrouwekerk",
+              "class": "institutional"
+            }
           ]
         }
       ]

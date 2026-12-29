@@ -51,6 +51,8 @@ subprocess.run(["node", "tools/test_participate.cjs"], check=True)
 
 subprocess.run(["python", "tools/generate_workbench_index.py", "--check"], check=True)
 subprocess.run(["node", "tools/test_workbench.cjs"], check=True)
+subprocess.run(["python", "tools/generate_semantic_network.py", "--check"], check=True)
+subprocess.run(["node", "tools/test_semantic_network.cjs"], check=True)
 
 subprocess.run(["node", "tools/test_institutional_memory.cjs"], check=True)
 
