@@ -73,7 +73,7 @@ function decorateHeader(){
   const [label,desc]=tx(key);a.classList.add('lux-symbol-nav','lux-color-nav');
   a.setAttribute('aria-label',label);a.setAttribute('title',label);a.innerHTML=iconHTML(key,label,desc);
  });
- document.querySelectorAll('[data-lang-switch],.language-switcher,.lang-switcher,button[aria-label*="language" i]').forEach(b=>{
+ document.querySelectorAll('[data-lang-switch],.language-switcher,.lang-switcher,button[aria-label*="language" i]:not(.lux-lang-btn)').forEach(b=>{
   const [label,desc]=tx('language');b.classList.add('lux-symbol-nav','lux-color-nav','lux-symbol-control');
   b.setAttribute('aria-label',label);b.setAttribute('title',label);b.innerHTML=iconHTML('language',label,desc);
  });
@@ -94,7 +94,22 @@ function addUtilityStrip(){
  const names={
   ar:['المزيد: التعريف ومراجعة المحتوى','التعريف بلوكسدوت','مراجعة المحتوى','اعتراض','تصحيح','تبليغ','المرصد','إذاعة نقطة نور','نقطة نور المرئية','الرزنامة العالمية','دليل الطيف المعرفي'],
   en:['More: About and content review','About LuxDot','Review content','Challenge','Correct','Report','Observatory','LuxDot Radio','LuxDot TV','Global Calendar','Knowledge Spectrum'],
-  nl:['Meer: uitleg en inhoud controleren','Over LuxDot','Inhoud controleren','Bezwaar','Corrigeren','Melden','Observatorium','LuxDot Radio','LuxDot TV','Wereldkalender','Kennisspectrum']
+  nl:['Meer: uitleg en inhoud controleren','Over LuxDot','Inhoud controleren','Bezwaar','Corrigeren','Melden','Observatorium','LuxDot Radio','LuxDot TV','Wereldkalender','Kennisspectrum'],
+  de:["Mehr: Info und Inhaltsprüfung", "Über LuxDot", "Inhalte prüfen", "Hinterfragen", "Korrigieren", "Melden", "Observatorium", "LuxDot-Radio", "LuxDot-TV", "Weltkalender", "Wissensspektrum"],
+  fr:["Plus : présentation et vérification", "À propos de LuxDot", "Vérifier le contenu", "Contester", "Corriger", "Signaler", "Observatoire", "Radio LuxDot", "TV LuxDot", "Calendrier mondial", "Spectre des connaissances"],
+  es:["Más: información y revisión", "Acerca de LuxDot", "Revisar contenido", "Cuestionar", "Corregir", "Informar", "Observatorio", "Radio LuxDot", "TV LuxDot", "Calendario mundial", "Espectro del conocimiento"],
+  tr:["Diğer: bilgi ve içerik inceleme", "LuxDot hakkında", "İçeriği incele", "Sorgula", "Düzelt", "Bildir", "Gözlemevi", "LuxDot radyo", "LuxDot TV", "Dünya takvimi", "Bilgi spektrumu"],
+  uk:["Більше: про нас і перевірка", "Про LuxDot", "Перевірити вміст", "Оскаржити", "Виправити", "Повідомити", "Обсерваторія", "Радіо LuxDot", "LuxDot TV", "Світовий календар", "Спектр знань"],
+  pl:["Więcej: informacje i weryfikacja", "O LuxDot", "Sprawdź treść", "Zakwestionuj", "Popraw", "Zgłoś", "Obserwatorium", "Radio LuxDot", "LuxDot TV", "Kalendarz światowy", "Spektrum wiedzy"],
+  he:["עוד: מידע ובדיקת תוכן", "על LuxDot", "בדיקת תוכן", "ערעור", "תיקון", "דיווח", "מצפה", "רדיו LuxDot", "LuxDot TV", "לוח שנה עולמי", "ספקטרום הידע"],
+  fa:["بیشتر: معرفی و بررسی محتوا", "درباره LuxDot", "بررسی محتوا", "به چالش کشیدن", "اصلاح", "گزارش", "رصدخانه", "رادیو LuxDot", "LuxDot TV", "گاه‌شمار جهانی", "طیف دانش"],
+  hi:["अधिक: परिचय और सामग्री समीक्षा", "LuxDot के बारे में", "सामग्री की समीक्षा", "प्रश्न करें", "सुधारें", "रिपोर्ट करें", "वेधशाला", "LuxDot रेडियो", "LuxDot टीवी", "विश्व कैलेंडर", "ज्ञान स्पेक्ट्रम"],
+  id:["Lainnya: tentang dan tinjauan", "Tentang LuxDot", "Tinjau konten", "Sanggah", "Koreksi", "Laporkan", "Observatorium", "Radio LuxDot", "LuxDot TV", "Kalender dunia", "Spektrum pengetahuan"],
+  zh:["更多：介绍与内容审查", "关于 LuxDot", "审查内容", "质疑", "纠正", "报告", "观察站", "LuxDot 广播", "LuxDot 电视", "世界日历", "知识光谱"],
+  pt:["Mais: informações e revisão", "Sobre o LuxDot", "Rever conteúdo", "Questionar", "Corrigir", "Reportar", "Observatório", "Rádio LuxDot", "LuxDot TV", "Calendário mundial", "Espectro do conhecimento"],
+  sw:["Zaidi: kuhusu na ukaguzi", "Kuhusu LuxDot", "Kagua maudhui", "Hoji", "Sahihisha", "Ripoti", "Kituo cha uchunguzi", "Redio LuxDot", "LuxDot TV", "Kalenda ya dunia", "Wigo wa maarifa"],
+  ku:["Zêdetir: derbar û nirxandin", "Derbarê LuxDot de", "Naverokê binirxîne", "Îtiraz bike", "Rast bike", "Rapor bike", "Çavdêrxane", "Radyoya LuxDot", "LuxDot TV", "Salnameya cîhanê", "Spektroma zanînê"],
+  jv:["Liyane: babagan lan telaah", "Bab LuxDot", "Telaah isi", "Takon", "Benerake", "Lapurake", "Observatorium", "Radio LuxDot", "LuxDot TV", "Tanggalan donya", "Spektrum kawruh"]
  };
  const current=()=>window.LuxNativeShell?.get?.()||window.LuxLang?.get?.()||lang();
  function render(){
@@ -107,13 +122,14 @@ function addUtilityStrip(){
    const image=document.createElement('img');image.src=BASE+I[key]+'?v=stone2';image.alt='';image.setAttribute('aria-hidden','true');
    const span=document.createElement('span');span.textContent=label;a.append(image,span);list.append(a);
   };
+  const reading=document.createElement('button');reading.type='button';reading.dataset.lxReadingOpen='1';reading.textContent=window.LuxDotLocales24?.get(l,2)||({ar:'إعدادات القراءة',en:'Reading settings',nl:'Leesinstellingen'})[l]||'Reading settings';reading.setAttribute('aria-haspopup','dialog');reading.setAttribute('aria-controls','lx-reading-dialog');list.append(reading);
   link('/what-is-luxdot.html',t[1],'info');
   const label=document.createElement('span');label.className='lx-header-utility-label';label.textContent=t[2];list.append(label);
   link('/corrections.html#challenge',t[3],'challenge');link('/corrections.html#correct',t[4],'correct');link('/corrections.html#report',t[5],'report');
   // On narrow screens the full visual rail moves into this menu.
   link('/media.html',t[6],'signal',true);link('/radio.html',t[7],'radio',true);link('/tv.html',t[8],'tv',true);
   link('/world-calendar.html',t[9],'calendar',true);link('/sls-spectrum.html',t[10],'knowledge',true);
-  link('/nabd.html',l==='ar'?'نبض نقطة نور':l==='nl'?'LuxDot-puls':'LuxDot Pulse','signal',true);
+  link('/nabd.html',window.LuxLang?.nav?.[l]?.pulse||'LuxDot Pulse','signal',true);
  }
  function closeNav(){nav?.classList.remove('open');toggle?.setAttribute('aria-expanded','false')}
  function closeTools(){menu.open=false}
@@ -121,7 +137,7 @@ function addUtilityStrip(){
  document.addEventListener('click',e=>{if(!menu.contains(e.target))closeTools();if(!nav?.contains(e.target)&&!toggle?.contains(e.target))closeNav()});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(menu.open){closeTools();summary.focus()}else if(nav?.classList.contains('open')){closeNav();toggle?.focus()}}});
  list.addEventListener('click',e=>{if(e.target.closest('a'))closeTools()});
- render();
+ render();document.addEventListener('luxdot-locales24-ready',render);
  // When long translated labels do not fit, collapse the primary navigation
  // instead of allowing the row to overlap the icon/locale controls.
  let queued=false;

@@ -50,7 +50,7 @@ function applyGlobal(mark=false){
  root.dataset.luxLang=requested;
  root.dataset.luxNativeContentLang=actual||requested;
  if(control){
-  root.lang=actual;root.dir=rtl(actual);
+  root.lang=requested;root.dir=rtl(requested);
   for(const el of d.querySelectorAll('main, [data-lux-native-content]')){
    el.lang=actual;el.dir=rtl(actual)
   }
@@ -66,12 +66,12 @@ function applyGlobal(mark=false){
    window.addEventListener('resize',measure);
   }
  }
- if(control&&actual!==requested){
+ if(control&&actual!==requested&&!root.dataset.luxTranslationMode){
   if(!notice){notice=d.createElement('p');notice.className='lux-native-locale-note';notice.setAttribute('role','status');d.body.insertBefore(notice,contentAnchor())}
   notice.hidden=false;
   const c=requested==='ar'?['لغة الموقع: ',' · محتوى هذه الصفحة متاح حالياً بـ ']:requested==='nl'?['Websitetaal: ',' · Deze pagina is momenteel beschikbaar in ']:['Site language: ',' · This page is currently displayed in '];
   notice.textContent=c[0]+names(requested)+c[1]+names(actual);
-  notice.lang=['ar','nl'].includes(requested)?requested:'en';notice.dir=rtl(notice.lang)
+  notice.lang=['ar','nl'].includes(requested)?requested:'en';notice.dir=rtl(notice.lang);notice.dataset.luxLegacyLocaleNotice='1'
  }else if(notice)notice.hidden=true;
  if(header)d.dispatchEvent(new CustomEvent('luxdot-language-ready',{detail:{lang:requested}}));
 }
@@ -81,6 +81,8 @@ function changeLanguage(l){
   core()?.navigate(l);return true
  }
  if(control.disabled)return true; // do not disrupt running local activities
+ if(l===requested)return true;
+ if(!nativeOptions().includes(l)||['auto-requested','auto-selected','fallback-untranslated'].includes(root.dataset.luxTranslationMode)){core()?.navigate(l);return true}
  const available=nativeOptions();if(!available.length)return false;
  requested=l;
  const shown=available.includes(l)?l:available.includes('en')?'en':available[0];
@@ -96,6 +98,7 @@ function prepare(){
  ready=true;control=d.querySelector('[data-lux-native-language]');
  pageLinks();
  actual=control?selectedContent():requested;
+ if(control&&nativeOptions().includes(requested)&&control.value!==requested&&!control.disabled){control.value=requested;control.dispatchEvent(new Event('change',{bubbles:true}));actual=selectedContent()}
  // The application may have rewritten URL or stored its fallback locale
  // while booting. Restore the global selection after its native rendering.
  applyGlobal();

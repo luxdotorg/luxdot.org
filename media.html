@@ -66,10 +66,10 @@
     <section class="editorial-note"><span>◎</span><p id="editorialNote"></p></section>
     <section class="media-controls">
       <input id="mediaSearch" type="search" placeholder="Search…" autocomplete="off" aria-label="Search">
-      <select id="beliefFilter"><option value="all">All traditions</option></select>
-      <select id="typeFilter"><option value="all">All media</option></select>
-      <select id="stanceFilter"><option value="all">All statuses</option></select>
-      <select id="sortFilter"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select>
+      <select id="beliefFilter" aria-label="Filter by tradition" data-lx-control-label="belief"><option value="all">All traditions</option></select>
+      <select id="typeFilter" aria-label="Filter by media type" data-lx-control-label="mediaType"><option value="all">All media</option></select>
+      <select id="stanceFilter" aria-label="Filter by status" data-lx-control-label="stance"><option value="all">All statuses</option></select>
+      <select id="sortFilter" aria-label="Sort results" data-lx-control-label="sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select>
     </section>
 
     <section class="media-meta">

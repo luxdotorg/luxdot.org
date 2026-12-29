@@ -1,0 +1,11 @@
+const assert=require("node:assert/strict"),fs=require("fs"),r=require("../data/research-quality.json"),d=require("../data/evidence-comparison.json"),m=require("../data/research-reviewed-claims.json").records;
+const entries=Object.entries(d.records).filter(([_,v])=>v.review_cycle===20);
+assert.equal(entries.length,14);assert.equal(r.stats.comparison20_scoped,14);assert.equal(r.stats.comparison20_unique_sources,29);assert.equal(r.stats.comparison20_promoted_foundation,6);
+const kinds=new Set();
+for(const [p,v] of entries){kinds.add(v.reading_source_type);for(const field of ["title","question","context","counter","test","reading_note","text_locator"])assert(v[field].length===3&&v[field].every(x=>typeof x==="string"&&x.length>5));const rr=r.records[p];assert.deepEqual(rr.comparison,v);assert(v.scoped);assert.equal(rr.stage,"scoped-review");assert.deepEqual(m[p].claims[0].claim,v.context);assert.deepEqual(m[p].claims[0].scope,v.counter);assert.equal(rr.review_cycle,20);
+const h=fs.readFileSync(p,"utf8");assert.equal((h.match(/id="lx16-evidence"/g)||[]).length,1);assert(h.includes("filter=phil20&amp;q="));assert(h.includes("lx16-archive-locator"));for(const l of ["ar","en","nl"])assert(h.includes('data-lx16-lang="'+l+'"'));
+for(const s of v.support_sources){assert(rr.sources.some(x=>x.url===s.url&&x.origin==="page"&&x.review==="checked-for-scoped-claim"));assert(h.includes(s.url.replaceAll("&","&amp;")))}
+}
+assert.equal(kinds.size,6);assert(d.records["savior-atlas.html"].counter[1].includes("not evidence of one individual"));assert(d.records["number-letter-lab.html"].counter[1].includes("does not establish spiritual meaning"));assert(d.records["alawi-nusayri-research.html"].counter[1].includes("respectful self-identification"));
+const dash=fs.readFileSync("research-quality.html","utf8");assert(dash.includes('id="text-method-review"'));assert(dash.includes('id="rq-phil20-filter"'));const js=fs.readFileSync("research-quality.js","utf8");assert(js.includes('if(f==="phil20")'));assert(js.includes('text_locator||[]'));
+console.log("Stage 20: 14 bounded reviews, 29 distinct sources, 6 source categories, 6 contextual records promoted, search references and 3 languages verified.");

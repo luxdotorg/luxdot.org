@@ -3601,6 +3601,523 @@
           ]
         }
       ]
+    },
+    "abulafia-letters-names.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 20,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تبحث دراسة منشورة في Harvard Theological Review موقع الأسماء الإلهية في الكابالا المبكرة، وتتناول منهج أبراهام أبي العافية المرتبط بتركيب الحروف والتأمل في الأسماء.",
+            "A Harvard Theological Review study examines divine names in early Kabbalah, including Abraham Abulafia’s approach associated with letter combinations and contemplation of names.",
+            "Een studie in Harvard Theological Review onderzoekt goddelijke namen in de vroege kabbala, waaronder Abulafia’s benadering rond lettercombinaties en contemplatie van namen."
+          ],
+          "scope": [
+            "هذا وصف لتقليد فكري وصوفي تاريخي؛ لا يثبت أن تركيب الحروف يكشف هوية شخص معاصر أو يملك قدرة تنبؤية أو نتائج خارقة.",
+            "This documents a historical intellectual and mystical tradition, not that letter combinations identify a contemporary person, predict events or produce supernatural effects.",
+            "Dit beschrijft een historische intellectuele en mystieke traditie; het bewijst niet dat lettercombinaties een hedendaagse persoon identificeren, gebeurtenissen voorspellen of bovennatuurlijke effecten hebben."
+          ],
+          "sources": [
+            {
+              "url": "https://www.cambridge.org/core/journals/harvard-theological-review/article/godhead-of-divine-names-in-early-kabbalah/B0EE4E0A8204AD124D7C2E323B0F1F96",
+              "title": "Harvard Theological Review — The Godhead of Divine Names in Early Kabbalah",
+              "class": "scholarly-reference"
+            },
+            {
+              "url": "https://www.cambridge.org/core/journals/diogenes/article/name-of-god-and-the-linguistic-theory-of-the-kabbala/B1DA5BD235C3C07683B46084CC4DEF48",
+              "title": "Diogenes — The Name of God and the Linguistic Theory of the Kabbala",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "alawi-nusayri-research.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 20,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يبيّن مدخل Encyclopaedia Iranica أن تسمية «النصيرية» ترد خصوصاً في مراجع خارج الجماعة، وأن أصل التسمية وظروف النشأة التاريخية موضع نقاش بين الباحثين.",
+            "Encyclopaedia Iranica notes that the historical label “Noṣayris” appears especially in external sources and that both the name’s origin and the community’s historical emergence are debated.",
+            "Encyclopaedia Iranica merkt op dat de historische benaming “Noṣayris” vooral in externe bronnen voorkomt en dat oorsprong van de naam en het historische ontstaan onderwerp van onderzoek en discussie zijn."
+          ],
+          "scope": [
+            "هذا ليس تعريفاً ثابتاً لعقيدة كل فرد علوي، ولا حكماً على جماعة معاصرة. ينبغي استخدام التسمية الذاتية المحترمة، والتمييز بين مصادر تاريخية متفاوتة ومواقف الأفراد الحاليين.",
+            "This is not a fixed account of every Alawite individual’s beliefs or a judgement of a contemporary community. Use respectful self-identification and distinguish historically situated sources from current individual views.",
+            "Dit is geen vaststaande beschrijving van ieders geloof of oordeel over een hedendaagse gemeenschap. Gebruik respectvolle zelfidentificatie en onderscheid historische bronnen van huidige persoonlijke overtuigingen."
+          ],
+          "sources": [
+            {
+              "url": "https://www.iranicaonline.org/articles/nosayris/",
+              "title": "Encyclopaedia Iranica — NOṢAYRIS (historical terminology)",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "erasmus.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 20,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تقدم جامعة إيراسموس في روتردام إيراسموس بوصفه مفكراً إنسانياً من عصر النهضة، ويتناول مدخل ستانفورد نقاشاته حول المعرفة والحرية والإيمان وموقفه من الجزم.",
+            "Erasmus University Rotterdam presents Erasmus as a Renaissance humanist; the Stanford entry discusses questions of knowledge, freedom and faith, including his reluctance toward categorical assertions.",
+            "De Erasmus Universiteit Rotterdam presenteert Erasmus als renaissancehumanist; het Stanford-lemma bespreekt kennis, vrijheid en geloof en zijn terughoudendheid bij stellige uitspraken."
+          ],
+          "scope": [
+            "لا تختزل إنسانيته في موقف معاصر واحد؛ يجب قراءة أعماله في سياق الجدل الديني واللغوي لعصره، لا تحويل اسمه إلى تأييد لمشروع حديث.",
+            "His humanism should not be reduced to a single modern position; read his works in their religious and linguistic context rather than treating his name as endorsement of a contemporary project.",
+            "Zijn humanisme is niet te herleiden tot één moderne positie; lees zijn werk in de religieuze en taalkundige context van zijn tijd, niet als steunbetuiging aan een hedendaags project."
+          ],
+          "sources": [
+            {
+              "url": "https://plato.stanford.edu/entries/erasmus/",
+              "title": "Stanford Encyclopedia of Philosophy — Desiderius Erasmus",
+              "class": "scholarly-reference"
+            },
+            {
+              "url": "https://www.eur.nl/en/esphil/desiderius-erasmus-1469-1536",
+              "title": "Erasmus University Rotterdam — Desiderius Erasmus",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "jewish-research-center.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 20,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يدرج الحي الثقافي اليهودي في أمستردام الكنيس البرتغالي ضمن مؤسساته ومواقعه التاريخية، وهو مدخل لفهم التراث اليهودي البرتغالي في المدينة.",
+            "Amsterdam’s Jewish Cultural Quarter lists the Portuguese Synagogue among its historical institutions and sites, providing an entry point to Portuguese Jewish heritage in the city.",
+            "Het Joods Cultureel Kwartier in Amsterdam vermeldt de Portugese Synagoge als historische instelling en locatie, een ingang tot Portugees-Joods erfgoed in de stad."
+          ],
+          "scope": [
+            "توثيق الموقع لا يثبت ارتباطاً مؤسسياً بين لوكسدوت وأية جماعة أو مرجعية، ولا يوحّد تجارب اليهود وتقاليدهم المختلفة.",
+            "The site documentation establishes no institutional affiliation between LuxDot and any community or authority and does not homogenize distinct Jewish experiences and traditions.",
+            "De documentatie bewijst geen institutionele samenwerking tussen LuxDot en een gemeenschap of autoriteit en stelt verschillende Joodse ervaringen en tradities niet gelijk."
+          ],
+          "sources": [
+            {
+              "url": "https://jck.nl/en/location/portuguese-synagogue",
+              "title": "Jewish Cultural Quarter — Portuguese Synagogue",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "karo-decision-method.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 20,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تفهرس مكتبة Sefaria كتاب Beit Yosef ومدونة Shulchan Arukh ومجموعة الشروح المرتبطة بها، وتصف المراجع يوسف كارو بوصفه صاحب تلك المدونة القانونية الدينية.",
+            "Sefaria indexes Beit Yosef and Shulchan Arukh with associated commentaries; reference sources identify Joseph Karo as the author of the latter religious legal code.",
+            "Sefaria ontsluit Beit Yosef en Shulchan Arukh met bijbehorende commentaren; naslagwerken identificeren Joseph Karo als auteur van laatstgenoemde religieuze codificatie."
+          ],
+          "scope": [
+            "وجود النصوص لا يجعل طريقة ترجيح كارو قانوناً عاماً لاتخاذ القرار العلمي أو الشخصي؛ لا نثبت قاعدة آلية للتصويت بمجرد عنوان الكتاب أو فهرسه.",
+            "The texts do not make Karo’s legal reasoning a universal scientific or personal decision rule; a title or index alone does not establish an automatic voting algorithm.",
+            "De teksten maken Karo’s juridische redenering niet tot universele wetenschappelijke of persoonlijke beslisregel; een titel of index bewijst geen automatisch stemalgoritme."
+          ],
+          "sources": [
+            {
+              "url": "https://www.sefaria.org/Beit_Yosef",
+              "title": "Sefaria — Beit Yosef, work index",
+              "class": "institutional"
+            },
+            {
+              "url": "https://www.sefaria.org/texts/Halakhah/Shulchan%20Arukh",
+              "title": "Sefaria — Shulchan Arukh, work and commentary index",
+              "class": "institutional"
+            },
+            {
+              "url": "https://www.encyclopedia.com/religion/dictionaries-thesauruses-pictures-and-press-releases/caro-joseph-ben-ephraim",
+              "title": "Encyclopedia.com — Caro, Joseph ben Ephraim",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "luria-vital-redemption.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 20,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تصف دراسة في Harvard Theological Review حاييم فيتال بأنه أصبح من أبرز تلامذة لوريا وناشري تعليمه الكابالي، وتتيح مكتبة Sefaria فهرساً لكتابات منسوبة إلى المدرسة اللوريانية وفيتال.",
+            "A Harvard Theological Review study describes Hayyim Vital as becoming a leading disciple and transmitter of Lurianic Kabbalah; Sefaria provides a work index for writings associated with the Lurianic school and Vital.",
+            "Een studie in Harvard Theological Review beschrijft Chaim Vital als vooraanstaand leerling en verspreider van de luriaanse kabbala; Sefaria biedt een werkindex voor geschriften verbonden met Luria en Vital."
+          ],
+          "scope": [
+            "هذا توثيق لمسار انتقال فكر ديني. لم تُثبت هذه المراجعة صحة تفسير كوني أو نبوءة أو تطابقها مع شخصية معينة؛ ولم يُقرأ مخطوط بعينه كاملاً.",
+            "This documents transmission of religious thought. It does not establish a cosmological interpretation, prophecy or its identification with a particular person; no specific manuscript was read in full.",
+            "Dit documenteert overdracht van religieus denken. Het bewijst geen kosmologische interpretatie, profetie of identificatie met een bepaalde persoon; geen specifiek handschrift is volledig gelezen."
+          ],
+          "sources": [
+            {
+              "url": "https://www.cambridge.org/core/journals/harvard-theological-review/article/rise-of-the-holy-spirit-in-sixteenthcentury-kabbalah/F9DE6C7916C955E8281B8B71E7568D87",
+              "title": "Harvard Theological Review — The Rise of the Holy Spirit in Sixteenth-Century Kabbalah",
+              "class": "scholarly-reference"
+            },
+            {
+              "url": "https://www.sefaria.org/texts/Kabbalah/Arizal%20and%20Chaim%20Vital",
+              "title": "Sefaria — Arizal and Chaim Vital, work index",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "maimonides-letters-numbers.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 20,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يقدم مدخل ستانفورد موسى بن ميمون بوصفه فيلسوفاً ومؤلفاً للمدونة القانونية Mishneh Torah. ويمكن الرجوع بصورة مستقلة إلى دلالة الحروف وكتابة لفافة التوراة في الفصل السابع من أحكامها.",
+            "The Stanford entry describes Maimonides as philosopher and author of the legal compendium Mishneh Torah. Chapter seven of the relevant laws can separately be consulted for rules related to writing the Torah scroll.",
+            "Het Stanford-lemma beschrijft Maimonides als filosoof en auteur van de juridische codificatie Mishneh Torah. Hoofdstuk zeven van de betreffende wetten is afzonderlijk raadpleegbaar voor regels over het schrijven van de Torarol."
+          ],
+          "scope": [
+            "أحكام كتابة النص ليست دليلاً على وجود شفرة عددية حديثة فيه. ويجب تمييز بحث الاعتقاد واللغة في دليل الحائرين عن الأحكام الفقهية في المدونة.",
+            "Scribal rules do not demonstrate a modern numerical code. Distinguish philosophical treatment of belief and language in the Guide from legal rules in the Mishneh Torah.",
+            "Schrijfregels bewijzen geen moderne cijfercode. Onderscheid de filosofische behandeling van overtuiging en taal in de Gids van de juridische regels in de Mishneh Torah."
+          ],
+          "sources": [
+            {
+              "url": "https://plato.stanford.edu/entries/maimonides/",
+              "title": "Stanford Encyclopedia of Philosophy — Maimonides",
+              "class": "scholarly-reference"
+            },
+            {
+              "url": "https://www.chabad.org/library/article_cdo/aid/925429/jewish/Tefillin-Mezuzah-and-Sefer-Torah-Chapter-7.htm",
+              "title": "Maimonides — Mishneh Torah, Tefillin, Mezuzah and Sefer Torah 7",
+              "class": "primary-text"
+            },
+            {
+              "url": "https://www.sefaria.org/Guide_for_the_Perplexed%2C_Part_1.50?lang=en",
+              "title": "Maimonides — Guide for the Perplexed, I.50, Sefaria",
+              "class": "primary-text"
+            }
+          ]
+        }
+      ]
+    },
+    "messianic-method-comparison.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 20,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تعرف موسوعة ستانفورد الفلسفة المقارنة للدين بوصفها دراسة فلسفية عبر تقاليد متنوعة، وتعرض في مدخل التنوع الديني عدة استجابات مختلفة لتعارض الادعاءات الدينية.",
+            "The Stanford Encyclopedia describes comparative philosophy of religion as philosophical inquiry across diverse traditions; its religious diversity entry discusses different responses to conflicting religious claims.",
+            "De Stanford Encyclopedia omschrijft vergelijkende godsdienstfilosofie als filosofisch onderzoek over uiteenlopende tradities; bij religieuze diversiteit bespreekt zij verschillende reacties op botsende religieuze beweringen."
+          ],
+          "scope": [
+            "المقارنة لا تعني أن كل دين ينتظر الشخص نفسه، ولا تشكل اختباراً لهوية فرد معاصر. التشابه المفهومي فرضية تفسيرية تتطلب تحديد مواضع الاختلاف أيضاً.",
+            "Comparison does not establish that religions await the same person or test an individual’s identity. Conceptual similarity is an interpretive question requiring differences to be specified too.",
+            "Vergelijking bewijst niet dat religies dezelfde persoon verwachten en toetst geen individuele identiteit. Begripsmatige gelijkenis is een interpretatieve vraag waarbij verschillen eveneens benoemd moeten worden."
+          ],
+          "sources": [
+            {
+              "url": "https://plato.stanford.edu/entries/religion-comparative/",
+              "title": "Stanford Encyclopedia of Philosophy — Comparative Philosophy of Religion",
+              "class": "scholarly-reference"
+            },
+            {
+              "url": "https://plato.stanford.edu/entries/religious-pluralism/",
+              "title": "Stanford Encyclopedia of Philosophy — Religious Diversity (Pluralism)",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "number-letter-lab.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 20,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يصف مرجع Jewish Encyclopedia الجيماتريا بوصفها طريقة تأويلية تربط الحروف بالقيم العددية، بينما تتيح OEIS فهرساً للتسلسلات الصحيحة في سياقات رياضية متعددة.",
+            "The Jewish Encyclopedia describes gematria as an interpretive practice linking letters with numerical values; OEIS provides a catalogue of integer sequences in varied mathematical contexts.",
+            "De Jewish Encyclopedia beschrijft gematria als interpretatieve praktijk die letters aan getalwaarden koppelt; OEIS biedt een catalogus van gehele-getallenreeksen in uiteenlopende wiskundige contexten."
+          ],
+          "scope": [
+            "صحة عملية الجمع أو وجود تسلسل في فهرس لا يثبت معنى روحياً أو علاقة سببية أو قدرة على التنبؤ. تعدد طرق الترميز واختيار الأمثلة بعد رؤية النتائج يزيد احتمال المصادفات.",
+            "Correct arithmetic or finding a sequence in a catalogue does not establish spiritual meaning, causation or predictive power. Multiple encodings and choosing examples after seeing results increase the chance of coincidence.",
+            "Correcte rekenkunde of een reeks in een catalogus bewijst geen spirituele betekenis, causaliteit of voorspellende kracht. Meerdere coderingen en achteraf gekozen voorbeelden vergroten de kans op toeval."
+          ],
+          "sources": [
+            {
+              "url": "https://www.jewishencyclopedia.com/articles/6571-gematria",
+              "title": "Jewish Encyclopedia — Gematria",
+              "class": "scholarly-reference"
+            },
+            {
+              "url": "https://www.myjewishlearning.com/article/gematria/",
+              "title": "My Jewish Learning — What Is Gematria?",
+              "class": "tradition-commentary"
+            },
+            {
+              "url": "https://oeis.org/",
+              "title": "On-Line Encyclopedia of Integer Sequences",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "savior-atlas.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 20,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يعالج موسى بن ميمون في أحكام الملوك 11 تصوراً يهودياً للمسيح المنتظر مرتبطاً بالملوكية، ويعرض يوحنا 14:26 البارقليط في سياق الروح القدس، وتدرس Iranica مصطلح المهدي في التراث الإسلامي.",
+            "Maimonides’ Kings and Wars 11 treats a Jewish messianic expectation associated with kingship; John 14:26 presents the Paraclete in relation to the Holy Spirit; Iranica examines the term Mahdi in Islamic tradition.",
+            "Maimonides behandelt in Koningen en Oorlogen 11 een Joodse messiaanse verwachting verbonden met koningschap; Johannes 14:26 plaatst de Parakleet in verband met de Heilige Geest; Iranica onderzoekt de term Mahdi in islamitische traditie."
+          ],
+          "scope": [
+            "هذه أمثلة من مصادر وتقاليد مختلفة وليست دليلاً على شخصية واحدة أو تحقيق نبوءة معاصرة. يقتضي التحليل احترام التفسير الداخلي وتنوع القراءات داخل كل تقليد.",
+            "These are examples from distinct sources and traditions, not evidence of one individual or the fulfillment of a contemporary prophecy. Analysis must respect internal interpretation and diversity within each tradition.",
+            "Dit zijn voorbeelden uit onderscheiden bronnen en tradities, geen bewijs voor één persoon of vervulling van een hedendaagse profetie. Analyse respecteert interne interpretatie en diversiteit binnen elke traditie."
+          ],
+          "sources": [
+            {
+              "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.11",
+              "title": "Maimonides — Mishneh Torah, Kings and Wars 11, Sefaria",
+              "class": "primary-text"
+            },
+            {
+              "url": "https://www.biblegateway.com/passage/?search=John+14%3A26%2C+16%3A13&version=NIV",
+              "title": "Gospel of John 14:26 and 16:13, Bible Gateway",
+              "class": "primary-text"
+            },
+            {
+              "url": "https://www.iranicaonline.org/articles/mahdi/",
+              "title": "Encyclopaedia Iranica — MAHDI",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "knowledge-laws-galaxy.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 20,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يعرض مدخل ستانفورد نظرية القرار من خلال تفضيلات البدائل والاختيار تحت شروط مختلفة، ويبين الفرق بين نماذج القرار وطبيعة الافتراضات التي تقوم عليها.",
+            "The Stanford entry discusses decision theory through preference among alternatives and choice under varying conditions, with attention to the models and their assumptions.",
+            "Het Stanford-lemma bespreekt beslissingstheorie via voorkeuren tussen alternatieven en keuzes onder verschillende omstandigheden, met aandacht voor modellen en hun aannames."
+          ],
+          "scope": [
+            "ترتيب البدائل لا يثبت أمثلية أي قرار في جميع الحالات؛ تختلف القيم والمعلومات والقيود، ولا يُفهم النموذج بصفته قانوناً تجريبياً مطلقاً.",
+            "Ranking alternatives does not establish a universally optimal choice; values, information and constraints vary, and the model is not an absolute empirical law.",
+            "Rangschikking van alternatieven bewijst geen universeel optimale keuze; waarden, informatie en beperkingen verschillen en het model is geen absolute empirische wet."
+          ],
+          "sources": [
+            {
+              "url": "https://plato.stanford.edu/entries/decision-theory/",
+              "title": "Stanford Encyclopedia of Philosophy — Decision Theory",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "laws-principles-atlas.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 20,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يشرح معهد Juran تحليل باريتو كأداة لترتيب الأسباب ذات الأثر الكبير، ويعرّف قاموس APA نظرية تحديد الأهداف ضمن علم النفس. هذان نوعان مختلفان من النماذج والممارسات.",
+            "The Juran Institute describes Pareto analysis as a tool for prioritizing high-impact causes; the APA Dictionary situates goal-setting theory within psychology. These are different kinds of models and practices.",
+            "Het Juran Institute behandelt Paretoanalyse als hulpmiddel om oorzaken met grote impact te prioriteren; het APA-woordenboek plaatst de doelstellingstheorie binnen de psychologie. Het betreft verschillende modellen en praktijken."
+          ],
+          "scope": [
+            "لا يلزم أن تتبع كل مجموعة بيانات نسبة 80/20، ولا يضمن وضع أهداف محددة النجاح بذاته. يجب اختبار صلاحية كل أداة في سياق التطبيق بدلاً من تسميتها قانوناً مطلقاً.",
+            "Not every dataset follows an 80/20 ratio, and setting goals by itself does not guarantee success. Test each tool in its application context rather than calling it an absolute law.",
+            "Niet elke dataset volgt een 80/20-verhouding en doelen stellen garandeert op zichzelf geen succes. Toets ieder hulpmiddel in zijn toepassingscontext in plaats van het als absolute wet te presenteren."
+          ],
+          "sources": [
+            {
+              "url": "https://www.juran.com/blog/a-guide-to-the-pareto-principle-80-20-rule-pareto-analysis/",
+              "title": "Juran Institute — Pareto analysis",
+              "class": "institutional"
+            },
+            {
+              "url": "https://dictionary.apa.org/lockes-theory-of-goal-setting",
+              "title": "APA Dictionary — Locke’s theory of goal setting",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "history-galaxy.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 20,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تصف مكتبة الكونغرس المصادر الأصلية بأنها وثائق وأشياء من الفترة موضوع الدراسة، وتوفر دليلاً لتحليل المخطوطات عبر الملاحظة والتأمل وطرح الأسئلة.",
+            "The Library of Congress defines primary sources as documents and objects from the period under study and provides a manuscript analysis guide based on observation, reflection and questioning.",
+            "De Library of Congress definieert primaire bronnen als documenten en objecten uit de onderzochte periode en biedt een handleiding voor handschriftanalyse door observatie, reflectie en vragen."
+          ],
+          "scope": [
+            "كون الوثيقة أصلية لا يجعل كل ما ورد فيها صحيحاً؛ افحص منظور المؤلف وظروف إنتاجها وقارنها بمصادر أخرى.",
+            "Primary status does not guarantee that all its contents are correct; assess authorship, production context and other records.",
+            "Een primaire bron garandeert niet dat alles erin juist is; beoordeel auteurschap, ontstaanscontext en andere bronnen."
+          ],
+          "sources": [
+            {
+              "url": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/",
+              "title": "Library of Congress — Getting Started with Primary Sources",
+              "class": "institutional"
+            },
+            {
+              "url": "https://www.loc.gov/static/programs/teachers/getting-started-with-primary-sources/documents/Analyzing_Manuscripts.pdf#page=1",
+              "title": "Library of Congress — Analyzing Manuscripts",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "science-galaxy.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 20,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تقدم الأكاديميات الوطنية الأمريكية دليلاً لتدريس التطور وطبيعة العلم، مع شرح دور التفسير العلمي المستند إلى الأدلة وإمكان مراجعته عند ظهور أدلة جديدة.",
+            "The US National Academies’ Teaching About Evolution and the Nature of Science explains evidence-based scientific explanation and the possibility of revision in light of new evidence.",
+            "Teaching About Evolution and the Nature of Science van de Amerikaanse National Academies bespreekt wetenschappelijke verklaring op basis van bewijs en herziening bij nieuw bewijs."
+          ],
+          "scope": [
+            "هذا معيار للبحث العلمي، لا اختبار لصحة المعتقدات الدينية أو المعاني الأخلاقية أو التجارب الشخصية بحد ذاتها؛ يجب تحديد ادعاء قابل للاختبار.",
+            "This is a scientific research standard, not a test of religious beliefs, ethical meanings or personal experiences as such; specify a testable claim.",
+            "Dit is een standaard voor wetenschappelijk onderzoek, geen toets van religieuze overtuigingen, ethische betekenissen of persoonlijke ervaringen als zodanig; formuleer een toetsbare bewering."
+          ],
+          "sources": [
+            {
+              "url": "https://www.nationalacademies.org/read/5787/chapter/4",
+              "title": "National Academies — Teaching About Evolution and the Nature of Science, Chapter 3",
+              "class": "scholarly-reference"
+            }
+          ]
+        }
+      ]
+    },
+    "psychoactive-substances.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 21,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تعرّف منظمة الصحة العالمية المواد المؤثرة في النفس بحسب أثرها في العمليات العقلية، وتوضح أن وصف المادة بأنها مؤثرة نفسياً لا يعني بالضرورة أنها تسبب الاعتماد.",
+            "WHO defines psychoactive substances by their effects on mental processes and distinguishes psychoactivity from necessarily producing dependence.",
+            "De WHO definieert psychoactieve stoffen aan de hand van hun invloed op mentale processen en stelt dat psychoactiviteit niet noodzakelijk afhankelijkheid betekent."
+          ],
+          "scope": [
+            "التعريف لا يحدد أمان مادة بعينها أو فعاليتها أو جرعتها أو ملاءمتها لشخص؛ لا يُستخدم الملف للتشخيص أو العلاج أو التجربة الذاتية.",
+            "This definition does not establish safety, efficacy, dosage or suitability for an individual; the dossier is not for diagnosis, treatment or self-experimentation.",
+            "Deze definitie stelt veiligheid, werking, dosering of geschiktheid voor een persoon niet vast; het dossier is niet voor diagnose, behandeling of zelfexperimenten."
+          ],
+          "sources": [
+            {
+              "url": "https://www.who.int/health-topics/drugs-psychoactive",
+              "title": "WHO — Drugs (psychoactive)",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
+    },
+    "reiderland-live.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 21,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تعرض صفحة القصة الرسمية للعمل تصوراً لفيلم مغامرات يستلهم تقاليد سينمائية وخلفية تاريخية وأسطورية.",
+            "The official story page presents an adventure film concept drawing on cinematic traditions, historical background and mythology.",
+            "De officiële verhaalpagina presenteert een avonturenfilmconcept met filmtradities, historische achtergrond en mythologie als inspiratie."
+          ],
+          "scope": [
+            "وصف صنّاع الفيلم مصدر أولي عن نيتهم الفنية، لا دليل على وقوع أحداث القصة، أو انتهاء الإنتاج، أو موعد العرض.",
+            "The filmmakers’ account is a primary source for creative intent, not evidence that story events occurred, production is complete or a release date is established.",
+            "De beschrijving van de makers is een primaire bron voor de artistieke bedoeling, geen bewijs dat verhaalgebeurtenissen plaatsvonden, de productie af is of een releasedatum vaststaat."
+          ],
+          "sources": [
+            {
+              "url": "https://www.reiderlanddefilm.nl/HET-VERHAAL/",
+              "title": "Reiderland de film — Het verhaal",
+              "class": "primary-text"
+            }
+          ]
+        }
+      ]
+    },
+    "research/circle-of-care-25km-original.html": {
+      "checked_on": "2026-12-29",
+      "review_cycle": 21,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تعرض بلدية ألفن-شام صفحة للدعم والرعاية، وتذكر فريق القرية وغيره من نقاط المعلومات والمشورة الاجتماعية.",
+            "Alphen-Chaam municipality provides a care and support information page and identifies the Dorpsteam and other social advice contacts.",
+            "De gemeente Alphen-Chaam biedt een informatiepagina over zorg en ondersteuning en noemt het Dorpsteam en andere sociale adviespunten."
+          ],
+          "scope": [
+            "توثيق هذا المدخل البلدي لا يعني تحقق جميع جهات الخريطة أو ساعات عملها أو قدرتها الاستيعابية أو أهلية أي شخص للدعم.",
+            "Checking this municipal entry does not verify every mapped provider, opening time, capacity or anyone’s eligibility for support.",
+            "Controle van dit gemeentelijke startpunt verifieert niet alle kaartaanbieders, openingstijden, capaciteit of iemands recht op ondersteuning."
+          ],
+          "sources": [
+            {
+              "url": "https://www.alphen-chaam.nl/hulp-bij-zorg",
+              "title": "Gemeente Alphen-Chaam — Hulp bij zorg",
+              "class": "institutional"
+            },
+            {
+              "url": "https://www.alphen-chaam.nl/informatie-en-advies",
+              "title": "Gemeente Alphen-Chaam — Informatie en advies",
+              "class": "institutional"
+            }
+          ]
+        }
+      ]
     }
   }
 }

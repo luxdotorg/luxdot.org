@@ -97,7 +97,12 @@ const LANG={
 };
 const locale=()=>{const l=global.LuxNativeShell?.get()||global.LuxLang?.get()||new URLSearchParams(location.search).get('lang')||d.documentElement.lang;return LANG[l]?l:'en'};
 const tr=i=>(LANG[locale()]||LANG.en)[i];
-const localLabel=n=>{const l=locale(),idx=l==='ar'?0:l==='nl'?2:1;return n?.labels?.[idx]||n?.labels?.[1]||n?.labels?.[0]||n?.labels?.[2]||n?.href||''};
+const localizedSupport={ar:'ادعم نقطة نور',en:'Support LuxDot',nl:'Steun LuxDot',de:'LuxDot unterstützen',fr:'Soutenir LuxDot',es:'Apoyar a LuxDot',tr:'LuxDot’u destekle',uk:'Підтримати LuxDot',pl:'Wesprzyj LuxDot',he:'תמיכה ב-LuxDot',fa:'حمایت از LuxDot',hi:'LuxDot का समर्थन करें',id:'Dukung LuxDot',zh:'支持 LuxDot',pt:'Apoie o LuxDot',sw:'Saidia LuxDot',ku:'Piştgiriya LuxDot bike',jv:'Dhukung LuxDot'};
+const localLabel=n=>{const l=locale(),i=l==='ar'?0:l==='nl'?2:1,base=n?.href?.split(/[?#]/)[0]?.replace(/^\//,'');const map={'home.html':'home','index.html':'home','library.html':'library','faith.html':'faith','memory.html':'memory','research.html':'research','projects.html':'projects','media.html':'media','luxdot-hypotheses.html':'hypotheses','radio.html':'radio','tv.html':'tv','world-calendar.html':'calendar','nabd.html':'pulse'};const native=global.LuxLang?.nav?.[l]?.[map[base]];
+ if(native)return native.replace(/^[📻●]\s*/u,'');if(base==='support.html')return localizedSupport[l]||localizedSupport.en;
+ const source=n?.labels?.[1];const local=global.LuxDotAboutLocales24?.lookup(l,source);if(local)return local;
+ if(base&&base===location.pathname.replace(/^\//,'')&&['native-local','auto-selected'].includes(d.documentElement.dataset.luxTranslationMode)){const h=d.querySelector('main h1')?.textContent?.trim();if(h)return h}
+ return n?.labels?.[i]||source||n?.labels?.[0]||n?.labels?.[2]||n?.href||''};
 const txt=(tag,cl,t)=>{const e=d.createElement(tag);if(cl)e.className=cl;if(t!=null)e.textContent=t;return e};
 function bdi(text){const e=txt('bdi','',text);e.dir='auto';return e}
 function button(cl,text){const b=txt('button',cl,text);b.type='button';return b}
@@ -105,7 +110,7 @@ function hrefFor(n){
  const u=new URL(n.href,origin);u.searchParams.set('lang',locale());return u.pathname+u.search+u.hash
 }
 const script=d.currentScript;const relative=file=>new URL(file,script?.src||location.href).href;
-const style=d.createElement('link');style.rel='stylesheet';style.href=relative('luxdot-navigation-tree.css?v=20261228tree1');d.head.append(style);
+const style=d.createElement('link');style.rel='stylesheet';style.href=relative('luxdot-navigation-tree.css?v=cycle22');d.head.append(style);
 const bar=txt('div','lux-route-bar');bar.id='luxdot-route-bar';bar.setAttribute('translate','no');bar.classList.add('notranslate');
 const map=button('lux-route-open','');map.setAttribute('aria-haspopup','dialog');map.setAttribute('aria-controls','luxdot-tree-dialog');map.append(txt('span','lux-route-icon',''),txt('span','lux-route-open-label',''));
 map.firstChild.setAttribute('aria-hidden','true');
@@ -192,7 +197,7 @@ function renderNode(path){
  }else{const dot=txt('span','lux-tree-leaf','');dot.setAttribute('aria-hidden','true');row.append(dot)}
  let label;
  if(n.href)label=routeLink(n,path,'lux-tree-link');
- else{label=button('lux-tree-group');label.append(bdi(localLabel(n)));label.onclick=()=>{expanded.has(key)?expanded.delete(key):expanded.add(key);render()};if(items.length)label.setAttribute('aria-expanded',String(isOpen))}
+ else{label=button('lux-tree-group');label.append(bdi(localLabel(n)));label.onclick=()=>{expanded.has(key)?expanded.delete(key):expanded.add(key);render();body.querySelectorAll('.lux-tree-item').forEach(e=>{if(e.dataset.path===key)e.querySelector('.lux-tree-group')?.focus({preventScroll:true})})};if(items.length)label.setAttribute('aria-expanded',String(isOpen))}
  if(isActive)label.setAttribute('aria-current','location');
  row.append(label);
  if(items.length)row.append(txt('span','lux-tree-count',String(items.length)));
@@ -236,10 +241,10 @@ d.addEventListener('click',e=>{
 },true);
 async function load(){
  if(loading||idx)return;loading=true;failed=false;
- try{const r=await fetch(relative('data/navigation-tree.json?v=20261228tree1'),{credentials:'same-origin'});if(!r.ok)throw Error('map');idx=buildIndex(await r.json(),origin);if(!idx.node(idx.root))throw Error('root');sync(true)}
+ try{const r=await fetch(relative('data/navigation-tree.json?v=cycle22'),{credentials:'same-origin'});if(!r.ok)throw Error('map');idx=buildIndex(await r.json(),origin);if(!idx.node(idx.root))throw Error('root');sync(true)}
  catch{idx=null;failed=true;sync(true)}finally{loading=false;if(dialog.open)render()}
 }
-d.addEventListener('luxdot-language-ready',()=>sync());
+d.addEventListener('luxdot-language-ready',()=>sync());d.addEventListener('luxdot-content-language-ready',()=>sync(true));
 d.addEventListener('luxlang',()=>setTimeout(sync,0));
 global.addEventListener('hashchange',()=>sync(true));global.addEventListener('popstate',()=>sync(true));
 // Some native cartouches modify location through the History API.

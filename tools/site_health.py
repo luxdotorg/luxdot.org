@@ -26,29 +26,71 @@ class Issue:
     code: str
     detail: str
 
+# Static accessible-name evidence only; JavaScript-generated names remain a runtime review item.
+VOID_TAGS = {'area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr'}
+CONTROL_TAGS = {'button','input','select','textarea'}
+
+def meaningful(value):
+    return bool(value and any(c.isalnum() for c in value))
+
 class AuditParser(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
-        self.ids=[]; self.refs=[]; self.tags=[]; self.lang=None; self.title=[]
+        self.ids=[]; self.refs=[]; self.lang=None; self.title=[]
         self.meta_description=False; self.body_seen=False; self.head_open=False
         self.elements_before_body=[]; self.images=[]; self.controls=[]
+        self.stack=[]; self.by_id={}; self.labels=[]
     def handle_starttag(self, tag, attrs):
-        a=dict(attrs); self.tags.append(tag)
+        a=dict(attrs)
         if tag == 'html': self.lang=a.get('lang')
         if tag == 'head': self.head_open=True
         if tag == 'body': self.body_seen=True
         elif not self.body_seen and not self.head_open and tag not in {'html','head'}:
             self.elements_before_body.append(tag)
-        if 'id' in a: self.ids.append(a['id'])
+        node={'tag':tag,'attrs':a,'text':[],'labels':[n for n in self.stack if n['tag']=='label']}
+        if 'id' in a:
+            self.ids.append(a['id']); self.by_id.setdefault(a['id'],node)
+        if tag == 'label': self.labels.append(node)
         if tag in {'a','link'} and a.get('href'): self.refs.append((tag,a['href']))
         if tag in {'script','img','iframe','source','video','audio'} and a.get('src'): self.refs.append((tag,a['src']))
         if tag == 'meta' and a.get('name','').lower() == 'description' and a.get('content','').strip(): self.meta_description=True
-        if tag == 'img': self.images.append(a)
-        if tag in {'button','input','select','textarea'}: self.controls.append((tag,a))
+        if tag == 'img':
+            self.images.append(a)
+            if a.get('alt') and a.get('aria-hidden')!='true':
+                for n in self.stack:
+                    if n['tag'] in {'button','label'} or n['attrs'].get('id'): n['text'].append(a['alt'])
+        if tag in CONTROL_TAGS: self.controls.append(node)
+        if tag not in VOID_TAGS: self.stack.append(node)
+    def handle_startendtag(self,tag,attrs):
+        self.handle_starttag(tag,attrs)
+        if tag not in VOID_TAGS:self.handle_endtag(tag)
     def handle_endtag(self, tag):
         if tag == 'head': self.head_open=False
+        for i in range(len(self.stack)-1,-1,-1):
+            if self.stack[i]['tag']==tag:
+                del self.stack[i:]; break
     def handle_data(self, data):
-        if self.tags and self.tags[-1] == 'title': self.title.append(data)
+        if not data.strip() or any(n['tag'] in {'script','style','template'} for n in self.stack):return
+        if any(n['tag']=='title' for n in self.stack):self.title.append(data)
+        for i,n in enumerate(self.stack):
+            if n['tag'] in {'button','label'} or n['attrs'].get('id'):
+                # Selected option text alone is not the label of a select field.
+                if n['tag']=='label' and any(x['tag']=='select' for x in self.stack[i+1:]):continue
+                if not any(x['attrs'].get('aria-hidden')=='true' for x in self.stack[i+1:]):n['text'].append(data)
+    def has_static_name(self,node):
+        tag,a=node['tag'],node['attrs']
+        if meaningful(a.get('aria-label')) or meaningful(a.get('title')): return True
+        refs=[self.by_id.get(k) for k in (a.get('aria-labelledby') or '').split()]
+        if any(x and meaningful(' '.join(x['text'])) for x in refs):return True
+        labels=node['labels']+[n for n in self.labels if a.get('id') and n['attrs'].get('for')==a['id']]
+        if any(meaningful(' '.join(n['text'])) for n in labels):return True
+        if tag=='button' and meaningful(' '.join(node['text'])):return True
+        if tag=='input':
+            kind=a.get('type','text').lower()
+            if kind in {'submit','reset'}:return True
+            if kind=='button' and meaningful(a.get('value')):return True
+            if kind=='image' and meaningful(a.get('alt')):return True
+        return False
 
 def iter_html():
     for p in ROOT.rglob('*.html'):
@@ -97,10 +139,15 @@ def main():
         if not parser.meta_description: issues.append(Issue('info',rel,'missing-description','No meta description'))
         for attrs in parser.images:
             if 'alt' not in attrs: issues.append(Issue('warning',rel,'img-alt','Image missing alt attribute'))
-        for tag,attrs in parser.controls:
+        for node in parser.controls:
+            tag,attrs=node['tag'],node['attrs']
             if tag == 'input' and attrs.get('type','text').lower() == 'hidden': continue
-            if not (attrs.get('aria-label') or attrs.get('aria-labelledby') or attrs.get('title') or attrs.get('id')):
-                issues.append(Issue('info',rel,'control-label',f'{tag} may lack an accessible label'))
+            if not parser.has_static_name(node):
+                # An id alone, option text or a placeholder is not proof of an accessible name.
+                dynamic=any(k in attrs for k in ('data-t','data-i','data-i18n','data-i-placeholder','data-ph'))
+                code='runtime-label-review' if dynamic else 'control-label'
+                kind=attrs.get('id') or attrs.get('name') or attrs.get('class') or ''
+                issues.append(Issue('info',rel,code,f'{tag} {kind[:70]}: no verified static accessible name'))
         for tag,raw in parser.refs:
             refs += 1
             target=local_target(p,raw)
@@ -115,7 +162,7 @@ def main():
                 issues.append(Issue('error',rel,'missing-local-target',f'{tag}: {raw} -> {target.relative_to(ROOT)}'))
     counts=Counter(i.severity for i in issues)
     if args.json:
-        print(json.dumps({'pages':pages, 'references':refs, 'counts':{k:counts[k] for k in ('error','warning','info')}, 'issues':[asdict(i) for i in issues]},ensure_ascii=False))
+        print(json.dumps({'method':'static-name-evidence-v2', 'pages':pages, 'references':refs, 'counts':{k:counts[k] for k in ('error','warning','info')}, 'issues':[asdict(i) for i in issues]},ensure_ascii=False))
     else:
         print(f'LuxDot site-health: {pages} HTML pages, {refs} local/external references inspected')
         print(f"Issues: {counts['error']} error(s), {counts['warning']} warning(s), {counts['info']} info")

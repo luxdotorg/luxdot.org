@@ -1,0 +1,15 @@
+/* LX-UX-023 — in-document navigation in the existing black / green / gold identity. */
+body.lux-shell-page main .lx-reading-guide{box-sizing:border-box;min-width:0;width:100%;margin:1rem 0;padding:0;border:1px solid #456b52;border-radius:12px;background:#0e2117;color:#edf2e8;overflow:hidden;font:inherit}
+body.lux-shell-page main .lx-reading-guide summary{display:flex;align-items:center;gap:12px;min-height:44px;padding:.7rem 1rem;cursor:pointer;color:#f1dba0;font-weight:600;list-style:none}
+body.lux-shell-page main .lx-reading-guide summary::-webkit-details-marker{display:none}
+body.lux-shell-page main .lx-reading-guide summary::before{content:'＋';font:1rem/1 system-ui;color:#91c8a4}
+body.lux-shell-page main .lx-reading-guide[open] summary::before{content:'−'}
+body.lux-shell-page main .lx-guide-count{margin-inline-start:auto;border:1px solid #54725a;border-radius:999px;min-width:2rem;padding:.1rem .5rem;text-align:center;color:#c5ddc8;font-size:.875rem}
+body.lux-shell-page main .lx-guide-nav{padding:0 1rem .75rem;max-width:100%;font:inherit}
+body.lux-shell-page main .lx-guide-nav ol{margin:0;padding-inline-start:1.55rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:1.6rem;row-gap:0;color:#9dd6ac}
+body.lux-shell-page main .lx-guide-nav a{display:flex;align-items:center;min-height:44px;padding:.25rem 0;color:#edf3e6;line-height:1.55;text-decoration:underline;text-underline-offset:.2em;overflow-wrap:anywhere;white-space:normal}
+body.lux-shell-page main .lx-guide-nav a:hover{color:#f1dba0}
+body.lux-shell-page main .lx-guide-target{scroll-margin-block-start:12px}
+body.lux-shell-page main .lx-guide-target:focus-visible{outline:2px solid #f3dda0;outline-offset:4px}
+@media(max-width:600px){body.lux-shell-page main .lx-guide-nav ol{grid-template-columns:1fr}}
+@media print{body.lux-shell-page main .lx-reading-guide{display:none!important}}

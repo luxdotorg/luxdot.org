@@ -5,7 +5,12 @@ R=Path(__file__).resolve().parents[1]
 D=json.loads((R/'data/evidence-comparison.json').read_text())
 L={
 'title':['ميزان الأدلة والفرضيات','Evidence and hypothesis comparison','Vergelijking van bewijs en hypothesen'],
- 'localTitle':['مراجعة أرشيف التاريخ المحلي','Local history archival review','Archiefcontrole lokale geschiedenis'],
+ 'readingTitle':['مراجعة النصوص والمناهج والتأويل','Text, method and interpretation review','Controle van teksten, methoden en interpretatie'],
+'readingContext':['ما يرد في المصدر ضمن نطاقه','What the source states within scope','Wat de bron binnen haar reikwijdte vermeldt'],
+'readingCounter':['ما لا يثبته النص أو النموذج','What the text or model does not establish','Wat de tekst of het model niet aantoont'],
+'readingLocator':['موضع القراءة','Reading reference','Leesverwijzing'],
+'readingNotice':['توثيق فكرة أو معتقد أو نموذج لا يثبت صحته المطلقة، ولا يحوّله إلى دليل على هوية شخصية أو تنبؤ.','Documenting a belief, idea or model does not establish absolute truth, personal identity or predictive power.','Documentatie van een overtuiging, idee of model bewijst geen absolute waarheid, persoonsidentiteit of voorspellende kracht.'],
+ 'localTitle' :['مراجعة أرشيف التاريخ المحلي','Local history archival review','Archiefcontrole lokale geschiedenis'],
 'localContext':['ما يظهر في السجل أو المرجع','What the record or reference establishes','Wat de registratie of bron vastlegt'],
 'localCounter':['حدود السجل وما لا تثبته الوثيقة','Record scope and what is not established','Reikwijdte en wat niet is vastgesteld'],
 'localLocator':['مرجع البحث الأرشيفي','Archival locator','Archiefverwijzing'],
@@ -34,19 +39,22 @@ def panel(path,r):
  parts=['<!-- LX16-EVIDENCE-BEGIN -->','<section id="lx16-evidence" class="lx16-evidence" aria-label="Evidence and hypothesis comparison" translate="no">']
  memory=r.get('review_cycle')==18
  local=r.get('review_cycle')==19
+ reading=r.get('review_cycle')==20
  for i,l in enumerate(['ar','en','nl']):
   provenance=f'<p class="lx16-memory-provenance">{esc(r["memory_note"][i])}</p>' if memory else ''
   if local:
    provenance=f'<p class="lx16-memory-provenance">{esc(r["local_note"][i])}</p><p class="lx16-archive-locator"><strong>{tr("localLocator",i)}</strong> · {esc(r["archive_locator"][i])}</p>'
    if r.get('archive_access'):provenance+=f'<p class="lx16-memory-provenance">{esc(r["archive_access"][i])}</p>'
-  filter_id='local19' if local else 'memory18' if memory else 'sources17' if r.get('review_cycle')==17 else 'comparison'
-  parts.append(f'<div lang="{l}" dir="{"rtl" if l=="ar" else "ltr"}" data-lx16-lang="{l}"'+(' hidden' if l!='ar' else '')+f'><h2>{tr("localTitle" if local else "memoryTitle" if memory else "title",i)}</h2>{provenance}<p class="lx16-disposition" data-disposition="{r["disposition"]}">{tr(r["disposition"],i)}</p><h3>{esc(r["question"][i])}</h3><div class="lx16-sides"><article><h4>{tr("localContext" if local else "memoryContext" if memory else "context",i)}</h4><p>{esc(r["context"][i])}</p>{sources(r["support_sources"])}</article><article><h4>{tr("localCounter" if local else "memoryCounter" if memory else "counter",i)}</h4><p>{esc(r["counter"][i])}</p>{sources(r["counter_sources"])}</article></div><h4>{tr("test",i)}</h4><p>{esc(r["test"][i])}</p><p class="lx16-foot">{tr("localNotice" if local else "memoryNotice" if memory else "notice",i)}<br>{tr("date",i)} · <a href="/research-quality.html?lang={l}&amp;filter={filter_id}&amp;q={urllib.parse.quote(path)}">{tr("register",i)}</a></p></div>')
+  if reading:
+   provenance=f'<p class="lx16-memory-provenance">{esc(r["reading_note"][i])}</p><p class="lx16-archive-locator"><strong>{tr("readingLocator",i)}</strong> · {esc(r["text_locator"][i])}</p>'
+  filter_id='triage21' if r.get('review_cycle')==21 else 'phil20' if reading else 'local19' if local else 'memory18' if memory else 'sources17' if r.get('review_cycle')==17 else 'comparison'
+  parts.append(f'<div lang="{l}" dir="{"rtl" if l=="ar" else "ltr"}" data-lx16-lang="{l}"'+(' hidden' if l!='ar' else '')+f'><h2>{tr("readingTitle" if reading else "localTitle" if local else "memoryTitle" if memory else "title",i)}</h2>{provenance}<p class="lx16-disposition" data-disposition="{r["disposition"]}">{tr(r["disposition"],i)}</p><h3>{esc(r["question"][i])}</h3><div class="lx16-sides"><article><h4>{tr("readingContext" if reading else "localContext" if local else "memoryContext" if memory else "context",i)}</h4><p>{esc(r["context"][i])}</p>{sources(r["support_sources"])}</article><article><h4>{tr("readingCounter" if reading else "localCounter" if local else "memoryCounter" if memory else "counter",i)}</h4><p>{esc(r["counter"][i])}</p>{sources(r["counter_sources"])}</article></div><h4>{tr("test",i)}</h4><p>{esc(r["test"][i])}</p><p class="lx16-foot">{tr("readingNotice" if reading else "localNotice" if local else "memoryNotice" if memory else "notice",i)}<br>{tr("date",i)} · <a href="/research-quality.html?lang={l}&amp;filter={filter_id}&amp;q={urllib.parse.quote(path)}">{tr("register",i)}</a></p></div>')
  parts.append('</section><script defer src="/evidence-comparison.js?v=16"></script>\n<!-- LX16-EVIDENCE-END -->')
  return '\n'.join(parts)
 for p,r in D['records'].items():
  f=R/p;s=f.read_text();new=re.sub(r'<!-- LX16-EVIDENCE-BEGIN -->.*?<!-- LX16-EVIDENCE-END -->\n?','',s,flags=re.S)
- new=re.sub(r'/evidence-comparison.css\?v=1[678]', '/evidence-comparison.css?v=19',new)
- css='<link rel="stylesheet" href="/evidence-comparison.css?v=19">'
+ new=re.sub(r'/evidence-comparison.css\?v=1[6789]', '/evidence-comparison.css?v=20',new)
+ css='<link rel="stylesheet" href="/evidence-comparison.css?v=20">'
  if css not in new:new=re.sub(r'</head>',css+'</head>',new,count=1,flags=re.I)
  pos=new.lower().rfind('</body>');assert pos>=0,p
  if p.startswith('research/savior/') and r.get('review_cycle')==17:
