@@ -81,7 +81,7 @@ function pathResult(){const from=$("sn-from").value,to=$("sn-to").value,out=$("s
  out.append(row,el("p","sn-muted",t("pathNotice")))
 }
 $("sn-catalog-status").textContent=t("loading");
-fetch("/data/semantic-network.json?v=20261229c14").then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{
+fetch("/data/semantic-network.json?v=41").then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{
  db=data;by=new Map(db.nodes.map(n=>[n.href,n]));adj=adjacency(db.edges,"all");
  stats();const domain=$("sn-domain");domain.options[0].textContent=t("domainAll");for(const d of db.domains){const o=el("option","",d.labels[li]);o.value=d.id;domain.append(o)}
  for(const k of ["all",...kinds]){const b=button(t(k),()=>setFilter(k));b.dataset.kind=k;b.setAttribute("aria-pressed",String(k==="all"));$("sn-filters").append(b)}

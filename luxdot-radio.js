@@ -104,7 +104,28 @@ for(const t of CATALOG){
 }
 const playable=t=>!!t&&t.broadcast!==false&&!String(t.license).includes('publication rights to be confirmed');
 const usable=t=>playable(t)&&!failed.has(t.id);
-const songIds=()=>CATALOG.filter(t=>usable(t)&&t.category==='song').map(t=>t.id);
+// Original recordings commissioned for LuxDot; the protected-song catalogue is separate.
+const RAFI_ORIGINALS=[
+ {id:'lx-olive-courtyard',title:'باحة الزيتون · Olive Courtyard',artist:'LuxDot · original instrumental',kind:'music',category:'original',tags:['rafi-selected','original','arab-quiet','oud','jazz','instrumental','world-window'],duration:100,url:asset('assets/audio/originals/olive-courtyard.mp3'),license:'LuxDot original generated audio'},
+ {id:'lx-city-windows',title:'نوافذ المدينة · City Windows',artist:'LuxDot · original instrumental',kind:'music',category:'original',tags:['rafi-selected','original','world-window','instrumental'],duration:100,url:asset('assets/audio/originals/city-windows.mp3'),license:'LuxDot original generated audio'}
+];
+CATALOG.push(...RAFI_ORIGINALS);
+const RAFI_GROUPS=[
+ ['song-munira-1914','muwashah-musili','lamma-bada','samai-hijaz-kurdi','maqam-sika-1931','maqam-hijaz-1','maqam-hijaz-2','maqam-mezmum','oud-jordan-1','oud-jordan-2'],
+ ['song-scarborough','song-kismad','song-swedish-garden','song-auld-lang-syne','song-chinese-1920','song-tirol','song-cucaracha','gamelan','instrumental-santa-lucia','instrumental-skye'],
+ ['lx-olive-courtyard','lx-city-windows','jazz-cool-vibes','jazz-brunch','jazz-docks','jazz-kool-kats','blues-porch','guitar-tarrega','piano-satie-1','harp-breton'],
+ ['turku-kurdish','turku-uskudar','turku-anadolu','turku-bir-demet','turku-agri','persia','persian-segah','world-santur-bazaar','turku-shab','turku-asmar']
+];
+// Rotate across musical families; deterministic daily shuffle, no duplicate IDs per cycle.
+function rafiMix(date){
+ const lanes=RAFI_GROUPS.map((ids,i)=>shuffleStable(ids,hash32(date+'|rafi|'+i)).filter(id=>{const t=CATALOG.find(x=>x.id===id);return usable(t)&&!isQuran(t)&&!['sacred','spiritual','spoken'].includes(t.kind)}));
+ // Lead each eligible afternoon with an original local recording; alternate by day.
+ const originals=shuffleStable(RAFI_ORIGINALS.map(t=>t.id),hash32(date+'|originals')).filter(id=>lanes[2].includes(id));
+ if(originals.length){const lead=originals[0];lanes[2]=[lead,...lanes[2].filter(id=>id!==lead)]}
+ const result=[],seen=new Set(),order=[2,0,1,3];
+ while(lanes.some(l=>l.length)){for(const i of order){const id=lanes[i].shift();if(id&&!seen.has(id)){seen.add(id);result.push(id)}}}
+ return result;
+}
 const concertWorks=['beethoven-5','tchai-5','vivaldi-four-seasons','mozart-night'];
 const SEASON_PROGRAMS={
  islam:{ar:'الجمعة · موسيقى الشرق واستقبال رجب',en:'Friday · Eastern music and welcoming Rajab',group:'islam',tracks:FRIDAY_MUSIC,detail:FRIDAY_DETAIL+' بداية رجب تختلف حسب التقويم ورؤية الهلال.'},
@@ -181,7 +202,7 @@ function calendarPlan(date){
  const dateTitle=day.layers.filter(l=>l.kind==='world').map(l=>l.title_ar).join(' · ')||identityName, dateTitleEn=day.layers.filter(l=>l.kind==='world').map(l=>l.title_en).join(' · ')||identity?.title_en||'Value of the day';
  const identityTracks=/لغة عربية|اللغة العربية/.test(dateTitle)?['song-munira-1914','muwashah-musili','lamma-bada']:quietTracks;
  offer(dateWindow('13:00','13:30','365','هوية اليوم · '+dateTitle,'LuxDot 365 · '+dateTitleEn,'music',identityTracks,'النافذة اليومية المرتبطة برزنامة LuxDot 365. '+(identity?.subtitle_ar||'')));
- const songs=shuffleStable(songIds(),seed);offer(dateWindow('14:00','16:30','songs','أغاني الشعوب · مختارات رافي','Songs of the world','music',songs,'أغانٍ وموشحات تراثية بتسجيلات متاحة الحقوق؛ تُشغّل متتابعة من البداية.'));
+ const songs=rafiMix(date);offer(dateWindow('14:00','16:30','songs','مختارات رافي · ملتقى الأغاني والموسيقى','Rafi Curated Selection','music',songs,'تناوب يومي بين تراث عربي وأغانٍ عالمية وجاز وموسيقى شرق المتوسط ومقطوعات أصلية للوكسدوت؛ الأغاني التجارية في دليل الاستماع خارج البث حتى توثيق التسجيلات وحقوقها.'));
  const work=concertWorks[seed%concertWorks.length],tracks=MUSIC_LIBRARY.filter(t=>t.work===work).sort((a,b)=>a.movement-b.movement).map(t=>t.id);
  const labels={'beethoven-5':['بيتهوفن · السيمفونية الخامسة','Beethoven · Symphony No. 5'],'tchai-5':['تشايكوفسكي · السيمفونية الخامسة','Tchaikovsky · Symphony No. 5'],'vivaldi-four-seasons':['فيفالدي · الفصول الأربعة','Vivaldi · The Four Seasons'],'mozart-night':['موزارت · موسيقى ليلية صغيرة','Mozart · Eine kleine Nachtmusik']};
  offer(dateWindow('18:30','19:30','concert','ساعة الحفل · '+labels[work][0],'Concert hour · '+labels[work][1],'music',tracks,'عمل موسيقي كامل بحركات مرتبة؛ لا يقطع نهاية الحركة عند تغير الفترة.',{concert:true}));
@@ -284,8 +305,7 @@ function candidates(dp,d=new Date()){
  if(dp.nameEn==='Morning of Chaam') real.push(...broad.filter(t=>t.tags.includes('quiet-world')||t.tags.includes('instrumental')));
  if(dp.nameEn==='Point of Light Day') real.push(...broad.filter(t=>t.tags.includes('world-window')));
  if(dp.nameEn==='Rafi Curated Selection'){
-   const selected=['memory-julia','heartbeat','memory-not-alone','sarkha','memory-heal-world','memory-one-day'];
-   real=selected.map(id=>CATALOG.find(t=>t.id===id)).filter(Boolean).filter(t=>!failed.has(t.id)&&!String(t.license).includes('publication rights to be confirmed'));if(!real.length)real=broad.filter(t=>t.category==='song'||t.tags.includes('arab-classic'));
+   real=rafiMix(dateKey(d)).map(id=>CATALOG.find(t=>t.id===id)).filter(usable);
  }
  if(dp.nameEn==='Eastern Evening') real.push(...broad.filter(t=>t.tags.includes('maqam')||t.tags.includes('quiet-world')||t.tags.includes('symphonic')));
  if(dp.nameEn==='Andalusian & Muwashshah Night') real.push(...broad.filter(t=>t.tags.includes('maqam')||t.tags.includes('samaai')||t.tags.includes('oud')));
@@ -526,7 +546,7 @@ function getStatus(){return statusMessage||(userOn?(audio.paused?'جاري تج�
 
 function installAudioUnlock(){const unlock=()=>{if(userOn&&current&&audio.paused)audio.play().catch(()=>{});document.removeEventListener('pointerdown',unlock,true);document.removeEventListener('keydown',unlock,true)};document.addEventListener('pointerdown',unlock,true);document.addEventListener('keydown',unlock,true)}
 installAudioUnlock();
-window.LuxDotRadio={playTrack,resumeProgram,playable,calendar:{day:calendarPlan,at:activeWindow,dawn:dawnWindow},programAt:(d=new Date())=>({window:daypart(d),tracks:candidates(daypart(d),d).map(t=>t.id)}),musicLibrary:MUSIC_LIBRARY,TRACKS:Object.fromEntries(CATALOG.map(x=>[x.id,x])),CATALOG,LICENSED_SLOTS,live,next24,week,audio,toggle,sync,hourlyIdent,fetchPrayers,getStatus,seasonal:{windows:SEASON_WINDOWS,at:seasonAt,day:seasonWindowForDisplay,tracks:SEASON_TRACKS}};
+window.LuxDotRadio={playTrack,resumeProgram,playable,rafiMix,calendar:{day:calendarPlan,at:activeWindow,dawn:dawnWindow},programAt:(d=new Date())=>({window:daypart(d),tracks:candidates(daypart(d),d).map(t=>t.id)}),musicLibrary:MUSIC_LIBRARY,TRACKS:Object.fromEntries(CATALOG.map(x=>[x.id,x])),CATALOG,LICENSED_SLOTS,live,next24,week,audio,toggle,sync,hourlyIdent,fetchPrayers,getStatus,seasonal:{windows:SEASON_WINDOWS,at:seasonAt,day:seasonWindowForDisplay,tracks:SEASON_TRACKS}};
 function boot(){ensureCalendar();ensureDock();syncToAir(false);fetchPrayers();setInterval(tick,15000);setInterval(saveState,2500)}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot()
 })();

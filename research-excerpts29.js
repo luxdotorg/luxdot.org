@@ -6,7 +6,7 @@ const path=()=>{const p=location.pathname.replace(/^\/+|\/$/g,'');return p.endsW
 const dir=l=>['ar','fa','he'].includes(l)?'rtl':'ltr';
 let catalogPromise,qualityPromise;
 const json=url=>fetch(url).then(r=>{if(!r.ok)throw Error('LX30 '+r.status);return r.json()});
-const quality=()=>qualityPromise||=json('/data/research-quality.json?v=cycle30');
+const quality=()=>qualityPromise||=json('/data/research-quality.json?v=41');
 function verified(record,quality){if(!record)return false;const c=quality?.claims?.[record.claimIndex];return !!(c&&c.claim?.[1]===record.anchorClaim&&c.scope?.[1]===record.anchorScope&&Array.isArray(c.sources)&&c.sources.length&&JSON.stringify(c.sources.map(s=>s.url))===JSON.stringify(record.anchorSources))}
 function validatedCatalog(records,qualityRecords){
  if(!records||typeof records!=='object'||!qualityRecords||typeof qualityRecords!=='object')throw Error('LX30 invalid catalog');

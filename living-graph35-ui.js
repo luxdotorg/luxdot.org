@@ -3,7 +3,7 @@
 'use strict';
 const I=window.LuxDotIntel35,L=window.LuxDotIntel35Locales,G=window.LuxDotGraph33,LG=window.LuxDotGraph33Locales;
 const storageKey='luxdot.intel35.review';
-function mount({host,model,data,lang,dir,getIds,groupLabel,showRecord,showPair,inspectEvidence}){
+function mount({host,model,data,lang,dir,getIds,groupLabel,showRecord,showPair,inspectEvidence,showCompare}){
  const t=k=>L.lookup(lang,k),gt=k=>LG.packs[lang]?.[k]||LG.packs.en[k]||k,fmt=n=>new Intl.NumberFormat(lang,{numberingSystem:'latn'}).format(n);
  const e=(tag,cls,txt)=>{const a=document.createElement(tag);if(cls)a.className=cls;if(txt!==undefined)a.textContent=txt;return a};
  const nodeTitle=id=>{const n=model.by.get(id),title=G.localizedTitle(n,lang);return (n.lki?n.lki+' · ':'')+title.text+(title.original?' · '+gt('original'):'')};
@@ -64,7 +64,7 @@ function mount({host,model,data,lang,dir,getIds,groupLabel,showRecord,showPair,i
    for(const [id,kinds,key] of [[p.a,br.aKinds,br.aKey],[p.b,br.bKinds,br.bKey]]){const r=e('p');r.append(link(id),e('span','',' · '+kinds.map(gt).join(' · ')));if(interactive&&inspectEvidence&&window.LuxDotEvidence36Locales)r.append(btn(window.LuxDotEvidence36Locales.lookup(lang,'evidence'),()=>inspectEvidence(key)));row.append(r)}
    box.append(row);
   }
-  box.append(e('p','',t('review')));if(interactive)box.append(btn(t('map'),()=>showPair(p.id),'li35-map'));
+  box.append(e('p','',t('review')));if(interactive)box.append(btn(t('map'),()=>showPair(p.id),'li35-map'));if(interactive&&showCompare&&window.LuxDotCompare38Locales)box.append(btn(window.LuxDotCompare38Locales.lookup(lang,'title'),()=>showCompare(p.a,p.b)));
   return box;
  }
  function proposalCard(p){

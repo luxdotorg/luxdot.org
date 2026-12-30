@@ -7,8 +7,8 @@ const data=E.build(model,doc),s=E.scope(data);
 assert.equal(model.nodes.length,311);assert.equal(model.edges.length,963);
 assert.equal(s.pairs.length,model.edges.length);assert.equal(s.records.length,model.nodes.length);
 assert.equal(s.pairs.length,Object.values(s.counts).reduce((a,b)=>a+b,0));
-assert.deepEqual(s.counts,{dual:10,single:40,listed:299,other:614});
-assert.equal(s.claims,149);assert.equal(s.sources.length,1035);
+assert.deepEqual(s.counts,{dual:11,single:42,listed:296,other:614});
+assert.equal(s.claims,159);assert.equal(s.sources.length,1037);
 assert.equal(JSON.stringify(model.edges),before);
 for(const p of s.pairs){
  assert(model.edges.includes(p.edge));assert.equal(p.id,G.pairKey(p.edge));

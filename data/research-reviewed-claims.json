@@ -4118,6 +4118,259 @@
           ]
         }
       ]
+    },
+    "abu-simbel.html": {
+      "checked_on": "2026-12-30",
+      "review_cycle": 41,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تنسب وزارة السياحة والآثار المصرية نحت المعبد الكبير في الصخر إلى رمسيس الثاني نحو 1264 قبل الميلاد، وتصف تماثيله الأربعة الضخمة في الواجهة.",
+            "Egypt’s antiquities authority attributes the rock excavation of the Great Temple to Ramesses II around 1264 BCE and describes its four colossal façade statues.",
+            "De Egyptische oudhedendienst schrijft de uithakking van de Grote Tempel toe aan Ramses II rond 1264 v.Chr. en beschrijft de vier kolossale gevelbeelden."
+          ],
+          "scope": [
+            "هذا تأريخ تقريبي للمعبد الكبير وتوصيف لواجهته، وليس تحديداً ليوم التشييد ولا دليلاً على تقنية غير بشرية.",
+            "This is an approximate date and description of the Great Temple, not an exact construction day or evidence of non-human technology.",
+            "Dit is een globale datering en beschrijving van de Grote Tempel, geen exacte bouwdatum of bewijs van niet-menselijke technologie."
+          ],
+          "sources": [
+            {
+              "url": "https://egymonuments.gov.eg/archaeological-sites/abu-simbel/",
+              "title": "Egypt Ministry of Tourism and Antiquities — Abu Simbel",
+              "class": "institutional",
+              "locator": "Site description: Great Temple, date, orientation"
+            }
+          ]
+        },
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تُوثّق اليونسكو نقل مجمّعي أبي سمبل وفيلة إلى أرض أعلى ضمن حملة بدأت بنداء عام 1960 لحماية آثار النوبة من الغمر بعد مشروع السد العالي، وانتهت الحملة عام 1980.",
+            "UNESCO records the relocation of the Abu Simbel and Philae complexes to higher ground during the Nubian rescue campaign launched by its 1960 appeal and concluded in 1980.",
+            "UNESCO documenteert de verplaatsing van Abu Simbel en Philae naar hoger gelegen terrein tijdens de reddingscampagne voor Nubië, gestart met de oproep in 1960 en afgesloten in 1980."
+          ],
+          "scope": [
+            "هذه تواريخ الحملة الدولية لا تواريخ تنفيذ كل قطعة من عملية النقل؛ يجب التفريق بين الموقع القديم والحالي عند دراسة الاتجاهات الشمسية.",
+            "These dates describe the international campaign, not every step of the relocation. Solar orientation studies must distinguish the old and present locations.",
+            "Deze data betreffen de internationale campagne, niet iedere verplaatsingsstap. Onderzoek naar zonneoriëntatie moet de oude en huidige locaties onderscheiden."
+          ],
+          "sources": [
+            {
+              "url": "https://whc.unesco.org/en/activities/172",
+              "title": "UNESCO — International Campaign to Save the Monuments of Nubia",
+              "class": "institutional",
+              "locator": "Activity history: 1959 request, 1960 appeal, relocation, 1980 conclusion"
+            }
+          ]
+        }
+      ]
+    },
+    "ellora-caves.html": {
+      "checked_on": "2026-12-30",
+      "review_cycle": 41,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يضم مجمّع إلورا في ماهاراشترا 34 منشأة دينية منحوتة في جرف بازلتي، موزعة بين مجموعات بوذية وهندوسية وجاينية على امتداد يزيد على كيلومترين.",
+            "The Ellora complex in Maharashtra contains 34 rock-cut religious structures, representing Buddhist, Hindu and Jain traditions along a basalt escarpment extending over two kilometres.",
+            "Het Ellora-complex in Maharashtra telt 34 uit een basaltwand gehouwen religieuze bouwwerken, uit boeddhistische, hindoeïstische en jainistische tradities, over ruim twee kilometer."
+          ],
+          "scope": [
+            "التجاور المادي للمنشآت دليل على تعدد التقاليد في الموقع، ولا يثبت انتفاء النزاعات في جميع أنحاء الهند أو وحدة معتقداتها.",
+            "The physical coexistence establishes multiple traditions at this site, not universal absence of conflict or identical beliefs across India.",
+            "Het ruimtelijk samengaan toont meerdere tradities op deze locatie, niet de afwezigheid van alle conflicten of gelijke overtuigingen in heel India."
+          ],
+          "sources": [
+            {
+              "url": "https://whc.unesco.org/en/list/243/",
+              "title": "UNESCO World Heritage Centre — Ellora Caves",
+              "class": "institutional",
+              "locator": "Outstanding Universal Value: brief synthesis and caves 1–12, 13–29, 30–34"
+            },
+            {
+              "url": "https://culture.gov.in/ellora-caves",
+              "title": "India Ministry of Culture — Ellora Caves",
+              "class": "institutional",
+              "locator": "Maharashtra site description and inscription"
+            }
+          ]
+        },
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تحدد اليونسكو الكهف 16 بأنه معبد كايلاسا، وهو معبد أحادي الكتلة ضمن المجموعة البراهمانية المنحوتة في إلورا. وتعرض مراحل المجموعات المختلفة حتى القرن الثاني عشر.",
+            "UNESCO identifies Cave 16 as Kailasa, a monolithic temple within Ellora’s Brahmanical group, and describes distinct excavation phases extending into the twelfth century.",
+            "UNESCO identificeert grot 16 als Kailasa, een monolithische tempel binnen de brahmaanse groep van Ellora, en beschrijft afzonderlijke uithakkingsfasen tot in de twaalfde eeuw."
+          ],
+          "scope": [
+            "يشير ملخص التسجيل إلى 600–1000م إجمالاً، بينما يورد الوصف التفصيلي تواريخ أوسع لبعض المجموعات؛ لا يُحوّل أي نطاق إلى مدة إنجاز مؤكدة للمعبد أو طريقة حفر محددة.",
+            "The inscription summary uses 600–1000 CE while the detailed account gives wider ranges for some groups; neither establishes an exact construction duration or excavation method for Kailasa.",
+            "De inschrijvingssamenvatting noemt 600–1000 n.Chr.; het detailverslag geeft voor sommige groepen ruimere perioden. Geen van beide bewijst een exacte bouwduur of werkwijze voor Kailasa."
+          ],
+          "sources": [
+            {
+              "url": "https://whc.unesco.org/en/list/243/",
+              "title": "UNESCO World Heritage Centre — Ellora Caves",
+              "class": "institutional",
+              "locator": "Outstanding Universal Value: brief synthesis and caves 1–12, 13–29, 30–34"
+            }
+          ]
+        }
+      ]
+    },
+    "gobekli-tepe.html": {
+      "checked_on": "2026-12-30",
+      "review_cycle": 41,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تؤرخ اليونسكو مباني غوبيكلي تيبي الضخمة إلى نحو 9600–8200 قبل الميلاد في العصر الحجري الحديث ما قبل الفخار، وتذكر الأعمدة الحجرية المميزة على شكل T، وتفسر جزءاً من المنشآت باعتبارها أماكن تجمع وطقوس محتملة.",
+            "UNESCO dates Göbekli Tepe’s monumental structures to about 9600–8200 BCE in the Pre-Pottery Neolithic and describes the distinctive T-pillars and probable social or ritual uses.",
+            "UNESCO dateert de monumentale bouwwerken van Göbekli Tepe rond 9600–8200 v.Chr., in het prekeramische neolithicum, en beschrijft T-vormige pijlers en vermoedelijk sociaal of ritueel gebruik."
+          ],
+          "scope": [
+            "التأريخ والتوصيف الأثري لا يحددان وظيفة كل مبنى؛ الاستخدام الطقسي تفسير مرجّح لا إثبات أنه أقدم معبد حصراً أو مرصد فلكي.",
+            "Dating and material description do not determine every building’s function. Ritual use is an interpretation, not proof of an exclusively ritual earliest temple or astronomical observatory.",
+            "Datering en materiële beschrijving bepalen niet de functie van ieder gebouw. Ritueel gebruik is een interpretatie, geen bewijs voor een uitsluitend rituele oudste tempel of sterrenwacht."
+          ],
+          "sources": [
+            {
+              "url": "https://whc.unesco.org/en/list/1572/",
+              "title": "UNESCO World Heritage Centre — Göbekli Tepe",
+              "class": "institutional",
+              "locator": "Outstanding Universal Value: monumental enclosures and T-shaped pillars"
+            }
+          ]
+        },
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "حلّل ديترش وزملاؤه عام 2019 أكثر من سبعة آلاف قطعة أثرية؛ وتشير دراسة أشكال الأدوات وآثار استعمالها والتجارب وتحليل البقايا السيليكية النباتية إلى معالجة الحبوب في الموقع.",
+            "Dietrich and colleagues (2019) examined more than 7,000 artefacts; tool morphology, wear, experimental analysis and phytolith evidence support cereal processing at the site.",
+            "Dietrich en collega’s (2019) onderzochten meer dan 7.000 artefacten; werktuigvorm, gebruikssporen, experimenten en fytolieten ondersteunen graanverwerking op de vindplaats."
+          ],
+          "scope": [
+            "معالجة الحبوب لا تثبت وحدها زراعة الحبوب المستأنسة محلياً أو إقامة دائمة طوال العام؛ فرضية الولائم الجماعية تفسير ناقشه المؤلفون.",
+            "Processing cereals alone does not establish local cultivation of domesticated cereals or year-round residence; communal feasts are the authors’ interpretation.",
+            "Graanverwerking alleen bewijst geen lokale teelt van gedomesticeerd graan of permanente bewoning; gezamenlijke feesten zijn de interpretatie van de auteurs."
+          ],
+          "sources": [
+            {
+              "url": "https://doi.org/10.1371/journal.pone.0215214",
+              "title": "Dietrich et al. (2019), PLOS ONE — Cereal processing at Göbekli Tepe",
+              "class": "scholarly-reference",
+              "locator": "Abstract and Introduction: artefact analysis, use-wear and phytoliths",
+              "access_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0215214"
+            }
+          ]
+        }
+      ]
+    },
+    "derinkuyu.html": {
+      "checked_on": "2026-12-30",
+      "review_cycle": 41,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يصف جيوبارك كابادوكيا ديرينكويو بأنها مدينة محفورة على مستويات متعددة في صخور الإغنمبريت البركانية من تكوين كيزيل كايا، ضمن مجموعة مدن تحت الأرض في المنطقة.",
+            "The Cappadocia Geopark describes Derinkuyu as a multi-level underground city excavated in Kızılkaya ignimbrite, within a region containing several underground complexes.",
+            "Het Geopark Cappadocië beschrijft Derinkuyu als een ondergrondse stad op meerdere niveaus, uitgehouwen in Kızılkaya-ignimbriet, in een gebied met meerdere ondergrondse complexen."
+          ],
+          "scope": [
+            "التوصيف الجيولوجي والمحلي لا يثبت وجود شبكة متصلة قارية أو مدينة طبيعية في باطن الأرض؛ أرقام العمق والسعة تحتاج إلى تعريفات القياس.",
+            "The local geological description does not establish a continent-wide connected network or a natural city deep inside Earth; depth and capacity figures require measurement definitions.",
+            "De lokale geologische beschrijving bewijst geen continentaal verbonden netwerk of natuurlijke stad diep in de aarde; diepte en capaciteit vragen om meetdefinities."
+          ],
+          "sources": [
+            {
+              "url": "https://www.kapadokyajeopark.com.tr/en/Geopark/derinkuyu-yeralti-sehri_81",
+              "title": "Cappadocia Geopark — Derinkuyu Underground City",
+              "class": "institutional",
+              "locator": "Geosite description: multilevel city and Kızılkaya ignimbrites"
+            },
+            {
+              "url": "https://whc.unesco.org/en/list/0357/",
+              "title": "UNESCO — Göreme National Park and the Rock Sites of Cappadocia",
+              "class": "institutional",
+              "locator": "Outstanding Universal Value: volcanic landscape and underground settlements"
+            }
+          ]
+        },
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تصف جهة المتاحف التركية ديرينكويو بأنها تضم ثمانية طوابق ومرافق لخدمة جماعة بشرية، وتذكر وصفاً لمخازن الغذاء والتهوية والآبار والمرافق الدينية في المدن تحت الأرض.",
+            "Türkiye’s museum authority describes eight levels at Derinkuyu and facilities supporting communal use; its account also describes food storage, ventilation, wells and religious spaces in the underground cities.",
+            "De Turkse museumdienst beschrijft acht niveaus in Derinkuyu en voorzieningen voor gemeenschappelijk gebruik; ook noemt zij voedselopslag, ventilatie, putten en religieuze ruimten in de ondergrondse steden."
+          ],
+          "scope": [
+            "هذه أوصاف مؤسسية للموقع والمنطقة، لا إثبات لتأريخ جميع المستويات أو عدد السكان المتزامن، ولا للجزم بهوية أول من نحت الموقع.",
+            "These are institutional descriptions of the site and region, not proof of the date of all levels, simultaneous occupancy, or the identity of the earliest excavators.",
+            "Dit zijn institutionele beschrijvingen van locatie en regio, geen bewijs van de datering van alle niveaus, gelijktijdige bewonersaantallen of identiteit van de eerste uitgravers."
+          ],
+          "sources": [
+            {
+              "url": "https://www.muze.gov.tr/muze-detay?DistId=DKY&SectionId=DKY01",
+              "title": "Türkiye Ministry of Culture and Tourism — Derinkuyu Underground City",
+              "class": "institutional",
+              "locator": "Açıklama: description of eight levels and facilities"
+            }
+          ]
+        }
+      ]
+    },
+    "grote-kerk-breda-history.html": {
+      "checked_on": "2026-12-30",
+      "review_cycle": 41,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يذكر سجل التراث البلدي في بريدا أن بناء الكنيسة الحالية بدأ عام 1410، ويشير إلى ذكر سابقتها عام 1269 وإلى أن حفريات 1997 كشفت بقايا كنيسة سابقة ذات ثلاثة أروقة وبرج.",
+            "Breda’s municipal heritage account dates the beginning of the present church to 1410, refers to its predecessor in 1269 and reports that 1997 excavations identified an earlier three-aisled church with a tower.",
+            "Het gemeentelijke erfgoedarchief van Breda dateert de start van de huidige kerk in 1410, noemt haar voorganger in 1269 en vermeldt dat onderzoek in 1997 een oudere driebeukige kerk met toren aantoonde."
+          ],
+          "scope": [
+            "عام 1410 يخص بدء بناء المنشأة الحالية لا أول عبادة في المكان؛ تاريخ الدفن القديم أو احتمال وجود كنيسة أقدم لا يحدد هوية أي قبر.",
+            "The year 1410 concerns construction of the present building, not the earliest worship on the site; older burials and possible earlier churches do not identify individual graves.",
+            "1410 betreft de bouwstart van het huidige gebouw, niet de vroegste eredienst ter plaatse; oudere begravingen en mogelijke voorgangers identificeren geen individuele graven."
+          ],
+          "sources": [
+            {
+              "url": "https://erfgoed.breda.nl/erfgoed/archief/grote-of-onze-lieve-vrouwekerk/",
+              "title": "Erfgoedweb Breda — Grote of Onze Lieve Vrouwekerk",
+              "class": "institutional",
+              "locator": "Municipal heritage archive: 1410–present; 1997 archaeological research and Nassau burials"
+            }
+          ]
+        },
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يصف السجل الوطني للآثار الهولندية الكنيسة بأنها بازيليك قوطية مقطعية، يؤرخ بناءها تقريبياً من 1400 إلى 1548، ويؤرخ برجها القوطي إلى 1468–1509 ويذكر تاج البرج وفانوسه من عام 1702.",
+            "The Dutch national monument register describes a Gothic transept basilica built approximately 1400–1548, a Gothic tower dated 1468–1509, and the later crown and lantern dated 1702.",
+            "Het Rijksmonumentenregister beschrijft een gotische transeptbasiliek uit circa 1400–1548, een gotische toren uit 1468–1509 en de latere bekroning en lantaarn uit 1702."
+          ],
+          "scope": [
+            "التأريخ التقريبي في السجل الوطني متوافق في النطاق مع 1410 البلدي لكنه يصف مراحل مختلفة؛ لا يثبت سبب ارتفاع البرج، ولا تشريعاً يمنع بناء أعلى منه.",
+            "The national register’s approximate range is compatible with the municipal 1410 starting date and documents different phases. It does not establish the reason for the tower’s height or a legal height restriction.",
+            "De globale periode in het rijksregister is verenigbaar met de gemeentelijke startdatum 1410 en beschrijft verschillende fasen. Zij bewijst geen reden voor de torenhoogte of wettelijke hoogtegrens."
+          ],
+          "sources": [
+            {
+              "url": "https://monumentenregister.cultureelerfgoed.nl/monumenten/10305",
+              "title": "Rijksdienst voor het Cultureel Erfgoed — Monument 10305",
+              "class": "institutional",
+              "locator": "Registergegevens, Omschrijving: basilica c.1400–1548 and tower 1468–1509"
+            }
+          ]
+        }
+      ]
     }
   }
 }

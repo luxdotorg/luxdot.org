@@ -1,0 +1,26 @@
+#rafiSelections{border-color:#49654a;scroll-margin-top:130px}
+#rafiSelections h2{color:#daca86;font-size:clamp(1.3rem,3vw,1.8rem);margin:0 0 .45rem}
+#rafiSelections h3{margin:1.15rem 0 .65rem;font-size:1.05rem}
+.rafi-originals{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:.65rem;align-items:stretch}
+.rafi-original{border:1px solid #41644e;background:linear-gradient(125deg,#10291e,#071810);padding:1rem;border-radius:12px;display:grid;gap:.45rem;align-items:start}
+.rafi-original strong{font-size:1.02rem;color:#eff8ed}.rafi-return{align-self:center;justify-self:start}
+.rafi-rotation{border-inline-start:3px solid #d5bc72;padding-inline-start:.85rem;line-height:1.7}
+.rafi-tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin:.75rem 0}
+.rafi-tab{font:inherit;background:#07170e;color:#eef6ef;border:1px solid #3e654d;border-radius:8px;padding:.6rem .9rem;cursor:pointer}
+.rafi-tab[aria-pressed=true]{background:#e8c879;color:#142015;border-color:#e8c879;font-weight:700}
+.rafi-search{box-sizing:border-box;width:100%;font:inherit;font-size:1rem;background:#07170e;color:#f1f8f2;border:1px solid #42634c;border-radius:9px;padding:.75rem}
+.rafi-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:.65rem}
+.rafi-song{display:flex;align-items:center;justify-content:space-between;gap:.8rem;background:#08170f;border:1px solid #284733;border-radius:10px;padding:.9rem;min-width:0}
+.rafi-song>div{display:grid;gap:.28rem;min-width:0}
+.rafi-song-name{font-size:1rem;color:#f6faf3;overflow-wrap:anywhere}
+.rafi-song-artist{font-size:.92rem;color:#c5d6c6;overflow-wrap:anywhere}
+.rafi-status{font-size:.78rem;color:#d4be80;line-height:1.5}
+.rafi-external{flex:0 0 auto;max-width:45%;text-align:center;white-space:normal!important;text-decoration:none}
+.rafi-more{margin-top:1rem}.rafi-more[hidden]{display:none}
+#rafiSelections :focus-visible{outline:2px solid #e8c879;outline-offset:3px}
+@media(max-width:460px){.rafi-song{align-items:flex-start;flex-direction:column}.rafi-external{max-width:100%;width:100%;box-sizing:border-box}.rafi-originals{grid-template-columns:1fr}}
+.rafi-originals{grid-template-columns:repeat(2,minmax(0,1fr))}
+.rafi-return{grid-column:1/-1;justify-self:start}
+.rafi-status{font-size:.84rem}
+.rafi-original button[aria-pressed=true]{color:#102015;background:#e8c879;border-color:#e8c879}
+@media(max-width:520px){.rafi-originals{grid-template-columns:1fr}}

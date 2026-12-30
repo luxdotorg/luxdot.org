@@ -85,3 +85,17 @@ subprocess.run(["node", "tools/test_living_graph34.cjs"], check=True)
 subprocess.run(["node", "tools/test_living_graph35.cjs"], check=True)
 
 subprocess.run(["node", "tools/test_living_graph36.cjs"], check=True)
+
+subprocess.run(["python", "tools/generate_review_lifecycle.py", "--check"], check=True)
+subprocess.run(["python", "tools/test_review_lifecycle37.py"], check=True)
+subprocess.run(["node", "tools/test_review_lifecycle37.cjs"], check=True)
+
+subprocess.run(["node", "tools/test_comparison38.cjs"], check=True)
+
+subprocess.run(["node", "tools/test_argument39.cjs"], check=True)
+
+subprocess.run(["node", "tools/test_gap40.cjs"], check=True)
+
+subprocess.run(["node", "tools/test_enrichment41.cjs"], check=True)
+
+subprocess.run(["node", "tools/test_radio_rafi.cjs"], check=True)
