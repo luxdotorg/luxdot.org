@@ -1,6 +1,7 @@
 (async()=>{'use strict';const root=document.querySelector('#lx2-clusters');if(!root)return;
 const langs='ar en nl de fr es tr uk pl he fa hi id zh pt sw ku jv'.split(' '),q=new URLSearchParams(location.search),chosen=q.get('lang')||window.LuxLang?.get?.()||'ar',lang=langs.includes(chosen)?chosen:'en',idx=({ar:0,en:1,nl:2})[lang]??1;
 const L=window.LuxDotResearchLocales29,t=v=>L?.lookup(lang,v[1])||v[idx]||v[0],local=k=>L?.lookup(lang,k)||k;
+const graphLink=document.querySelector('#lx33-open');if(graphLink&&window.LuxDotGraph33Locales){graphLink.textContent=window.LuxDotGraph33Locales.packs[lang].title;graphLink.lang=lang;graphLink.dataset.luxLocalized=lang;graphLink.dir=['ar','he','fa'].includes(lang)?'rtl':'ltr';graphLink.href='/knowledge-graph.html?lang='+encodeURIComponent(lang)}
 root.lang=lang;root.dir=['ar','he','fa'].includes(lang)?'rtl':'ltr';root.setAttribute('translate','no');root.classList.add('notranslate');root.dataset.luxLocalized=lang;
 const el=(tag,txt)=>{const a=document.createElement(tag);if(txt!==undefined)a.textContent=txt;return a};
 const normalize=s=>String(s||'').normalize('NFKD').toLowerCase().replace(/\p{M}/gu,'');

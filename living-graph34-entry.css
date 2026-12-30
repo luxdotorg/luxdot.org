@@ -1,0 +1,11 @@
+/* LX34 · scoped links to the shared research engine, in the existing site identity. */
+.lx34-entry{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:10px 0 16px}
+.lx34-entry a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:8px 13px;border:1px solid #8e8152;border-radius:8px;background:#102d20;color:#efd79a!important;text-decoration:none!important;font-size:14px;line-height:1.45;font-weight:600;box-sizing:border-box}
+.lx34-entry a:hover,.lx34-entry a:focus-visible{background:#244534;border-color:#e4cc8f;outline-offset:3px}
+#lx34-archive{margin:18px 0;border:1px solid #3c5945;border-radius:12px;padding:10px 14px;background:#0e2017;color:#e5efdf}
+#lx34-archive>summary{cursor:pointer;color:#dbc382;font-size:15px;font-weight:600;padding:5px 0}
+#lx34-archive[open]>summary{margin-bottom:14px}
+.lx34-entry[data-lx34-main] a{flex:1 1 125px}
+@media(max-width:600px){.lx34-entry a{font-size:13px;flex:1 1 auto}}
+/* Lens links are presentation controls, not research dossiers. */
+a[data-lx34-lens]>.sls-global-inline{display:none!important}
