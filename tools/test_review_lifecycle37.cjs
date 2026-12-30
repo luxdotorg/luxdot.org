@@ -1,0 +1,22 @@
+const assert=require('node:assert/strict'),fs=require('node:fs');
+const G=require('../living-graph33-core.js'),C=require('../review-lifecycle37-core.js'),L=require('../review-lifecycle37-locales.js');
+const read=f=>JSON.parse(fs.readFileSync(f,'utf8')),model=G.build(read('data/semantic-network.json'),read('data/luxdot-2-clusters.json'),read('research-manifest.json'),read('data/research-excerpts29.json').records),
+ ledger=read('data/research-lifecycle.json'),quality=read('data/research-quality.json'),memory=read('data/institutional-memory.json'),data=C.build(model,ledger,quality,memory,'2026-12-30');
+assert(data);assert.equal(data.records.length,model.nodes.length);assert.equal(data.records.length,311);assert.equal(data.counts.unscoped,155);assert.equal(data.counts.scoped,140);assert.equal(data.counts.restricted,16);assert.equal(data.counts.due,0);
+assert.equal(data.records.filter(r=>r.memory?.events?.length).length,292);
+assert.equal(C.classify({triage:'unsupported',stage:'scoped-review',claims:1,reviewed_on:'2026-01-01'},'2026-12-30').category,'restricted');
+assert.equal(C.classify({stage:'scoped-review',claims:1,reviewed_on:'2026-01-01',comparison:'open'},'2026-03-31').due,'2026-04-01');
+assert.equal(C.classify({stage:'scoped-review',claims:1,reviewed_on:'2026-01-01'},'2026-12-30').category,'due');
+assert(!C.validDate('2026-02-31'));assert(!C.validSource('javascript:alert(1)'));assert(!C.validSource('https://user:password@example.org'));
+const r=data.records.find(r=>r.category==='unscoped'),x=data.records.find(r=>r.category==='restricted'),f={question:'Test local workflow',source:'https://example.org/',scope:'Test only',counter:'Compare alternatives',decision:'Proposed only'},time='2026-12-30T09:00:00Z';
+assert.equal(C.advance(x,null,'draft',f,time),null);assert.equal(C.advance(r,null,'packet',f,time),null);
+let d=C.advance(r,null,'draft',f,time);assert(d);assert(!C.advance(r,d,'comparison',f,time));d=C.advance(r,d,'reviewing',f,time);assert(d);
+assert(!C.advance(r,d,'comparison',{...f,counter:''},time));d=C.advance(r,d,'comparison',f,time);assert(d);
+assert(!C.advance(r,d,'packet',{...f,decision:''},time));assert(!C.advance({...r,fingerprint:'0'.repeat(64)},d,'packet',f,time));
+d=C.advance(r,d,'packet',f,time);assert(d);assert.equal(d.events.length,4);assert(!C.advance(r,d,'packet',f,time));assert.deepEqual(C.loadDrafts({[r.href]:d},data),{[r.href]:d});
+assert.deepEqual(C.loadDrafts({[r.href]:{events:[...d.events,d.events.at(-1)]}},data),{});
+assert.equal(C.build(model,{...ledger,records:{}},quality,memory,'2026-12-30'),null);
+assert.equal(L.languages.length,18);for(const l of L.languages)for(const k of L.keys)assert(L.lookup(l,k)&&L.lookup(l,k)!==k);
+for(const f of ['institutional-memory.html','research-quality.html','kaizen-observatory.html','knowledge-workbench.html'])assert(fs.readFileSync(f,'utf8').includes('data-lx37-review'));
+assert(fs.readFileSync('knowledge-graph.html','utf8').includes('review-lifecycle37-locales.js'));
+console.log('LX37 lifecycle: 311 real records; all 18 locales; guarded states, dates, source history, local-only workflow OK');

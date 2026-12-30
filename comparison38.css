@@ -1,0 +1,45 @@
+/* LuxDot research comparison: contrast, alignment, original colors, mobile stacking. */
+#lx33 .c38{display:grid;gap:14px;margin-block:24px;padding:clamp(14px,2.4vw,27px);background:#0b2117;border:1px solid #41604a;border-radius:16px;scroll-margin-top:125px}
+#lx33 .c38 h2{color:#e8cf93;font-size:clamp(23px,2.6vw,32px);line-height:1.45}
+#lx33 .c38 h3{font-size:1.1rem;color:#e5cc91;line-height:1.5;margin:0}
+#lx33 .c38 h4{font-size:.97rem;color:#e5cc91;margin:0}
+#lx33 .c38 p{margin:0;line-height:1.7}
+#lx33 .c38 .c38-notice,#lx33 .c38 .c38-note{background:#23291c;border-inline-start:3px solid #c8a265;padding:10px 12px;color:#e7d9b8;font-size:.92rem;border-radius:5px}
+#lx33 .c38-pickers,#lx33 .c38-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+#lx33 .c38-picker,#lx33 .c38-side,#lx33 .c38-cell{display:grid;gap:9px;padding:14px;border:1px solid #3b654b;border-radius:12px;background:#10291d;min-width:0;overflow-wrap:anywhere}
+#lx33 .c38-pickers .c38-picker:nth-child(2),#lx33 .c38-columns>:nth-child(2){border-color:#6b6041}
+#lx33 .c38-picker label{display:grid;gap:5px;font-size:.88rem;color:#c7d9ca}
+#lx33 .c38-picker :is(input,select),#lx33 .c38-share-field{width:100%;min-width:0;min-height:42px;font-size:.95rem!important}
+#lx33 .c38-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#lx33 .c38-actions button,#lx33 .c38-link{padding:8px 13px;border:1px solid #597960;border-radius:8px;font-size:.9rem;line-height:1.6;text-decoration:none}
+#lx33 .c38-print{width:42px;padding:6px;min-height:42px;font-size:22px!important;color:#e5cc91}
+#lx33 .c38-muted{font-size:.82rem;color:#b8cdbd;line-height:1.5;overflow-wrap:anywhere}
+#lx33 .c38-body,#lx33 .c38-stack,#lx33 .c38-block{display:grid;gap:10px;min-width:0}
+#lx33 .c38-body{gap:14px}
+#lx33 .c38-relation,#lx33 .c38-shared,#lx33 .c38-duplex,#lx33 .c38-restriction{display:grid;gap:12px;padding:13px;border:1px solid #47634b;border-radius:12px;background:#0d2319;min-width:0;overflow-wrap:anywhere}
+#lx33 .c38-restriction{border-inline-start:3px solid #cfaa6a;background:#29281a}
+#lx33 .c38-duplex summary{cursor:pointer;color:#e5cc91;font-size:1rem;font-weight:650;margin-bottom:8px}
+#lx33 .c38-duplex:not([open]) .c38-columns{display:none}
+#lx33 .c38-claim,#lx33 .c38-block{padding:10px;border:1px solid #385440;background:#0c1e15;border-radius:8px;overflow-wrap:anywhere}
+#lx33 .c38-claim{display:grid;gap:8px;border-inline-start:3px solid #aebd9e}
+#lx33 .c38-pill,#lx33 .c38-disposition{width:fit-content;padding:4px 8px;border-radius:6px;border:1px solid #62765a;background:#162d20;color:#dfead7;font-size:.8rem}
+#lx33 .c38-counts{font-size:.86rem;color:#c6d9c8}
+#lx33 .c38-text{font-size:.94rem;overflow-wrap:anywhere}
+#lx33 .c38-refs{display:grid;gap:7px;margin:0;padding-inline-start:18px}
+#lx33 .c38-refs li{overflow-wrap:anywhere;font-size:.88rem}
+#lx33 .c38-ref{color:#bce8c8!important;text-underline-offset:3px;overflow-wrap:anywhere}
+#lx33 .c38-refs small,#lx33 .c38-table small{display:block;margin-block:4px}
+#lx33 .c38-overlap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#lx33 .c38-stat{background:#122c20;border:1px solid #395c44;padding:10px;border-radius:10px;display:grid;min-width:0;gap:5px}
+#lx33 .c38-stat strong{font-size:1.55rem;color:#e4cc91;line-height:1.25}
+#lx33 .c38-stat span{font-size:.85rem}
+#lx33 .c38-scroll{overflow:auto;max-width:100%}
+#lx33 .c38-table{width:100%;border-collapse:collapse;min-width:450px;font-size:.9rem;table-layout:fixed}
+#lx33 .c38-table th:first-child{width:44%}
+#lx33 .c38-table th,#lx33 .c38-table td{padding:9px;text-align:start;vertical-align:top;border-block-end:1px solid #41604a;overflow-wrap:anywhere}
+#lx33 .c38-table th{color:#e5cc91}
+#lx33 .c38-empty{padding:20px;border:1px dashed #496d53;border-radius:9px;text-align:center;color:#cedfce}
+#lx33 .c38 [hidden]{display:none!important}
+#lx33 .c38 :focus-visible{outline:2px solid #d5bd79;outline-offset:3px}
+@media(max-width:720px){#lx33 .c38-pickers,#lx33 .c38-columns{grid-template-columns:minmax(0,1fr)}#lx33 .c38-overlap{grid-template-columns:minmax(0,1fr)}#lx33 .c38-picker,#lx33 .c38-side,#lx33 .c38-cell{padding:10px}}
+#lx33 .c38-cell .c38-cell-name{font-size:.87rem;font-weight:650;color:#d4be86;border-block-end:1px solid #41604a;padding-block-end:7px;line-height:1.55}

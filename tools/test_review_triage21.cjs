@@ -7,7 +7,7 @@ for(const [p,v] of Object.entries(d.records)){
  else{assert.equal(rr.stage,"awaiting-review");assert.equal(rr.claims.length,0);assert(!m[p]);assert.equal(rr.comparison.disposition,v.state==="unsupported"?"unsupported":"open")}
  if(v.state==="unsupported"){assert(v.action[1].includes("Do not test or score people"));assert(v.trigger[1].startsWith("No identity retesting"))}
 }
-assert.equal(r.stats.scoped_reviews,136);assert.equal(r.stats.reviewed_claims,150);assert.equal(r.stats.unassigned_confidence,108);
+assert.equal(r.stats.scoped_reviews,141);assert.equal(r.stats.reviewed_claims,160);assert.equal(r.stats.unassigned_confidence,108);
 const h=fs.readFileSync("research-quality.html","utf8"),js=fs.readFileSync("research-quality.js","utf8");assert(h.includes('id="review-closure"'));for(const f of ["triage21","triage-scoped","triage-open","triage-unsupported"])assert(h.includes('data-triage="'+f+'"')&&js.includes('"'+f+'"'));
 assert(JSON.stringify(n).includes('research-quality.html#review-closure'));
 console.log("Stage 21: 19 classified, 3 scoped, 11 evidence needed, 5 unsupported. Evidence, localization, links, privacy boundaries and navigation verified.");

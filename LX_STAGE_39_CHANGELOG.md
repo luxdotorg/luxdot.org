@@ -1,0 +1,5 @@
+# Stage 39 — Argument and evidence map
+- Interactive hierarchical map of recorded dossiers, claims and precise scopes, claim-linked sources, recorded comparison question/context, supporting or counter/alternative references, objections and test steps. Unassigned inventory is a separate collapsible branch; repeated exact sources are not independent evidence.
+- 136 dossiers with actual structured claims or questions, 159 without a scoped claim/comparison, 149 claims, 83 recorded comparisons and 16 restrictions. The latter cannot generate a new map. No new claims or semantic graph relationships inferred; fail closed if Stage 38 triage checks fail.
+- Pan, wheel and button zoom, pinch support, fit, focus, collapse/expand, node jump, selection details, shareable deep link, and dated report using the existing QR/SHA-256 flow. DOM nodes provide keyboard access; viewport canvas only draws structural lines.
+- Integrated with graph node details, research, evidence register, comparison, workbench, institutional memory and quality register. 18 UI locales; explicit original review text fallback.

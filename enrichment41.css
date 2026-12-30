@@ -1,0 +1,12 @@
+#lx33 .e41-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+#lx33 .e41-metric{display:grid;gap:6px;border:1px solid #45694f;border-top:3px solid #bbab78;background:#10291d;color:#dce9db;padding:12px;border-radius:8px;min-width:0;align-content:start;line-height:1.45}
+#lx33 .e41-metric strong{font-size:1.65rem;line-height:1.2;color:#e8cf93;font-variant-numeric:tabular-nums}
+#lx33 .e41-metric span{font-size:.9rem}
+#lx33 .e41-work{display:grid;grid-template-columns:minmax(210px,.7fr) minmax(0,1.5fr);gap:12px;align-items:start}
+#lx33 .e41-list{display:grid;gap:8px}
+#lx33 .e41-compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#lx33 .e41-state{background:#0b2117;padding:9px 12px;border:1px solid #47624d;border-radius:8px;line-height:1.55}
+#lx33 .e41-state h4{margin-bottom:5px}
+#lx33 .e41-ref{display:grid;gap:3px;padding:8px 0;border-top:1px solid #395843;overflow-wrap:anywhere}
+#lx33 .e41-task p{font-size:1rem}
+@media(max-width:750px){#lx33 .e41-work{grid-template-columns:1fr}#lx33 .e41-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
