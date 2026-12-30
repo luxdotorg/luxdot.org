@@ -1,0 +1,20 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),crypto=require('node:crypto').webcrypto;
+const H=require('../heritage-atlas43-core'),HD=require('../heritage-atlas43-data'),C=require('../heritage-field44-core'),B=require('../heritage-field45-core'),L=require('../heritage-field45-locales'),V=require('../shaam-atlas-visual-locales');
+const rows=H.build(HD),date='2026-12-30T12:34:56.789Z';
+const change=(d,type,opts={})=>C.change(d,rows,{type,...opts});
+async function main(){
+ let d=C.empty();d=change(d,'add',{id:rows[1].id});d=change(d,'add',{id:rows[0].id});d=change(d,'check',{id:rows[1].id,key:'source',value:true});d=change(d,'note',{id:rows[0].id,value:'اختبار <script>alert(1)</script> 🌿\nTest'});
+ const original=JSON.stringify(d),enc=await B.encode(d,rows,crypto,date),dec=await B.decode(enc.text,rows,crypto);
+ assert.deepEqual(dec.draft,d);assert.equal(dec.exportedAt,date);assert.equal(dec.sha256,enc.sha256);assert.match(enc.sha256,/^[a-f0-9]{64}$/);assert.equal(enc.filename,'LuxDot_Field_Notebook_2026-12-30.json');
+ assert.equal(JSON.stringify(d),original);assert.equal((await B.encode(d,rows,crypto,date)).sha256,enc.sha256);
+ const tamper=async(f,err)=>{let o=JSON.parse(enc.text);f(o);await assert.rejects(B.decode(JSON.stringify(o),rows,crypto),new RegExp(err));assert.equal(JSON.stringify(d),original)};
+ await tamper(o=>o.draft.items[0].note+='changed','checksum');await tamper(o=>o.draft.items.reverse(),'checksum');await tamper(o=>o.exportedAt='2026-12-31T12:34:56.789Z','checksum');
+ await tamper(o=>o.draft.items[0].id='private-home','invalid');await tamper(o=>o.draft.items.push(o.draft.items[0]),'invalid');await tamper(o=>o.draft.items[0].checks.source='true','invalid');await tamper(o=>o.draft.items[0].checks.extra=true,'invalid');await tamper(o=>o.draft.items[0].note='x'.repeat(1201),'invalid');await tamper(o=>o.draft.items[0].extra='data','invalid');await tamper(o=>o.version=2,'invalid');await tamper(o=>o.format='other','invalid');await tamper(o=>o.sha256='not a fingerprint','invalid');await tamper(o=>o.exportedAt='2026-13-30','invalid');await tamper(o=>o.draft.items=[],'invalid');
+ await assert.rejects(B.decode('{not json',rows,crypto),/invalid/);await assert.rejects(B.decode('x'.repeat(B.MAX_BYTES+1),rows,crypto),/size/);await assert.rejects(B.decode('ع'.repeat(B.MAX_BYTES/2+1),rows,crypto),/size/);await assert.rejects(B.decode(enc.text,rows,null),/unavailable/);await assert.rejects(B.encode(C.empty(),rows,crypto,date),/invalid/);
+ let max=C.empty();for(const r of rows){max=change(max,'add',{id:r.id});max=change(max,'note',{id:r.id,value:'\u0000'.repeat(1200)})}const large=await B.encode(max,rows,crypto,date);assert.deepEqual((await B.decode(large.text,rows,crypto)).draft,max);
+ assert.deepEqual(Object.keys(L.packs).sort(),Object.keys(V.packs).sort());for(const p of Object.values(L.packs))assert(L.keys.every(k=>p[k]));
+ const ui=fs.readFileSync('heritage-field45-ui.js','utf8'),core=fs.readFileSync('heritage-field45-core.js','utf8'),html=fs.readFileSync('shaam-breda.html','utf8'),field=fs.readFileSync('heritage-field44-ui.js','utf8');
+ assert(!/\b(?:fetch|XMLHttpRequest|sendBeacon|localStorage|geolocation)\b/.test(ui+core));assert(!ui.includes('.innerHTML'));assert(ui.includes('file.size>B.MAX_BYTES'));assert(ui.includes('pending=await B.decode'));assert(ui.includes('replaceDraft(restored)'));assert(ui.includes('link.download=prepared.filename'));assert(ui.includes('prepared.snapshot!==JSON.stringify(getDraft())'));assert(!ui.includes('a.click()'));assert(ui.includes("button(t('replace'),apply"));assert(html.indexOf('heritage-field45-ui.js')<html.indexOf('heritage-field44-ui.js'));assert(field.includes('backup?.render'));assert(html.includes('id="fieldView" data-report-private hidden'));
+ console.log('LX45: exact round-trip, 5 landmarks, checks and multilingual notes, SHA-256 integrity, mutation/invalid-version/unknown-ID/oversized rejection, explicit replacement, 18 locales, no network/HTML injection.');
+}
+main().catch(e=>{console.error(e);process.exitCode=1});

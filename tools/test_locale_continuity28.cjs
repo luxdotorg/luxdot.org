@@ -38,19 +38,21 @@ for(const alias of ['chaam-werbeek-our-lady-of-the-snows.html','sacred-25km-atla
 assert.ok(read('chaam-werbeek-our-lady-of-the-snows.html').includes("next.hash='snows'"));
 // Actual shell routing code with in-memory frame/history, no live external interaction.
 function shellCase(){
- const listeners={},historyCalls=[],state=new Map(),frame={contentWindow:{},contentDocument:{title:'Example',documentElement:{dataset:{}}},addEventListener(){}};
+ const listeners={},historyCalls=[],state=new Map(),frameLoc={href:'about:blank',replace(url){this.href=new URL(url,'https://test.invalid').href}},frameEvents={};
+ const frame={contentWindow:{location:frameLoc},contentDocument:{title:'Example',documentElement:{dataset:{}}},addEventListener(k,f){frameEvents[k]=f},get src(){return new URL(frameLoc.href).pathname+new URL(frameLoc.href).search+new URL(frameLoc.href).hash},set src(v){frameLoc.replace(v)}};
  const location=new URL('https://test.invalid/player-shell.html?page='+encodeURIComponent('transformers/example.html?lang=fa#context'));location.replace=x=>historyCalls.push(['direct',x]);
  const document={getElementById:()=>frame,documentElement:{},title:''},history={replaceState:(state,title,url)=>historyCalls.push(['replace',url,state]),pushState:(state,title,url)=>historyCalls.push(['push',url,state])};
  const localStorage={getItem:k=>state.get(k),setItem:(k,v)=>state.set(k,v)};
- const body=read('player-shell.html').match(/<script>\s*([\s\S]*?)<\/script>/)[1];
- vm.runInNewContext(body,{document,location,history,localStorage,URL,URLSearchParams,navigator:{languages:['en']},addEventListener:(k,f)=>listeners[k]=f});
- assert.equal(frame.src,'/transformers/example.html?lang=fa&luxembed=1#context');assert.equal(historyCalls[0][1],'/transformers/example.html?lang=fa#context');
- const send=(url,origin=location.origin,source=frame.contentWindow)=>listeners.message({origin,source,data:{type:'luxdot:navigate',url}});
- send('transformers/example.html?lang=zh#context');assert.equal(historyCalls.at(-1)[1],'/transformers/example.html?lang=zh#context');
- send('other.html#notes');assert.equal(historyCalls.at(-1)[1],'/other.html?lang=zh#notes');assert.equal(document.documentElement.lang,'zh');
+ const body=read('player-shell.html').match(/<script>\s*([\s\S]*?)<\/script>/)[1],ctx={document,location,history,localStorage,URL,URLSearchParams,navigator:{languages:['en']},addEventListener:(k,f)=>listeners[k]=f};ctx.window=ctx;
+ vm.runInNewContext(body,ctx);
+ assert.equal(frame.src,'/transformers/example.html?lang=fa&luxembed=1#context');assert.equal(historyCalls[0][1],'/transformers/example.html?lang=fa#context');frameEvents.load();
+ function send(url,origin=location.origin,source=frame.contentWindow,type='luxdot:navigate'){listeners.message({origin,source,data:{type,url}})}
+ frameLoc.replace('/transformers/example.html?lang=zh&luxembed=1#context');send('transformers/example.html?lang=zh#context');assert.equal(historyCalls.at(-1)[1],'/transformers/example.html?lang=zh#context');
+ send('other.html#notes',location.origin,frame.contentWindow,'luxdot:request-navigation');assert.equal(historyCalls.at(-1)[0],'push');assert.equal(historyCalls.at(-1)[1],'/other.html?lang=zh#notes');assert.equal(document.documentElement.lang,'zh');frameEvents.load();
  send('evil.html','https://external.test');assert.equal(historyCalls.at(-1)[1],'/other.html?lang=zh#notes');
- listeners.popstate({state:{luxdotShell:true,page:'transformers/example.html?lang=fa#context'}});assert.equal(frame.src,'/transformers/example.html?lang=fa&luxembed=1#context');
- send('corrections.html?lang=fa');assert.deepEqual(historyCalls.at(-1).slice(0,2),['direct','/corrections.html?lang=fa']);
+ listeners.popstate({state:{luxdotShell:true,page:'transformers/example.html?lang=fa#context'}});assert.equal(frame.src,'/transformers/example.html?lang=fa&luxembed=1#context');frameEvents.load();
+ send('home.html?lang=fa',location.origin,frame.contentWindow,'luxdot:request-navigation');assert.equal(historyCalls.at(-1)[0],'push');assert.equal(frame.src,'/home.html?lang=fa&luxembed=1');frameEvents.load();
+ send('corrections.html?lang=fa',location.origin,frame.contentWindow,'luxdot:request-navigation');assert.deepEqual(historyCalls.at(-1).slice(0,2),['direct','/corrections.html?lang=fa']);
 }
 shellCase();
 const hw={};vm.runInNewContext(read('luxdot-home-locales28.js'),{window:hw,document:{dispatchEvent(){}},CustomEvent:function(){}});

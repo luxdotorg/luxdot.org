@@ -98,7 +98,7 @@ $("links").innerHTML=D.links.map(([u,h,p])=>'<a href="'+esc(translatedLink(u))+'
 $("lang").addEventListener("change",()=>{lang=$("lang").value;params.set("lang",lang);try{const u=new URL(location.href);u.searchParams.set("lang",lang);history.replaceState(null,"",u)}catch{}render()});
 $("query").addEventListener("input",renderCards);$("region").addEventListener("change",renderCards);$("type").addEventListener("change",renderCards);$("reset").onclick=()=>{$("query").value="";$("type").value="";$("region").value="";renderCards()};$("first").onchange=renderPair;$("second").onchange=renderPair;$("print").onclick=()=>{$("query").value="";$("type").value="";$("region").value="";renderCards();document.querySelectorAll(".record details").forEach(d=>d.open=true);window.print()};
 $("matrixTable").addEventListener("click",ev=>{const a=ev.target.closest("[data-record]");if(a){$("query").value="";$("type").value="";$("region").value="";renderCards();const card=$("rec-"+a.dataset.record);if(card)card.querySelector("details").open=true}});
-try{if(window.top!==window.self)document.body.classList.add("embedded")}catch{}
+try{if(window.top!==window.self&&!window.parent.LuxDotShell?.isHostFor(window))document.body.classList.add("embedded")}catch{}
 render();
 })();
 </script><script src="/site-shell.js?v=lx28"></script>

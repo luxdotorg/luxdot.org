@@ -6,6 +6,7 @@ function create(rows,openMap){
  const by=new Map(rows.map(p=>[p.id,p]));
  let storage=null;try{storage=window.sessionStorage}catch{}
  let draft=C.read(storage,rows),storageOK=C.save(storage,draft,rows),lang='en',idx=1,container=null;
+ const backup=window.LuxField45UI?.create(rows,()=>draft,restored=>{draft=C.normalize(restored,rows);storageOK=C.save(storage,draft,rows);if(container&&!container.hidden)render(container,lang);else updateStatus()});
  const t=k=>(L[lang]||L.en)[k],h=k=>(H[lang]||H.en)[k],code=()=>['ar','en','nl'][idx],translate=a=>a[idx]||a[1];
  function el(tag,text='',cls=''){const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;return e}
  function editorial(tag,text,cls=''){const e=el(tag,text,cls);e.lang=code();e.dir=code()==='ar'?'rtl':'ltr';return e}
@@ -17,7 +18,7 @@ function create(rows,openMap){
  function update(action,rerender=true){draft=C.change(draft,rows,action);storageOK=C.save(storage,draft,rows);if(rerender&&container&&!container.hidden)render(container,lang);else updateStatus()}
  function add(id){if(!has(id))update({type:'add',id})}
  function remove(id){const p=draft.items.find(x=>x.id===id);if(!p)return;if((p.note.trim()||C.checks.some(k=>p.checks[k]))&&!window.confirm(t('confirmRemove')))return;update({type:'remove',id})}
- function updateStatus(){const s=container?.querySelector('#field44Stats'),w=container?.querySelector('#field44Memory');if(s){const x=C.summary(draft,rows);s.textContent=x.checked+' / '+x.total+' '+t('checked')+' · '+x.sites+' / '+rows.length+' '+h('heritage')}if(w)w.hidden=storageOK}
+ function updateStatus(){const s=container?.querySelector('#field44Stats'),w=container?.querySelector('#field44Memory');if(s){const x=C.summary(draft,rows);s.textContent=x.checked+' / '+x.total+' '+t('checked')+' · '+x.sites+' / '+rows.length+' '+h('heritage')}if(w)w.hidden=storageOK;backup?.refresh()}
  function refList(p,official=false){const section=el('div','','field44-refs');section.append(el('h4',h('research')));for(const [id,title] of p.research){const l=a(translate(title),path(id,official));l.lang=code();l.dir=code()==='ar'?'rtl':'ltr';section.append(l)}
  for(const s of p.sources){section.append(el('p',h(s.role),'shaam-sub'),a(s.title,s.url,true));if(official)section.append(el('p',s.locator,'shaam-hint'))}return section
  }
@@ -41,7 +42,7 @@ function create(rows,openMap){
  for(const k of C.checks){let label=el('label'),input=el('input');input.type='checkbox';input.checked=item.checks[k];input.onchange=()=>update({type:'check',id:item.id,key:k,value:input.checked},false);label.append(input,el('span',t(k)));checkGroup.append(label)}
  const noteLabel=el('label',t('note'),'field44-note-label'),area=el('textarea');area.rows=4;area.id='field44Note-'+item.id;noteLabel.htmlFor=area.id;area.dir='auto';area.maxLength=C.MAX_NOTE;area.value=item.note;const limit=el('small',item.note.length+' / '+C.MAX_NOTE+' '+t('noteLimit'),'field44-limit');area.oninput=()=>{update({type:'note',id:item.id,value:area.value},false);limit.textContent=area.value.length+' / '+C.MAX_NOTE+' '+t('noteLimit')};card.append(checkGroup,noteLabel,area,limit);
  const details=el('details','','field44-sources');details.append(el('summary',h('research')+' · '+h('identity')+' · '+h('coordinate')),refList(p));card.append(details);right.append(card)});
- grid.append(left,right);root.append(top,notice,memory,status,grid);updateStatus();
+ grid.append(left,right);const backupRoot=el('div','','field45-root');root.append(top,notice,memory,status,backupRoot,grid);backup?.render(backupRoot,lang);updateStatus();
  }
  return {render,add,remove,has,count,toggle(id){if(has(id))remove(id);else add(id)},label(lang,key){return (L[lang]||L.en)[key]}};
 }
