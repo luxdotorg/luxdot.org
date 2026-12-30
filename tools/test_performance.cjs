@@ -8,4 +8,4 @@ const sitemap=fs.readFileSync('sitemap.xml','utf8'),bridge=fs.readFileSync('luxd
 const pages=[...sitemap.matchAll(/<loc>https:\/\/luxdot\.org\/(.*?)<\/loc>/g)].map(m=>m[1]||'index.html');
 assert(pages.length>=40);for(const p of pages){assert(fs.existsSync(p));assert(bridge.includes("'/"+p+"'"));assert(shell.includes("'"+p+"'"));assert(!/vault|preview|report-verify|memory-submit|player-shell|\?/.test(p));let s=fs.readFileSync(p,'utf8');assert(s.includes('<link rel="canonical" href="https://luxdot.org/'+(p==='index.html'?'':p)+'">'))}
 assert(bridge.includes('DOMContentLoaded\",loadOnce'));assert(bridge.includes('script[src*="luxdot-sls-spectrum.js"]'));assert(bridge.includes('__lxBridgeNavigating'));
-console.log('Performance contract: '+pages.length+' canonical direct-native public pages; compact index '+q.length+' vs '+raw.length+' bytes; '+images.images.length+' responsive images; source/fallback preserved.')
+console.log('Performance contract: '+pages.length+' canonical native-content public pages; compact index '+q.length+' vs '+raw.length+' bytes; '+images.images.length+' responsive images; source/fallback preserved.')

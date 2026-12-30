@@ -26,3 +26,7 @@
  #luxdot-radio-dock{opacity:.14;transform:translateX(-78%) scale(.84)}
  #luxdot-radio-dock:focus-within,#luxdot-radio-dock.lrd-open{opacity:.98;transform:translateX(0) scale(1)}
 }
+/* Continuous listening: one dock in the player shell, visible while the visitor has opted in. */
+#luxdot-radio-dock.lrd-listening{opacity:.94;transform:translateX(0) scale(.9);filter:none}
+#luxdot-radio-dock.lrd-listening .lrd-sub{opacity:.75}
+#luxdot-radio-dock #luxdot-radio-play:focus-visible,#luxdot-radio-dock a:focus-visible{outline:2px solid #e6cc83;outline-offset:3px}

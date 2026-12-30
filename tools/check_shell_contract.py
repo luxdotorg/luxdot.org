@@ -101,5 +101,7 @@ subprocess.run(["node", "tools/test_local_atlas42.cjs"], check=True)
 subprocess.run(["node", "tools/test_shaam_atlas_visual.cjs"], check=True)
 
 subprocess.run(["node", "tools/test_radio_rafi.cjs"], check=True)
+subprocess.run(["node", "tools/test_radio_continuity.cjs"], check=True)
 subprocess.run(["node", "tools/test_heritage43.cjs"], check=True)
 subprocess.run(["node", "tools/test_heritage_field44.cjs"], check=True)
+subprocess.run(["node", "tools/test_heritage_field45.cjs"], check=True)

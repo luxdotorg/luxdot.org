@@ -4,7 +4,7 @@
 const SHELL_PATH='/player-shell.html';
 const EMBED_PARAM='luxembed';
 const MESSAGE_TYPE='luxdot:navigate';
-const DIRECT_NATIVE=new Set([
+const CANONICAL_NATIVE=new Set([
   '/home.html',
   '/research.html',
   '/projects.html',
@@ -84,67 +84,54 @@ const normalizedPath=()=>{
   if(p==='/human-systems-simulation'||p==='/human-systems-simulation/')p='/human-systems-simulation.html';
   if(p==='/human-systems-field-lab'||p==='/human-systems-field-lab/')p='/human-systems-field-lab.html';
   if(p==='/environment-sustainability'||p==='/environment-sustainability/')p='/environment-sustainability.html';
-  if(DIRECT_NATIVE.has(p.replace(/\/$/,'')+'.html'))p=p.replace(/\/$/,'')+'.html';
+  if(CANONICAL_NATIVE.has(p.replace(/\/$/,'')+'.html'))p=p.replace(/\/$/,'')+'.html';
   return p;
 };
 
-const isDirectNative=()=>DIRECT_NATIVE.has(normalizedPath());
-
-const publicLocation=()=>{
-  const u=new URL(location.href);
-  u.searchParams.delete(EMBED_PARAM);
-  return u.pathname+u.search+u.hash;
-};
-
+// These pages must remain independent documents (local vault, administration, privacy and print).
+const STANDALONE=new Set(['/witness-vault.html','/harm-dashboard.html','/radio-studio.html','/removing-harm-way.html','/report-verify.html','/memory-submit.html','/stone-review.html','/corrections.html','/ruqayya-green-journey','/ruqayya-green-journey/index.html']);
+const standalone=u=>STANDALONE.has(u.pathname.replace(/\/$/,''))||STANDALONE.has(u.pathname.replace(/\/$/,'')+'.html')||u.searchParams.get('lxreport')==='1';
+const publicLocation=()=>{const u=new URL(location.href);u.searchParams.delete(EMBED_PARAM);return u.pathname+u.search+u.hash};
+const pageLink=u=>u.origin===location.origin&&(!/\.[^/]+$/.test(u.pathname)||/\.html$/i.test(u.pathname))&&!u.pathname.endsWith(SHELL_PATH);
 try{
-  const u=new URL(location.href);
-  if(u.pathname.endsWith(SHELL_PATH)||u.searchParams.get('lxreport')==='1') return;
-
-  if(isDirectNative()){
-    if(u.searchParams.has(EMBED_PARAM)){
-      u.searchParams.delete(EMBED_PARAM);
-    }
-    const clean=u.pathname+u.search+u.hash;
-    if(window.top!==window.self){
-      window.__lxBridgeNavigating=true;
-      window.top.location.replace(clean);
-      return;
-    }
-    if(location.href!==new URL(clean,location.origin).href){
-      history.replaceState(history.state,'',clean);
-    }
-    return;
-  }
-
-  if(window.top===window.self){
-    if(u.searchParams.get(EMBED_PARAM)==='1'){
-      u.searchParams.delete(EMBED_PARAM);
-      history.replaceState(history.state,'',u.pathname+u.search+u.hash);
-      return;
-    }
-    const here=u.pathname.replace(/^\//,'')+u.search+u.hash;
-    window.__lxBridgeNavigating=true;
-    location.replace(SHELL_PATH+'?page='+encodeURIComponent(here));
-    return;
-  }
-
-  let lastSent='';
-  const send=()=>{
-    try{
-      const next=publicLocation();
-      if(next===lastSent) return;
-      lastSent=next;
-      parent.postMessage({type:MESSAGE_TYPE,url:next.replace(/^\//,'')},location.origin);
-    }catch(_e){}
-  };
-
-  if(document.readyState==='loading'){
-    addEventListener('DOMContentLoaded',send,{once:true});
-  }else{
-    queueMicrotask(send);
-  }
-  addEventListener('pageshow',send);
-  addEventListener('hashchange',send);
+ const u=new URL(location.href);
+ if(u.pathname.endsWith(SHELL_PATH)||u.searchParams.get('lxreport')==='1')return;
+ if(standalone(u)){
+   if(u.searchParams.has(EMBED_PARAM)){u.searchParams.delete(EMBED_PARAM);history.replaceState(history.state,'',u.pathname+u.search+u.hash)}
+   if(window.top!==window.self){window.__lxBridgeNavigating=true;window.top.location.replace(u.pathname+u.search+u.hash)}
+   return;
+ }
+ if(window.top===window.self){
+   // No audio is started by this redirect. Every public entry creates its stable shell first.
+   window.__lxBridgeNavigating=true;
+   const here=u.pathname.replace(/^\//,'')+u.search+u.hash;
+   location.replace(SHELL_PATH+'?page='+encodeURIComponent(here));return;
+ }
+ let shell;try{if(parent.LuxDotShell?.isHostFor(window))shell=parent.LuxDotShell}catch{}
+ if(!shell)return;
+ let lastSent='';
+ const send=()=>{try{const next=publicLocation();if(next===lastSent)return;lastSent=next;parent.postMessage({type:MESSAGE_TYPE,url:next.replace(/^\//,'')},location.origin)}catch{}};
+ // URL-only changes in native modules (language, selected research node, map filter) also update the public address.
+ for(const name of ['replaceState','pushState']){const fn=history[name];history[name]=function(...args){const result=fn.apply(this,args);queueMicrotask(send);return result}}
+ if(document.readyState==='loading')addEventListener('DOMContentLoaded',send,{once:true});else queueMicrotask(send);
+ addEventListener('pageshow',send);addEventListener('hashchange',send);addEventListener('popstate',send);
+ // The parent changes pages via replace() in the frame and pushes one top-level history entry.
+ // Leave downloads, same-document anchors, new tabs and modified clicks untouched.
+ addEventListener('click',e=>{
+   if(e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.altKey||e.shiftKey)return;
+   const a=e.target?.closest?.('a[href]');if(!a||a.hasAttribute('download'))return;
+   const target=(a.getAttribute('target')||'').toLowerCase();if(target&& !['_self','_parent','_top'].includes(target))return;
+   let next;try{next=new URL(a.href,location.href)}catch{return}
+   if(!pageLink(next))return;
+   next.searchParams.delete(EMBED_PARAM);
+   const here=new URL(location.href);here.searchParams.delete(EMBED_PARAM);
+   if(next.pathname===here.pathname&&next.search===here.search&&next.hash!==here.hash&&(!target||target==='_self'))return;
+   if(standalone(next)){
+     // Protected pages are never framed. Keep an active radio in its original tab.
+     a.target=shell.listening()?'_blank':'_top';if(a.target==='_blank')a.rel='noopener noreferrer';return;
+   }
+   e.preventDefault();parent.postMessage({type:'luxdot:request-navigation',url:next.pathname+next.search+next.hash},location.origin);
+ });
 }catch(_e){}
 })();
 

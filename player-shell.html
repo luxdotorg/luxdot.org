@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex,follow">
 <title>LuxDot</title>
 <link rel="stylesheet" href="/luxdot-language-foundation.css?v=20261220lang1">
-<link rel="stylesheet" href="luxdot-radio.css?v=41819b">
+<link rel="stylesheet" href="luxdot-radio.css?v=20261230continuity">
 <link rel="stylesheet" href="luxdot-cosmic-site-v41827.css?v=41827">
 <style>
 html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#050706}
@@ -28,7 +28,11 @@ html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#050706}
  const root=new URL('/',location.origin);
  const initialShellUrl=new URL(location.href);
  const initialQs=initialShellUrl.searchParams;
- const directNative=new Set(['home.html','research.html','projects.html','memory.html','library.html','faith.html','humanity.html','media.html','radio.html','audiovisual.html','praxis.html','kids-galaxy.html','pet-galaxy.html','cos.html','luxicon.html','sls-spectrum.html','sls-system.html','academy.html','living-book.html','common-ground.html','human-systems-lab.html','human-systems-observatory.html','human-systems-simulation.html','human-systems-field-lab.html','environment-sustainability.html','support.html','participate.html','report-verify.html','radio-studio.html','ruth-606.html','knowledge-explorer.html','research-quality.html','knowledge-workbench.html','institutional-memory.html','kaizen-observatory.html','knowledge-timeline.html','world-knowledge-atlas.html','galaxies.html','about-luxdot.html','labs-observatories.html','legal-affairs.html','media-center.html','index.html','traditions-religions.html','science-galaxy.html','philosophy-atlas.html','music-galaxy.html','knowledge-laws-galaxy.html','history-galaxy.html','numerical-atlas.html','num-19.html','num-606.html','gothic-architecture.html','parapsychology.html','values.html','luxdot-hypotheses.html','corrections.html','harm-dashboard.html','harm-map.html','removing-harm-way.html']);
+ const canonicalNative=new Set(['home.html','research.html','projects.html','memory.html','library.html','faith.html','humanity.html','media.html','radio.html','audiovisual.html','praxis.html','kids-galaxy.html','pet-galaxy.html','cos.html','luxicon.html','sls-spectrum.html','sls-system.html','academy.html','living-book.html','common-ground.html','human-systems-lab.html','human-systems-observatory.html','human-systems-simulation.html','human-systems-field-lab.html','environment-sustainability.html','support.html','participate.html','report-verify.html','radio-studio.html','ruth-606.html','knowledge-explorer.html','research-quality.html','knowledge-workbench.html','institutional-memory.html','kaizen-observatory.html','knowledge-timeline.html','world-knowledge-atlas.html','galaxies.html','about-luxdot.html','labs-observatories.html','legal-affairs.html','media-center.html','index.html','traditions-religions.html','science-galaxy.html','philosophy-atlas.html','music-galaxy.html','knowledge-laws-galaxy.html','history-galaxy.html','numerical-atlas.html','num-19.html','num-606.html','gothic-architecture.html','parapsychology.html','values.html','luxdot-hypotheses.html','corrections.html','harm-dashboard.html','harm-map.html','removing-harm-way.html']);
+ // Native content keeps its own headers and controls, but ordinary pages share this player.
+ // Explicit standalone pages retain their security, auth and print boundaries.
+ const standalone=new Set(['witness-vault.html','harm-dashboard.html','radio-studio.html','removing-harm-way.html','report-verify.html','memory-submit.html','stone-review.html','corrections.html','ruqayya-green-journey','ruqayya-green-journey/index.html']);
+ const cleanPath=p=>p.replace(/\/$/,'')||'index.html';
  const validLang=l=>supported.includes(l)?l:null;
  const langFromRaw=raw=>{try{return validLang(new URL('/'+safePage(raw),root).searchParams.get('lang'))}catch(e){return null}};
  const savedLang=()=>{try{return validLang(localStorage.getItem('luxdot.lang'))}catch{return null}};
@@ -41,15 +45,16 @@ html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#050706}
      if(u.origin!==location.origin)return 'index.html';
      let p=u.pathname.replace(/^\/+/, '')||'index.html';
      if(p==='player-shell.html')p='index.html';
+     const alias=cleanPath(p)+'.html';if(canonicalNative.has(alias)||standalone.has(alias))p=alias;
      u.searchParams.delete('luxembed');
      return p+(u.search||'')+(u.hash||'');
    }catch(e){return 'index.html'}
  };
  const normalizePage=(raw,fallback)=>{const u=new URL('/'+safePage(raw),root);u.searchParams.set('lang',langFromRaw(raw)||fallback||browserLang());return safePage(u.href)};
  const pagePath=(raw)=>{try{return new URL('/'+safePage(raw),root).pathname.replace(/^\//,'')}catch(e){return 'index.html'}};
- const isDirectNative=(raw)=>{const p=pagePath(raw).replace(/\/$/,'');return directNative.has(p)||directNative.has(p+'.html')};
+ const isStandalone=raw=>{const u=new URL('/'+safePage(raw),root);return standalone.has(cleanPath(u.pathname.replace(/^\//,'')))||u.searchParams.get('lxreport')==='1'};
  const publicUrl=(raw)=>{
-   const u=new URL('/'+safePage(raw),root);u.searchParams.delete('luxembed');
+   const u=new URL('/'+safePage(raw),root);u.searchParams.delete('luxembed');if(u.pathname==='/index.html')u.pathname='/';
    if(!validLang(u.searchParams.get('lang')))u.searchParams.set('lang',shellLang(raw));
    return u.pathname+u.search+u.hash;
  };
@@ -64,28 +69,44 @@ html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#050706}
      const doc=frame.contentDocument;if(!doc)return;if(doc.title)document.title=doc.title;
      const l=langFromRaw(current)||validLang(doc.documentElement.dataset.luxLang)||shellLang(current);
      document.documentElement.lang=l;document.documentElement.dir=rtl.has(l)?'rtl':'ltr';localStorage.setItem('luxdot.lang',l);
+     window.LuxDotRadio?.refreshDock?.();
    }catch(e){}
  };
+ // A single, stable top-level document owns the radio. Navigation changes only the frame.
  const initialPage=safePage(initialQs.get('page')||'index.html');
- const initialLang=initialPreference(initialPage);let current=normalizePage(initialPage,initialLang);localStorage.setItem('luxdot.lang',initialLang);document.documentElement.lang=initialLang;document.documentElement.dir=rtl.has(initialLang)?'rtl':'ltr';
- if(isDirectNative(current)){exitToDirect(current);return;}
+ const initialLang=initialPreference(initialPage);let current=normalizePage(initialPage,initialLang),pending=current;
+ localStorage.setItem('luxdot.lang',initialLang);document.documentElement.lang=initialLang;document.documentElement.dir=rtl.has(initialLang)?'rtl':'ltr';
+ if(isStandalone(current)){exitToDirect(current);return;}
+ function framePage(){try{const u=new URL(frame.contentWindow.location.href);if(u.origin!==location.origin)return null;return normalizePage(u.href,shellLang(current))}catch{return null}}
+ function setFrame(next){pending=next;try{frame.contentWindow.location.replace(embedded(next))}catch{frame.src=embedded(next)}}
+ function publishObserved(next){if(!next)return;if(isStandalone(next)){exitToDirect(next);return}if(next!==current){current=next;history.replaceState({luxdotShell:true,page:current},'',publicUrl(current))}syncDocumentMeta()}
+ function navigate(raw){
+   const next=normalizePage(raw,shellLang(current));if(isStandalone(next)){exitToDirect(next);return;}
+   if(next===current){syncDocumentMeta();return;}
+   current=next;history.pushState({luxdotShell:true,page:current},'',publicUrl(current));setFrame(current);syncDocumentMeta();
+ }
+ window.LuxDotShell={navigate,isHostFor:child=>child===frame.contentWindow,isStandalone,listening:()=>!!window.LuxDotRadio?.live?.().listening};
+ frame.addEventListener('load',()=>{pending=null;publishObserved(framePage())});
  frame.src=embedded(current);
  history.replaceState({luxdotShell:true,page:current},'',publicUrl(current));
- frame.addEventListener('load',syncDocumentMeta);
  addEventListener('message',e=>{
-   if(e.origin!==location.origin||e.source!==frame.contentWindow||!e.data||e.data.type!=='luxdot:navigate')return;
-   const next=normalizePage(e.data.url,shellLang(current));const innerLang=langFromRaw(next);if(innerLang)localStorage.setItem('luxdot.lang',innerLang);
-   if(isDirectNative(next)){exitToDirect(next);return;}
-   if(next===current){syncDocumentMeta();return;}current=next;history.pushState({luxdotShell:true,page:current},'',publicUrl(current));syncDocumentMeta();
+   if(e.origin!==location.origin||e.source!==frame.contentWindow||!e.data||typeof e.data.url!=='string')return;
+   if(e.data.type==='luxdot:request-navigation'){navigate(e.data.url);return}
+   if(e.data.type!=='luxdot:navigate')return;
+   const next=normalizePage(e.data.url,shellLang(current));
+   // Ignore stale events from the document being replaced. The load event also handles aliases or pages without a bridge.
+   if(pending&&pagePath(next)!==pagePath(pending))return;
+   const actual=framePage();if(actual&&actual!==next)return;
+   publishObserved(next);
  });
  addEventListener('popstate',e=>{
    const raw=e.state&&e.state.luxdotShell&&e.state.page?e.state.page:location.pathname+location.search+location.hash;const next=normalizePage(raw,shellLang(current));
-   if(isDirectNative(next)){exitToDirect(next);return;}if(next===current)return;current=next;frame.src=embedded(current);
+   if(isStandalone(next)){exitToDirect(next);return;}if(next===current&&framePage()===next)return;current=next;if(framePage()!==next)setFrame(current);syncDocumentMeta();
  });
 })();
 </script>
 <script defer src="luxdot-calendar-data.js?v=20261218b"></script>
-<script defer src="luxdot-radio.js?v=20261230rafi"></script>
+<script defer src="luxdot-radio.js?v=20261230continuity"></script>
 </body>
 </html>
 

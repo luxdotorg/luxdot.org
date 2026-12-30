@@ -9,9 +9,9 @@ const STATE_KEY='luxdot.radio.liveState.v2', FAIL_KEY='luxdot.radio.failedSource
 const failed=new Set(JSON.parse(sessionStorage.getItem(FAIL_KEY)||'[]'));
 const commonsFile=n=>'https://commons.wikimedia.org/wiki/Special:Redirect/file/'+encodeURIComponent(n).replace(/%2F/g,'/');
 const TZ='Europe/Amsterdam';
-const audio=new Audio(); audio.preload='none'; audio.muted=false; audio.volume=1; audio.removeAttribute('crossorigin');
-// Every page starts silent. A previous choice to listen must never become
-// autoplay on the next visit or navigation.
+const audio=new Audio(); audio.id='luxdot-radio-audio'; audio.hidden=true; audio.preload='none'; audio.muted=false; audio.volume=1; audio.removeAttribute('crossorigin');
+// A newly opened or reloaded tab starts silent. Internal navigation retains
+// this single top-level engine and its explicitly chosen listening state.
 let userOn=false, current=null, sacredLock=false, identBusy=false, prayerBusy=false;
 localStorage.setItem('luxdot.radio.on','0');
 let manualId=null, activeSeasonKey=null, statusMessage='', consecutiveErrors=0,lastErrorAt=0,loadToken=0,sourceTimer=null;
@@ -368,18 +368,26 @@ function live(){
  return {track:current,manual:manualId,program:{name:dp.nameAr,nameEn:dp.nameEn,detail:dp.detail||'',key:dp.key},special:sp,layer,prayers:prayerTimes,sacredLock,listening:userOn,status:audio.paused?'paused':'playing'};
 }
 function setStatus(s){statusMessage=s;document.dispatchEvent(new CustomEvent('luxdotradio-status',{detail:s}))}
+const radioLabels={"ar":["إذاعة نقطة نور من شام","افتح الإذاعة","من شام إلى العالم"],"en":["LuxDot Radio from Chaam","Open radio","From Chaam to the world"],"nl":["LuxDot-radio uit Chaam","Open radio","Vanuit Chaam naar de wereld"],"de":["LuxDot-Radio aus Chaam","Radio öffnen","Von Chaam in die Welt"],"fr":["Radio LuxDot de Chaam","Ouvrir la radio","De Chaam vers le monde"],"es":["Radio LuxDot desde Chaam","Abrir radio","De Chaam al mundo"],"tr":["Chaam’dan LuxDot radyosu","Radyoyu aç","Chaam’dan dünyaya"],"uk":["Радіо LuxDot із Шама","Відкрити радіо","З Шама до світу"],"pl":["Radio LuxDot z Chaam","Otwórz radio","Z Chaam w świat"],"he":["רדיו LuxDot משאם","פתיחת הרדיו","משאם אל העולם"],"fa":["رادیو لوکس‌دات از شام","باز کردن رادیو","از شام تا جهان"],"hi":["शाम से लक्सडॉट रेडियो","रेडियो खोलें","शाम से दुनिया तक"],"id":["Radio LuxDot dari Chaam","Buka radio","Dari Chaam ke dunia"],"zh":["来自 Chaam 的 LuxDot 广播","打开广播","从 Chaam 走向世界"],"pt":["Rádio LuxDot de Chaam","Abrir rádio","De Chaam para o mundo"],"sw":["Redio LuxDot kutoka Chaam","Fungua redio","Kutoka Chaam hadi duniani"],"ku":["Radyoya LuxDot ji Chaam","Radyoyê veke","Ji Chaam ji bo cîhanê"],"jv":["Radio LuxDot saka Chaam","Bukak radio","Saka Chaam menyang jagad"]};
+const radioControls={"ar":["تشغيل الإذاعة","إيقاف الإذاعة"],"en":["Play radio","Stop radio"],"nl":["Radio afspelen","Radio stoppen"],"de":["Radio abspielen","Radio stoppen"],"fr":["Écouter la radio","Arrêter la radio"],"es":["Reproducir radio","Detener radio"],"tr":["Radyoyu oynat","Radyoyu durdur"],"uk":["Слухати радіо","Зупинити радіо"],"pl":["Włącz radio","Zatrzymaj radio"],"he":["הפעלת רדיו","עצירת רדיו"],"fa":["پخش رادیو","توقف رادیو"],"hi":["रेडियो चलाएँ","रेडियो रोकें"],"id":["Putar radio","Hentikan radio"],"zh":["播放电台","停止电台"],"pt":["Ouvir rádio","Parar rádio"],"sw":["Cheza redio","Simamisha redio"],"ku":["Radyoyê lê bide","Radyoyê rawestîne"],"jv":["Puter radio","Mandhegake radio"]};
+function dockLanguage(){return new URLSearchParams(location.search).get('lang')||document.documentElement.lang||localStorage.getItem('luxdot.lang')||'ar'}
 function ensureDock(){
- if(document.getElementById('luxdot-radio-dock'))return;
- const lang=new URLSearchParams(location.search).get('lang')||document.documentElement.lang||localStorage.getItem('luxdot.lang')||'ar',radioLabels={"ar":["إذاعة نقطة نور من شام","افتح الإذاعة","من شام إلى العالم"],"en":["LuxDot Radio from Chaam","Open radio","From Chaam to the world"],"nl":["LuxDot-radio uit Chaam","Open radio","Vanuit Chaam naar de wereld"],"de":["LuxDot-Radio aus Chaam","Radio öffnen","Von Chaam in die Welt"],"fr":["Radio LuxDot de Chaam","Ouvrir la radio","De Chaam vers le monde"],"es":["Radio LuxDot desde Chaam","Abrir radio","De Chaam al mundo"],"tr":["Chaam’dan LuxDot radyosu","Radyoyu aç","Chaam’dan dünyaya"],"uk":["Радіо LuxDot із Шама","Відкрити радіо","З Шама до світу"],"pl":["Radio LuxDot z Chaam","Otwórz radio","Z Chaam w świat"],"he":["רדיו LuxDot משאם","פתיחת הרדיו","משאם אל העולם"],"fa":["رادیو لوکس‌دات از شام","باز کردن رادیو","از شام تا جهان"],"hi":["शाम से लक्सडॉट रेडियो","रेडियो खोलें","शाम से दुनिया तक"],"id":["Radio LuxDot dari Chaam","Buka radio","Dari Chaam ke dunia"],"zh":["来自 Chaam 的 LuxDot 广播","打开广播","从 Chaam 走向世界"],"pt":["Rádio LuxDot de Chaam","Abrir rádio","De Chaam para o mundo"],"sw":["Redio LuxDot kutoka Chaam","Fungua redio","Kutoka Chaam hadi duniani"],"ku":["Radyoya LuxDot ji Chaam","Radyoyê veke","Ji Chaam ji bo cîhanê"],"jv":["Radio LuxDot saka Chaam","Bukak radio","Saka Chaam menyang jagad"]},tx=radioLabels[lang]||radioLabels.ar;
- const d=document.createElement('div');d.id='luxdot-radio-dock';
- d.innerHTML=`<div class="lrd-main"><button id="luxdot-radio-play">▶</button><div><div class="lrd-title"><span class="lrd-pulse"></span>${tx[0]}</div><div class="lrd-track" id="luxdot-radio-track">${tx[2]}</div></div><span class="lrd-live"></span></div><div class="lrd-sub"><span>Chaam · 24/7</span><a href="${asset('radio.html')}?lang=${encodeURIComponent(lang)}">${tx[1]} ↗</a></div>`;
- document.body.appendChild(d);
- d.querySelector('#luxdot-radio-play').onclick=toggle;
+ let d=document.getElementById('luxdot-radio-dock');
+ if(!d){
+  d=document.createElement('div');d.id='luxdot-radio-dock';
+  d.innerHTML='<div class="lrd-main"><button id="luxdot-radio-play" type="button">▶</button><div><div class="lrd-title"><span class="lrd-pulse"></span><span class="lrd-station"></span></div><div class="lrd-track" id="luxdot-radio-track"></div></div><span class="lrd-live"></span></div><div class="lrd-sub"><span>Chaam · 24/7</span><a class="lrd-open-radio"></a></div>';
+  document.body.appendChild(d);d.querySelector('#luxdot-radio-play').onclick=toggle;
+  d.querySelector('.lrd-open-radio').addEventListener('click',e=>{if(!window.LuxDotShell||e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.altKey||e.shiftKey)return;e.preventDefault();window.LuxDotShell.navigate(e.currentTarget.href)});
+ }
+ const lang=dockLanguage(),tx=radioLabels[lang]||radioLabels.en;
+ if(d.dataset.radioLang!==lang){d.dataset.radioLang=lang;d.lang=lang;d.querySelector('.lrd-station').textContent=tx[0];const a=d.querySelector('.lrd-open-radio');a.href=asset('radio.html')+'?lang='+encodeURIComponent(lang);a.textContent=tx[1];if(!current)d.querySelector('#luxdot-radio-track').textContent=tx[2]}
+ return d;
 }
 function updateDock(){
- ensureDock();const t=document.getElementById('luxdot-radio-track'),b=document.getElementById('luxdot-radio-play');
+ const d=ensureDock(),t=document.getElementById('luxdot-radio-track'),b=document.getElementById('luxdot-radio-play');
  if(t&&current)t.textContent=`${current.title} · ${current.artist}`;
- if(b)b.textContent=userOn&&!audio.paused?'❚❚':'▶';
+ if(b){const labels=radioControls[dockLanguage()]||radioControls.en,label=labels[userOn?1:0];b.textContent=userOn?'❚❚':'▶';b.setAttribute('aria-label',label);b.setAttribute('aria-pressed',String(userOn));b.title=label}
+ d.classList.toggle('lrd-listening',userOn);
 }
 function load(t,play=true,seek=0){
  clearTimeout(sourceTimer); const token=++loadToken;
@@ -546,7 +554,7 @@ function getStatus(){return statusMessage||(userOn?(audio.paused?'جاري تج�
 
 function installAudioUnlock(){const unlock=()=>{if(userOn&&current&&audio.paused)audio.play().catch(()=>{});document.removeEventListener('pointerdown',unlock,true);document.removeEventListener('keydown',unlock,true)};document.addEventListener('pointerdown',unlock,true);document.addEventListener('keydown',unlock,true)}
 installAudioUnlock();
-window.LuxDotRadio={playTrack,resumeProgram,playable,rafiMix,calendar:{day:calendarPlan,at:activeWindow,dawn:dawnWindow},programAt:(d=new Date())=>({window:daypart(d),tracks:candidates(daypart(d),d).map(t=>t.id)}),musicLibrary:MUSIC_LIBRARY,TRACKS:Object.fromEntries(CATALOG.map(x=>[x.id,x])),CATALOG,LICENSED_SLOTS,live,next24,week,audio,toggle,sync,hourlyIdent,fetchPrayers,getStatus,seasonal:{windows:SEASON_WINDOWS,at:seasonAt,day:seasonWindowForDisplay,tracks:SEASON_TRACKS}};
-function boot(){ensureCalendar();ensureDock();syncToAir(false);fetchPrayers();setInterval(tick,15000);setInterval(saveState,2500)}
+window.LuxDotRadio={playTrack,resumeProgram,playable,rafiMix,calendar:{day:calendarPlan,at:activeWindow,dawn:dawnWindow},programAt:(d=new Date())=>({window:daypart(d),tracks:candidates(daypart(d),d).map(t=>t.id)}),musicLibrary:MUSIC_LIBRARY,TRACKS:Object.fromEntries(CATALOG.map(x=>[x.id,x])),CATALOG,LICENSED_SLOTS,live,next24,week,audio,toggle,sync,refreshDock:updateDock,hourlyIdent,fetchPrayers,getStatus,seasonal:{windows:SEASON_WINDOWS,at:seasonAt,day:seasonWindowForDisplay,tracks:SEASON_TRACKS}};
+function boot(){if(!audio.isConnected)document.body.appendChild(audio);ensureCalendar();ensureDock();syncToAir(false);fetchPrayers();setInterval(tick,15000);setInterval(saveState,2500)}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot()
 })();

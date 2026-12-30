@@ -120,3 +120,27 @@
 #shaamWorkspace .field44-refs .shaam-sub{margin:.7rem 0 .2rem}
 #shaamWorkspace .field44-map-add{margin:.5rem .3rem .5rem 0}
 @media(max-width:800px){#shaamWorkspace #atlasTabs{grid-template-columns:repeat(2,minmax(0,1fr))}#shaamWorkspace #atlasTabs button:last-child{grid-column:1/-1}#shaamWorkspace .field44-grid{grid-template-columns:1fr}#shaamWorkspace .field44-top{align-items:flex-start;flex-wrap:wrap}#shaamWorkspace .field44-actions{justify-content:flex-start}}
+
+/* LX45 — compact local backups, with an explicit replacement preview. */
+#shaamWorkspace .field45-root{margin:.8rem 0 1.15rem;min-width:0}
+#shaamWorkspace .field45-panel{background:#10241a;border:1px solid #49634e;border-radius:10px;padding:.7rem 1rem;color:#eaf3e9}
+#shaamWorkspace .field45-panel summary{cursor:pointer;color:#e5cc87;font-size:1rem;font-weight:650;min-height:44px;display:list-item;padding:.45rem 0;box-sizing:border-box}
+#shaamWorkspace .field45-panel summary:focus-visible,#shaamWorkspace .field45-panel button:focus-visible{outline:2px solid #e6cc83;outline-offset:3px}
+#shaamWorkspace .field45-body{padding:.1rem 0 .45rem;font-size:.95rem;overflow-wrap:anywhere;line-height:1.75}
+#shaamWorkspace .field45-notice{margin:.4rem 0 .85rem;color:#bfd0c2;font-size:.94rem}
+#shaamWorkspace .field45-controls{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;margin:.45rem 0}
+#shaamWorkspace .field45-controls button{min-height:44px;white-space:normal;text-align:center}
+#shaamWorkspace .field45-message{color:#a7dfb3;margin:.5rem 0;font-size:.95rem}
+#shaamWorkspace .field45-message:empty{margin:0}
+#shaamWorkspace .field45-error{color:#ffd2b4}
+#shaamWorkspace .field45-filename{font-size:.92rem;color:#d4dfd4}
+#shaamWorkspace .field45-preview{border:1px solid #bca164;border-radius:8px;background:#0a1a10;padding:1rem;margin:.75rem 0 .15rem;min-width:0}
+#shaamWorkspace .field45-preview h3{margin:0 0 .5rem;font-size:1.1rem;color:#e6cc83}
+#shaamWorkspace .field45-preview p{margin:.35rem 0}
+#shaamWorkspace .field45-sites{padding-inline-start:1.5rem;margin:.35rem 0 .8rem}
+#shaamWorkspace .field45-count{color:#dec990;font-weight:600}
+#shaamWorkspace .field45-verified{color:#a7dfb3;font-weight:650}
+#shaamWorkspace .field45-preview code{display:block;color:#abc6ae;font-size:.85rem;line-height:1.5;overflow-wrap:anywhere;word-break:break-all;text-align:start;padding:.55rem .65rem;background:#06130a;border-radius:5px;margin-bottom:.75rem}
+
+#shaamWorkspace .field45-download{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.4rem .8rem;border:1px solid #bca164;border-radius:8px;color:#0b2113;background:#e6cc83;font-weight:650;text-decoration:none;box-sizing:border-box}
+#shaamWorkspace .field45-download:hover,#shaamWorkspace .field45-download:focus-visible{background:#f3dda1;color:#0b2113;outline:2px solid #e6cc83;outline-offset:3px}
