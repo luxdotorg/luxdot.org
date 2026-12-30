@@ -1,0 +1,27 @@
+/* LX36: evidence traceability register in LuxDot's existing palette. */
+#lx33 .le36{margin-top:24px;padding:clamp(14px,2vw,24px);background:#0b2117;border:1px solid #41604a;border-radius:15px;scroll-margin-top:100px;display:grid;gap:12px}
+#lx33 .le36 h2{color:#ecd39b;font-size:clamp(23px,2.4vw,32px);line-height:1.35}
+#lx33 .le36-warning{padding:10px 12px;border-inline-start:3px solid #c8a265;background:#332818;color:#f4dfb6;font-size:14px;line-height:1.7;border-radius:5px}
+.le36-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+#lx33 .le36-metric{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:7px;min-height:110px;text-align:start;padding:12px;border-radius:10px;background:#102e20;white-space:normal;line-height:1.4}
+.le36-metric strong{font-size:29px;color:#e3c88a;font-variant-numeric:tabular-nums}.le36-metric span{font-size:13px;overflow-wrap:anywhere}
+.le36-tabs,.le36-tools{display:flex;gap:8px;flex-wrap:wrap;align-items:end}.le36-tabs{border-bottom:1px solid #385440;padding-bottom:10px}
+.le36-tools label{display:grid;gap:4px;flex:1 1 190px;font-size:14px;min-width:0}.le36-tools :is(input,select){width:100%;font-size:14px!important}
+.le36-status,.le36-muted{font-size:13px;color:#c0d2c4;overflow-wrap:anywhere;line-height:1.5}
+.le36-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:10px}
+#lx33 .le36-card{display:grid;gap:8px;padding:13px;border:1px solid #41604a;border-radius:10px;background:#102b1e;min-width:0;overflow-wrap:anywhere}
+.le36-card-head{display:flex;align-items:start;justify-content:space-between;gap:8px}
+#lx33 .le36-card h3{font-size:16px!important;line-height:1.5;color:#e8f4e8;margin:0;min-width:0}
+#lx33 .le36-print{min-height:33px;width:33px;flex:0 0 33px;padding:0;border-radius:6px;color:#ead6a1;font-size:19px!important}
+.le36-pill{width:fit-content;background:#173527;border:1px solid #49634e;color:#dbebdd;border-radius:5px;padding:4px 7px;font-size:12px;line-height:1.4}
+.le36 summary{cursor:pointer;color:#deb97c;font-weight:650;font-size:14px;padding:5px 0}
+.le36-detail{display:grid;gap:11px;font-size:14px;line-height:1.7;overflow-wrap:anywhere}
+.le36-detail :is(h3,h4){color:#e5ca91;line-height:1.45;margin:3px 0;font-size:15px}
+.le36-shared,.le36-endpoint,.le36-claim,.le36-counter,.le36-restriction{display:grid;gap:7px;border-radius:7px;padding:10px;background:#0d2118;border:1px solid #395342}
+.le36-endpoints{display:grid;grid-template-columns:1fr;gap:9px}
+.le36-claim{background:#152c20;border-inline-start:2px solid #aebd9e}.le36-counter,.le36-restriction{border-inline-start:3px solid #c9a469}
+.le36-block{display:grid;gap:4px}.le36-text{margin:0!important;line-height:1.7}.le36-fallback{font-size:12px;color:#ebce92}.le36-ref-list{padding-inline-start:20px;margin:4px 0}.le36-ref-list li{margin:4px 0}.le36-ref-list small{display:block}
+.le36 .le36-source{overflow-wrap:anywhere;color:#c0e8c9!important}.le36-method{border:1px solid #395342;padding:10px;border-radius:8px}
+@media(min-width:1000px){.le36-card:has(details[open]){grid-column:1/-1}.le36-card:has(details[open]) .le36-endpoints{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){.le36-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.le36-results{grid-template-columns:1fr}}
+@media(max-width:440px){.le36-tools label{flex:1 1 100%}}

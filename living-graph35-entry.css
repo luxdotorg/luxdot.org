@@ -1,0 +1,4 @@
+.lx35-entrynav{margin:8px 0 14px}
+a.lx35-entry{display:inline-flex!important;min-height:40px;padding:8px 13px;align-items:center;justify-content:center;box-sizing:border-box;border:1px solid #ad8d52!important;border-radius:8px;color:#edcf94!important;background:#133326!important;font-weight:650;font-size:14px;text-decoration:none!important}
+a.lx35-entry:hover,a.lx35-entry:focus-visible{background:#294b35!important;outline-offset:3px}
+a.lx35-entry>.sls-global-inline{display:none!important}

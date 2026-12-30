@@ -1,0 +1,23 @@
+/* LX35 · separate review surface. Gold/amber identifies proposals, never established edges. */
+#lx33 .li35{margin-top:24px;padding:clamp(14px,2vw,24px);background:#0b2117;border:1px solid #41604a;border-radius:15px;scroll-margin-top:100px}
+#lx33 .li35-head{display:grid;gap:7px;margin-bottom:14px}#lx33 .li35-head h2{color:#ecd39b;font-size:clamp(23px,2.4vw,32px)}
+#lx33 .li35-head p,.li35-note{font-size:14px;color:#bed3c2;line-height:1.55}.li35-metrics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin-bottom:14px}
+#lx33 .li35-metric{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:4px;padding:12px;min-height:84px;border-radius:10px;background:#102e20;text-align:start}
+.li35-metric strong{font-size:27px;color:#e3c88a;font-variant-numeric:tabular-nums}.li35-metric span{font-size:13px;overflow-wrap:anywhere;line-height:1.3}
+.li35-tabs{display:flex;gap:7px;flex-wrap:wrap;border-bottom:1px solid #385440;padding-bottom:10px;margin-bottom:12px}.li35-tabs button{font-size:14px!important;flex:0 1 auto}
+.li35-controls{display:flex;flex-wrap:wrap;gap:9px;align-items:end;margin:10px 0}.li35-controls label,.li35-review label{display:grid;flex:1 1 210px;gap:4px;font-size:14px;color:#bcd3c0;min-width:0}
+.li35-controls :is(input,select){width:100%;font-size:14px!important}
+.li35-status{color:#c3d6c6;font-size:14px;margin:9px 0!important;min-height:18px}.li35-status:empty{display:none}
+.li35-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:10px;margin:10px 0}.li35-results>.li35-tablewrap,.li35-results>.li35-empty,.li35-results>button{grid-column:1/-1}
+.li35-card{display:grid;gap:7px;min-width:0;border:1px solid #385741;background:#0e281c;padding:13px;border-radius:11px}.li35-card h3{overflow-wrap:anywhere;color:#e8f4e8;font-size:16px!important;line-height:1.5}.li35-card h3 a{color:inherit!important}.li35-card.li35-proposal{border-inline-start:3px solid #cda86d}
+.li35-tags{display:flex;flex-wrap:wrap;gap:5px}.li35-tags span{font-size:12px;color:#cfdfd1;background:#173527;border:1px solid #49634e;border-radius:5px;padding:3px 6px}.li35-tags .li35-amber,.li35-warning{color:#eed29b!important;background:#302818;border-color:#967a46}
+.li35-draft{font-size:13px;color:#e9cf95}.li35-draft:empty{display:none}.li35-details>summary,.li35-method>summary{cursor:pointer;color:#deb97c;padding:5px 0;font-weight:650;font-size:14px}.li35-details[open]>summary{margin-bottom:8px}
+.li35-basis{display:grid;gap:7px;font-size:14px}.li35-basis h4{margin:4px 0;color:#e0be7f}.li35-pair{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-weight:600;overflow-wrap:anywhere}.li35-separator{color:#cba764}
+.li35-warning{border:1px solid #947747;border-radius:6px;padding:7px 9px;font-size:13px;line-height:1.5}
+.li35-bridge{display:grid;gap:3px;padding:9px;border-inline-start:2px solid #7fc69e;background:#132e22;overflow-wrap:anywhere;border-radius:5px}.li35-bridge p{font-size:13px;color:#bcd1c3}.li35-map{border-color:#bca16c!important}
+.li35-review{display:grid;gap:7px;border-top:1px solid #3e5b46;margin-top:12px;padding-top:10px}.li35-review textarea{width:100%;resize:vertical;min-height:72px;background:#0c1e16;color:#e5f1e7;border:1px solid #41604a;border-radius:7px;font:inherit;padding:8px}.li35-review textarea:focus-visible{outline:2px solid #e8cd90}
+.li35-actions{display:flex;flex-wrap:wrap;gap:6px}.li35-actions button{font-size:13px!important}.li35-method{margin:15px 0;background:#0c2118;border:1px solid #385440;border-radius:9px;padding:11px}.li35-method p{font-size:14px;margin:5px 0!important;color:#c2d6c4}
+.li35-tablewrap{overflow:auto;max-width:100%;border:1px solid #3e5d45;border-radius:9px}.li35 table{border-collapse:collapse;width:100%;min-width:740px;font-size:14px}.li35 :is(td,th){border-bottom:1px solid #314e3a;text-align:start;padding:9px 10px}.li35 thead th{background:#18392a;color:#e6cd8c}.li35 td{font-variant-numeric:tabular-nums}
+.lg-proposal-banner{display:flex;gap:7px;justify-content:space-between;align-items:center;background:#332818;color:#f1d6a0;border-bottom:1px solid #9a7a48;padding:7px 10px;font-size:13px}.lg-proposal-banner button{font-size:13px!important;min-height:30px!important}.lg-intel-link{display:inline-flex!important;margin-inline-start:12px;font-size:14px!important;color:#f0d7a1!important;font-weight:650}
+@media(max-width:900px){.li35-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){.li35-results{grid-template-columns:1fr}.li35-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.li35-controls label{flex:1 1 100%}}

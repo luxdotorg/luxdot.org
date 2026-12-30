@@ -77,3 +77,11 @@ subprocess.run(["node", "tools/test_research_locale29.cjs"], check=True)
 
 subprocess.run(["node", "tools/test_research_filter30.cjs"], check=True)
 subprocess.run(["node", "tools/test_research_reading31.cjs"], check=True)
+
+subprocess.run(["node", "tools/test_living_graph33.cjs"], check=True)
+
+subprocess.run(["node", "tools/test_living_graph34.cjs"], check=True)
+
+subprocess.run(["node", "tools/test_living_graph35.cjs"], check=True)
+
+subprocess.run(["node", "tools/test_living_graph36.cjs"], check=True)
