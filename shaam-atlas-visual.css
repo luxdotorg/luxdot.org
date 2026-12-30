@@ -1,0 +1,73 @@
+/* LX42b — LuxDot engraved black/green/gold atlas workspace. Scoped to local atlas. */
+#atlasTabs{position:relative;top:auto;z-index:2;max-width:1320px;margin:0 auto 1rem;padding:.45rem;gap:.45rem;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid #264938;border-radius:12px;background:#06100b;overflow:visible}
+#atlasTabs button{color:#c2d3c7;font:inherit;font-size:1rem;font-weight:600;letter-spacing:normal;padding:.85rem .5rem;min-height:48px;line-height:1.45;border:1px solid transparent;border-radius:8px;white-space:normal;cursor:pointer}
+#atlasTabs button.active{background:linear-gradient(155deg,#1b3426,#0b1c12);color:#e9cf87;border-color:#857444;box-shadow:inset 0 1px 0 #e7cd8030;text-shadow:none}
+#shaamWorkspace{--sa-bg:#07100c;--sa-line:#345243;--sa-gold:#e6cc83;--sa-green:#83d7a4;--sa-muted:#b2c8bc;width:min(1320px,calc(100% - 28px));margin:auto;color:#edf5ed;text-align:start;font-family:inherit}
+#shaamWorkspace .r-view{width:100%;margin:0;padding:0 0 1.5rem}
+#shaamWorkspace .r-view[hidden]{display:none!important}
+#shaamWorkspace button,#shaamWorkspace input,#shaamWorkspace select{font:inherit;font-size:.92rem;color:#eff8f0;background:#112319;border:1px solid #395c48;border-radius:7px;min-height:44px;padding:.55rem .85rem;line-height:1.4;cursor:pointer;letter-spacing:normal;text-transform:none}
+#shaamWorkspace button[aria-pressed=true]{border-color:#bca164;background:#203829;color:var(--sa-gold)}
+#shaamWorkspace button:hover,#shaamWorkspace a:hover{border-color:var(--sa-gold);color:var(--sa-gold)}
+#shaamWorkspace :is(button,input,select,a,[tabindex]):focus-visible,#atlasTabs button:focus-visible{outline:2px solid #f3d982;outline-offset:3px}
+#shaamWorkspace .shaam-toolbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.6rem;padding:.65rem 0 1rem}
+#shaamWorkspace .shaam-control-group{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem}
+#shaamWorkspace .shaam-stage{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(270px,1fr);gap:0;align-items:stretch;border:1px solid #4b6650;border-radius:14px;overflow:hidden;background:linear-gradient(150deg,#13271a,#07100b 45%);box-shadow:inset 0 1px 0 #c6b36c22,0 20px 70px #0005}
+#shaamWorkspace .shaam-viewport{position:relative;min-width:0;height:clamp(460px,63vh,690px);overflow:hidden;background-color:#07100c;background-image:radial-gradient(ellipse at 30% 45%,#1b372447,transparent 58%),linear-gradient(90deg,#415e4518 1px,transparent 1px),linear-gradient(#415e4518 1px,transparent 1px);background-size:auto,32px 32px,32px 32px;touch-action:none;cursor:grab;direction:ltr}
+#shaamWorkspace .shaam-viewport:active{cursor:grabbing}
+#shaamWorkspace .shaam-inspector{min-width:0;max-height:clamp(460px,63vh,690px);overflow:auto;padding:clamp(1rem,2vw,1.45rem);border-inline-start:1px solid #365543;background:linear-gradient(145deg,#13271c,#0a1710 65%);overflow-wrap:anywhere;scrollbar-color:#476651 #0b1710}
+#shaamWorkspace .shaam-inspector h3{margin:.05rem 0 .4rem;color:#f1dd9f;font:inherit;font-size:1.35rem;font-weight:650;line-height:1.5}
+#shaamWorkspace .shaam-inspector h4{font:inherit;font-size:1rem;color:#b9dfa8;margin:1.3rem 0 .5rem}
+#shaamWorkspace .shaam-inspector p{font-size:1rem;line-height:1.8;margin:.45rem 0 1rem;color:#d4e5d9}
+#shaamWorkspace .shaam-inspector .shaam-sub,#shaamWorkspace .shaam-sub{font-size:.9rem;color:var(--sa-muted)}
+#shaamWorkspace .shaam-link{display:block;color:#a6e2b9;border:1px solid #345243;border-radius:8px;padding:.65rem .75rem;margin:.5rem 0;font-size:.94rem;text-decoration:none;background:#0b1a12;line-height:1.5}
+#shaamWorkspace .shaam-hint{font-size:.88rem;color:#a9c2b1;line-height:1.7;margin:.65rem .2rem}
+#shaamWorkspace #livingTree{display:block;position:absolute;inset:0;width:100%;height:100%;overflow:hidden}
+#shaamWorkspace .shaam-branch{stroke:#648879;stroke-width:1.8;fill:none;stroke-linecap:round;vector-effect:non-scaling-stroke}
+#shaamWorkspace .shaam-branch.dim{stroke:#486252;stroke-dasharray:3 5}
+#shaamWorkspace .shaam-cross{stroke:#d7b76a;stroke-width:1.5;stroke-dasharray:5 6;opacity:.72;fill:none;vector-effect:non-scaling-stroke;pointer-events:stroke}
+#shaamWorkspace .shaam-node{cursor:pointer;outline:none}
+#shaamWorkspace .shaam-node-rect{stroke:#567e63;stroke-width:1.3;fill:#10291d}
+#shaamWorkspace .shaam-node.tradition .shaam-node-rect{fill:#252719;stroke:#9e8850}
+#shaamWorkspace .shaam-node.hypothesis .shaam-node-rect,#shaamWorkspace .shaam-node.open .shaam-node-rect{fill:#131c20;stroke:#8b7b9d;stroke-dasharray:5 3}
+#shaamWorkspace .shaam-node.context .shaam-node-rect{stroke:#65756b;stroke-dasharray:4 4;fill:#112019}
+#shaamWorkspace .shaam-node.selected .shaam-node-rect,#shaamWorkspace .shaam-node:hover .shaam-node-rect,#shaamWorkspace .shaam-node:focus-visible .shaam-node-rect{stroke:#e6cc83;stroke-width:2.4;fill:#274232}
+#shaamWorkspace .shaam-node-label{font-family:inherit;font-size:15px;fill:#f4f9ef;font-weight:600;pointer-events:none}
+#shaamWorkspace .shaam-node-count{font-family:inherit;fill:#e2c47f;font-size:18px;pointer-events:none}
+#shaamWorkspace .shaam-camera{position:absolute;z-index:5;left:12px;bottom:12px;display:flex;direction:ltr;align-items:center;gap:4px;padding:5px;border:1px solid #4a6650;border-radius:9px;background:#08150fec;box-shadow:0 8px 18px #0005;cursor:default}
+#shaamWorkspace .shaam-camera button{min-width:43px;padding:.4rem .65rem}
+#shaamWorkspace .shaam-zoom{min-width:57px;text-align:center;color:#e5cc83;font-size:.9rem;font-variant-numeric:tabular-nums}
+#mapTiles,#mapPins{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+#mapTiles img{position:absolute;width:256px!important;height:256px!important;max-width:none!important;max-height:none!important;margin:0;border:0;border-radius:0;filter:grayscale(.85) invert(.9) sepia(.35) hue-rotate(68deg) saturate(.65) brightness(1.18) contrast(1.06);opacity:.98;display:none}
+#mapTiles img[data-state=loaded]{display:block}
+#shaamWorkspace #mapViewport{background-color:#0c1a12;background-image:linear-gradient(90deg,#6f967426 1px,transparent 1px),linear-gradient(#6f967426 1px,transparent 1px);background-size:45px 45px}
+#shaamWorkspace #mapPins button.shaam-pin{position:absolute;min-height:0;width:22px;height:22px;padding:0;transform:translate(-50%,-50%);border-radius:50%;border:2px solid #d5f8dd;background:#2c9b64;pointer-events:auto;box-shadow:0 0 0 4px #07130d99;z-index:1}
+#shaamWorkspace #mapPins button.shaam-pin.active{background:#e8c879;border-color:#fff1b1;box-shadow:0 0 0 5px #0009;z-index:3}
+#shaamWorkspace #mapPins button.shaam-pin.research{width:auto;height:auto;min-height:38px;border-radius:8px;padding:.55rem .8rem;background:#112e1f;color:#f2dda0;border-color:#b49a5e;font-weight:650;white-space:nowrap;line-height:1.2}
+#shaamWorkspace #mapPins button.shaam-pin.research.active{background:#e2c57d;color:#102017}
+.shaam-pin-label{display:none;position:absolute;left:25px;top:-8px;width:max-content;max-width:190px;background:#06110a;color:#e5f4e3;border:1px solid #63826c;padding:.45rem;border-radius:6px;white-space:normal;text-align:start}
+.shaam-pin:hover .shaam-pin-label,.shaam-pin:focus .shaam-pin-label,.shaam-pin.active .shaam-pin-label{display:block}
+#shaamWorkspace .shaam-map-status{position:absolute;top:10px;left:10px;right:10px;z-index:2;width:max-content;max-width:calc(100% - 20px);padding:.5rem .75rem;color:#f1d99b;background:#0b1912;border:1px solid #526b55;border-radius:8px;font-size:.86rem;pointer-events:none}
+#shaamWorkspace .shaam-attribution{position:absolute;bottom:2px;right:6px;z-index:6;background:#0a150eea;color:#d3decf;padding:2px 6px;font-size:12px;max-width:50%;text-align:right}
+#shaamWorkspace .shaam-list-button{display:block;width:100%;text-align:start;margin:.35rem 0;white-space:normal}
+#shaamWorkspace .shaam-list-button small{display:block;font-size:.83rem;color:#b1c7b6;margin-top:.25rem}
+#shaamWorkspace .shaam-care-detail{padding:.75rem;border:1px solid #a48f58;background:#0c2015;border-radius:10px;margin-bottom:1rem}
+#shaamWorkspace .shaam-care-detail h4{margin-top:0}
+#shaamWorkspace .shaam-timeline{position:relative;min-width:0;padding:1.4rem clamp(.8rem,2.5vw,2rem);max-height:clamp(460px,63vh,690px);overflow:auto;scrollbar-color:#476651 #0b1710}
+#shaamWorkspace .shaam-timeline::before{content:'';position:absolute;top:1.4rem;bottom:1.4rem;inset-inline-start:clamp(1.45rem,3.2vw,2.6rem);width:2px;background:#a98d53}
+#shaamWorkspace button.shaam-time-event{position:relative;display:flex;align-items:center;text-align:start;gap:1rem;width:calc(100% - 1.5rem);margin:0 0 .7rem 1.5rem;margin-inline:1.5rem 0;padding:.85rem 1rem;border-radius:10px;background:linear-gradient(135deg,#10251a,#0a1710);border-color:#395c48}
+#shaamWorkspace button.shaam-time-event::before{content:'';position:absolute;inset-inline-start:-1.17rem;top:50%;width:11px;height:11px;border:2px solid #c9ab6a;background:#0b1c13;border-radius:50%;transform:translateY(-50%)}
+#shaamWorkspace button.shaam-time-event[aria-pressed=true]{border-color:#d6bb75;background:#1a3527}
+#shaamWorkspace button.shaam-time-event[aria-pressed=true]::before{background:#f2d794;box-shadow:0 0 10px #d6bb7570}
+#shaamWorkspace .shaam-date{display:block;flex:0 0 110px;color:#e7ca7b;font-size:.92rem;direction:ltr;unicode-bidi:isolate}
+#shaamWorkspace .shaam-event-text{min-width:0;flex:1}
+#shaamWorkspace .shaam-event-text strong{display:block;color:#f0f7e9;font-size:1rem;line-height:1.5}
+#shaamWorkspace .shaam-event-text small{color:#afc5b6;font-size:.83rem;display:block;margin-top:.25rem}
+#shaamWorkspace .sources-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:.8rem;max-width:none}
+#shaamWorkspace .shaam-source-row{min-width:0;padding:1rem;background:#0d1e15;border:1px solid #3a5b46;border-radius:10px;overflow-wrap:anywhere}
+#shaamWorkspace .shaam-source-row h3{margin:0;color:#e4cc89;font-size:1rem}
+#shaamWorkspace .shaam-source-row p{font-size:.94rem;color:#bdd2c3}
+.shaam-reviewed-link{max-width:1320px;margin:0 auto;padding:0 .8rem}
+@media(max-width:800px){#atlasTabs{width:calc(100% - 28px);grid-template-columns:repeat(2,minmax(0,1fr))}#shaamWorkspace .shaam-stage{grid-template-columns:1fr}#shaamWorkspace .shaam-viewport{height:clamp(380px,58vh,560px)}#shaamWorkspace .shaam-inspector{border-inline-start:0;border-top:1px solid #365543;max-height:480px}#shaamWorkspace .shaam-timeline{max-height:560px}#shaamWorkspace .shaam-toolbar,#shaamWorkspace .shaam-control-group{gap:.4rem}#shaamWorkspace .shaam-date{flex-basis:82px}#shaamWorkspace button.shaam-time-event{gap:.6rem;padding:.75rem}}
+@media(max-width:420px){#shaamWorkspace button.shaam-time-event{flex-direction:column;align-items:flex-start;gap:.25rem}#shaamWorkspace .shaam-date{flex-basis:auto}#shaamWorkspace .shaam-toolbar input,#shaamWorkspace .shaam-toolbar select{max-width:100%}}
+
+#shaamWorkspace #atlasTabs{width:100%;margin:0 0 .45rem;position:relative;top:auto}#shaamWorkspace #atlasTabs button{border-color:transparent;border-radius:8px}#shaamWorkspace #atlasTabs button[aria-pressed=true]{border-color:#bca164;color:#e6cc83}#shaamWorkspace .shaam-event-excerpt{display:block;color:#c5d6c9;font-size:.83rem;line-height:1.55}

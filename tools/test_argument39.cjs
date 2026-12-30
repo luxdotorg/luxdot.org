@@ -2,7 +2,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs');
 const G=require('../living-graph33-core'),E=require('../living-graph36-core'),C=require('../comparison38-core'),A=require('../argument39-core'),L=require('../argument39-locales');
 const read=f=>JSON.parse(fs.readFileSync(f,'utf8'));
 const model=G.build(read('data/semantic-network.json'),read('data/luxdot-2-clusters.json'),read('research-manifest.json'),read('data/research-excerpts29.json').records),quality=read('data/research-quality.json'),triage=read('data/review-triage.json').records,evidence=E.build(model,quality),data=C.build(model,evidence,triage);
-assert(data);assert.deepEqual(A.stats(data),{records:295,structured:141,inventoryOnly:154,claims:159,comparisons:83,restricted:16});
+assert(data);assert.deepEqual(A.stats(data),{records:295,structured:144,inventoryOnly:151,claims:169,comparisons:83,restricted:16});
 assert.equal(A.build(null,'abc'),null);assert.equal(A.build(data,'unknown.html'),null);
 for(const [id,t] of data.blocked){const r=A.build(data,id);assert.deepEqual(r.restricted,t);assert(!r.nodes)}
 for(const n of data.allowed){
@@ -25,4 +25,4 @@ assert.equal(model.edges.length,963);
 assert.equal(L.languages.length,18);for(const l of L.languages)for(const k of L.keys)assert(L.lookup(l,k)&&L.lookup(l,k)!==k);
 for(const f of ['research.html','research-quality.html','knowledge-workbench.html','institutional-memory.html'])assert(fs.readFileSync(f,'utf8').includes('data-lx39-argument'));
 assert(fs.readFileSync('knowledge-graph.html','utf8').includes('argument39-ui.js'));
-console.log('LX39: 141 structured dossiers, 154 without scoped argument/comparison, 159 claims, 83 comparisons, 16 restricted, exact role and source provenance, deterministic tree, RTL, collapse, fit/zoom/center, 18 locales; 963 graph pairs unchanged');
+console.log('LX39: 144 structured dossiers, 151 without scoped argument/comparison, 169 claims, 83 comparisons, 16 restricted, exact role and source provenance, deterministic tree, RTL, collapse, fit/zoom/center, 18 locales; 963 graph pairs unchanged');

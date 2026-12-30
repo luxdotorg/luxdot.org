@@ -1,7 +1,7 @@
 const assert=require("node:assert/strict"),fs=require("fs"),r=require("../data/research-quality.json"),d=require("../data/source-foundation.json"),n=require("../data/semantic-network.json"),m=require("../data/research-reviewed-claims.json").records;
 const entries=Object.entries(d.records);
 assert.equal(entries.length,54);assert.equal(r.stats.foundation_records,54);assert.equal(r.stats.foundation_scoped,36);assert.equal(r.stats.foundation_context,18);assert.equal(r.stats.foundation_unique_sources,57);assert.equal(r.stats.foundation_source_assignments,67);
-assert.equal(r.stats.no_listed_links,0);assert.equal(r.stats.scoped_reviews,d.baseline.scoped_reviews+36+14+26+14+12+14+3+5);assert.equal(r.stats.reviewed_claims,d.baseline.reviewed_claims+36+14+26+14+12+14+3+10);
+assert.equal(r.stats.no_listed_links,0);assert.equal(r.stats.scoped_reviews,d.baseline.scoped_reviews+36+14+26+14+12+14 +3+5+3);assert.equal(r.stats.reviewed_claims,d.baseline.reviewed_claims+36+14+26+14+12+14 +3+10+10);
 for(const [p,v] of entries){
  const rr=r.records[p];assert.deepEqual(rr.foundation,v);assert.equal(v.statement.length,3);assert.equal(v.scope.length,3);assert(v.statement.every(Boolean)&&v.scope.every(Boolean));
  const h=fs.readFileSync(p,"utf8");assert.equal((h.match(/id="lx15-source"/g)||[]).length,1);for(const l of ["ar","en","nl"])assert(h.includes('data-lx15-lang="'+l+'"'));

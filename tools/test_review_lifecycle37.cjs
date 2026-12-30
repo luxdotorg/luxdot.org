@@ -2,7 +2,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs');
 const G=require('../living-graph33-core.js'),C=require('../review-lifecycle37-core.js'),L=require('../review-lifecycle37-locales.js');
 const read=f=>JSON.parse(fs.readFileSync(f,'utf8')),model=G.build(read('data/semantic-network.json'),read('data/luxdot-2-clusters.json'),read('research-manifest.json'),read('data/research-excerpts29.json').records),
  ledger=read('data/research-lifecycle.json'),quality=read('data/research-quality.json'),memory=read('data/institutional-memory.json'),data=C.build(model,ledger,quality,memory,'2026-12-30');
-assert(data);assert.equal(data.records.length,model.nodes.length);assert.equal(data.records.length,311);assert.equal(data.counts.unscoped,155);assert.equal(data.counts.scoped,140);assert.equal(data.counts.restricted,16);assert.equal(data.counts.due,0);
+assert(data);assert.equal(data.records.length,model.nodes.length);assert.equal(data.records.length,311);assert.equal(data.counts.unscoped,152);assert.equal(data.counts.scoped,143);assert.equal(data.counts.restricted,16);assert.equal(data.counts.due,0);
 assert.equal(data.records.filter(r=>r.memory?.events?.length).length,292);
 assert.equal(C.classify({triage:'unsupported',stage:'scoped-review',claims:1,reviewed_on:'2026-01-01'},'2026-12-30').category,'restricted');
 assert.equal(C.classify({stage:'scoped-review',claims:1,reviewed_on:'2026-01-01',comparison:'open'},'2026-03-31').due,'2026-04-01');
