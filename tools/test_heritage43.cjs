@@ -1,0 +1,17 @@
+const assert=require('node:assert/strict'),fs=require('fs');
+const H=require('../heritage-atlas43-core'),D=require('../heritage-atlas43-data'),L=require('../heritage-atlas43-locales'),V=require('../shaam-atlas-visual-locales'),C=require('../shaam-atlas-visual-core');
+const rows=H.build(D);
+assert.equal(rows.length,5);assert.equal(new Set(rows.map(p=>p.town)).size,4);
+assert.equal(H.filter(rows,'breda','').length,2);
+assert.equal(H.filter(rows,'','الوالونية')[0].id,'waalse');
+assert.equal(H.filter(rows,'','kerkplein').length,1);assert.equal(H.filter(rows,'breda','alphen').length,0);
+assert(rows.every(p=>p.sources.length===2&&new Set(p.sources.map(s=>s.url)).size===2));
+assert(rows.every(p=>p.research.every(([f])=>fs.existsSync(f))));
+for(const mutations of [{lat:NaN},{visibility:'private'},{lon:400},{sources:[]},{town:'unknown'},{research:[['https://notallowed.example', ['a','b','c']]]},{sources:[{role:'identity',url:'javascript:alert(1)'},{role:'coordinate',url:'https://example.org'}]}]) assert(!H.isValid({...rows[0],...mutations}));
+assert.equal(H.build({...D,rows:[...rows,rows[0]]}).length,5);
+const close=H.clusters(rows,p=>C.mercator(p.lat,p.lon,11));assert.equal(close.length,4);assert(close.some(x=>x.members.map(p=>p.id).sort().join(',')==='grotekerk,waalse'));
+assert.equal(H.clusters(rows,p=>C.mercator(p.lat,p.lon,15)).length,5);
+assert.deepEqual(Object.keys(L.packs).sort(),Object.keys(V.packs).sort());assert(Object.values(L.packs).every(p=>L.keys.every(k=>p[k])));
+const html=fs.readFileSync('shaam-breda.html','utf8');for(const key of ['data','core','locales'])assert(html.includes('heritage-atlas43-'+key+'.js?v=43'));
+assert.equal((fs.readFileSync('shaam-brabant-network.html','utf8').match(/atlasPlaces=heritage#mapView/g)||[]).length,5);
+console.log('LX43: five validated source-paired public landmarks, four towns, localized search/filter, low-zoom clustering, high-zoom separation, safe paths and 18 interface locales.');
