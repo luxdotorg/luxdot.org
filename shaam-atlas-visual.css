@@ -71,3 +71,52 @@
 @media(max-width:420px){#shaamWorkspace button.shaam-time-event{flex-direction:column;align-items:flex-start;gap:.25rem}#shaamWorkspace .shaam-date{flex-basis:auto}#shaamWorkspace .shaam-toolbar input,#shaamWorkspace .shaam-toolbar select{max-width:100%}}
 
 #shaamWorkspace #atlasTabs{width:100%;margin:0 0 .45rem;position:relative;top:auto}#shaamWorkspace #atlasTabs button{border-color:transparent;border-radius:8px}#shaamWorkspace #atlasTabs button[aria-pressed=true]{border-color:#bca164;color:#e6cc83}#shaamWorkspace .shaam-event-excerpt{display:block;color:#c5d6c9;font-size:.83rem;line-height:1.55}
+
+/* LX43 public heritage layer — gold distinguishes it from care markers. */
+#shaamWorkspace #mapPins button.shaam-pin.heritage{background:#d1ad62;border:2px solid #fff1bd;box-shadow:0 0 0 4px #14281ed9}
+#shaamWorkspace #mapPins button.shaam-pin.heritage.active{background:#fcdfa1;box-shadow:0 0 0 5px #0e2018,0 0 0 8px #d1ad6270}
+#shaamWorkspace #mapPins button.shaam-pin.heritage.cluster{color:#17261b;width:38px;height:38px;font-size:1rem;font-weight:700}
+.shaam-coordinate{text-align:start;font-variant-numeric:tabular-nums;color:#e3c989}
+.shaam-heritage-detail .shaam-link{overflow-wrap:anywhere}
+
+/* LX44 — local field notebook, matching the atlas' visual language. */
+#shaamWorkspace #atlasTabs{grid-template-columns:repeat(5,minmax(0,1fr))}
+#shaamWorkspace #fieldView{color:#eaf3e9;line-height:1.75}
+#shaamWorkspace .field44-top{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin:1.1rem 0}
+#shaamWorkspace .field44-top h2{color:#edd797;font-size:clamp(1.45rem,2.4vw,2rem);margin:0;line-height:1.5}
+#shaamWorkspace .field44-subtitle{color:#acc8b3;margin:.1rem 0;font-size:1rem}
+#shaamWorkspace .field44-actions{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:.45rem}
+#shaamWorkspace button.field44-report{width:44px;padding:.3rem;font-size:1.4rem;line-height:1}
+#shaamWorkspace button:disabled{opacity:.42;cursor:not-allowed}
+#shaamWorkspace .field44-notice{margin:.75rem 0;padding:.85rem 1rem;background:#12271b;border-inline-start:3px solid #bca164;border-radius:6px;color:#d9e7d8;font-size:.95rem;line-height:1.7}
+#shaamWorkspace .field44-notice[hidden]{display:none}
+#shaamWorkspace .field44-status{font-size:.92rem;color:#d8c28c;margin:.8rem 0}
+#shaamWorkspace .field44-grid{display:grid;grid-template-columns:minmax(245px,1fr) minmax(0,2fr);gap:1rem;align-items:start}
+#shaamWorkspace .field44-shelf,#shaamWorkspace .field44-order{min-width:0;border:1px solid #3a5a46;border-radius:12px;background:linear-gradient(150deg,#14251b,#0a1710);padding:clamp(.85rem,2vw,1.3rem)}
+#shaamWorkspace .field44-grid h3{margin:0 0 .85rem;color:#e5cc87;font-size:1.15rem;font-weight:650}
+#shaamWorkspace .field44-place{padding:.75rem 0;border-top:1px solid #354c3c;overflow-wrap:anywhere}
+#shaamWorkspace .field44-place strong{display:block;color:#e3eedb;font-size:1rem}
+#shaamWorkspace .field44-place p{margin:.25rem 0 .65rem}
+#shaamWorkspace .field44-place button{margin-inline-end:.4rem;margin-bottom:.3rem}
+#shaamWorkspace .field44-empty{min-height:180px;display:grid;place-items:center;text-align:center;border:1px dashed #56715a;border-radius:9px;color:#b9cbb9;margin:0}
+#shaamWorkspace .field44-card{background:#0b1c12;border:1px solid #47674e;border-radius:10px;padding:1.1rem;margin-bottom:.9rem;overflow-wrap:anywhere}
+#shaamWorkspace .field44-card:last-child{margin-bottom:0}
+#shaamWorkspace .field44-card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:.8rem;flex-wrap:wrap}
+#shaamWorkspace .field44-card-head h4{margin:0;color:#e6cf8e;font-size:1.1rem}
+#shaamWorkspace .field44-card-head p{margin:.2rem 0}
+#shaamWorkspace .field44-question-label{margin:.9rem 0 .15rem;color:#a3d8b2;font-size:.92rem;font-weight:650}
+#shaamWorkspace .field44-question{font-size:1rem;line-height:1.75;margin:.1rem 0 1rem}
+#shaamWorkspace .field44-checks{border:1px solid #3f6149;border-radius:7px;padding:.5rem .85rem;margin:.75rem 0 1rem;min-inline-size:0}
+#shaamWorkspace .field44-checks legend{font-size:.9rem;color:#d5c58b;padding:0 .4rem}
+#shaamWorkspace .field44-checks label{display:flex;align-items:center;gap:.55rem;min-height:44px;cursor:pointer;font-size:.95rem}
+#shaamWorkspace .field44-checks input{width:20px;height:20px;min-height:0;padding:0;flex:none;accent-color:#bca164;cursor:pointer}
+#shaamWorkspace .field44-note-label{display:block;color:#dce9d9;font-size:.95rem;font-weight:600;margin-bottom:.35rem}
+#shaamWorkspace .field44-card textarea{display:block;width:100%;min-height:100px;resize:vertical;border:1px solid #4d7157;border-radius:8px;background:#08150d;color:#eef6e9;padding:.7rem;font:inherit;font-size:1rem;line-height:1.6;box-sizing:border-box}
+#shaamWorkspace .field44-card textarea:focus-visible{outline:2px solid #e6cc83;outline-offset:3px}
+#shaamWorkspace .field44-limit{display:block;font-size:.82rem;color:#a9c5b2;margin:.2rem 0 1rem;text-align:end}
+#shaamWorkspace .field44-sources{border-top:1px solid #345243;padding-top:.7rem}
+#shaamWorkspace .field44-sources summary{cursor:pointer;color:#a8dfb8;font-size:.93rem;line-height:1.7}
+#shaamWorkspace .field44-refs h4{font-size:1rem;color:#c7d9bf;margin:.85rem 0 .35rem}
+#shaamWorkspace .field44-refs .shaam-sub{margin:.7rem 0 .2rem}
+#shaamWorkspace .field44-map-add{margin:.5rem .3rem .5rem 0}
+@media(max-width:800px){#shaamWorkspace #atlasTabs{grid-template-columns:repeat(2,minmax(0,1fr))}#shaamWorkspace #atlasTabs button:last-child{grid-column:1/-1}#shaamWorkspace .field44-grid{grid-template-columns:1fr}#shaamWorkspace .field44-top{align-items:flex-start;flex-wrap:wrap}#shaamWorkspace .field44-actions{justify-content:flex-start}}
