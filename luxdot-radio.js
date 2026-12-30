@@ -379,14 +379,14 @@ function ensureDock(){
   document.body.appendChild(d);d.querySelector('#luxdot-radio-play').onclick=toggle;
   d.querySelector('.lrd-open-radio').addEventListener('click',e=>{if(!window.LuxDotShell||e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.altKey||e.shiftKey)return;e.preventDefault();window.LuxDotShell.navigate(e.currentTarget.href)});
  }
- const lang=dockLanguage(),tx=radioLabels[lang]||radioLabels.en;
+ const lang=dockLanguage(),tx=radioLabels[lang]||radioLabels.en;let bi=false;try{bi=lang!=='en'&&localStorage.getItem('luxdot.bilingual.mode.v2')==='on'}catch{}d.dataset.radioBi=bi?'on':'off';for(const [sel,i] of [['.lrd-station',0],['.lrd-open-radio',1]]){const el=d.querySelector(sel);if(bi&&tx[i]!==radioLabels.en[i])el.dataset.luxBiEn=radioLabels.en[i];else delete el.dataset.luxBiEn;}
  if(d.dataset.radioLang!==lang){d.dataset.radioLang=lang;d.lang=lang;d.querySelector('.lrd-station').textContent=tx[0];const a=d.querySelector('.lrd-open-radio');a.href=asset('radio.html')+'?lang='+encodeURIComponent(lang);a.textContent=tx[1];if(!current)d.querySelector('#luxdot-radio-track').textContent=tx[2]}
  return d;
 }
 function updateDock(){
  const d=ensureDock(),t=document.getElementById('luxdot-radio-track'),b=document.getElementById('luxdot-radio-play');
  if(t&&current)t.textContent=`${current.title} · ${current.artist}`;
- if(b){const labels=radioControls[dockLanguage()]||radioControls.en,label=labels[userOn?1:0];b.textContent=userOn?'❚❚':'▶';b.setAttribute('aria-label',label);b.setAttribute('aria-pressed',String(userOn));b.title=label}
+ if(b){const labels=radioControls[dockLanguage()]||radioControls.en,label=labels[userOn?1:0];b.textContent=userOn?'❚❚':'▶';const description=d.dataset.radioBi==='on'&&label!==radioControls.en[userOn?1:0]?label+' / '+radioControls.en[userOn?1:0]:label;b.setAttribute('aria-label',description);b.setAttribute('aria-pressed',String(userOn));b.title=description}
  d.classList.toggle('lrd-listening',userOn);
 }
 function load(t,play=true,seek=0){
@@ -555,6 +555,7 @@ function getStatus(){return statusMessage||(userOn?(audio.paused?'جاري تج�
 function installAudioUnlock(){const unlock=()=>{if(userOn&&current&&audio.paused)audio.play().catch(()=>{});document.removeEventListener('pointerdown',unlock,true);document.removeEventListener('keydown',unlock,true)};document.addEventListener('pointerdown',unlock,true);document.addEventListener('keydown',unlock,true)}
 installAudioUnlock();
 window.LuxDotRadio={playTrack,resumeProgram,playable,rafiMix,calendar:{day:calendarPlan,at:activeWindow,dawn:dawnWindow},programAt:(d=new Date())=>({window:daypart(d),tracks:candidates(daypart(d),d).map(t=>t.id)}),musicLibrary:MUSIC_LIBRARY,TRACKS:Object.fromEntries(CATALOG.map(x=>[x.id,x])),CATALOG,LICENSED_SLOTS,live,next24,week,audio,toggle,sync,refreshDock:updateDock,hourlyIdent,fetchPrayers,getStatus,seasonal:{windows:SEASON_WINDOWS,at:seasonAt,day:seasonWindowForDisplay,tracks:SEASON_TRACKS}};
+window.addEventListener?.('storage',e=>{if(e.key==='luxdot.bilingual.mode.v2')updateDock()});document.addEventListener?.('luxdot-bilingual-change',updateDock);
 function boot(){if(!audio.isConnected)document.body.appendChild(audio);ensureCalendar();ensureDock();syncToAir(false);fetchPrayers();setInterval(tick,15000);setInterval(saveState,2500)}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot()
 })();

@@ -45,7 +45,7 @@ async function run(){const target=lang();if(!TARGETS.includes(target))return;awa
  const privatePage=sensitive();if(!privatePage)permitContent(target,entry);protect(target);const source=sourceFor(target,entry);const before=sample();
  if(!missing&&source===target){setContentLanguage(target);status('native-content',target,target);return}
  setContentLanguage(source);if(privatePage){status('local-only-sensitive-page',target,source);return}
- status('auto-requested',target,source);try{await loadGoogle(target,source,before);fixLocale(target);setContentLanguage(target);status('auto-selected',target,target);new MutationObserver(()=>{if(root.lang!==target||root.dir!==dir(target))fixLocale(target)}).observe(root,{attributes:true,attributeFilter:['lang','dir']})}catch(e){clearCookie();fixLocale(target);setContentLanguage(source);status('fallback-untranslated',target,source);console.warn('LuxDot translation unavailable',e.message)}
+ if(source==='en'&&!privatePage)window.LuxDotBilingual?.captureEnglishSource(main);status('auto-requested',target,source);try{await loadGoogle(target,source,before);fixLocale(target);setContentLanguage(target);status('auto-selected',target,target);new MutationObserver(()=>{if(root.lang!==target||root.dir!==dir(target))fixLocale(target)}).observe(root,{attributes:true,attributeFilter:['lang','dir']})}catch(e){clearCookie();fixLocale(target);setContentLanguage(source);status('fallback-untranslated',target,source);console.warn('LuxDot translation unavailable',e.message)}
 }
 clearCookie();if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',()=>setTimeout(run,700),{once:true});else setTimeout(run,700);
 })();

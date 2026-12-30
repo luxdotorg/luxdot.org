@@ -69,6 +69,9 @@ function iconHTML(key,label,desc){
 }
 function decorateHeader(){
  document.querySelectorAll('.lux-main-nav a, header nav a, .site-header nav a').forEach(a=>{
+  // The shared header owns these seven text links and their locale labels.
+  // Never replace them with legacy English icon markup.
+  if(a.matches('.lux-main-nav>a[data-bi-key]'))return;
   const key=keyFromHref(a.getAttribute('href'));if(!key)return;
   const [label,desc]=tx(key);a.classList.add('lux-symbol-nav','lux-color-nav');
   a.setAttribute('aria-label',label);a.setAttribute('title',label);a.innerHTML=iconHTML(key,label,desc);
@@ -145,6 +148,13 @@ function addUtilityStrip(){
   if(reset){delete header.dataset.luxFitCompact;closeNav()}
   if(queued)return;queued=true;requestAnimationFrame(()=>{
    queued=false;
+   // The bilingual stylesheet owns desktop sizing in both modes. Never
+   // collapse all seven primary links because of longer English text.
+   if(document.documentElement.hasAttribute('data-lux-bilingual')&&window.innerWidth>=1000){
+    if(header.hasAttribute('data-lux-fit-compact'))delete header.dataset.luxFitCompact;
+    if(nav?.classList.contains('open'))closeNav();
+    return;
+   }
    if(!nav||getComputedStyle(nav).display==='none'||nav.classList.contains('open'))return;
    if(nav.scrollWidth>nav.clientWidth+2||inner.scrollWidth>inner.clientWidth+2)header.dataset.luxFitCompact='1';
   });
@@ -152,6 +162,7 @@ function addUtilityStrip(){
  window.addEventListener('resize',()=>fit(true),{passive:true});
  document.addEventListener('luxdot-language-ready',()=>{render();fit(true)});
  document.addEventListener('luxlang',()=>{render();fit(true)});
+ document.addEventListener('luxdot-bilingual-change',()=>fit(true));
  inner.addEventListener('click',e=>{if(e.target.closest('.lux-bi-toggle'))fit(true)});
  if(window.ResizeObserver){const observer=new ResizeObserver(()=>fit());observer.observe(inner);if(nav)observer.observe(nav)}
  document.fonts?.ready.then(()=>fit());fit();
