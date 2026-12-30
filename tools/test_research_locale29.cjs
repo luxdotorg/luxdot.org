@@ -25,7 +25,7 @@ for(const [p,r] of Object.entries(d.records)){
  assert.deepEqual(Object.keys(r.translations).sort(),langs.slice().sort());
  for(const l of langs){const x=r.translations[l];assert.equal(x.length,3);x.forEach(v=>assert.ok(v.trim().length>0));}
  for(const [i,l] of ['ar','en','nl'].entries()){assert.equal(r.translations[l][1],c.claim[i]);assert.equal(r.translations[l][2],c.scope[i]);}
- assert.ok(read(p).includes('data-lux-evidence29')&&read(p).includes('/research-excerpts29.js?v=32'));
+ assert.ok(read(p).includes('data-lux-evidence29')&&read(p).includes('/research-excerpts29.js?v=42'));
  assert.deepEqual(inv[p].localizedModules['reviewed-excerpt'],langs);assert.ok(inv[p].native.length<18);
 }
 const clean=V.validatedCatalog(d.records,quality);assert.equal(Object.keys(clean).length,14);

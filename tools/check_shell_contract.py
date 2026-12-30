@@ -97,5 +97,7 @@ subprocess.run(["node", "tools/test_argument39.cjs"], check=True)
 subprocess.run(["node", "tools/test_gap40.cjs"], check=True)
 
 subprocess.run(["node", "tools/test_enrichment41.cjs"], check=True)
+subprocess.run(["node", "tools/test_local_atlas42.cjs"], check=True)
+subprocess.run(["node", "tools/test_shaam_atlas_visual.cjs"], check=True)
 
 subprocess.run(["node", "tools/test_radio_rafi.cjs"], check=True)

@@ -18,7 +18,10 @@ class Page(HTMLParser):
     def handle_starttag(self,t,attrs):
         a=dict(attrs)
         if t=='meta' and a.get('name','').lower()=='robots' and 'noindex' in a.get('content','').lower():self.noindex=True
-        if t=='a' and (u:=url(a.get('href',''))):self.active=[u,'']
+        if t=='a' and (u:=url(a.get('href',''))):
+            # Cartographic licence attribution is interface metadata, not research evidence.
+            if a.get('data-research-exclude')=='map-attribution' and u=='https://www.openstreetmap.org/copyright':return
+            self.active=[u,'']
     def handle_data(self,d):
         if self.active:self.active[1]+=d
     def handle_endtag(self,t):

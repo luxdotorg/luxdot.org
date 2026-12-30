@@ -2536,8 +2536,8 @@
       ]
     },
     "chaam-deep-history.html": {
-      "checked_on": "2026-12-29",
-      "review_cycle": 17,
+      "checked_on": "2026-12-30",
+      "review_cycle": 42,
       "claims": [
         {
           "status": "supported-in-source",
@@ -2558,8 +2558,55 @@
               "class": "institutional"
             }
           ]
+        },
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يذكر تاريخ كنيسة ليدفارت المنشور وجود مصلى في شام عام 1423، وبدء استبداله بكنيسة عام 1461، ثم استقلال الرعية عام 1463.",
+            "The published Ledevaertkerk history records a chapel in Chaam in 1423, replacement by a church beginning in 1461, and parish independence in 1463.",
+            "De gepubliceerde Ledevaertkerkgeschiedenis vermeldt een kapel in Chaam in 1423, de start van vervanging door een kerk in 1461 en parochiële zelfstandigheid in 1463."
+          ],
+          "scope": [
+            "هذه مراحل مختلفة في تاريخ الرعية والمبنى؛ لا تحدد تاريخ أول استيطان أو أول عبادة في شام.",
+            "These concern distinct stages of parish and building history, not the earliest settlement or worship in Chaam.",
+            "Dit betreft verschillende fasen van parochie en gebouw, niet de vroegste bewoning of eredienst in Chaam."
+          ],
+          "sources": [
+            {
+              "url": "https://ledevaertkerk.protestantsekerk.net/historie_1",
+              "title": "Ledevaertkerk — Historie",
+              "class": "institutional",
+              "locator": "Geschiedenis van het kerkgebouw: kapel 1423, start 1461, parochie 1463"
+            }
+          ]
+        },
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يفيد عرض تاريخ الجماعة أن بروتستانت شام بنوا مصلى خشبياً في 1615، وأن الكنائس في ستاتس برابانت سُلّمت إلى الجماعات الإصلاحية في سياق التسوية السياسية عام 1648.",
+            "The congregation’s history describes a wooden Protestant meeting house built in Chaam in 1615 and the transfer of church buildings in Staats-Brabant to Reformed congregations in the political settlement of 1648.",
+            "Het gemeenteoverzicht beschrijft een houten protestants gebedshuis in Chaam uit 1615 en de overdracht van kerkgebouwen in Staats-Brabant aan gereformeerde gemeenten in de politieke regeling van 1648."
+          ],
+          "scope": [
+            "المصدر عرض تاريخي للكنيسة، وليس معاينة لسند ملكية أصلي؛ لا يُستنتج منه تاريخ كل فرد أو أسرة.",
+            "This is a church historical account, not inspection of an original property deed; it does not establish individual or family histories.",
+            "Dit is kerkgeschiedschrijving, geen inzage in een oorspronkelijke eigendomsakte; individuele of familiegeschiedenissen volgen hier niet uit."
+          ],
+          "sources": [
+            {
+              "url": "https://ledevaertkerk.protestantsekerk.net/historie_1",
+              "title": "Ledevaertkerk — Historie",
+              "class": "institutional",
+              "locator": "Geschiedenis van de gemeente: 1615 predickhuys; veranderingen in 1648"
+            }
+          ]
         }
-      ]
+      ],
+      "prior_review": {
+        "cycle": 17,
+        "date": "2026-12-29",
+        "claims": 1
+      }
     },
     "chaam-sacred-memory.html": {
       "checked_on": "2026-12-29",
@@ -3210,8 +3257,8 @@
       ]
     },
     "chaam-genealogy.html": {
-      "checked_on": "2026-12-29",
-      "review_cycle": 18,
+      "checked_on": "2026-12-30",
+      "review_cycle": 42,
       "claims": [
         {
           "status": "supported-in-source",
@@ -3237,8 +3284,55 @@
               "class": "institutional"
             }
           ]
+        },
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يحدد دليل تيلبورخ المجموعة 2902 لسجلات التعميد والزواج والدفن في شام؛ ومنها دفاتر تعميد كاثوليكية للفترة 1626–1810 وإصلاحية للفترة 1762–1810.",
+            "Tilburg’s guide identifies collection 2902 for Chaam baptism, marriage and burial records, including Catholic baptism books for 1626–1810 and Reformed books for 1762–1810.",
+            "De Tilburgse gids vermeldt toegang 2902 voor doop-, trouw- en begraafboeken van Chaam, met katholieke doopboeken 1626–1810 en gereformeerde doopboeken 1762–1810."
+          ],
+          "scope": [
+            "هذه تغطية فهرسية، لا ضمان لاكتمال كل سنة أو إثبات نسب؛ ينبغي التحقق من رقم الجرد والصورة.",
+            "These are catalogue ranges, not a guarantee of every year’s completeness or proof of ancestry; verify inventory numbers and images.",
+            "Dit zijn catalogusperiodes, geen garantie van volledigheid per jaar of afstammingsbewijs; controleer inventarisnummers en scans."
+          ],
+          "sources": [
+            {
+              "url": "https://www.regionaalarchieftilburg.nl/kennisbank/informatiebeheer/stamboom-onderzoek-digitaal-beschikbare-bronnen/",
+              "title": "Regionaal Archief Tilburg — Digitale bronnen",
+              "class": "institutional",
+              "locator": "CHAAM: 2902; Dopen; inventory 1–3"
+            }
+          ]
+        },
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يسرد الدليل المجموعة 2903 للحالة المدنية في شام: الولادات 1811–1924، والزواج 1811–1949، والوفيات 1811–1974؛ والمجموعة 2904 لسجلات السكان 1821–1923.",
+            "The guide lists Chaam civil registration collection 2903: births 1811–1924, marriages 1811–1949 and deaths 1811–1974; population collection 2904 covers 1821–1923.",
+            "De gids vermeldt burgerlijke stand Chaam, toegang 2903: geboorten 1811–1924, huwelijken 1811–1949 en overlijden 1811–1974; bevolkingsregisters 2904 lopen van 1821–1923."
+          ],
+          "scope": [
+            "الفترات تخص الدليل المنشور، وليست دعوى أن كل سجل متاح بلا قيود؛ لم تُفحص وثائق أشخاص بعينهم.",
+            "These periods describe the published guide, not unrestricted availability of every record; no individual records were examined.",
+            "De periodes beschrijven de gepubliceerde gids, niet onbeperkte toegang tot elke akte; geen individuele akten zijn ingezien."
+          ],
+          "sources": [
+            {
+              "url": "https://www.regionaalarchieftilburg.nl/kennisbank/informatiebeheer/stamboom-onderzoek-digitaal-beschikbare-bronnen/",
+              "title": "Regionaal Archief Tilburg — Digitale bronnen",
+              "class": "institutional",
+              "locator": "CHAAM: 2903 Burgerlijke stand; 2904 Bevolkingsregisters"
+            }
+          ]
         }
-      ]
+      ],
+      "prior_review": {
+        "cycle": 18,
+        "date": "2026-12-29",
+        "claims": 1
+      }
     },
     "brabant-research-architecture.html": {
       "checked_on": "2026-12-29",
@@ -4367,6 +4461,150 @@
               "title": "Rijksdienst voor het Cultureel Erfgoed — Monument 10305",
               "class": "institutional",
               "locator": "Registergegevens, Omschrijving: basilica c.1400–1548 and tower 1468–1509"
+            }
+          ]
+        }
+      ]
+    },
+    "waalse-kerk-breda.html": {
+      "checked_on": "2026-12-30",
+      "review_cycle": 42,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "ينقل أرشيف بريدا عن وثيقة سنة 1440 أن يوهانا فان بولانن أرادت تأسيس دير؛ ويذكر أن ابنها يان الرابع اختصر المشروع إلى مصلى كُرّس في 9 سبتمبر 1446.",
+            "Breda’s heritage archive reports that a 1440 charter records Johanna van Polanen’s intention to found a monastery; her son Jan IV reduced the project to a chapel consecrated on 9 September 1446.",
+            "Erfgoedweb Breda verwijst naar een oorkonde uit 1440 over Johanna van Polanens kloosterplan; haar zoon Jan IV beperkte het project tot een kapel, gewijd op 9 september 1446."
+          ],
+          "scope": [
+            "هذا إسناد من عرض الأرشيف إلى الوثيقة، وليس فحصاً لصورتها الأصلية؛ لا يعني أن الدير المخطط أُنجز كما تصورته يوهانا.",
+            "This is the archive’s account of the charter, not inspection of its original image; the planned monastery need not have been realized as envisioned.",
+            "Dit is de weergave van de oorkonde door het archief, geen inspectie van het origineel; het kloosterplan hoeft niet als bedoeld te zijn uitgevoerd."
+          ],
+          "sources": [
+            {
+              "url": "https://erfgoed.breda.nl/erfgoed/archief/johanna-van-polanen",
+              "title": "Erfgoedweb Breda — Johanna van Polanen",
+              "class": "institutional",
+              "locator": "De Sint Wendelinuskapel, 1446: oorkonde 1440; inwijding 9 september 1446"
+            }
+          ]
+        },
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يصف السجل الوطني للآثار الكنيسة الوالونية، رقم 10118، بأنها مصلى فندلينوس سابق رُمّم بعد حريق 1534، واستعملته جماعة البيغينات ثم الجماعة الوالونية منذ 1590 مع انقطاع بين 1625 و1649.",
+            "National monument 10118 is the former Wendelinus chapel, restored after a 1534 fire, used by Beguines and then the Walloon congregation from 1590 with an interruption in 1625–1649.",
+            "Rijksmonument 10118 is de voormalige Wendelinuskapel, hersteld na brand in 1534, in gebruik bij de begijnen en vanaf 1590 bij de Waalse gemeente, met een onderbreking in 1625–1649."
+          ],
+          "scope": [
+            "هذه هوية المنشأة واستعمالها التاريخي في السجل، وليست إثباتاً لاستمرار نشاط واحد دون انقطاع أو صلة بجماعات معاصرة.",
+            "The register identifies the building and historic uses; it establishes neither uninterrupted activity nor links to current groups.",
+            "Het register identificeert gebouw en historisch gebruik; het bewijst geen onafgebroken activiteit of verband met hedendaagse groepen."
+          ],
+          "sources": [
+            {
+              "url": "https://monumentenregister.cultureelerfgoed.nl/monumenten/10118",
+              "title": "Rijksdienst voor het Cultureel Erfgoed — Monument 10118",
+              "class": "institutional",
+              "locator": "Omschrijving: Wendelinuskapel; 1534; Waalse Gemeente 1590; interruption 1625–1649"
+            }
+          ]
+        }
+      ]
+    },
+    "grote-kerk-breda-nassau.html": {
+      "checked_on": "2026-12-30",
+      "review_cycle": 42,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "يوثق أرشيف بريدا دخول يان الرابع الرسمي إلى المدينة في 31 يوليو 1446، ويقول إن أصل الوثيقة محفوظ في أرشيف المدينة رغم فقدان أختامها المعلقة.",
+            "Breda’s heritage archive records Jan IV’s formal entry on 31 July 1446 and states the original charter survives in the city archive, although its hanging seals are lost.",
+            "Erfgoedweb Breda documenteert de Blijde Inkomst van Jan IV op 31 juli 1446; de oorspronkelijke oorkonde is volgens het archief bewaard, maar de hangende zegels ontbreken."
+          ],
+          "scope": [
+            "لم تُعاين الوثيقة الأصلية في هذه المراجعة؛ الحادثة لا تثبت انتساب أي شخص معاصر إلى الأسرة.",
+            "The original charter was not inspected in this review; the event establishes no modern person’s ancestry.",
+            "De oorspronkelijke oorkonde is hier niet ingezien; de gebeurtenis bewijst geen afstamming van hedendaagse personen."
+          ],
+          "sources": [
+            {
+              "url": "https://erfgoed.breda.nl/erfgoed/archief/jan-iv-van-nassau",
+              "title": "Erfgoedweb Breda — Jan IV van Nassau",
+              "class": "institutional",
+              "locator": "Blijde Inkomst, 1446: original charter and missing seals"
+            }
+          ]
+        },
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "ينسب أرشيف بريدا تمويل بناء كور السادة الجديد في الكنيسة الكبرى ابتداءً من 1520 إلى الكونت هندريك الثالث؛ ويفيد بأن المذبح مع لوحة يان فان سكورل صار قابلاً للتكريس عام 1526.",
+            "Breda’s heritage archive attributes funding for the new lords’ choir begun in 1520 to Count Hendrik III and reports the altar with Jan van Scorel’s triptych could be consecrated in 1526.",
+            "Erfgoedweb Breda schrijft de financiering van het nieuwe Herenkoor vanaf 1520 toe aan graaf Hendrik III; het altaar met het drieluik van Jan van Scorel kon in 1526 worden gewijd."
+          ],
+          "scope": [
+            "هذا توثيق للتمويل ومرحلة البناء؛ لا يحدد هوية جميع المدفونين ولا يجعل كل عنصر معماري رمزاً سرياً.",
+            "This supports patronage and a building phase, not identification of every burial or secret meaning of architectural elements.",
+            "Dit onderbouwt patronage en een bouwfase, niet de identificatie van alle begravingen of geheime betekenissen van bouwelementen."
+          ],
+          "sources": [
+            {
+              "url": "https://erfgoed.breda.nl/erfgoed/archief/laatste-uitbreiding-grote-kerk",
+              "title": "Erfgoedweb Breda — Laatste uitbreiding Grote Kerk",
+              "class": "institutional",
+              "locator": "Kooromgang Grote Kerk: Herenkoor 1520; altaar 1526"
+            }
+          ]
+        }
+      ]
+    },
+    "grote-kerk-breda-skyline.html": {
+      "checked_on": "2026-12-30",
+      "review_cycle": 42,
+      "claims": [
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "نشرت البلدية رؤية الأبنية العالية في ديسمبر 2021 بعد إقرارها في 21 أكتوبر؛ وتذكر فيها أن ارتفاع الكنيسة الكبرى 97 متراً وأن تجاوز ارتفاعها ليس هدفاً بحد ذاته.",
+            "The municipality published its high-rise vision in December 2021 after adoption on 21 October; it cites the Grote Kerk’s height as 97 metres and says exceeding it is not in itself an objective.",
+            "De gemeente publiceerde de Hoogbouwvisie in december 2021 na vaststelling op 21 oktober; daarin wordt de kerkhoogte op 97 meter gesteld en staat dat overschrijding geen doel op zichzelf is."
+          ],
+          "scope": [
+            "الرقم وارد في وثيقة تخطيط؛ لا تثبت العبارة وحدها حظراً شاملاً أو سبباً رمزياً تاريخياً لاختيار الارتفاع.",
+            "The number appears in a planning document. That wording alone establishes neither a blanket ban nor a historical symbolic reason for the height.",
+            "Het getal staat in een beleidsdocument. Die formulering bewijst geen algemeen verbod of historische symbolische reden voor de hoogte."
+          ],
+          "sources": [
+            {
+              "url": "https://zoek.officielebekendmakingen.nl/gmb-2021-448391.html",
+              "title": "Gemeenteblad 2021, 448391 — Hoogbouwvisie Breda",
+              "class": "institutional",
+              "locator": "Bekendmaking; 1 Visie, Inleiding"
+            }
+          ]
+        },
+        {
+          "status": "supported-in-source",
+          "claim": [
+            "تطلب رؤية البلدية دراسة أثر الأبنية العالية الجديدة على خطوط الرؤية القيّمة إلى الكنيسة الكبرى، وتورد أمثلة من مداخل المدينة ومحيطها.",
+            "The municipal vision calls for examination of new high-rise development’s impact on valued sightlines to the Grote Kerk, giving examples from city approaches and the surrounding landscape.",
+            "De gemeentelijke visie vraagt onderzoek naar de invloed van nieuwe hoogbouw op waardevolle zichtlijnen naar de Grote Kerk, met voorbeelden uit stadsentrees en het buitengebied."
+          ],
+          "scope": [
+            "هذا معيار وارد في رؤية التخطيط وليس حكماً في ترخيص بناء معين؛ النسختان المنشورتان تمثلان الوثيقة نفسها وليستا دليليْن مستقلين.",
+            "This is a planning-vision criterion, not a determination of a particular permit; the two publications are versions of the same document, not independent evidence.",
+            "Dit is een criterium uit de beleidsvisie, geen oordeel over een specifieke vergunning; de twee publicaties zijn dezelfde beleidsbron, geen onafhankelijk bewijs."
+          ],
+          "sources": [
+            {
+              "url": "https://lokaleregelgeving.overheid.nl/CVDR667861",
+              "title": "Lokale wet- en regelgeving — Hoogbouwvisie Breda",
+              "class": "institutional",
+              "locator": "2 Thema’s: Zicht (waardevolle zichtlijnen); version shown effective from 22-12-2021"
             }
           ]
         }
