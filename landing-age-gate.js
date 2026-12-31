@@ -20,6 +20,7 @@ const copy={
  sw:['Chagua lugha yako','Chagua kundi la umri','Nafasi ya watoto','Tovuti kamili','Kwa kuchagua njia ya kuingia tu; tarehe ya kuzaliwa haiombwi.'],
  ku:['Zimanê xwe hilbijêre','Koma temenê xwe hilbijêre','Qada zarokan','Malpera tije','Tenê ji bo hilbijartina rêya têketinê; dîroka jidayikbûnê nayê xwestin.']
 };
+window.LuxDotAgeLocales={packs:copy};
 const bands=['0–13','14–17','18–64','65+'];
 let initial=2;try{const saved=sessionStorage.getItem('luxdot.ageBand');if(saved!==null&&/^[0-3]$/.test(saved))initial=Number(saved);else if(localStorage.getItem('luxdot.agePath')==='kids')initial=0}catch{}
 slider.value=String(initial);

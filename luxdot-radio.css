@@ -30,3 +30,6 @@
 #luxdot-radio-dock.lrd-listening{opacity:.94;transform:translateX(0) scale(.9);filter:none}
 #luxdot-radio-dock.lrd-listening .lrd-sub{opacity:.75}
 #luxdot-radio-dock #luxdot-radio-play:focus-visible,#luxdot-radio-dock a:focus-visible{outline:2px solid #e6cc83;outline-offset:3px}
+
+#luxdot-radio-dock[data-radio-bi=on] [data-lux-bi-en]::after{content:attr(data-lux-bi-en);display:block;font:500 10px/1.35 Arial,sans-serif;color:#a6c4b1;direction:ltr;unicode-bidi:isolate;white-space:normal;text-align:start}
+#luxdot-radio-dock[data-radio-bi=on] [data-lux-bi-en]::after{display:block}

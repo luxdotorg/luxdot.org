@@ -8,9 +8,9 @@ vm.runInNewContext(app,ctx);
 const tx=ctx.window.LuxDotTranslations;
 const keys=[...new Set([...home.matchAll(/data-t="([^"]+)"/g)].map(m=>m[1]))];
 for(const l of lang)for(const k of keys)assert.ok(tx[l]?.[k],l+' missing home key '+k);
-const marker=bi.indexOf('function home()');
+const marker=bi.indexOf('const navEnglish=');
 const testBi=bi.slice(0,marker)+'globalThis.test={HOME_LABELS,HOME_KEYS,enabled};})();';
-for(const l of lang){const ctxt={window:{LuxLang:{get:()=>l}},URLSearchParams,location:{search:'?lang='+l},localStorage:{getItem(){return null}}};vm.runInNewContext(testBi,ctxt);assert.equal(ctxt.test.HOME_LABELS[l].length,ctxt.test.HOME_KEYS.length);assert.equal(ctxt.test.enabled(),false)}
+for(const l of lang){const ctxt={document:{documentElement:{},currentScript:{src:'https://test.invalid/luxdot-bilingual-v41840.js'}},URL,window:{LuxLang:{get:()=>l}},URLSearchParams,location:{href:'https://test.invalid/home.html?lang='+l,search:'?lang='+l},localStorage:{getItem(){return null}}};vm.runInNewContext(testBi,ctxt);assert.equal(ctxt.test.HOME_LABELS[l].length,ctxt.test.HOME_KEYS.length);assert.equal(ctxt.test.enabled(),false)}
 const testCore=core.slice(0,core.indexOf('const lang=()=>'))+'globalThis.test={TARGETS,codes,canonical};})();';
 const ct={window:{},document:{currentScript:{src:'https://luxdot.org/content-language-core.js'}},URL,location:{href:'https://luxdot.org/home?lang=he'}};
 vm.runInNewContext(testCore,ct);
@@ -18,6 +18,6 @@ assert.equal(ct.test.canonical('iw'),'he');assert.equal(ct.test.canonical('jw'),
 assert.equal(ct.test.codes('he')[0],'iw');assert.equal(ct.test.codes('jv')[0],'jw');
 assert.ok(core.includes('canonical(sel.value)!==target'),'verify actual widget choice');
 assert.ok(core.includes('local-only-sensitive-page'));
-assert.ok(bi.includes("if(enabled()&&current()!=='en'"));
+assert.ok(bi.includes("show=on&&l!=='en'"));
 assert.ok(!read('site-shell.js').includes('Correct / صحّح'));
 console.log('LX-QA-LANG-002: '+lang.length+' locales × '+keys.length+' native home keys; bilingual opt-in, legacy aliases and privacy guard passed.');
