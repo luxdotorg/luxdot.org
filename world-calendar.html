@@ -21,7 +21,24 @@ button.on,.pill.on{border-color:var(--cal-gold);color:var(--cal-gold)}.toolbar{d
 .detail{margin-top:16px;border:1px solid var(--cal-border);border-radius:18px;background:#06100a;padding:16px;display:none}.detail.on{display:block}.detail-head{display:flex;justify-content:space-between;gap:12px;align-items:start}.detail-close{padding:4px 9px}.detail-meta{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}.detail-meta span{border:1px solid var(--cal-border);border-radius:999px;padding:5px 8px;font-size:10px}
 .watch{margin:18px 0;border:1px solid #735f27;border-radius:16px;padding:13px 15px;background:#111008;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}.watch a{color:#f0d482;text-decoration:none}
 @media(max-width:700px){main{padding-inline:12px}.agenda-row{grid-template-columns:1fr}}
-</style></head><body><main>
+/* Local calendar UI: desktop grid, mobile-first agenda and accessible controls. */
+main[data-lux-world-calendar]{min-width:0;box-sizing:border-box}
+main[data-lux-world-calendar] [hidden]{display:none!important}
+main[data-lux-world-calendar] .wc-primary{overflow-wrap:anywhere}
+main[data-lux-world-calendar] .wc-secondary{display:block;color:#a8bbae;font-size:.82em;line-height:1.4;margin-top:3px;font-weight:400;letter-spacing:normal}
+main[data-lux-world-calendar] :is(button,a):focus-visible{outline:2px solid #d8bd67;outline-offset:3px}
+main[data-lux-world-calendar] .wc-date-note{display:block;margin-top:5px;color:#b7c9bd}
+main[data-lux-world-calendar] .wc-fallback,.wc-empty{font-size:.875rem;line-height:1.6;border:1px solid var(--cal-border);padding:10px 12px;border-radius:12px;color:#c5d4c9}
+main[data-lux-world-calendar] .calendar-scroll{max-width:100%;overscroll-behavior-inline:contain}
+main[data-lux-world-calendar] .planner{min-width:920px}
+main[data-lux-world-calendar] .event{font-size:12px;min-width:0;text-align:start}
+main[data-lux-world-calendar] .wc-event-kind{display:block;opacity:.82;font-size:.85em;margin-top:4px}
+main[data-lux-world-calendar] .agenda-row{grid-template-columns:104px 28px minmax(0,1fr) minmax(120px,170px);text-align:start;font-size:1rem}
+main[data-lux-world-calendar] .detail-meta{align-items:flex-start}
+main[data-lux-world-calendar] .detail-meta p{flex-basis:100%}
+main[data-lux-world-calendar] .detail-meta a{padding:10px 12px;border:1px solid var(--cal-border);border-radius:8px;display:inline-block}
+@media(max-width:700px){main[data-lux-world-calendar]{padding-inline:12px}main[data-lux-world-calendar] .agenda-row{grid-template-columns:28px minmax(0,1fr);gap:8px}main[data-lux-world-calendar] .agenda-row>b{grid-column:1/-1}main[data-lux-world-calendar] .agenda-row .wc-event-kind{grid-column:2}main[data-lux-world-calendar] .toolbar{align-items:flex-start;flex-direction:column-reverse}main[data-lux-world-calendar] button{min-height:44px}main[data-lux-world-calendar] .month-title{line-height:1.3}}
+</style></head><body><main data-lux-world-calendar data-lux-local-page="interface">
 <section class="hero"><div><div class="ey">GLOBAL CALENDAR · MONTH PLANNER · v4.18.30</div><h1>الرزنامة العالمية</h1><p><a href="radio.html?lang=ar">♫ البرنامج الصوتي المرتبط بالرزنامة</a> · تواريخ 2027 انتقائية، وقد تختلف بعض المناسبات محلياً.</p><p class="lead">تقويم شهري بصري. كل يوم يحمل خراطيش المناسبات، ملوّنة حسب التقليد أو الجهة، مع رمز واضح. اضغط أي مناسبة لعرض تفاصيلها.</p></div>
 <div class="views"><button id="plannerBtn" class="on">▦ الشهر</button><button id="agendaBtn">☷ القائمة</button></div></section>
 <section class="watch"><span><b>◇ Convergence Watch</b> · الأيام ذات التقاطعات البحثية المهمة تُعلّم بهدوء دون اعتبار التزامن دليلاً سببيًا.</span><a href="convergence-watch.html">افتح المرصد ↗</a> <a href="coincidence-archive.html">أرشيف المصادفات ↗</a></section>
@@ -32,38 +49,4 @@ button.on,.pill.on{border-color:var(--cal-gold);color:var(--cal-gold)}.toolbar{d
 <div id="agenda" class="agenda"></div>
 <section id="detail" class="detail" aria-live="polite"><div class="detail-head"><div><div class="ey">EVENT DETAIL</div><h2 id="detailTitle"></h2></div><button id="detailClose" class="detail-close">×</button></div><p id="detailEnglish"></p><div id="detailMeta" class="detail-meta"></div></section>
 <p style="margin-top:26px"><a href="calendar.html?lang=ar">LuxDot 365 ↗</a> · <a href="tishrei-5787-gates.html">بوابات تشري 5787 ↗</a></p>
-</main><script src="luxdot-calendar-data.js?v=20261218b"></script><script>
-const DATA=window.LuxDotCalendarData.world;
-const TYPES={zoroastrian:["الزرادشتية","◇"],shinto:["الشنتو","⛩"],culture:["ثقافي","◉"],
- christian:["المسيحية","✝"],islam:["الإسلام","☪"],jewish:["اليهودية","✡"],hindu:["الهندوسية","🕉"],buddhist:["البوذية","☸"],sikh:["السيخية","🪯"],jain:["الجينية","✦"],bahai:["البهائية","✹"],pagan:["تقليد/وثنية حديثة","◇"],astronomy:["فلك","◐"],nature:["طبيعة/فصول","◑"],world:["أمم متحدة/عالمي","🇺🇳"],multilateral:["أمم متحدة/دبلوماسية","🇺🇳"],luxdot:["LuxDot","◉"]
-};
-const MONTHS=["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
-const enabled=new Set(Object.keys(TYPES));
-const grid=document.getElementById("monthGrid"),title=document.getElementById("monthTitle"),filters=document.getElementById("filters"),legend=document.getElementById("legend"),detail=document.getElementById("detail");
-const pp=Object.fromEntries(new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Amsterdam",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date()).filter(x=>x.type!=="literal").map(x=>[x.type,x.value]));const now=new Date(+pp.year,+pp.month-1,+pp.day,12);let y=now.getFullYear(),m=now.getMonth();
-function iso(Y,M,D){return `${Y}-${String(M+1).padStart(2,'0')}-${String(D).padStart(2,'0')}`}
-function icon(t){return (TYPES[t]||["","•"])[1]}
-function isConv(date){return date>="2026-09-20"&&date<="2026-09-29"}
-for(const [k,[label,ic]] of Object.entries(TYPES)){const b=document.createElement("button");b.className="on";b.textContent=`${ic} ${label}`;b.onclick=()=>{enabled.has(k)?enabled.delete(k):enabled.add(k);b.classList.toggle("on",enabled.has(k));render()};filters.append(b);const l=document.createElement("span");l.textContent=`${ic} ${label}`;legend.append(l)}
-function openDetail(ev){document.getElementById("detailTitle").textContent=`${icon(ev.type)} ${ev.ar}`;document.getElementById("detailEnglish").textContent=ev.en;document.getElementById("detailMeta").innerHTML=`<span>${ev.date}</span><span>${ev.tradition}</span><span>${TYPES[ev.type]?.[0]||ev.type}</span>${isConv(ev.date)?'<span>◇ CONVERGENCE WINDOW</span>':''}`;const meta=document.getElementById("detailMeta");if(ev.note){const n=document.createElement("p");n.textContent=ev.note;meta.append(n)}if(ev.source){const a=document.createElement("a");a.href=ev.source;a.target="_blank";a.rel="noopener";a.textContent="المصدر · Source";meta.append(a)}const radio=document.createElement("a");radio.href="radio.html?lang=ar&date="+ev.date;radio.textContent="♫ برنامج الإذاعة لهذا اليوم";meta.append(radio);detail.classList.add("on");detail.scrollIntoView({behavior:"smooth",block:"nearest"})}
-document.getElementById("detailClose").onclick=()=>detail.classList.remove("on");
-function eventCard(ev){const a=document.createElement("button");a.type="button";a.className=`event ${ev.type}`;a.innerHTML=`<span class="ico">${icon(ev.type)}</span><span>${ev.ar}<small>${ev.tradition}</small></span>`;a.onclick=()=>openDetail(ev);return a}
-function render(){
- title.textContent=`${MONTHS[m]} ${y}`;
- grid.innerHTML="";
- const first=new Date(y,m,1).getDay(),days=new Date(y,m+1,0).getDate(),prevDays=new Date(y,m,0).getDate();
- for(let i=0;i<42;i++){let D,MM=m,YY=y,out=false;if(i<first){D=prevDays-first+i+1;MM=m-1;out=true;if(MM<0){MM=11;YY--}}else if(i>=first+days){D=i-first-days+1;MM=m+1;out=true;if(MM>11){MM=0;YY++}}else D=i-first+1;
-   const date=iso(YY,MM,D),cell=document.createElement("div");cell.className="day"+(out?" out":"")+(date===iso(now.getFullYear(),now.getMonth(),now.getDate())?" today":"")+(isConv(date)?" conv":"");
-   const n=document.createElement("div");n.className="num";n.innerHTML=`<span>${D}</span>${date===iso(now.getFullYear(),now.getMonth(),now.getDate())?'<span class="todaytag">TODAY</span>':isConv(date)?'<span class="todaytag">◇</span>':''}`;cell.append(n);
-   DATA.filter(e=>e.date===date&&enabled.has(e.type)).forEach(e=>cell.append(eventCard(e)));grid.append(cell);
- }
- renderAgenda();
-}
-function renderAgenda(){const start=iso(y,m,1),end=iso(y,m,new Date(y,m+1,0).getDate()),box=document.getElementById("agenda");box.innerHTML="";DATA.filter(e=>e.date>=start&&e.date<=end&&enabled.has(e.type)).sort((a,b)=>a.date.localeCompare(b.date)).forEach(e=>{const r=document.createElement("button");r.type="button";r.className="agenda-row";r.innerHTML=`<b>${e.date}</b><span>${icon(e.type)} ${e.ar}<br><small>${e.en}</small></span><small>${e.tradition}</small>`;r.onclick=()=>openDetail(e);box.append(r)})}
-document.getElementById("prev").onclick=()=>{m--;if(m<0){m=11;y--}render()};
-document.getElementById("next").onclick=()=>{m++;if(m>11){m=0;y++}render()};
-document.getElementById("todayBtn").onclick=()=>{y=now.getFullYear();m=now.getMonth();render()};
-document.getElementById("plannerBtn").onclick=()=>{document.getElementById("plannerWrap").classList.remove("off");document.getElementById("agenda").classList.remove("on");plannerBtn.classList.add("on");agendaBtn.classList.remove("on")};
-document.getElementById("agendaBtn").onclick=()=>{document.getElementById("plannerWrap").classList.add("off");document.getElementById("agenda").classList.add("on");agendaBtn.classList.add("on");plannerBtn.classList.remove("on")};
-render();
-</script><script src="site-shell.js?v=lx28"></script><script src="content-language-core.js?v=lx28"></script><script src="arabic-surface-v4160.js?v=4160"></script><script src="luxdot-language-polish.js?v=41815"></script></body></html>
+</main><script src="luxdot-calendar-data.js?v=20261218b"></script><script src="luxdot-world-calendar-locales.js?v=2"></script><script src="luxdot-world-calendar-events.js?v=2"></script><script src="luxdot-world-calendar.js?v=2"></script><script src="site-shell.js?v=lx28"></script><script src="content-language-core.js?v=lx28-calendar4"></script><script src="arabic-surface-v4160.js?v=4160"></script><script src="luxdot-language-polish.js?v=41815"></script></body></html>

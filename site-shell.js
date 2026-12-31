@@ -30,7 +30,7 @@ function ensureStyle(){if(!d.getElementById('lx-qa-lang-typography')){const l=d.
 function go(l){if(window.LuxNativeShell?.changeLanguage(l))return;if(registry())return registry().navigate(l);if(!supported().includes(l))l='en';try{localStorage.setItem('luxdot.lang',l);localStorage.setItem('luxdot.lang.explicit','1')}catch{}let u=new URL(location.href);u.searchParams.set('lang',l);location.assign(u.pathname+u.search+u.hash)}
 function refreshLocale(){const h=d.querySelector('.lux-header-43108');if(!h)return;const l=lang(),tx=labels(),menu=h.querySelector('.lux-lang-menu');if(menu){menu.replaceChildren();supported().forEach(code=>{let b=d.createElement('button');b.type='button';b.dataset.lang=code;b.lang=code;b.dir=registry()?.dir?.[code]||(['ar','he','fa'].includes(code)?'rtl':'ltr');b.textContent=(registry()?.names?.[code]||FULL[code]||code)+(registry()?.tier?.[code]==='beta'?' · Beta':'');b.classList.toggle('active',code===l);b.setAttribute('aria-current',code===l?'true':'false');b.onclick=()=>go(code);menu.appendChild(b)});h.querySelector('.lux-lang-btn span').textContent=l.toUpperCase()}h.querySelectorAll('[data-bi-key]').forEach(a=>{const k=a.dataset.biKey,t=tx[k];if(t){a.dataset.luxNavLabel=t;a.setAttribute('aria-label',t);const primary=a.querySelector('.lux-bi-primary');if(primary){primary.textContent=t;primary.lang=l}else a.textContent=t}});h.querySelectorAll('[data-sig32]').forEach(a=>{const t=tx[a.dataset.sig32];if(t){a.title=t;a.setAttribute('aria-label',t);const tip=a.querySelector('.lux-sig32-tip');if(tip)tip.textContent=t}});h.querySelectorAll('a[href]').forEach(a=>{try{const u=new URL(a.href,location.href);if(u.origin===location.origin){u.searchParams.set('lang',l);a.href=u.pathname+u.search+u.hash}}catch{}});}
 function loadNavLocales(){
- for(const file of ['luxdot-home-locales28.js','luxdot-transformer-locales28.js']){if(d.querySelector('script[src*="'+file+'"]'))continue;const s=d.createElement('script');s.src=rootHref(file+'?v=28');s.defer=true;s.onload=()=>d.dispatchEvent(new CustomEvent('luxdot-home-locales28-ready'));d.head.append(s)}
+ for(const file of ['luxdot-home-locales28.js','luxdot-transformer-locales28.js']){if(d.querySelector('script[src*="'+file+'"]'))continue;const s=d.createElement('script');s.src=rootHref(file+(file==='luxdot-transformer-locales28.js'?'?v=28-maint5':'?v=28'));s.defer=true;s.onload=()=>d.dispatchEvent(new CustomEvent('luxdot-home-locales28-ready'));d.head.append(s)}
 }
 d.addEventListener('DOMContentLoaded',loadNavLocales,{once:true});if(d.readyState!=='loading')loadNavLocales();
 d.addEventListener('luxdot-language-ready',refreshLocale);d.addEventListener('luxlang',refreshLocale);
@@ -67,85 +67,119 @@ window.addEventListener('resize',()=>{let h=d.querySelector('.lux-header-43108')
 
 
 
-/* LuxDot v4.3.126 · LuxDot Pulse — public live transparency */
+/* Shared Pulse: local UI, site-root routes and bounded, safe aggregate-data requests. */
 (function(){
- function fmt(n){return Number.isFinite(+n)?new Intl.NumberFormat().format(+n):"—"}
- function bytes(n){
-  n=+n||0;if(n<1024)return n+" B";if(n<1048576)return (n/1024).toFixed(1)+" KB";
-  if(n<1073741824)return (n/1048576).toFixed(1)+" MB";return (n/1073741824).toFixed(2)+" GB";
- }
+ const pulseKeys='title|sub|loading|m15|m24|m7|visit|top|changes|privacy|calendar|method|close|kicker|nowNext|ghouta|pilot|kickoff|witness|witnessStream|values|research|signal|live|setup|degraded|offline|noData|trend'.split('|');
+ const pulseRows={
+  "ar": "نبض نقطة نور|الشفافية والاستعلام المباشر|تحميل البيانات المجمعة…|آخر 15 دقيقة|آخر 24 ساعة|آخر 7 أيام|زيارة|الأكثر زيارة خلال 24 ساعة|آخر التغييرات|بيانات مجمعة فقط · لا عناوين IP · لا أسماء · لا تتبع فردي|الخط الزمني|كيف نقيس؟|إغلاق|نبض لوكسدوت · الشفافية الحية|الآن / القادم|ذاكرة الغوطة · تم|ثورة الدقة · تجريبي|عصر الدقة · الانطلاق|شاهد|بث الشهادات|القيم|الأبحاث الحية|المرصد|مباشر · تحليلات Cloudflare المجمعة|البيانات الحية بانتظار إعداد التحليلات|القياس الحي غير متاح مؤقتاً|تعذر تحديث القياس الآن|لا بيانات كافية بعد|اتجاه الزيارات خلال 24 ساعة",
+  "en": "LuxDot Pulse|Live inquiry and transparency|Loading aggregated data…|Last 15 minutes|Last 24 hours|Last 7 days|visits|Most visited in 24 hours|Latest changes|Aggregated data only · no IP addresses · no names · no individual tracking|Timeline|How do we measure?|Close|LuxDot Pulse · live transparency|Now / next|Ghouta memory · completed|Precision Revolution · pilot|Age of Precision · kickoff|Witness|Witness stream|Values|Live research|Observatory|Live · aggregated Cloudflare analytics|Live data awaits analytics setup|Live metrics temporarily unavailable|Unable to update metrics now|Not enough data yet|24-hour visits trend",
+  "nl": "LuxDot-puls|Live onderzoek en transparantie|Geaggregeerde gegevens laden…|Laatste 15 minuten|Laatste 24 uur|Laatste 7 dagen|bezoeken|Meest bezocht in 24 uur|Laatste wijzigingen|Alleen geaggregeerde gegevens · geen IP-adressen · geen namen · geen individuele tracking|Tijdlijn|Hoe meten we?|Sluiten|LuxDot-puls · live transparantie|Nu / hierna|Ghouta-herinnering · voltooid|Precisierevolutie · proef|Tijdperk van precisie · start|Getuige|Getuigenissen|Waarden|Levend onderzoek|Observatorium|Live · geaggregeerde Cloudflare-analyses|Livegegevens wachten op configuratie van analyses|Live metingen tijdelijk niet beschikbaar|Metingen kunnen nu niet worden bijgewerkt|Nog niet genoeg gegevens|Bezoektrend over 24 uur",
+  "de": "LuxDot-Puls|Live-Anfragen und Transparenz|Aggregierte Daten werden geladen…|Letzte 15 Minuten|Letzte 24 Stunden|Letzte 7 Tage|Besuche|Meistbesucht in 24 Stunden|Letzte Änderungen|Nur aggregierte Daten · keine IP-Adressen · keine Namen · kein individuelles Tracking|Zeitleiste|Wie messen wir?|Schließen|LuxDot-Puls · Live-Transparenz|Jetzt / als Nächstes|Ghouta-Erinnerung · abgeschlossen|Präzisionsrevolution · Pilot|Zeitalter der Präzision · Auftakt|Zeuge|Zeugnis-Stream|Werte|Live-Forschung|Observatorium|Live · aggregierte Cloudflare-Analysen|Live-Daten warten auf die Analysekonfiguration|Live-Messwerte vorübergehend nicht verfügbar|Messwerte können derzeit nicht aktualisiert werden|Noch nicht genügend Daten|Besuchstrend der letzten 24 Stunden",
+  "fr": "Pouls LuxDot|Recherche et transparence en direct|Chargement des données agrégées…|15 dernières minutes|24 dernières heures|7 derniers jours|visites|Les plus consultés en 24 heures|Dernières modifications|Données agrégées uniquement · ni adresses IP, ni noms, ni suivi individuel|Chronologie|Comment mesurons-nous ?|Fermer|Pouls LuxDot · transparence en direct|Maintenant / suivant|Mémoire de la Ghouta · terminé|Révolution de précision · pilote|Ère de la précision · lancement|Témoin|Flux de témoignages|Valeurs|Recherche vivante|Observatoire|En direct · statistiques agrégées Cloudflare|Données en direct en attente de configuration statistique|Mesures en direct temporairement indisponibles|Impossible d’actualiser les mesures actuellement|Pas encore assez de données|Tendance des visites sur 24 heures",
+  "es": "Pulso LuxDot|Consulta y transparencia en directo|Cargando datos agregados…|Últimos 15 minutos|Últimas 24 horas|Últimos 7 días|visitas|Más visitados en 24 horas|Últimos cambios|Solo datos agregados · sin direcciones IP · sin nombres · sin seguimiento individual|Cronología|¿Cómo medimos?|Cerrar|Pulso LuxDot · transparencia en directo|Ahora / siguiente|Memoria de Guta · completado|Revolución de la precisión · piloto|Era de la precisión · inicio|Testigo|Flujo de testimonios|Valores|Investigación viva|Observatorio|En directo · análisis agregados de Cloudflare|Datos en directo pendientes de configurar las analíticas|Métricas en directo temporalmente no disponibles|No se pueden actualizar las métricas ahora|Aún no hay datos suficientes|Tendencia de visitas en 24 horas",
+  "tr": "LuxDot Nabız|Canlı sorgulama ve şeffaflık|Toplu veriler yükleniyor…|Son 15 dakika|Son 24 saat|Son 7 gün|ziyaret|24 saatte en çok ziyaret edilenler|Son değişiklikler|Yalnızca toplu veriler · IP adresi yok · isim yok · bireysel takip yok|Zaman çizelgesi|Nasıl ölçüyoruz?|Kapat|LuxDot Nabız · canlı şeffaflık|Şimdi / sırada|Guta hafızası · tamamlandı|Hassasiyet Devrimi · pilot|Hassasiyet Çağı · başlangıç|Tanık|Tanıklık akışı|Değerler|Canlı araştırma|Gözlemevi|Canlı · toplu Cloudflare analitiği|Canlı veriler analiz kurulumunu bekliyor|Canlı ölçümler geçici olarak kullanılamıyor|Ölçümler şu anda güncellenemiyor|Henüz yeterli veri yok|24 saatlik ziyaret eğilimi",
+  "uk": "Пульс LuxDot|Дослідження й прозорість наживо|Завантаження агрегованих даних…|Останні 15 хвилин|Останні 24 години|Останні 7 днів|відвідування|Найвідвідуваніші за 24 години|Останні зміни|Лише агреговані дані · без IP-адрес, імен і індивідуального відстеження|Хронологія|Як ми вимірюємо?|Закрити|Пульс LuxDot · прозорість наживо|Зараз / далі|Пам’ять Гути · завершено|Революція точності · пілот|Епоха точності · запуск|Свідок|Потік свідчень|Цінності|Живі дослідження|Обсерваторія|Наживо · агрегована аналітика Cloudflare|Дані наживо очікують налаштування аналітики|Показники наживо тимчасово недоступні|Зараз не вдається оновити показники|Поки недостатньо даних|Тенденція відвідувань за 24 години",
+  "pl": "Puls LuxDot|Badania i przejrzystość na żywo|Wczytywanie danych zagregowanych…|Ostatnie 15 minut|Ostatnie 24 godziny|Ostatnie 7 dni|wizyty|Najczęściej odwiedzane w 24 godziny|Ostatnie zmiany|Tylko dane zagregowane · bez adresów IP, nazwisk i indywidualnego śledzenia|Oś czasu|Jak mierzymy?|Zamknij|Puls LuxDot · przejrzystość na żywo|Teraz / dalej|Pamięć Ghuty · zakończono|Rewolucja precyzji · pilotaż|Era precyzji · start|Świadek|Strumień świadectw|Wartości|Żywe badania|Obserwatorium|Na żywo · zagregowana analityka Cloudflare|Dane na żywo oczekują konfiguracji analityki|Pomiary na żywo tymczasowo niedostępne|Nie można teraz zaktualizować pomiarów|Za mało danych|Trend wizyt w ciągu 24 godzin",
+  "he": "דופק LuxDot|חקירה ושקיפות בזמן אמת|טעינת נתונים מצטברים…|15 הדקות האחרונות|24 השעות האחרונות|7 הימים האחרונים|ביקורים|הנצפים ביותר ב-24 שעות|שינויים אחרונים|נתונים מצטברים בלבד · ללא כתובות IP, שמות או מעקב אישי|ציר זמן|איך מודדים?|סגירה|דופק LuxDot · שקיפות בזמן אמת|עכשיו / בהמשך|זיכרון ע'וטה · הושלם|מהפכת הדיוק · פיילוט|עידן הדיוק · השקה|עד|זרם עדויות|ערכים|מחקר חי|מצפה|בשידור חי · ניתוח מצטבר של Cloudflare|הנתונים ממתינים להגדרת מערכת הניתוח|המדדים בזמן אמת אינם זמינים זמנית|לא ניתן לעדכן מדדים כעת|אין עדיין מספיק נתונים|מגמת ביקורים ב-24 שעות",
+  "fa": "نبض لوکس‌دات|پرس‌وجو و شفافیت زنده|در حال بارگیری داده‌های تجمیعی…|15 دقیقهٔ گذشته|24 ساعت گذشته|7 روز گذشته|بازدید|پربازدیدترین در 24 ساعت|آخرین تغییرات|فقط داده‌های تجمیعی · بدون نشانی IP، نام یا ردیابی فردی|خط زمانی|چگونه اندازه می‌گیریم؟|بستن|نبض لوکس‌دات · شفافیت زنده|اکنون / بعدی|یاد غوطه · تکمیل شد|انقلاب دقت · آزمایشی|عصر دقت · آغاز|شاهد|جریان شهادت‌ها|ارزش‌ها|پژوهش زنده|رصدخانه|زنده · تحلیل تجمیعی Cloudflare|داده‌های زنده در انتظار پیکربندی تحلیل‌ها|سنجش زنده موقتاً در دسترس نیست|به‌روزرسانی سنجش اکنون ممکن نیست|هنوز دادهٔ کافی وجود ندارد|روند بازدید در 24 ساعت",
+  "hi": "LuxDot की धड़कन|लाइव पूछताछ और पारदर्शिता|समेकित डेटा लोड हो रहा है…|पिछले 15 मिनट|पिछले 24 घंटे|पिछले 7 दिन|विज़िट|24 घंटों में सबसे अधिक देखे गए|नवीनतम परिवर्तन|केवल समेकित डेटा · कोई IP पता नहीं · कोई नाम नहीं · व्यक्तिगत ट्रैकिंग नहीं|समयरेखा|हम कैसे मापते हैं?|बंद करें|LuxDot की धड़कन · लाइव पारदर्शिता|अब / अगला|ग़ूता स्मृति · पूर्ण|सटीकता क्रांति · पायलट|सटीकता का युग · शुरुआत|गवाह|गवाहियों की धारा|मूल्य|जीवंत शोध|वेधशाला|लाइव · समेकित Cloudflare विश्लेषण|लाइव डेटा विश्लेषण की स्थापना की प्रतीक्षा में है|लाइव माप अस्थायी रूप से अनुपलब्ध हैं|अभी माप अपडेट नहीं कर सकते|अभी पर्याप्त डेटा नहीं है|24 घंटे की विज़िट की प्रवृत्ति",
+  "id": "Denyut LuxDot|Penyelidikan dan transparansi langsung|Memuat data agregat…|15 menit terakhir|24 jam terakhir|7 hari terakhir|kunjungan|Paling banyak dikunjungi dalam 24 jam|Perubahan terbaru|Hanya data agregat · tanpa alamat IP · tanpa nama · tanpa pelacakan individu|Linimasa|Bagaimana kami mengukur?|Tutup|Denyut LuxDot · transparansi langsung|Sekarang / berikutnya|Memori Ghouta · selesai|Revolusi Presisi · percontohan|Era Presisi · peluncuran|Saksi|Aliran kesaksian|Nilai|Riset hidup|Observatorium|Langsung · analitik agregat Cloudflare|Data langsung menunggu konfigurasi analitik|Metrik langsung sementara tidak tersedia|Tidak dapat memperbarui metrik saat ini|Belum cukup data|Tren kunjungan 24 jam",
+  "zh": "LuxDot 脉动|实时查询与透明度|正在加载汇总数据…|最近15分钟|最近24小时|最近7天|访问|24小时内访问最多|最新变更|仅汇总数据 · 无 IP 地址 · 无姓名 · 无个人跟踪|时间轴|我们如何衡量？|关闭|LuxDot 脉动 · 实时透明度|当前 / 下一步|古塔记忆 · 已完成|精准革命 · 试点|精准时代 · 启动|见证者|见证记录流|价值观|持续研究|观察站|实时 · Cloudflare 汇总分析|实时数据正在等待分析配置|实时指标暂不可用|目前无法更新指标|数据暂不足|24小时访问趋势",
+  "pt": "Pulso LuxDot|Consulta e transparência em direto|A carregar dados agregados…|Últimos 15 minutos|Últimas 24 horas|Últimos 7 dias|visitas|Mais visitados em 24 horas|Últimas alterações|Apenas dados agregados · sem endereços IP · sem nomes · sem rastreamento individual|Cronologia|Como medimos?|Fechar|Pulso LuxDot · transparência em direto|Agora / a seguir|Memória de Ghouta · concluída|Revolução da precisão · piloto|Era da precisão · início|Testemunha|Fluxo de testemunhos|Valores|Investigação viva|Observatório|Em direto · análise agregada da Cloudflare|Dados em direto aguardam configuração das análises|Métricas em direto temporariamente indisponíveis|Impossível atualizar as métricas agora|Ainda não há dados suficientes|Tendência de visitas em 24 horas",
+  "sw": "Mpigo wa LuxDot|Uchunguzi na uwazi wa moja kwa moja|Inapakia data iliyojumlishwa…|Dakika 15 zilizopita|Saa 24 zilizopita|Siku 7 zilizopita|ziara|Zilizotembelewa zaidi ndani ya saa 24|Mabadiliko ya hivi karibuni|Data iliyojumlishwa tu · hakuna anwani za IP · hakuna majina · hakuna ufuatiliaji wa mtu binafsi|Mfuatano wa wakati|Tunapima vipi?|Funga|Mpigo wa LuxDot · uwazi wa moja kwa moja|Sasa / inayofuata|Kumbukumbu ya Ghouta · imekamilika|Mapinduzi ya usahihi · majaribio|Enzi ya usahihi · uzinduzi|Shahidi|Mtiririko wa ushuhuda|Maadili|Utafiti hai|Kituo cha uangalizi|Moja kwa moja · uchambuzi wa jumla wa Cloudflare|Data ya moja kwa moja inasubiri usanidi wa uchambuzi|Vipimo vya moja kwa moja havipatikani kwa muda|Vipimo haviwezi kusasishwa sasa|Data bado haitoshi|Mwenendo wa ziara kwa saa 24",
+  "ku": "Neba LuxDot|Lêpirsîn û şefafiyê ya zindî|Daneyên komkirî tên barkirin…|15 deqeyên dawî|24 saetên dawî|7 rojên dawî|serdan|Di 24 saetan de herî zêde hatine dîtin|Guhertinên dawî|Tenê daneyên komkirî · bê navnîşanên IP · bê nav · bê şopandina kesane|Xeta demê|Em çawa dipîvin?|Bigire|Neba LuxDot · şefafiya zindî|Niha / paşê|Bîra Ghouta · qediyaye|Şoreşa rastbîniyê · ceribandin|Serdema rastbîniyê · destpêk|Şahid|Herikîna şahidiyan|Nirx|Lêkolîna zindî|Çavdêrgeh|Zindî · analîza komkirî ya Cloudflare|Daneyên zindî li benda sazkirina analîzê ne|Pîvanên zindî bi demkî tune ne|Pîvan niha nayên nûkirin|Hê dane bes nînin|Meyla serdanan di 24 saetan de",
+  "jv": "Denyut LuxDot|Panaliten lan transparansi langsung|Ngunggah data agregat…|15 menit pungkasan|24 jam pungkasan|7 dina pungkasan|kunjungan|Sing paling kerep dibukak sajrone 24 jam|Pangowahan paling anyar|Mung data agregat · tanpa alamat IP · tanpa jeneng · tanpa pelacakan pribadi|Garis wektu|Kepiye carane ngukur?|Tutup|Denyut LuxDot · transparansi langsung|Saiki / sabanjure|Pangeling-eling Ghouta · rampung|Revolusi presisi · uji coba|Jaman presisi · wiwitan|Saksi|Aliran paseksen|Nilai|Panaliten urip|Observatorium|Langsung · analitik agregat Cloudflare|Data langsung ngenteni pangaturan analitik|Ukuran langsung sauntara ora kasedhiya|Ora bisa nganyari ukuran saiki|Data durung cukup|Tren kunjungan sajrone 24 jam"
+};
+ const pulsePacks=Object.fromEntries(Object.entries(pulseRows).map(([l,row])=>[l,Object.fromEntries(pulseKeys.map((key,i)=>[key,row.split('|')[i]]))]));
+ const pulseLocale=()=>{const q=new URLSearchParams(location.search).get('lang');if(Object.hasOwn(pulsePacks,q))return q;const current=window.LuxLang?.get?.();if(Object.hasOwn(pulsePacks,current))return current;let stored;try{stored=localStorage.getItem('luxdot.lang')}catch{};return Object.hasOwn(pulsePacks,stored)?stored:Object.hasOwn(pulsePacks,document.documentElement.lang)?document.documentElement.lang:'en'};
+ const pulseHref=(file,l)=>'/'+file+'?lang='+encodeURIComponent(l);
+ const finite=n=>(typeof n==='number'||typeof n==='string'&&n.trim()!=='')&&Number.isFinite(Number(n))&&Number(n)>=0;
+ const fmt=(n,l)=>finite(n)?new Intl.NumberFormat(l,{numberingSystem:'latn'}).format(Number(n)):'—';
  function spark(values){
-  if(!values.length)return "";
-  const max=Math.max(1,...values),w=220,h=42,step=values.length>1?w/(values.length-1):w;
-  const pts=values.map((v,i)=>`${(i*step).toFixed(1)},${(h-(v/max)*(h-4)-2).toFixed(1)}`).join(" ");
-  return `<svg class="lp-spark" viewBox="0 0 ${w} ${h}" role="img" aria-label="24 hour visits trend"><polyline points="${pts}"/></svg>`;
+  const valid=Array.isArray(values)?values.filter(finite).map(Number):[];
+  if(!valid.length)return '';
+  const max=Math.max(1,...valid),w=220,h=42,step=valid.length>1?w/(valid.length-1):w;
+  const pts=valid.map((v,i)=>`${(i*step).toFixed(1)},${(h-(v/max)*(h-4)-2).toFixed(1)}`).join(' ');
+  return `<svg class="lp-spark" viewBox="0 0 ${w} ${h}" role="img"><polyline points="${pts}"/></svg>`;
+ }
+ async function fetchPulse(){
+  const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),6000);
+  try{const response=await fetch('/api/transparency',{headers:{accept:'application/json'},signal:controller.signal});if(!response.ok)throw Error('Pulse unavailable');const data=await response.json();if(!data||typeof data!=='object'||Array.isArray(data))throw Error('Invalid Pulse response');return data}
+  finally{clearTimeout(timeout)}
  }
  function installLuxPulse(){
-  if(document.getElementById("luxTimelineInfo"))return;
-  const host=document.querySelector(".lux-header-43108 .lux-main-nav")||document.querySelector("header .topin,header .wrap,.topin,.top");
+  if(document.getElementById('luxTimelineInfo'))return;
+  const host=document.querySelector('.lux-header-43108 .lux-main-nav')||document.querySelector('header .topin,header .wrap,.topin,.top');
   if(!host)return;
-
-  const q=new URLSearchParams(location.search),lang=q.get("lang")||localStorage.getItem('luxdot.lang')||document.documentElement.lang||"en";
-  const pulseText=lang==='ar'?{title:'نبض نقطة نور',sub:'الاستعلام والشفافية الحية',loading:'تحميل البيانات المجمعة…',m15:'آخر 15 دقيقة',m24:'آخر 24 ساعة',m7:'آخر 7 أيام',visit:'زيارة',top:'الأكثر زيارة · 24h',changes:'آخر التغييرات',privacy:'بيانات مجمعة فقط · لا IP · لا أسماء · لا تتبع فردي',calendar:'الرزنامة',method:'كيف نقيس؟'}:{title:'LuxDot Pulse',sub:'Live inquiry and transparency',loading:'Loading aggregated data…',m15:'Last 15 minutes',m24:'Last 24 hours',m7:'Last 7 days',visit:'visits',top:'Most visited · 24h',changes:'Latest changes',privacy:'Aggregated only · no IP · no names · no individual tracking',calendar:'Timeline',method:'How do we measure?'};
-  const a=document.createElement("button");
-  a.id="luxTimelineInfo";a.type="button";a.className="lux-symbol-nav lux-color-nav lux-pulse-nav";a.setAttribute("aria-label",pulseText.title);a.title=pulseText.title;const assetRoot='../'.repeat(Math.max(0,location.pathname.split('/').filter(Boolean).length-1));a.innerHTML='<img class="lux-color-icon" src="'+assetRoot+'assets/icons/luxdot-symbols/pulse.svg?v=stone2" alt=""><span class="lux-pulse-label">'+pulseText.title+'</span><span class="lux-symbol-tooltip"><b>'+pulseText.title+'</b><small>'+pulseText.sub+'</small></span>';
+  const l=pulseLocale(),t=pulsePacks[l],en=pulsePacks.en,rtl=['ar','he','fa'].includes(l);
+  const label=(e,k)=>{if(!e)return;e.textContent=t[k];e.lang=l;e.dataset.luxBiEnglish=en[k];e.setAttribute('translate','no')};
+  const labelAll=container=>container.querySelectorAll('[data-pulse-label]').forEach(e=>label(e,e.dataset.pulseLabel));
+  const a=document.createElement('button');a.id='luxTimelineInfo';a.type='button';a.className='lux-symbol-nav lux-color-nav lux-pulse-nav';a.setAttribute('aria-label',t.title);a.title=t.title;a.setAttribute('aria-expanded','false');a.setAttribute('aria-controls','luxTimelinePeek');a.setAttribute('translate','no');a.lang=l;a.dataset.luxBiEnglish=en.title;
+  a.innerHTML='<img class="lux-color-icon" src="/assets/icons/luxdot-symbols/pulse.svg?v=stone2" alt=""><span class="lux-pulse-label" data-pulse-label="title"></span><span class="lux-symbol-tooltip"><b data-pulse-label="title"></b><small data-pulse-label="sub"></small></span>';labelAll(a);
   const projects=host.querySelector('a[href*="projects.html"]');if(projects)projects.insertAdjacentElement('afterend',a);else host.appendChild(a);
-
-  const panel=document.createElement("aside");panel.id="luxTimelinePeek";panel.setAttribute("aria-hidden","true");
+  const panel=document.createElement('aside');panel.id='luxTimelinePeek';panel.lang=l;panel.dir=rtl?'rtl':'ltr';panel.setAttribute('translate','no');panel.classList.add('notranslate');panel.setAttribute('aria-hidden','true');panel.setAttribute('aria-labelledby','lpTitle');panel.inert=true;
   panel.innerHTML=`
-    <button type="button" class="lt-close" aria-label="Close">×</button>
-    <div class="lt-k"><span class="lp-dot"></span>LUXDOT PULSE · LIVE TRANSPARENCY</div>
-    <div class="lp-head"><h3>${pulseText.title}</h3><span id="lpVersion">v4.18.39</span></div>
-    <div id="lpStatus" class="lp-status">${pulseText.loading}</div>
+    <button type="button" class="lt-close">×</button>
+    <div class="lt-k"><span class="lp-dot"></span><span data-pulse-label="kicker"></span></div>
+    <div class="lp-head"><h3 id="lpTitle" data-pulse-label="title"></h3><span id="lpVersion">v4.18.39</span></div>
+    <div id="lpStatus" class="lp-status" role="status" aria-live="polite"><span data-pulse-label="loading"></span></div>
     <div class="lp-metrics">
-      <div><small>${pulseText.m15}</small><b id="lp15">—</b><em>${pulseText.visit}</em></div>
-      <div><small>${pulseText.m24}</small><b id="lp24">—</b><em>${pulseText.visit}</em></div>
-      <div><small>${pulseText.m7}</small><b id="lp7">—</b><em>${pulseText.visit}</em></div>
+      <div><small data-pulse-label="m15"></small><b id="lp15">—</b><em><span data-pulse-label="visit"></span></em></div>
+      <div><small data-pulse-label="m24"></small><b id="lp24">—</b><em><span data-pulse-label="visit"></span></em></div>
+      <div><small data-pulse-label="m7"></small><b id="lp7">—</b><em><span data-pulse-label="visit"></span></em></div>
     </div>
     <div id="lpSpark"></div>
-    <div class="lp-section"><b>${pulseText.top}</b><div id="lpPages" class="lp-pages"><span>—</span></div></div>
-    <div class="lp-section"><b>${pulseText.changes}</b><div id="lpChanges" class="lp-changes"></div></div>
-    <div class="lp-section"><b>NOW / NEXT</b><div class="lt-line">
-      <div><b>21.08</b><span>ذاكرة الغوطة · تم</span></div>
-      <div><b>03.09</b><span>ثورة الدقّة · PILOT</span></div>
-      <div><b>07.12</b><span>عصر الدقّة · KICK-OFF</span></div>
+    <div class="lp-section"><b data-pulse-label="top"></b><div id="lpPages" class="lp-pages"><span>—</span></div></div>
+    <div class="lp-section"><b data-pulse-label="changes"></b><div id="lpChanges" class="lp-changes"></div></div>
+    <div class="lp-section"><b data-pulse-label="nowNext"></b><div class="lt-line">
+      <div><b>21.08</b><span data-pulse-label="ghouta"></span></div>
+      <div><b>03.09</b><span data-pulse-label="pilot"></span></div>
+      <div><b>07.12</b><span data-pulse-label="kickoff"></span></div>
     </div></div>
-    <div class="lp-privacy">${pulseText.privacy}</div>
-    <div class="lp-hubs"><a href="witness.html">WITNESS</a><a href="witness-stream.html">WITNESS STREAM</a><a href="calendar.html">365</a><a href="values.html">VALUES</a><a href="research.html">LIVE RESEARCH</a><a href="media.html">SIGNAL</a></div><div class="lp-links"><a href="timeline.html?lang=${encodeURIComponent(lang)}">${pulseText.calendar}</a><a href="pulse-methodology.html?lang=${encodeURIComponent(lang)}">${pulseText.method}</a></div>`;
+    <div class="lp-privacy"><span data-pulse-label="privacy"></span></div>
+    <div class="lp-hubs"><a href="${pulseHref('witness.html',l)}" data-pulse-label="witness"></a><a href="${pulseHref('witness-stream.html',l)}" data-pulse-label="witnessStream"></a><a href="${pulseHref('calendar.html',l)}">365</a><a href="${pulseHref('values.html',l)}" data-pulse-label="values"></a><a href="${pulseHref('research.html',l)}" data-pulse-label="research"></a><a href="${pulseHref('media.html',l)}" data-pulse-label="signal"></a></div>
+    <div class="lp-links"><a href="${pulseHref('timeline.html',l)}" data-pulse-label="calendar"></a><a href="${pulseHref('pulse-methodology.html',l)}" data-pulse-label="method"></a></div>`;
+  labelAll(panel);const close=panel.querySelector('.lt-close');close.setAttribute('aria-label',t.close);close.dataset.luxBiEnglish=en.close;
   document.body.appendChild(panel);
-
-  a.addEventListener("click",()=>{const open=panel.classList.toggle("open");panel.setAttribute("aria-hidden",open?"false":"true");if(open)loadPulse()});
-  panel.querySelector(".lt-close").addEventListener("click",()=>{panel.classList.remove("open");panel.setAttribute("aria-hidden","true")});
-
-  let lastLoad=0;
+  function openPanel(open){panel.classList.toggle('open',open);panel.setAttribute('aria-hidden',String(!open));panel.inert=!open;a.setAttribute('aria-expanded',String(open));if(open){close.focus({preventScroll:true});void loadPulse()}else a.focus({preventScroll:true})}
+  a.addEventListener('click',()=>openPanel(!panel.classList.contains('open')));close.addEventListener('click',()=>openPanel(false));panel.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();openPanel(false)}});
+  let lastLoad=0,busy=false;
+  const status=panel.querySelector('#lpStatus'),statusLabel=status.querySelector('span');
+  function setStatus(k,good=false){statusLabel.dataset.pulseLabel=k;label(statusLabel,k);status.classList.toggle('lp-good',good);status.classList.toggle('lp-warn',k!=='loading'&&!good)}
+  function textNode(tag,value){const e=document.createElement(tag);e.textContent=String(value??'');e.dir='auto';return e}
+  function showRows(target,rows,render){const elements=rows.map(render);target.replaceChildren(...(elements.length?elements:[textNode('span','—')]))}
   async function loadPulse(){
-    if(Date.now()-lastLoad<45000)return;lastLoad=Date.now();
-    const status=panel.querySelector("#lpStatus");
-    try{
-      const r=await fetch("/api/transparency",{headers:{"accept":"application/json"}});
-      const d=await r.json();
-      panel.querySelector("#lpVersion").textContent="v"+(d.release?.version||"4.18.39");
-      const changes=d.release?.recentChanges||[];
-      panel.querySelector("#lpChanges").innerHTML=changes.slice(0,4).map(x=>`<div><strong>${x.title}</strong><span>${x.detail}</span></div>`).join("")||"<span>—</span>";
-      const an=d.analytics||{};
-      if(an.status==="live"){
-        status.innerHTML='<span class="lp-good">● LIVE</span> Cloudflare aggregated analytics';
-        panel.querySelector("#lp15").textContent=fmt(an.windows?.last15m?.visits);
-        panel.querySelector("#lp24").textContent=fmt(an.windows?.last24h?.visits);
-        panel.querySelector("#lp7").textContent=fmt(an.windows?.last7d?.visits);
-        panel.querySelector("#lpSpark").innerHTML=spark((an.hourly24h||[]).map(x=>+x.visits||0));
-        panel.querySelector("#lpPages").innerHTML=(an.topPages||[]).slice(0,5).map(x=>`<div><span>${x.path}</span><b>${fmt(x.visits)}</b></div>`).join("")||"<span>لا بيانات كافية بعد</span>";
-      }else if(an.status==="setup_required"){
-        status.innerHTML='<span class="lp-warn">● SETUP</span> البيانات الحية بانتظار ربط Secret التحليلات';
-      }else{
-        status.innerHTML='<span class="lp-warn">● DEGRADED</span> القياس الحي غير متاح مؤقتًا';
-      }
-    }catch{
-      status.innerHTML='<span class="lp-warn">● OFFLINE</span> تعذر تحديث القياس الآن';
+   if(busy||Date.now()-lastLoad<45000)return;busy=true;lastLoad=Date.now();setStatus('loading');
+   try{
+    const data=await fetchPulse();
+    panel.querySelector('#lpVersion').textContent='v'+String(data.release?.version||'4.18.39');
+    const changes=Array.isArray(data.release?.recentChanges)?data.release.recentChanges.filter(x=>x&&typeof x==='object').slice(0,4):[];
+    showRows(panel.querySelector('#lpChanges'),changes,x=>{const row=document.createElement('div');row.append(textNode('strong',x.title),textNode('span',x.detail));return row});
+    const an=data.analytics||{};
+    if(an.status==='live'){
+     setStatus('live',true);
+     panel.querySelector('#lp15').textContent=fmt(an.windows?.last15m?.visits,l);
+     panel.querySelector('#lp24').textContent=fmt(an.windows?.last24h?.visits,l);
+     panel.querySelector('#lp7').textContent=fmt(an.windows?.last7d?.visits,l);
+     const graph=panel.querySelector('#lpSpark');
+     graph.innerHTML=spark(Array.isArray(an.hourly24h)?an.hourly24h.slice(0,24).map(x=>x?.visits):[]);
+     graph.querySelector('svg')?.setAttribute('aria-label',t.trend);
+     const pages=Array.isArray(an.topPages)?an.topPages.filter(x=>x&&typeof x==='object').slice(0,5):[],target=panel.querySelector('#lpPages');
+     if(pages.length)showRows(target,pages,x=>{const row=document.createElement('div');row.append(textNode('span',x.path),textNode('b',fmt(x.visits,l)));return row});
+     else{const span=document.createElement('span');label(span,'noData');target.replaceChildren(span)}
+    }else{
+     // Never leave stale measurements looking current when a later request fails.
+     for(const id of ['lp15','lp24','lp7'])panel.querySelector('#'+id).textContent='—';
+     panel.querySelector('#lpSpark').replaceChildren();panel.querySelector('#lpPages').replaceChildren(textNode('span','—'));
+     setStatus(an.status==='setup_required'?'setup':'degraded');
     }
+   }catch{
+    for(const id of ['lp15','lp24','lp7'])panel.querySelector('#'+id).textContent='—';
+    panel.querySelector('#lpSpark').replaceChildren();panel.querySelector('#lpPages').replaceChildren(textNode('span','—'));panel.querySelector('#lpChanges').replaceChildren(textNode('span','—'));setStatus('offline');
+   }finally{busy=false}
   }
  }
- if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",installLuxPulse);else installLuxPulse();
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',installLuxPulse);else installLuxPulse();
 })();
 
 /* v4.17.3 shared Today Context */
@@ -199,7 +233,7 @@ function open(){if(o.open||document.querySelector('dialog[open]'))return;returnF
 (()=>{const d=document;if(!d.head)return;let l=d.getElementById('lx-stone-v2-style');if(!l){l=d.createElement('link');l.id='lx-stone-v2-style';l.rel='stylesheet';l.href='/luxdot-stone-v2.css?v=20261220stone2';d.head.appendChild(l)}if(!d.querySelector('script[data-lx-stone-loader]')){const s=d.createElement('script');s.src='/luxdot-stone-v2.js?v=20261220stone2';s.defer=true;s.dataset.lxStoneLoader='1';d.head.appendChild(s)}})();
 
 /* Install the language layer on shell pages missing the explicit bridge. */
-(()=>{function boot(){if(window.__luxContentLanguageFoundation||document.querySelector('script[src*="content-language-core.js"]'))return;const sc=document.createElement('script');sc.src='/content-language-core.js?v=lx28';sc.defer=true;document.head.appendChild(sc)}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot,{once:true});else boot()})();
+(()=>{function boot(){if(window.__luxContentLanguageFoundation||document.querySelector('script[src*="content-language-core.js"]'))return;const sc=document.createElement('script');sc.src='/content-language-core.js?v=lx28-maint5';sc.defer=true;document.head.appendChild(sc)}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot,{once:true});else boot()})();
 
 /* Illustrated cartouches across the public site. */
 (()=>{if(!document.head||window.__lxCartoucheLoader)return;window.__lxCartoucheLoader=true;const l=document.createElement('link');l.rel='stylesheet';l.href='/luxdot-cartouche-art.css?v=20261227';document.head.append(l);const s=document.createElement('script');s.src='/luxdot-cartouche-art.js?v=20261227';s.defer=true;document.head.append(s)})();

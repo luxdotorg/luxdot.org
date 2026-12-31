@@ -13,6 +13,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -46,3 +48,12 @@ jobs:
           PY
       - name: Shell navigation contract
         run: python tools/check_shell_contract.py
+      - name: Locale integrity — no incomplete new public content
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          python tools/locale_integrity.py --check-audit --base "$BASE_SHA"
+          python tools/test_locale_integrity.py
+          node tools/test_profile_topics.cjs
+          node tools/test_locale_runtime.cjs
+          node tools/test_world_calendar_locale.cjs

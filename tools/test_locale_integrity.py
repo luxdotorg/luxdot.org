@@ -1,0 +1,25 @@
+import copy,hashlib
+from locale_integrity import *
+doc=read('data/content-locales/index.json');row=doc['strings']['medical.clinical-medicine'];assert full(row['translations'])
+assert pack_check(doc)==[]
+bad=copy.deepcopy(doc);del bad['strings']['medical.clinical-medicine']['translations']['nl'];assert pack_check(bad)
+bad=copy.deepcopy(doc);bad['strings']['medical.clinical-medicine']['translations']['ar']+=' جديد';assert pack_check(bad)
+bad=copy.deepcopy(doc);bad['strings']['medical.clinical-medicine']['translations']['en']='الطب السريري';assert pack_check(bad)
+html=lambda x:'<html><body><main>'+x+'</main></body></html>'
+assert not html_errors('test.html',html('<p>Old text</p>'),html('<div><p>Old text</p></div>'),doc['strings'])
+assert html_errors('test.html',html(''),html('<p>New text without translation.</p>'),doc['strings'])
+assert not html_errors('test.html',html(''),html('<p data-lux-content-key="medical.clinical-medicine">الطب السريري</p>'),doc['strings'])
+assert html_errors('test.html',html(''),html('<p data-lux-content-key="medical.clinical-medicine">Changed source</p>'),doc['strings'])
+assert html_errors('test.html',html(''),html('<p data-lux-content-key="medical.clinical-medicine"><b>الطب السريري</b></p>'),doc['strings'])
+assert html_errors('test.html',html(''),html('<p lang="ar" data-lux-original>نص جديد بلا مصدر</p>'),doc['strings'])
+assert not html_errors('test.html',html(''),html('<p lang="ar" data-lux-original data-lux-source-ref="source-id">اقتباس أصلي</p>'),doc['strings'])
+assert data_errors('x.json','{}','{"summary":"new editorial text"}')
+assert not data_errors('x.json','{}',json.dumps({'summary': row['translations']}))
+assert len(topic_table())==242
+shared=read('data/locale-corrections.json')
+assert not shared_errors(shared)
+source=next(iter(shared['shared']));broken=copy.deepcopy(shared);del broken['shared'][source]['translations']['de'];assert shared_errors(broken)
+broken=copy.deepcopy(shared);broken['shared'][source]['pages'].append('support.html');assert shared_errors(broken)
+broken=copy.deepcopy(shared);del broken['shared'][source];assert shared_errors(broken,shared)
+report=audit();assert report['totals']['pages']==len(report['pages']);assert report['totals']['profileEnglishTopics']==242;assert report['totals']['profileAllLocaleTopics']>=124
+print('Locale audit: complete pack, missing locale, changed source, invalid original, HTML and editorial JSON gate tests passed.')
