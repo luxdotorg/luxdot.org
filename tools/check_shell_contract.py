@@ -22,6 +22,8 @@ subprocess.run(['node', 'tools/test_language_foundation.js'], check=True)
 
 subprocess.run(['node', 'tools/test_language_round2.js'], check=True)
 
+subprocess.run(['node', 'tools/test_pulse_shell.cjs'], check=True)
+
 subprocess.run(['node', 'tools/test_kids_atlas.js'], check=True)
 
 subprocess.run(['node', 'tools/test_pet_galaxy.js'], check=True)
@@ -74,6 +76,8 @@ subprocess.run(["node", "tools/test_harm_public27.cjs"], check=True)
 subprocess.run(["node", "tools/test_locale_continuity28.cjs"], check=True)
 
 subprocess.run(["node", "tools/test_research_locale29.cjs"], check=True)
+subprocess.run(["python", "tools/generate_savior_research_locales.py", "--check"], check=True)
+subprocess.run(["python", "tools/generate_underground_research_locales.py", "--check"], check=True)
 
 subprocess.run(["node", "tools/test_research_filter30.cjs"], check=True)
 subprocess.run(["node", "tools/test_research_reading31.cjs"], check=True)

@@ -11,9 +11,10 @@ def jsconst(s,name):
     return json.JSONDecoder().raw_decode(s.split('const '+name+'=',1)[1])[0]
 def path(url):return unquote(urlsplit(url or '').path.lstrip('/'))
 def public(p):return p.endswith('.html') and not re.search(r'(^|/)(?:admin|private|internal)(?:/|[-.]|$)|(?:vault|preview|report-verify|memory-submit|player-shell|PAGE_TEMPLATE|stone-review|harm-dashboard|ruqayya-green-journey)',p,re.I)
+editorial=read('data/content-locales/index.json')['strings']
 class Page(HTMLParser):
     def __init__(self,p):
-        super().__init__(convert_charrefs=True); self.stack=[];self.title=[];self.headings=[];self.body=[];self.trans=[];self.desc='';self.noindex=False
+        super().__init__(convert_charrefs=True); self.stack=[];self.title=[];self.headings=[];self.body=[];self.trans=[];self.title_trans=[];self.desc='';self.noindex=False
         self.feed(p.read_text(encoding='utf-8'))
     def handle_starttag(self,t,attrs):
         a=dict(attrs)
@@ -22,6 +23,9 @@ class Page(HTMLParser):
             if a.get('name','').lower()=='robots' and 'noindex' in a.get('content','').lower():self.noindex=True
         if t not in ('area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr'):
             self.stack.append(t)
+        if t=='h1' and 'main' in self.stack and a.get('data-lux-content-key','').startswith('au.'):
+            vals=editorial.get(a['data-lux-content-key'],{}).get('translations',{})
+            self.title_trans.extend(v for k,v in vals.items() if k!='ar' and isinstance(v,str))
         if t in ('h1','h2','h3','p','a','span') and a.get('data-lx2-label') and 'main' in self.stack:
             try:
                 labels=json.loads(a['data-lx2-label'])
@@ -42,7 +46,7 @@ navpages={}
 for n in nav:
     url=n.get('href') or '';p=path(url)
     if n.get('canonical') and url and not urlsplit(url).fragment and not urlsplit(url).query and public(p) and (ROOT/p).is_file():navpages[p]=n
-records={}
+records={};localized_titles={}
 for p,n in sorted(navpages.items()):
     x=Page(ROOT/p)
     if x.noindex:continue
@@ -53,8 +57,9 @@ for p,n in sorted(navpages.items()):
     headings=compact(' · '.join(v for v in map(compact,x.headings) if v))[:1100]
     # Do not index bank coordinates or form submissions; index support headings only.
     body='' if p=='support.html' else compact(' '.join(x.body+x.trans))[:2500]
+    if x.title_trans:localized_titles[p]=compact(' · '.join(x.title_trans))
     # Explicit page titles/labels, no inferred translation or fabricated confidence.
-    records[p]={'href':p,'title':title,'labels':labels,'headings':headings,'text':compact(x.desc+' '+body),'domains':c[3] if c else [],'status':c[4] if c else None,'lki':lki.get(p) or m.get('lki'),'confidence':m.get('confidence'),'review':m.get('review_status'),'related':[]}
+    records[p]={'href':p,'title':title,'labels':labels,'headings':headings,'text':compact(localized_titles.get(p,'')+' '+x.desc+' '+body),'domains':c[3] if c else [],'status':c[4] if c else None,'lki':lki.get(p) or m.get('lki'),'confidence':m.get('confidence'),'review':m.get('review_status'),'related':[]}
 def add(p,q,kind):
     if p==q or p not in records or q not in records:return
     if not any(r['href']==q and r['kind']==kind for r in records[p]['related']):records[p]['related'].append({'href':q,'kind':kind})
@@ -67,7 +72,7 @@ for p,r in records.items(): r['related'].sort(key=lambda x:({'research':0,'paren
 out=list(records.values())
 meta={'domains':[{'id':d[0],'color':d[1],'labels':d[2:5]} for d in domains],'statuses':[{'id':s[0],'labels':s[1:4]} for s in jsconst(sls,'statuses')],'count':len(out),'classified':sum(bool(x['domains']) for x in out),'connections':sum(len(x['related']) for x in out)}
 # Keep the global header lookup lightweight; complete text and relations remain in the full index.
-quick=[{k:r[k] for k in ('href','title','labels','lki')}|{'headings':r['headings'][:260],'text':r['text'][:320]} for r in out]
+quick=[{k:r[k] for k in ('href','title','labels','lki')}|{'headings':r['headings'][:260],'text':r['text'][:max(320,len(localized_titles.get(r['href'],'')))]} for r in out]
 files={'search-index.json':out,'data/knowledge-spectrum.json':meta,'data/quick-search-index.json':quick}
 for p,v in files.items():
     s=json.dumps(v,ensure_ascii=False,separators=(',',':'))+'\n'
