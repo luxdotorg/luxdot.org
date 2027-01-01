@@ -1,6 +1,6 @@
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
-const {routeKey,buildIndex}=require('../luxdot-navigation-tree.js');
+const {routeKey,buildIndex,localizedEditorialTitle,localizedAstronomyLabel}=require('../luxdot-navigation-tree.js');
 const origin='https://luxdot.org';
 const data=JSON.parse(fs.readFileSync('data/navigation-tree.json','utf8')),ix=buildIndex(data,origin);
 assert.equal(routeKey('https://luxdot.org/prophets/adam?lang=ar&luxembed=1',origin),'/prophets/adam.html');
@@ -36,3 +36,19 @@ assert(!ix.candidates('/witness-vault').length);assert(!ix.candidates('/harm-das
 assert(!ix.candidates('/ruqayya-green-journey/index.html').length);
 assert(!ix.candidates('/PAGE_TEMPLATE_MULTILINGUAL.html').length);
 console.log('Navigation tree: '+data.nodes.length+' nodes; deep routes, sections, 52 query locations, aliases, alternate-path continuation, privacy exclusions and real file links passed.');
+
+// Hidden Arabic source text must never leak into a certified localized route label.
+let asked='';
+const doc={querySelector:s=>s.includes('data-lux-editorial-locale="nl"')?{querySelector:t=>{asked=t;return {textContent:'Astrobiologie'}}}:null};
+assert.equal(localizedEditorialTitle(doc,'nl'),'Astrobiologie');
+assert(asked.includes('data-lux-localized="nl"'));
+assert.equal(localizedEditorialTitle(doc,'ar'),'');
+assert.equal(localizedEditorialTitle(doc,'invalid'),'');
+
+for(const l of 'ar en nl de fr es tr uk pl he fa hi id zh pt sw ku jv'.split(' ')){
+ assert(localizedAstronomyLabel('Astronomy',l),l);
+ if(l!=='en')assert.notEqual(localizedAstronomyLabel('Astronomy',l),'Astronomy',l);
+ assert.equal(localizedAstronomyLabel('Astrobiology',l),'');
+}
+assert.equal(localizedAstronomyLabel('Astronomy','he'),'אסטרונומיה');
+assert.equal(localizedAstronomyLabel('Astronomy','fa'),'اخترشناسی');

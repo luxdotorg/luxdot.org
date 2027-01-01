@@ -32,7 +32,7 @@ function read(file){
  }).finally(()=>clearTimeout(timeout));
  cache.set(file,p);return p;
 }
-function dictionaryFiles(l){return ['data/bilingual/ar.json',...(l==='en'||l==='ar'?[]:['data/bilingual/'+l+'.json']),'data/content-locales/index.json?v=3','data/locale-corrections.json?v=5']}
+function dictionaryFiles(l){return ['data/bilingual/ar.json',...(l==='en'||l==='ar'?[]:['data/bilingual/'+l+'.json']),'data/content-locales/index.json?v=13','data/locale-corrections.json?v=6']}
 function retryAt(files,automatic=false){return Math.min(Infinity,...files.map(f=>failures.get(f)).filter(x=>x&&(!automatic||x.attempts<MAX_AUTO_ATTEMPTS)).map(x=>x.retryAt))}
 function unique(pairs){const m=new Map();for(const [a,b] of pairs){const k=norm(a),v=norm(b);if(!k||!v)continue;if(!m.has(k))m.set(k,v);else if(m.get(k)!==v)m.set(k,null)}return m}
 function visible(e,editorial=false){
@@ -48,6 +48,16 @@ const setAttr=(e,k,v)=>{if(e.getAttribute(k)!==v)e.setAttribute(k,v)};
 function mark(e,l,en){setAttr(e,'lang',l);setAttr(e,'dir',['ar','he','fa'].includes(l)?'rtl':'ltr');setAttr(e,'data-lux-localized',l);setAttr(e,'translate','no');if(en)setAttr(e,'data-lux-bi-english',en);if(e.hasAttribute('data-lux-fallback-lang'))e.removeAttribute('data-lux-fallback-lang')}
 function setText(e,v,l,en){if(norm(e.textContent)!==norm(v))e.textContent=v;mark(e,l,en)}
 function validLocaleRow(row,l){return row&&typeof row[l]==='string'&&norm(row[l])}
+// Paired dossiers retain an Arabic and English source leaf for each instance.
+function pairedComplete(main,keys,active,alts,meta,pack,l){
+ const total=Number(main.dataset.luxEditorialCount),altCount=Number(main.dataset.luxEditorialAltCount);
+ const rowFor=k=>pack.strings?.[k]?.translations,valid=k=>langs.every(t=>validLocaleRow(rowFor(k),t));
+ if(!total||keys.length!==total||active.length*2!==total||alts.length!==altCount||!meta||!valid(main.dataset.luxMetaKey))return false;
+ if(!keys.every(e=>!e.children.length&&valid(e.dataset.luxContentKey)))return false;
+ return active.every(e=>e.dataset.luxLocalized===l&&norm(e.textContent)===norm(rowFor(e.dataset.luxContentKey)[l]))&&
+  alts.every(e=>valid(e.dataset.luxAltKey)&&e.dataset.luxLocalizedAlt===l&&norm(e.getAttribute('alt'))===norm(rowFor(e.dataset.luxAltKey)[l]))&&
+  norm(meta.getAttribute('content'))===norm(rowFor(main.dataset.luxMetaKey)[l]);
+}
 function curatedMap(page,l){
  const m=new Map();
  for(const [a,row] of Object.entries(page)){
@@ -93,10 +103,14 @@ function process(main,l,index){
  const shown=e=>{if(!e)return false;if(!visibility.has(e))visibility.set(e,visible(e));return visibility.get(e)};
  const match=v=>curatedMatch(curated,v);
  const targetFor=en=>l==='en'?en:enToTarget.get(en);
- const editorial=main.dataset.luxLocalEditorial==='au',keys=[...main.querySelectorAll('[data-lux-content-key]')];
+ const editorial=main.dataset.luxLocalEditorial==='au',partial=main.dataset.luxLocalEditorial==='partial',paired=main.dataset.luxLocalEditorial==='paired',keys=[...main.querySelectorAll('[data-lux-content-key]')];
+ // Only the active authored leaf is rendered; the other source remains available.
+ const active=paired?keys.filter(e=>e.classList.contains(l==='ar'?'hsl-ar':'hsl-en')):keys;
+ if(paired){main.classList.toggle('hsl-english',l!=='ar');setAttr(main,'lang',l);setAttr(main,'dir',['ar','he','fa'].includes(l)?'rtl':'ltr')}
+
  // Collect all reads before writes to avoid forced layout on each translated element.
- for(const e of keys){
-  if(!(editorial?visible(e,true):shown(e))||e.children.length)continue;
+ for(const e of active){
+  if((!paired&&!((editorial||partial)?visible(e,true):shown(e)))||e.children.length)continue;
   const row=pack.strings?.[e.dataset.luxContentKey]?.translations;
   if(validLocaleRow(row,l)){reserved.add(e);if(norm(e.textContent)!==norm(row[l])||e.dataset.luxLocalized!==l)edits.push(()=>setText(e,row[l],l,row.en))}
  }
@@ -127,6 +141,24 @@ function process(main,l,index){
   if(v&&v!==raw){edits.push(()=>{if(norm(e.textContent)===raw)setText(e,v,l,en)})}
  }
  const count=edits.length;for(const edit of edits)edit();
+ if(partial||paired){
+  const title=[...main.querySelectorAll('h1 [data-lux-content-key]')].find(e=>e.dataset.luxLocalized===l&&visible(e,true));
+  if(title)d.title=title.textContent+' · LuxDot';
+ }
+ if(paired){
+  const alts=[...main.querySelectorAll('img[data-lux-alt-key]')],meta=d.head.querySelector('meta[name=description]');
+  for(const image of alts){
+   const row=pack.strings?.[image.dataset.luxAltKey]?.translations;
+   if(validLocaleRow(row,l)){setAttr(image,'alt',row[l]);setAttr(image,'lang',l);setAttr(image,'translate','no');setAttr(image,'data-lux-localized-alt',l)}
+  }
+  const row=pack.strings?.[main.dataset.luxMetaKey]?.translations;
+  if(meta&&validLocaleRow(row,l))setAttr(meta,'content',row[l]);
+  if(index.complete&&pairedComplete(main,keys,active,alts,meta,pack,l)){
+   const changed=main.dataset.luxLocalPage!=='all'||main.dataset.luxEditorialLocale!==l;
+   setAttr(main,'data-lux-local-page','all');setAttr(main,'data-lux-editorial-locale',l);
+   if(changed)d.dispatchEvent(new CustomEvent('luxdot-editorial-localized'));
+  }else{main.removeAttribute('data-lux-local-page');main.removeAttribute('data-lux-editorial-locale')}
+ }
  if(editorial){
   // Do not certify a partial, malformed, missing or stale pack as local editorial content.
   const complete=index.complete&&keys.length===Number(main.dataset.luxEditorialCount)&&keys.length>0&&keys.every(e=>{
@@ -134,11 +166,13 @@ function process(main,l,index){
    return !e.children.length&&langs.every(t=>validLocaleRow(row,t))&&e.dataset.luxLocalized===l&&norm(e.textContent)===norm(row[l]);
   });
   if(complete){
+   const changed=main.dataset.luxLocalPage!=='all'||main.dataset.luxEditorialLocale!==l;
    setAttr(main,'data-lux-local-page','all');
    setAttr(main,'data-lux-editorial-locale',l);
    const title=main.querySelector('h1[data-lux-content-key]'),lead=main.querySelector('.lead[data-lux-content-key],.lead [data-lux-content-key]');
    if(title)d.title=title.textContent+' · LuxDot';
    if(lead&&d.head.querySelector('meta[name=description]'))setAttr(d.head.querySelector('meta[name=description]'),'content',lead.textContent);
+   if(changed)d.dispatchEvent(new CustomEvent('luxdot-editorial-localized'));
   }else{
    main.removeAttribute('data-lux-local-page');
    main.removeAttribute('data-lux-editorial-locale');
@@ -177,7 +211,7 @@ async function apply(l=current(),provided=null){
 }
 function schedule(){clearTimeout(timer);timer=setTimeout(()=>{if(inFlight){scheduled=true;return}void apply().catch(()=>{})},180)}
 function relevant(m){const e=m.target.nodeType===1?m.target:m.target.parentElement;if(!e)return false;
- const keyed=e.closest('[data-lux-content-key]')&&e.closest('[data-lux-local-editorial=au]');
+ const keyed=e.closest('[data-lux-content-key]')&&e.closest('[data-lux-local-editorial=au],[data-lux-local-editorial=partial],[data-lux-local-editorial=paired]');
  if(e.closest(keyed?skip.replace(',header,nav,footer,',',footer,'):skip))return false;
  if(e.closest(mainSelector))return true;
  if(m.type==='attributes'&&e.querySelector?.(mainSelector))return true;

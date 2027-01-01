@@ -24,9 +24,9 @@
   "totals": {
     "staticPages": 485,
     "pagesWithArabicCandidates": 449,
-    "pagesWithUnpairedArabicCandidates": 415,
-    "exactCandidateFragments": 4396,
-    "unpairedCandidateFragments": 11743,
+    "pagesWithUnpairedArabicCandidates": 390,
+    "exactCandidateFragments": 4806,
+    "unpairedCandidateFragments": 11376,
     "localOnlySensitive": 31,
     "profilePages": 242,
     "profileEnglishTopics": 242,
@@ -87,8 +87,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 21,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 10
+      "exactLocalEnglishPairs": 21,
+      "unpairedArabicCandidates": 0
     },
     "abulafia-comparative-lab.html": {
       "source": "ar",
@@ -615,8 +615,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 21,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 10
+      "exactLocalEnglishPairs": 21,
+      "unpairedArabicCandidates": 0
     },
     "environment-sustainability.html": {
       "source": "ar",
@@ -638,108 +638,108 @@
       "englishRegistered": false,
       "registeredLocaleCount": 0,
       "audit": "static-candidate",
-      "arabicCandidateFragments": 15,
-      "exactLocalEnglishPairs": 7,
-      "unpairedArabicCandidates": 8
+      "arabicCandidateFragments": 17,
+      "exactLocalEnglishPairs": 17,
+      "unpairedArabicCandidates": 0
     },
     "eti-02.html": {
       "source": "ar",
       "englishRegistered": false,
       "registeredLocaleCount": 0,
       "audit": "static-candidate",
-      "arabicCandidateFragments": 14,
-      "exactLocalEnglishPairs": 8,
-      "unpairedArabicCandidates": 6
+      "arabicCandidateFragments": 20,
+      "exactLocalEnglishPairs": 20,
+      "unpairedArabicCandidates": 0
     },
     "eti-03.html": {
       "source": "ar",
       "englishRegistered": false,
       "registeredLocaleCount": 0,
       "audit": "static-candidate",
-      "arabicCandidateFragments": 26,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 15
+      "arabicCandidateFragments": 29,
+      "exactLocalEnglishPairs": 29,
+      "unpairedArabicCandidates": 0
     },
     "eti-04.html": {
       "source": "ar",
       "englishRegistered": false,
       "registeredLocaleCount": 0,
       "audit": "static-candidate",
-      "arabicCandidateFragments": 14,
-      "exactLocalEnglishPairs": 8,
-      "unpairedArabicCandidates": 6
+      "arabicCandidateFragments": 22,
+      "exactLocalEnglishPairs": 22,
+      "unpairedArabicCandidates": 0
     },
     "eti-05.html": {
       "source": "ar",
       "englishRegistered": false,
       "registeredLocaleCount": 0,
       "audit": "static-candidate",
-      "arabicCandidateFragments": 28,
-      "exactLocalEnglishPairs": 13,
-      "unpairedArabicCandidates": 15
+      "arabicCandidateFragments": 30,
+      "exactLocalEnglishPairs": 30,
+      "unpairedArabicCandidates": 0
     },
     "eti-06.html": {
       "source": "ar",
       "englishRegistered": false,
       "registeredLocaleCount": 0,
       "audit": "static-candidate",
-      "arabicCandidateFragments": 18,
-      "exactLocalEnglishPairs": 8,
-      "unpairedArabicCandidates": 10
+      "arabicCandidateFragments": 20,
+      "exactLocalEnglishPairs": 20,
+      "unpairedArabicCandidates": 0
     },
     "eti-07.html": {
       "source": "ar",
       "englishRegistered": false,
       "registeredLocaleCount": 0,
       "audit": "static-candidate",
-      "arabicCandidateFragments": 34,
-      "exactLocalEnglishPairs": 2,
-      "unpairedArabicCandidates": 32
+      "arabicCandidateFragments": 36,
+      "exactLocalEnglishPairs": 36,
+      "unpairedArabicCandidates": 0
     },
     "eti-08.html": {
       "source": "ar",
       "englishRegistered": false,
       "registeredLocaleCount": 0,
       "audit": "static-candidate",
-      "arabicCandidateFragments": 16,
-      "exactLocalEnglishPairs": 8,
-      "unpairedArabicCandidates": 8
+      "arabicCandidateFragments": 20,
+      "exactLocalEnglishPairs": 20,
+      "unpairedArabicCandidates": 0
     },
     "eti-09.html": {
       "source": "ar",
       "englishRegistered": false,
       "registeredLocaleCount": 0,
       "audit": "static-candidate",
-      "arabicCandidateFragments": 26,
-      "exactLocalEnglishPairs": 12,
-      "unpairedArabicCandidates": 14
+      "arabicCandidateFragments": 28,
+      "exactLocalEnglishPairs": 28,
+      "unpairedArabicCandidates": 0
     },
     "eti-10.html": {
       "source": "ar",
       "englishRegistered": false,
       "registeredLocaleCount": 0,
       "audit": "static-candidate",
-      "arabicCandidateFragments": 24,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 13
+      "arabicCandidateFragments": 26,
+      "exactLocalEnglishPairs": 26,
+      "unpairedArabicCandidates": 0
     },
     "eti-11.html": {
       "source": "ar",
       "englishRegistered": false,
       "registeredLocaleCount": 0,
       "audit": "static-candidate",
-      "arabicCandidateFragments": 18,
-      "exactLocalEnglishPairs": 8,
-      "unpairedArabicCandidates": 10
+      "arabicCandidateFragments": 20,
+      "exactLocalEnglishPairs": 20,
+      "unpairedArabicCandidates": 0
     },
     "eti-12.html": {
       "source": "ar",
       "englishRegistered": false,
       "registeredLocaleCount": 0,
       "audit": "static-candidate",
-      "arabicCandidateFragments": 29,
-      "exactLocalEnglishPairs": 8,
-      "unpairedArabicCandidates": 21
+      "arabicCandidateFragments": 31,
+      "exactLocalEnglishPairs": 31,
+      "unpairedArabicCandidates": 0
     },
     "ettore-majorana.html": {
       "source": "ar",
@@ -854,9 +854,9 @@
       "englishRegistered": true,
       "registeredLocaleCount": 2,
       "audit": "static-candidate",
-      "arabicCandidateFragments": 91,
-      "exactLocalEnglishPairs": 1,
-      "unpairedArabicCandidates": 90
+      "arabicCandidateFragments": 97,
+      "exactLocalEnglishPairs": 82,
+      "unpairedArabicCandidates": 15
     },
     "gothic-architecture.html": {
       "source": "ar",
@@ -1551,8 +1551,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 21,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 10
+      "exactLocalEnglishPairs": 21,
+      "unpairedArabicCandidates": 0
     },
     "karamazov-reader.html": {
       "source": "ar",
@@ -1689,8 +1689,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 21,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 10
+      "exactLocalEnglishPairs": 21,
+      "unpairedArabicCandidates": 0
     },
     "language-genealogy.html": {
       "source": "ar",
@@ -1776,8 +1776,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 21,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 10
+      "exactLocalEnglishPairs": 21,
+      "unpairedArabicCandidates": 0
     },
     "ludwig-van-beethoven.html": {
       "source": "ar",
@@ -1899,8 +1899,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 21,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 10
+      "exactLocalEnglishPairs": 21,
+      "unpairedArabicCandidates": 0
     },
     "mahdi-matrix.html": {
       "source": "ar",
@@ -1953,8 +1953,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 23,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 12
+      "exactLocalEnglishPairs": 23,
+      "unpairedArabicCandidates": 0
     },
     "manuaal-1422-people-land.html": {
       "source": "en",
@@ -2184,8 +2184,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 21,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 10
+      "exactLocalEnglishPairs": 21,
+      "unpairedArabicCandidates": 0
     },
     "nusantara.html": {
       "source": "en",
@@ -2220,8 +2220,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 21,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 10
+      "exactLocalEnglishPairs": 21,
+      "unpairedArabicCandidates": 0
     },
     "origin-reader.html": {
       "source": "ar",
@@ -2256,8 +2256,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 22,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 11
+      "exactLocalEnglishPairs": 22,
+      "unpairedArabicCandidates": 0
     },
     "parapsychology.html": {
       "source": "ar",
@@ -3606,8 +3606,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 21,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 10
+      "exactLocalEnglishPairs": 21,
+      "unpairedArabicCandidates": 0
     },
     "ruqayya-green-journey/index.html": {
       "source": "ar",
@@ -3855,8 +3855,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 21,
-      "exactLocalEnglishPairs": 10,
-      "unpairedArabicCandidates": 11
+      "exactLocalEnglishPairs": 21,
+      "unpairedArabicCandidates": 0
     },
     "sls-spectrum.html": {
       "source": "ar",
@@ -6321,8 +6321,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 21,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 10
+      "exactLocalEnglishPairs": 21,
+      "unpairedArabicCandidates": 0
     },
     "value-beauty.html": {
       "source": "ar",

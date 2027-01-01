@@ -13,6 +13,12 @@ assert html_errors('test.html',html(''),html('<p data-lux-content-key="medical.c
 assert html_errors('test.html',html(''),html('<p data-lux-content-key="medical.clinical-medicine"><b>الطب السريري</b></p>'),doc['strings'])
 assert html_errors('test.html',html(''),html('<p lang="ar" data-lux-original>نص جديد بلا مصدر</p>'),doc['strings'])
 assert not html_errors('test.html',html(''),html('<p lang="ar" data-lux-original data-lux-source-ref="source-id">اقتباس أصلي</p>'),doc['strings'])
+# Explicit image-alt binding is separate from plain-text leaf bindings.
+assert not html_errors('test.html',html(''),html('<img alt="الطب السريري" data-lux-alt-key="medical.clinical-medicine">'),doc['strings'])
+assert html_errors('test.html',html(''),html('<img alt="Changed source" data-lux-alt-key="medical.clinical-medicine">'),doc['strings'])
+assert html_errors('test.html',html(''),html('<img alt="الطب السريري" data-lux-alt-key="unknown.key">'),doc['strings'])
+assert html_errors('test.html',html(''),html('<img alt="" data-lux-alt-key="medical.clinical-medicine">'),doc['strings'])
+assert html_errors('test.html',html(''),html('<button data-lux-alt-key="medical.clinical-medicine">الطب السريري</button>'),doc['strings'])
 assert data_errors('x.json','{}','{"summary":"new editorial text"}')
 assert not data_errors('x.json','{}',json.dumps({'summary': row['translations']}))
 assert len(topic_table())==242

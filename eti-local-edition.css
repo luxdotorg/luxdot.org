@@ -1,0 +1,9 @@
+/* Locale-specific display for the original ETI dossier layout. */
+.eti-local-edition:not(.hsl-english) .hsl-en,
+.eti-local-edition.hsl-english .hsl-ar { display: none !important; }
+.eti-local-edition .lx-pair { display: block; }
+.eti-local-edition .lx-pair > span[lang=en] { border: 0; padding: 0; color: inherit; }
+.eti-local-edition .lx-hero h1 > .hsl-ar,
+.eti-local-edition .lx-hero h1 > .hsl-en { font: inherit; color: inherit; margin: 0; letter-spacing: inherit; }
+.eti-local-edition .eti-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.eti-local-edition [data-lux-content-key] { overflow-wrap: anywhere; min-width: 0; }

@@ -69,7 +69,16 @@ function buildIndex(data,origin){
  }
  return {node,chain,next,valid,findPath,candidates,routeMatches,keyFor,root,nodes:data.nodes,canonical};
 }
-if(typeof module!=='undefined'&&module.exports){module.exports={routeKey,buildIndex};return}
+// Read only the certified active editorial leaf, not both hidden source spans.
+function localizedEditorialTitle(doc,l){
+ if(!/^(ar|en|nl|de|fr|es|tr|uk|pl|he|fa|hi|id|zh|pt|sw|ku|jv)$/.test(l))return '';
+ const root=doc.querySelector('main[data-lux-local-page="all"][data-lux-editorial-locale="'+l+'"]');
+ const h=root?.querySelector('h1[data-lux-content-key][data-lux-localized="'+l+'"],h1 [data-lux-content-key][data-lux-localized="'+l+'"]');
+ return h?.textContent?.trim()||'';
+}
+const astronomyLabels={ar:'الفلك',en:'Astronomy',nl:'Astronomie',de:'Astronomie',fr:'Astronomie',es:'Astronomía',tr:'Astronomi',uk:'Астрономія',pl:'Astronomia',he:'אסטרונומיה',fa:'اخترشناسی',hi:'खगोल विज्ञान',id:'Astronomi',zh:'天文学',pt:'Astronomia',sw:'Astronomia',ku:'Stêrnasî',jv:'Astronomi'};
+function localizedAstronomyLabel(source,l){return source==='Astronomy'?astronomyLabels[l]||astronomyLabels.en:'';}
+if(typeof module!=='undefined'&&module.exports){module.exports={routeKey,buildIndex,localizedEditorialTitle,localizedAstronomyLabel};return}
 if(global.__luxNavigationTree)return;global.__luxNavigationTree=true;
 const d=document,origin=location.origin;
 if(!d.body||!d.querySelector('.lux-header-43108')||d.querySelector('#luxdot-route-bar')||d.body.hasAttribute('data-lux-local-vault'))return;
@@ -100,10 +109,13 @@ const tr=i=>(LANG[locale()]||LANG.en)[i];
 const localizedSupport={ar:'ادعم نقطة نور',en:'Support LuxDot',nl:'Steun LuxDot',de:'LuxDot unterstützen',fr:'Soutenir LuxDot',es:'Apoyar a LuxDot',tr:'LuxDot’u destekle',uk:'Підтримати LuxDot',pl:'Wesprzyj LuxDot',he:'תמיכה ב-LuxDot',fa:'حمایت از LuxDot',hi:'LuxDot का समर्थन करें',id:'Dukung LuxDot',zh:'支持 LuxDot',pt:'Apoie o LuxDot',sw:'Saidia LuxDot',ku:'Piştgiriya LuxDot bike',jv:'Dhukung LuxDot'};
 const localLabel=n=>{const l=locale(),i=l==='ar'?0:l==='nl'?2:1,base=n?.href?.split(/[?#]/)[0]?.replace(/^\//,'');const map={'home.html':'home','index.html':'home','library.html':'library','faith.html':'faith','memory.html':'memory','research.html':'research','projects.html':'projects','media.html':'media','luxdot-hypotheses.html':'hypotheses','radio.html':'radio','tv.html':'tv','world-calendar.html':'calendar','nabd.html':'pulse'};const native=global.LuxLang?.nav?.[l]?.[map[base]];
  if(native)return native.replace(/^[📻●]\s*/u,'');if(base==='support.html')return localizedSupport[l]||localizedSupport.en;
- const source=n?.labels?.[1];const homeLabel=global.LuxDotHomeLocales28?.lookup(l,source);if(homeLabel)return homeLabel;
+ const source=n?.labels?.[1];const astronomy=localizedAstronomyLabel(source,l);if(astronomy)return astronomy;const homeLabel=global.LuxDotHomeLocales28?.lookup(l,source);if(homeLabel)return homeLabel;
  const groupKeys={'Mathematics & logic':'math','Astronomy & cosmos':'astronomy','Physics & energy':'physics','Chemistry & materials':'chemistry','Biology & ecology':'biology','Medicine & neuroscience':'medicine','Engineering & invention':'engineering','Computing & AI':'computing','Language & writing':'linguistics','Philosophy & humanities':'humanities','Literature & poetry':'literature','Visual arts & design':'art','Architecture & cities':'architecture','Music & performance':'music','Society, economy & psychology':'society','Philosophy & schools':'philosophy'};
  const group=global.LuxTransformerLocales28?.packs?.[l]?.[groupKeys[source]];if(group)return group;const local=global.LuxDotAboutLocales24?.lookup(l,source);if(local)return local;
- if(base&&routeKey('/'+base,origin)===routeKey(location.pathname,origin)&&['native-local','native-content','native-interface','auto-selected'].includes(d.documentElement.dataset.luxTranslationMode)){const h=d.querySelector('main h1')?.textContent?.trim();if(h)return h}
+ if(base&&routeKey('/'+base,origin)===routeKey(location.pathname,origin)){
+  const localized=localizedEditorialTitle(d,l);if(localized)return localized;
+  if(['native-local','native-content','native-interface','auto-selected'].includes(d.documentElement.dataset.luxTranslationMode)){const h=d.querySelector('main h1')?.innerText?.trim();if(h)return h}
+ }
  return n?.labels?.[i]||source||n?.labels?.[0]||n?.labels?.[2]||n?.href||''};
 const txt=(tag,cl,t)=>{const e=d.createElement(tag);if(cl)e.className=cl;if(t!=null)e.textContent=t;return e};
 function bdi(text){const e=txt('bdi','',text);e.dir='auto';return e}
@@ -141,7 +153,7 @@ function geometry(){
 if(global.ResizeObserver){const ro=new ResizeObserver(()=>requestAnimationFrame(geometry));ro.observe(header);ro.observe(bar)}
 global.addEventListener('resize',geometry,{passive:true});geometry();
 function labelUI(){direction();map.querySelector('.lux-route-open-label').textContent=tr(0);map.setAttribute('aria-label',tr(0));where.textContent=tr(1);trail.setAttribute('aria-label',tr(1));h.textContent=tr(0);close.setAttribute('aria-label',tr(3));close.title=tr(3);search.placeholder=tr(2);search.setAttribute('aria-label',tr(2));locate.textContent=tr(4);collapse.textContent=tr(5);}
-function titleFallback(){return (d.querySelector('main h1')?.textContent?.trim()||d.title||location.pathname).replace(/\s*[·|]\s*LuxDot\s*$/i,'').slice(0,130)}
+function titleFallback(){return (localizedEditorialTitle(d,locale())||d.querySelector('main h1')?.innerText?.trim()||d.title||location.pathname).replace(/\s*[·|]\s*LuxDot\s*$/i,'').slice(0,130)}
 function sectionLabel(){
  if(!location.hash||!idx||idx.keyFor(active.at(-1))===routeKey(location.href,origin))return '';
  try{const id=decodeURIComponent(location.hash.slice(1)),e=d.getElementById(id);if(!e||bar.contains(e)||dialog.contains(e))return '';
@@ -246,7 +258,7 @@ async function load(){
  try{const r=await fetch(relative('data/navigation-tree.json?v=cycle22'),{credentials:'same-origin'});if(!r.ok)throw Error('map');idx=buildIndex(await r.json(),origin);if(!idx.node(idx.root))throw Error('root');sync(true)}
  catch{idx=null;failed=true;sync(true)}finally{loading=false;if(dialog.open)render()}
 }
-d.addEventListener('luxdot-language-ready',()=>sync());d.addEventListener('luxdot-home-locales28-ready',()=>sync(true));d.addEventListener('luxdot-content-language-ready',()=>sync(true));
+d.addEventListener('luxdot-language-ready',()=>sync());d.addEventListener('luxdot-home-locales28-ready',()=>sync(true));d.addEventListener('luxdot-content-language-ready',()=>sync(true));d.addEventListener('luxdot-editorial-localized',()=>sync(true));
 d.addEventListener('luxlang',()=>setTimeout(sync,0));
 global.addEventListener('hashchange',()=>sync(true));global.addEventListener('popstate',()=>sync(true));
 // Some native cartouches modify location through the History API.

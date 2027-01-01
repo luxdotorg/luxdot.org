@@ -7,7 +7,7 @@ const hidden={closest:()=>({hidden:true}),getClientRects:()=>[],contains:()=>fal
 const listeners={},window={LuxLang:{get:()=> 'en'}};
 let fetchCount=0;const document={readyState:'loading',currentScript:{src:'https://test.invalid/luxdot-locale-integrity.js'},querySelector:()=>null,querySelectorAll:()=>[hidden,profile],addEventListener:(k,v)=>listeners[k]=v};
 const context={window,document,URL,URLSearchParams,location:new URL('https://test.invalid/transformers/test.html?lang=en'),fetch:()=>{fetchCount++;throw Error('profile must not fetch')},getComputedStyle:()=>({visibility:'visible',display:'block'}),setTimeout,clearTimeout,AbortController,Map,Set,WeakMap};
-vm.runInNewContext(src.slice(0,src.indexOf('window.LuxLocaleIntegrity={apply};'))+'window.LuxLocaleIntegrity={apply,unique,activeRoots,curatedMap,correctionsFor,curatedMatch};})();',context);
+vm.runInNewContext(src.slice(0,src.indexOf('window.LuxLocaleIntegrity={apply};'))+'window.LuxLocaleIntegrity={apply,unique,activeRoots,curatedMap,correctionsFor,curatedMatch,pairedComplete};})();',context);
 const lib=window.LuxLocaleIntegrity;
 assert.equal(lib.unique([['same','A'],['same','B']]).get('same'),null);
 assert.equal(lib.unique([[' same ','A'],['same','A']]).get('same'),'A');
@@ -19,6 +19,24 @@ assert.equal(lib.correctionsFor(scoped,'other')['عنوان'],undefined);
 assert.equal(lib.correctionsFor({shared:scoped.shared},'research.html')['عنوان'].en,'Title');
 const ambiguous=new Map([['x.',null],['x',{en:'Not applicable'}]]);
 assert.equal(lib.curatedMatch(ambiguous,'x.'),null);
+// A paired editorial page must fail closed if any source row, visible leaf,
+ // image alternative, metadata or declared count does not match.
+const locales='ar en nl de fr es tr uk pl he fa hi id zh pt sw ku jv'.split(' ');
+const row=Object.fromEntries(locales.map(l=>[l,l+' text']));
+const pack={strings:{body:{translations:row},meta:{translations:row}}};
+const main={dataset:{luxEditorialCount:'2',luxEditorialAltCount:'1',luxMetaKey:'meta'}};
+const active={children:[],dataset:{luxContentKey:'body',luxLocalized:'de'},textContent:'de text'};
+const inactive={children:[],dataset:{luxContentKey:'body'},textContent:'ar text'};
+const alt={dataset:{luxAltKey:'body',luxLocalizedAlt:'de'},getAttribute:()=> 'de text'};
+const meta={getAttribute:()=> 'de text'};
+const complete=()=>lib.pairedComplete(main,[active,inactive],[active],[alt],meta,pack,'de');
+assert.equal(complete(),true);
+assert.equal(lib.pairedComplete(main,[active],[active],[alt],meta,pack,'de'),false);
+assert.equal(lib.pairedComplete(main,[active,inactive],[active],[],meta,pack,'de'),false);
+assert.equal(lib.pairedComplete(main,[active,inactive],[active],[alt],{getAttribute:()=> 'en text'},pack,'de'),false);
+active.textContent='wrong';assert.equal(complete(),false);active.textContent='de text';
+alt.dataset.luxLocalizedAlt='en';assert.equal(complete(),false);alt.dataset.luxLocalizedAlt='de';
+delete row.fa;assert.equal(complete(),false);row.fa='fa text';assert.equal(complete(),true);
 async function retryAndRouteTests(){
  let now=10000,attempt=0,work=0,release,counts={};
  const location=new URL('https://test.invalid/research.html?lang=de');
