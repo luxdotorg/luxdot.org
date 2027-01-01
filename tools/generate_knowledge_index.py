@@ -23,9 +23,9 @@ class Page(HTMLParser):
             if a.get('name','').lower()=='robots' and 'noindex' in a.get('content','').lower():self.noindex=True
         if t not in ('area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr'):
             self.stack.append(t)
-        if t=='h1' and 'main' in self.stack and a.get('data-lux-content-key','').startswith('au.'):
+        if 'h1' in self.stack and 'main' in self.stack and a.get('data-lux-content-key','').startswith('au.'):
             vals=editorial.get(a['data-lux-content-key'],{}).get('translations',{})
-            self.title_trans.extend(v for k,v in vals.items() if k!='ar' and isinstance(v,str))
+            self.title_trans.extend(v for k,v in vals.items() if k!='ar' and isinstance(v,str) and (t=='h1' or v not in self.title_trans))
         if t in ('h1','h2','h3','p','a','span') and a.get('data-lx2-label') and 'main' in self.stack:
             try:
                 labels=json.loads(a['data-lx2-label'])

@@ -21,12 +21,28 @@ class Page(HTMLParser):
         if t=='a' and (u:=url(a.get('href',''))):
             # Cartographic licence attribution is interface metadata, not research evidence.
             if a.get('data-research-exclude')=='map-attribution' and u=='https://www.openstreetmap.org/copyright':return
-            self.active=[u,'']
+            self.active={'url':u,'label':'','outside':'','parts':[],'leaf':None,'canonical':a.get('data-lux-canonical-source-label')}
+        if self.active and t=='span' and a.get('data-lux-content-key') and a.get('lang') in ('ar','en') and 'hsl-'+a['lang'] in a.get('class','').split():
+            part=[a['data-lux-content-key'],a['lang'],'']
+            self.active['parts'].append(part);self.active['leaf']=part
     def handle_data(self,d):
-        if self.active:self.active[1]+=d
+        if self.active:
+            self.active['label']+=d
+            if self.active['leaf'] is not None:self.active['leaf'][2]+=d
+            else:self.active['outside']+=d
     def handle_endtag(self,t):
+        if self.active and t=='span':self.active['leaf']=None
         if t=='a' and self.active:
-            u,label=self.active;self.links[u]=re.sub(r'\s+',' ',label).strip()[:180];self.active=None
+            a=self.active; label=a['label']; parts=a['parts']
+            # An explicitly keyed AR/EN label is presentation, not new evidence.
+            # Preserve the canonical English source label and evidence fingerprint.
+            if a['canonical']=='en' and not a['outside'].strip() and len(parts)==2 and parts[0][0]==parts[1][0] and [p[1] for p in parts]==['ar','en']:
+                label=parts[1][2]
+            self.links[a['url']]=re.sub(r'\s+',' ',label).strip()[:180];self.active=None
+# Regression: only a complete keyed label pair collapses to its canonical source name.
+_fixture=Page()
+_fixture.feed('<a href="https://example.org/ref" data-lux-canonical-source-label="en"><span class="hsl-ar" lang="ar" data-lux-content-key="test">عنوان</span><span class="hsl-en" lang="en" data-lux-content-key="test">Source title</span></a><a href="https://example.org/plain">Plain <span>label</span></a>')
+assert _fixture.links=={'https://example.org/ref':'Source title','https://example.org/plain':'Plain label'}
 manifest=read('research-manifest.json');inv=read('source-inventory.json');manual=read('data/research-reviewed-claims.json');foundation=read('data/source-foundation.json');comparison=read('data/evidence-comparison.json');triage=read('data/review-triage.json')
 labels={r['href']:r.get('labels',[]) for r in read('search-index.json')}
 records={}; redirects={'research/global-savior-atlas.html':'savior-atlas.html','research/shaam-breda.html':'shaam-breda.html','sacred-25km-atlas.html':'sacred-120km-network.html'}

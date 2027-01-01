@@ -78,6 +78,7 @@ subprocess.run(["node", "tools/test_locale_continuity28.cjs"], check=True)
 subprocess.run(["node", "tools/test_research_locale29.cjs"], check=True)
 subprocess.run(["python", "tools/generate_savior_research_locales.py", "--check"], check=True)
 subprocess.run(["python", "tools/generate_underground_research_locales.py", "--check"], check=True)
+subprocess.run(["python", "tools/generate_eti_research_locales.py", "--check"], check=True)
 
 subprocess.run(["node", "tools/test_research_filter30.cjs"], check=True)
 subprocess.run(["node", "tools/test_research_reading31.cjs"], check=True)

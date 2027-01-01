@@ -2601,18 +2601,6 @@
     },
     "بحث مرتبط · Related research": {
       "pages": [
-        "eti-01.html",
-        "eti-02.html",
-        "eti-03.html",
-        "eti-04.html",
-        "eti-05.html",
-        "eti-06.html",
-        "eti-07.html",
-        "eti-08.html",
-        "eti-09.html",
-        "eti-10.html",
-        "eti-11.html",
-        "eti-12.html",
         "phi-01.html",
         "phi-02.html",
         "phi-03.html",
@@ -3820,18 +3808,6 @@
     },
     "المصادر والتقاطعات": {
       "pages": [
-        "eti-01.html",
-        "eti-02.html",
-        "eti-03.html",
-        "eti-04.html",
-        "eti-05.html",
-        "eti-06.html",
-        "eti-07.html",
-        "eti-08.html",
-        "eti-09.html",
-        "eti-10.html",
-        "eti-11.html",
-        "eti-12.html",
         "grote-kerk-breda-97.html",
         "grote-kerk-breda-history.html",
         "grote-kerk-breda-nassau.html",
@@ -5650,41 +5626,6 @@
         "sw": "Ufafanuzi",
         "ku": "Pênase",
         "jv": "Definisi"
-      }
-    },
-    "مدخل للفهرسة والتحقق · Lead for verification": {
-      "pages": [
-        "eti-01.html",
-        "eti-02.html",
-        "eti-03.html",
-        "eti-04.html",
-        "eti-05.html",
-        "eti-06.html",
-        "eti-08.html",
-        "eti-09.html",
-        "eti-10.html",
-        "eti-11.html",
-        "eti-12.html"
-      ],
-      "translations": {
-        "ar": "مدخل للفهرسة والتحقق · Lead for verification",
-        "en": "Lead for indexing and verification",
-        "nl": "Vermelding voor indexering en verificatie",
-        "de": "Hinweis zur Erfassung und Überprüfung",
-        "fr": "Piste à indexer et à vérifier",
-        "es": "Pista para indexación y verificación",
-        "tr": "İndeksleme ve doğrulama için araştırma kaydı",
-        "uk": "Матеріал для індексації та перевірки",
-        "pl": "Trop do indeksowania i weryfikacji",
-        "he": "כיוון למפתוח ולאימות",
-        "fa": "سرنخ برای نمایه‌سازی و راستی‌آزمایی",
-        "hi": "अनुक्रमण और सत्यापन का शोध-सूत्र",
-        "id": "Petunjuk untuk pengindeksan dan verifikasi",
-        "zh": "待索引和核验的线索",
-        "pt": "Pista para indexação e verificação",
-        "sw": "Kidokezo cha kuorodhesha na kuthibitisha",
-        "ku": "Serxeta ji bo indekskirin û piştrastkirinê",
-        "jv": "Pituduh kanggo pangindeksan lan verifikasi"
       }
     },
     "ملخص الكتاب": {

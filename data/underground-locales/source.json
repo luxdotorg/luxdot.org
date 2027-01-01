@@ -104,5 +104,542 @@
     "plan": "تحديد الفرضية مسبقاً، توثيق ظروف القياس والهندسة ومواد الموقع، مقارنة فراغات ضابطة ونتائج مستقلة، وحفظ قيود الترخيص والصيانة. الارتباط لا يثبت السببية.",
     "source1": "بحث محكّم",
     "source2": "السجل الأكاديمي"
+  },
+  "round11-common": {
+    "roman-london-link": "AC03 · لندن الرومانية المدفونة",
+    "ellora-link": "AS04 · كهوف إيلورا",
+    "sleeping-lady-link": "AO01 · السيدة النائمة"
+  },
+  "maastricht-underground": {
+    "title": "محاجر ماستريخت الجوفية",
+    "lead": "محاجر الحجر الجيري في جبل سينت بيتيرسبرخ؛ تقاطع الجيولوجيا والعمارة والذاكرة المحلية.",
+    "location": "هولندا · جنوب ليمبورخ",
+    "depth": "شبكات محاجر بأعماق متفاوتة؛ لا قيمة موحدة",
+    "documented": "يُظهر أرشيف Zicht op Maastricht تاريخ استخراج الحجر الجيري في ممرات تحت الأرض منذ أواخر العصر الوسيط. تساعد النقوش التاريخية على فهم العمل وملكية الأراضي. كما يحمل تكوين المنطقة سجلاً للأحافير ويعطي اسم الماسترختي لمرحلة جيولوجية في نهاية العصر الطباشيري.",
+    "limits": "الممرات نتاج استخراج بشري لا شبكة كهوف طبيعية واحدة. مساحة المحاجر أو عمقها لا تعني أن كل الممرات متصلة أو مفتوحة للزيارة. لا يبرهن وجود الأحافير على معاصرة البشر للحيوانات المنقرضة.",
+    "plan": "ربط سجلات استخراج الحجر بتكوينات الجبل وتاريخ ليمبورخ، ومقارنة الوظائف الاقتصادية والثقافية مع فالكنبورخ.",
+    "source1": "أرشيف تاريخي محلي",
+    "source2": "مرجع جيولوجي"
+  },
+  "valkenburg-underground": {
+    "title": "محاجر فالكنبورخ",
+    "lead": "شبكات محاجر صخرية تاريخية تحمل آثار استخراج الحجر والفن والذاكرة المحلية.",
+    "location": "هولندا · جنوب ليمبورخ",
+    "depth": "ممرات استخراج متفاوتة؛ لا قيمة موحدة",
+    "documented": "تشرح مؤسسة أطلال قلعة فالكنبورخ أن شبكة Fluweelengrot تكونت نتيجة استخراج الحجر الجيري المستخدم في البناء، وتشير إلى مدى تاريخي محتمل يعود إلى القرن الحادي عشر أو الثاني عشر. وتوثق إدارة Gemeentegrot روايات وآثاراً ثقافية مرتبطة بالمحاجر.",
+    "limits": "تاريخ المحاجر والقلعة لا يثبت كل قصة شعبية عن الممرات السرية. الموروث يُعرض مع نسبته ومصدره، ولا نستخدمه لتحديد مسارات غير موثقة أو دخول مواقع مغلقة.",
+    "plan": "مقارنة نقوش العمال والمواد الجيولوجية ومخططات المحاجر التاريخية المصرح بها، وربط الملف بتاريخ ماستريخت ومستويات حفظ الآثار.",
+    "source1": "تاريخ المحجر والقلعة",
+    "source2": "الروايات والتاريخ المحلي"
+  },
+  "malta-hypogeum": {
+    "title": "هيبوغيوم مالطا",
+    "lead": "مقبرة من عصور ما قبل التاريخ، تحت سطح الأرض في صخر الجزيرة.",
+    "location": "مالطا · باولا",
+    "depth": "ثلاثة مستويات منحوتة؛ العمق الرقمي غير معتمد في هذا الأطلس",
+    "documented": "تؤرخ اليونسكو استخدام المجمع الجنائزي تقريباً إلى 4000–2500 ق.م. وتصف مؤسسة Heritage Malta حجراته المنحوتة في ثلاثة مستويات؛ بعضها يحاكي تشييد المعابد الظاهرة على السطح ويحفظ رسوماً بالمغرة الحمراء. هذا سجل معماري وطقسي مادي، لا قصة مدينة جوفية كاملة.",
+    "limits": "تُستخدم أسماء حديثة مثل غرفة العرافة لوصف الحجرات. لا تبرهن الأسماء أن وظيفة المكان كانت التنبؤ بالمستقبل. وجود خصائص صوتية لا يثبت أن منشئيه عرفوا تقنيات خارقة.",
+    "plan": "مقارنة مخططات المراحل والتواريخ وسياق اللقى، وربط التغيرات الصوتية بالشكل المعماري وقياسات معتمدة، مع احترام الموقع الجنائزي وحمايته.",
+    "source1": "ملف التراث العالمي والتأريخ",
+    "source2": "إدارة الموقع",
+    "source3": "وصف الطبقات والحفظ"
+  },
+  "longyou-grottoes": {
+    "title": "كهوف لونغيو",
+    "lead": "فراغات صناعية كبيرة منحوتة في الصخور، أعيد اكتشافها في العصر الحديث.",
+    "location": "الصين · تشجيانغ",
+    "depth": "فراغات صخرية صناعية قرب السطح؛ لا عمق موحد في الملف",
+    "documented": "تصف دراسة هندسية محكّمة لعام 2009 عدداً من الكهوف الكبيرة المحفورة بشرياً داخل صخور رسوبية، وتبحث خصائص الصخر والاستقرار والحفاظ على الفراغات. تذكر الدراسة أنها انكشفت في عام 1992 وترى أنها قديمة بنحو ألفي عام أو أكثر.",
+    "limits": "وجود منشآت واسعة دون سجل كامل للمراحل أو أصحاب المشروع لا يبرهن على آلات مجهولة أو حضارة غير بشرية. حتى تقدير العمر في دراسة هندسية يجب مقارنته بأدلة أثرية مستقلة.",
+    "plan": "مراجعة دراسة الصخر وآثار الأدوات والتأريخ التاريخي، ومقارنة فرضيات الوظيفة والاستخدام. لا نقدم تعليمات حفر أو استكشاف الفراغات.",
+    "source1": "بحث هندسي محكّم",
+    "source2": "دراسة هندسية للمقارنة"
+  },
+  "round12-common": {
+    "artifact": "قطعة موثّقة",
+    "panga-link": "AM02 · بانغا يا سعيدي",
+    "lalibela-link": "AS05 · كنائس لاليبيلا"
+  },
+  "oracle-room-malta": {
+    "title": "غرفة العرافة في مالطا",
+    "lead": "حجرة أثرية تثير أسئلة عن الرنين والصوت والطقوس القديمة.",
+    "location": "مالطا · داخل هيبوغيوم",
+    "depth": "حجرة داخل المجمع؛ لا رقم مستقل للعمق",
+    "documented": "تظهر غرفة العرافة بالاسم في مخطط الدراسة الصوتية المنشورة في Antiquity عام 2017. استعمل الباحث قياسات لاستجابة الحجرات للصوت، وأبلغ عن تأييد بعض الملاحظات السابقة دون جميعها. هذا يتيح دراسة أثر هندسة الفراغ في التجربة السمعية.",
+    "limits": "اسم غرفة العرافة تسمية وصفية في مراجع حديثة؛ الوظيفة الأصلية المحددة، وتأثير الترددات على الوعي، وأي ادعاء عن التواصل مع عالم الغيب ليست نتائج تثبتها قياسات الرنين وحدها.",
+    "plan": "مقارنة الاستجابة النبضية وزمن الارتداد بين الحجرات وتكرار القياس، مع فصل الدلالة الثقافية المفترضة عن القياس الفيزيائي. هذا الملف مخصص للحجرة المعروفة بمالطا.",
+    "source1": "بحث محكّم",
+    "source2": "المخطط والمنهج والنتائج"
+  },
+  "sleeping-lady-malta": {
+    "title": "السيدة النائمة",
+    "lead": "تمثال طيني صغير يعرض امرأة في وضعية النوم، اكتشف في سياق جنائزي.",
+    "location": "مالطا · المتحف الوطني للآثار",
+    "depth": "قطعة أثرية من الهيبوغيوم؛ لا عمق ثابت",
+    "documented": "يعرض المتحف الوطني للآثار في مالطا القطعة المعروفة باسم السيدة النائمة، والتي عُثر عليها في هيبوغيوم Ħal Saflieni. توضح القطعة الخصائص الفنية للتماثيل في العصر الحجري الحديث وأهمية توثيق موضع الاكتشاف وسياق العرض.",
+    "limits": "وضعية النوم لا تحسم أن الصورة تمثل إلهة أو كاهنة أو رؤية أخروية. الاسم الحديث ليس نقشاً أصلياً على القطعة. تختلف دلالة الشكل المحتملة عن الهوية التاريخية المثبتة.",
+    "plan": "دراسة مادة التصنيع وشكل الأثواب وسياق اللقى، ومقارنة تماثيل الفترة مع احترام عدم اليقين في التفسير الرمزي.",
+    "source1": "عرض المتحف للقطعة",
+    "source2": "سياق مقارن"
+  },
+  "ellora-caves": {
+    "title": "كهوف إيلورا",
+    "lead": "مجمع معماري منحوت في الصخور البازلتية يضم آثاراً بوذية وهندوسية وجاينية.",
+    "location": "الهند · ماهاراشترا",
+    "depth": "معابد وأديرة منحوتة في واجهة صخرية؛ لا عمق موحد",
+    "documented": "تصف اليونسكو مجمعاً من 34 معبداً وديراً منحوتاً في جرف صخري في غرب الهند. شهد مراحل عمل من القرون الوسطى الأولى لعدة تقاليد دينية؛ اختلاف أساليب النحت والتخطيط يكشف مسارات فنية وتقنية متعددة.",
+    "limits": "المعابد المنحوتة في الصخر ليست جميعاً كهوفاً طبيعية أو منشآت تقع عمودياً أسفل السطح. كما أن تجاور التقاليد الدينية لا يعني بالضرورة أنها امتزجت في عقيدة واحدة.",
+    "plan": "مراجعة تاريخ مراحل النحت والنقوش والرعاية الدينية، ومقارنة تقنيات إزالة الصخر مع لاليبيلا وأبو سمبل دون استنتاج انتقال مباشر بلا شواهد.",
+    "source1": "ملف التراث العالمي",
+    "source2": "مرجع مؤسسي"
+  },
+  "roman-london-buried": {
+    "title": "لندن الرومانية المدفونة",
+    "lead": "طبقات مدينة لوندينيوم القديمة تحت عمران لندن المعاصر.",
+    "location": "المملكة المتحدة · مدينة لندن",
+    "depth": "نحو 7 م دون الشارع الحالي في عرض الميثريوم",
+    "documented": "الميثريوم معبد روماني مرتبط بعبادة ميثراس اكتُشفت آثاره سنة 1954. يعرض London Mithraeum بقايا معاد تركيبها في موضع عرض قريب من سياقها التاريخي، نحو سبعة أمتار دون مستوى الشارع الحالي. يوضح ذلك كيف تتراكم طبقات المدينة مع الزمن.",
+    "limits": "العمق النسبي للعرض ليس عمق كل لندن الرومانية. ينبغي التفريق بين البقايا المكتشفة وإعادة بناء العرض المتحفي وبين فرضيات الأنفاق المتصلة في المدينة.",
+    "plan": "تتبع خرائط الحفريات والمواد المؤرخة، ومقارنة المستويات والطرق والمباني المكتشفة في مواقع مختلفة مع بيانات المتحف.",
+    "source1": "سياق العرض المتحفي",
+    "source2": "مرجع العمق المعلن للعرض"
+  },
+  "round13-common": {
+    "karahan-link": "AS02 · كاراهان تبه",
+    "nuremberg-link": "AM03 · مدافن نورمبرغ التاريخية"
+  },
+  "lalibela": {
+    "title": "كنائس لاليبيلا",
+    "lead": "معمار صخري ديني في إثيوبيا يجمع التاريخ بالعبادة الحية.",
+    "location": "إثيوبيا · لاليبيلا",
+    "depth": "كنائس أحادية الكتلة منحوتة ومفرغة حولها؛ لا عمق موحد",
+    "documented": "توثق اليونسكو إحدى عشرة كنيسة وسيطة منحوتة في الصخر، ترتبط بتقليد المسيحية الإثيوبية وبالملك لاليبيلا ومشروع القدس الجديدة. ما زالت الأماكن تُستعمل للعبادة والحج؛ لذا يجب حفظ طبيعتها كمواقع حية.",
+    "limits": "تُنسب بعض عناصر الرواية الدينية إلى التقليد المحلي. التوثيق المعماري لا يؤكد وحده كل قصة حول بناء الكنائس أو التسلسل الزمني المراحل، ولا يثبت علاقة معمارية مباشرة مع معابد بعيدة.",
+    "plan": "دراسة طبقات التشييد والترميم والكتابات والطقوس الحالية، ومقارنة تقنيات النحت مع إيلورا وأبو سمبل ضمن اختلاف الصخر والثقافة.",
+    "source1": "ملف التراث العالمي",
+    "source2": "حماية الموقع"
+  },
+  "abu-simbel": {
+    "title": "أبو سمبل",
+    "lead": "عمارة صخرية من عصر رمسيس الثاني ومشروع إنقاذ هندسي حديث.",
+    "location": "مصر · النوبة",
+    "depth": "معبدان منحوتان في الصخر؛ نُقلا إلى موقع جديد",
+    "documented": "تصف وزارة السياحة والآثار المصرية المعبدين المنحوتين في الصخر في عصر رمسيس الثاني، والواجهات الضخمة والمحاريب الداخلية. تم نقل المعبدين في القرن العشرين ضمن حملة إنقاذ معالم النوبة التي قادتها اليونسكو بسبب تغيرات المياه المرتبطة بالسد.",
+    "limits": "الضوء الشمسي في حرم المعبد ظاهرة هندسية يمكن رصدها، ولا يبرهن في ذاته على معرفة خارج القدرة البشرية. موقع المعابد الحالي نتاج نقل موثق؛ لذلك يجب تمييز الموقع الأصلي عن المعاد تركيبه.",
+    "plan": "مراجعة مخططات المعابد وسجلات الإنقاذ، ودراسة هندسة اتجاه الضوء والفرق بين البناء الأصلي والهندسة الحديثة باختبارات قابلة للقياس.",
+    "source1": "وصف الموقع",
+    "source2": "الحملة الدولية"
+  },
+  "panga-ya-saidi": {
+    "title": "بانغا يا سعيدي",
+    "lead": "موقع كهفي يحفظ سجلاً لطقوس الدفن والعصر الحجري الأوسط في شرق إفريقيا.",
+    "location": "كينيا · منطقة الساحل",
+    "depth": "دفن داخل طبقات كهف طبيعي؛ ليس مقياس عمق جوفي",
+    "documented": "نشرت Nature عام 2021 دراسة لدفن طفل في طبقات العصر الحجري الأوسط بموقع بانغا يا سعيدي. قُدّر عمر الدفن بنحو 78.3 ألف سنة مع هامش خطأ 4.1 آلاف سنة. استند الباحثون إلى الأدلة الطبقية والتحليل الدقيق للرواسب والسياق لتقييم أن الدفن كان مقصوداً.",
+    "limits": "لا يمكن استنتاج عقيدة دينية كاملة أو تصور محدد للحياة بعد الموت من دفن واحد. أهميته في توثيق سلوك جنائزي قديم، لا الادعاء بأنه أول دفن بشري مطلقاً في كل مكان.",
+    "plan": "مراجعة طرق التأريخ، ومقارنة أدلة الدفن باللقى والسياق البيئي، وإعطاء الأولوية لكرامة الشخص المدفون والمعايير الأخلاقية في عرض الرفات.",
+    "source1": "بحث أصلي محكّم",
+    "source2": "شرح فريق البحث",
+    "source3": "سجل أثري وبيئي"
+  },
+  "gobekli-opening": {
+    "graph": {
+      "ar": "شبكة الأبحاث",
+      "en": "Research graph"
+    },
+    "atlas": {
+      "ar": "AU00 · العالم تحت أقدامنا",
+      "en": "AU00 · World beneath our feet"
+    },
+    "edition": {
+      "ar": "بحث موسّع · نسخة 18 ديسمبر 2026",
+      "en": "Expanded dossier · 18 December 2026"
+    },
+    "title": {
+      "ar": "غوبيكلي تبه",
+      "en": "Göbekli Tepe"
+    },
+    "lead": {
+      "ar": "العمارة المشتركة والفن والغذاء والموت عند بدايات العصر الحجري الحديث في شمال بلاد الرافدين.",
+      "en": "Communal architecture, art, food and death at the dawn of the Neolithic in northern Mesopotamia."
+    },
+    "notice": {
+      "ar": "ملف بحثي حي: وجود الموقع والعمارة موثقان؛ الوظائف والتفسيرات الرمزية متفاوتة اليقين. المصادر المصوّرة والفيديوهات سياق بصري وليست دليلاً بحد ذاتها.",
+      "en": "Living dossier: the site and architecture are documented; functions and symbolic interpretations differ in certainty. Images and videos illustrate context and are not independently sufficient evidence."
+    },
+    "gallery": {
+      "ar": "الموقع والمعرض المصوّر",
+      "en": "Site and image gallery"
+    },
+    "context": {
+      "ar": "السياق والتسلسل",
+      "en": "Context & chronology"
+    },
+    "evidence": {
+      "ar": "طبقات الأدلة",
+      "en": "Evidence"
+    },
+    "hypotheses": {
+      "ar": "الفرضيات والاختبار",
+      "en": "Hypotheses & testing"
+    },
+    "videos": {
+      "ar": "الفيديوهات",
+      "en": "Videos"
+    },
+    "sources": {
+      "ar": "المصادر",
+      "en": "Sources"
+    },
+    "section-context": {
+      "ar": "1. الموقع والتسلسل التاريخي",
+      "en": "1. Geographic and chronological context"
+    },
+    "section-evidence": {
+      "ar": "2. الأدلة المادية وما يمكن استنتاجه",
+      "en": "2. Material evidence and scope of inference"
+    },
+    "architecture": {
+      "ar": "العمارة والمنشآت",
+      "en": "Architecture and buildings"
+    },
+    "food": {
+      "ar": "الغذاء والاقتصاد والعمل",
+      "en": "Food, economy and labour"
+    },
+    "burials": {
+      "ar": "البقايا البشرية والممارسات الجنائزية",
+      "en": "Human remains and mortuary practices"
+    },
+    "section-hypotheses": {
+      "ar": "3. الفرضيات والبدائل وشروط الاختبار",
+      "en": "3. Hypotheses, alternatives and tests"
+    },
+    "section-regional": {
+      "ar": "4. المقارنة الإقليمية والأسئلة المفتوحة",
+      "en": "4. Regional comparison and open questions"
+    },
+    "section-conclusion": {
+      "ar": "5. المحصلة العلمية وحدود المعرفة",
+      "en": "5. Conclusion and boundaries"
+    },
+    "section-videos": {
+      "ar": "6. فيديوهات للزيارة والتعرّف",
+      "en": "6. Video resources"
+    },
+    "section-sources": {
+      "ar": "7. المصادر المفتوحة ومسار التحقق",
+      "en": "7. Open sources and verification trail"
+    }
+  },
+  "karahan-tepe": {
+    "title": "كاراهان تبه",
+    "lead": "موقع حجري حديث ضمن شبكة تاش تبلر في جنوب شرقي الأناضول.",
+    "location": "تركيا · جبال تك تك",
+    "depth": "موقع جزئياً محفور ومنقّب في هضبة جيرية",
+    "documented": "يصف مشروع تاش تبلر الموقع على ارتفاعات جيرية قرب شانلي أورفا، وتظهر فيه أعمدة حجرية مميزة وآثار منشآت دائرية ومناطق مختلفة الاستخدام. تفيد عمليات المسح والتنقيب في تحديد العلاقة بين الأبنية والنشاط اليومي.",
+    "limits": "تعدد المنشآت والأشكال لا يثبت أنها تؤدي وظيفة طقسية واحدة، ولا أن كل التشابه مع غوبيكلي تبه هو علاقة دينية أو فلكية محددة. بعض الأسئلة ما زالت موضوع تنقيب.",
+    "plan": "مقارنة نتائج المسح الجيوفيزيائي بالتنقيب الطبقي، ودراسة سياق المنحوتات والاستخدام المكاني عبر مراحل الموقع.",
+    "source1": "مشروع البحث الميداني",
+    "source2": "سياق أثري"
+  },
+  "nuremberg-burials": {
+    "title": "مدافن نورمبرغ التاريخية",
+    "lead": "مدافن جماعية اكتُشفت خلال أعمال عمرانية عام 2024؛ دراسة تاريخ الأوبئة.",
+    "location": "ألمانيا · نورمبرغ",
+    "depth": "حفريات أثرية حضرية؛ لا رقم للعمق",
+    "documented": "أعلنت جهات محلية وجامعة فريدريش ألكسندر عن اكتشاف رفات بشرية في منطقة يوهانيس في نورمبرغ. كانت الانطباعات الأولية تشير إلى ارتباط محتمل بالأوبئة التاريخية، وهو سؤال يحتاج إلى التأريخ والأبحاث الطبية التاريخية.",
+    "limits": "لا يصح تحويل تفسير أولي عن الطاعون إلى تشخيص نهائي لجميع المدفونين، ولا تعميم سبب الوفاة من شكل الدفن وحده. التعامل مع الرفات يقتضي الحفاظ على الكرامة وعدم الإثارة.",
+    "plan": "متابعة الأبحاث المنشورة عن التأريخ وفحص أسباب الوفاة والسجلات المدنية، وإظهار فرق واضح بين النتائج الأولية والنتائج المخبرية المؤكدة.",
+    "source1": "تقييم تاريخي أولي",
+    "source2": "بيان الاكتشاف"
+  },
+  "gobekli-evidence": {
+    "context-dating": {
+      "ar": "يقع غوبيكلي تبه قرب شانلي أورفا في جنوب شرقي الأناضول، وفي نطاق شمال بلاد الرافدين. يرجع القسم الأثري المعروف من منشآته الضخمة إلى أواخر الألف العاشر والألف التاسع قبل الميلاد، وتضعه اليونسكو تقريباً بين 9600 و8200 ق.م. أُدرج في قائمة التراث العالمي عام 2018. أهميته لا تعود إلى قِدم الحجارة وحده، بل إلى توثيق مجتمعات قادرة على تنظيم العمل وبناء منشآت مشتركة كبيرة في فترة الانتقال الطويلة من الصيد والجمع إلى أنماط العيش الزراعية. تُدرس هذه المرحلة بوصفها تحولاً تدريجياً ومتفاوتاً بين المناطق، لا لحظة واحدة ولدت فيها الحضارة فجأة. [1]",
+      "en": "Göbekli Tepe lies near Şanlıurfa in southeastern Anatolia, within northern Mesopotamia. The major excavated monuments belong to the late tenth and ninth millennia BCE; UNESCO places them approximately in 9600–8200 BCE. The site entered the World Heritage List in 2018. Its importance does not rest on the age of the stone alone. It records communities able to coordinate labour and construct large communal buildings during the long passage from hunting and gathering to farming lifeways. Archaeologists study this as a gradual, regionally varied transformation, rather than a single instant at which civilization appeared. [1]"
+    },
+    "context-period": {
+      "ar": "ينتمي الموقع إلى العصر الحجري الحديث قبل الفخار، وهي تسمية أثرية لفترة سبقت شيوع الأواني الفخارية في المنطقة، ولا تعني غياب الأدوات والحياة الاجتماعية المعقدة. ويُقسَّم هذا العصر إلى مراحل اصطلاحية. يمثل تاريخ 9600–8200 ق.م. نطاقاً للمنشآت التي يصفها ملف اليونسكو، وليس تأريخاً لكل حجر أو دفن. وتؤرّخ دراسة 2026 المدفنين إلى سياقات مرتبطة بمرحلة B، وهي نطاقات يجب قراءتها مع سياق الطبقات لا بوصفها سنة تأسيس محددة.",
+      "en": "The Pre-Pottery Neolithic is an archaeological designation for a period before pottery became widespread in the region. It does not imply absence of tools or complex social life. Conventional phases distinguish broad changes through time. UNESCO’s 9600–8200 BCE range concerns the monuments described in its listing, not every stone or burial. The two burials in the 2026 study belong to PPNB contexts; dates should be understood in stratigraphic context, not as an exact founding year."
+    },
+    "timeline-monuments": {
+      "ar": "النطاق التقريبي للمنشآت الضخمة بحسب اليونسكو.",
+      "en": "Approximate monumental chronology according to UNESCO."
+    },
+    "timeline-skulls": {
+      "ar": "دراسة التعديلات المقصودة على شظايا جماجم بشرية.",
+      "en": "Study of intentionally modified human cranial fragments."
+    },
+    "timeline-inscription": {
+      "ar": "إدراج الموقع على قائمة التراث العالمي.",
+      "en": "World Heritage inscription."
+    },
+    "timeline-grinding": {
+      "ar": "دراسة متعددة المنهج لأدوات معالجة الحبوب.",
+      "en": "Multimethod study of cereal-processing tools."
+    },
+    "timeline-burials": {
+      "ar": "أول مدفنين سليمين منشورين وإعادة تقييم مصدر العظام المتفرقة.",
+      "en": "First published intact burials and re-evaluation of dispersed bones."
+    },
+    "architecture-material": {
+      "ar": "تُظهر الحفريات مباني دائرية أو بيضوية كبيرة، إلى جانب منشآت أصغر مستطيلة. تحتوي بعض المباني الضخمة على أعمدة جيرية على هيئة حرف T، مرتفعة قد تبلغ نحو 5.5 متر، ومنها أعمدة تحمل تمثيلات لأذرع وأيدٍ وألبسة. لذلك لا تُقرأ جميع الأعمدة على أنها دعامات إنشائية خالصة؛ لبعضها بعد تصويري ورمزي واضح. كما نُحتت على الأسطح أشكال حيوانات برية، منها الثعالب والطيور والأفاعي. تظل هوية الكائنات المصوَّرة في كل مشهد، ومعاني التجاور والترتيب، مجالاً للبحث الأثري والمقارنة. [1، 2]",
+      "en": "Excavation has revealed large circular or oval buildings alongside smaller rectangular structures. Some monumental buildings contain T-shaped limestone pillars reaching about 5.5 metres. Arms, hands and garments are represented on some stones, supporting the interpretation of abstract human figures. Pillars thus have symbolic as well as architectural significance. Reliefs also portray wild animals, including foxes, birds and snakes. The identity of every depicted creature and the meaning of particular combinations remain questions for archaeological comparison. [1, 2]"
+    },
+    "architecture-limits": {
+      "ar": "كون العمود مثبتاً في بناء، وكونه منحوتاً، حقيقتان يمكن تسجيلهما مباشرة. أما كونه يمثل سلفاً أو كائناً أسطورياً أو شخصية بعينها فتفسير يحتاج إلى ما يزيد على الهيئة المرئية. كما أن وجود عمارة أصغر قرب العمران الضخم لا يثبت بمفرده أن كل منشأة استعملت باستمرار للسكن. يتيح مقارنة أحجام المباني، موضع الأدوات ومراحل الإشغال استقصاء تعدد الوظائف بدلاً من فرض وظيفة واحدة على الموقع كله.",
+      "en": "A pillar that is anchored within a building and bears carvings can be recorded directly. Identifying it as a particular ancestor, mythic being or person would require evidence beyond visual form. Smaller architecture beside monumental buildings likewise does not establish that every building was occupied continuously. Comparing size, artefact distributions and occupation phases helps investigate multiple functions instead of imposing one purpose on the entire site."
+    },
+    "food-material": {
+      "ar": "القراءة الأثرية السائدة ترى المنشآت الكبيرة فضاءات ذات وظائف جماعية يحتمل أن تشمل الاجتماعات والطقوس. لا يقتصر الموقع، في ضوء الأدلة المتراكمة، على صورته الشائعة بوصفه «معبداً». تشير المنشآت غير الضخمة والأدوات المكتشفة إلى أنشطة معيشية كذلك. في دراسة محكَّمة عام 2019، فحص الباحثون أكثر من 7000 قطعة من أدوات الطحن وغيرها، ووجدوا دلائل قوية على معالجة الحبوب. تجمع الدراسة بين أشكال الأدوات وتجارب استخدامها وآثار التآكل وبقايا نباتية مجهرية. تساعد هذه الأدلة على فهم تأمين الغذاء والعمل وتنظيم المجتمع، لكنها لا تعطي بمفردها تعداد السكان أو نظام الحكم أو دليلاً على تدجين الحبوب في الموقع ذاته. [1، 2]",
+      "en": "A prevailing archaeological interpretation treats the large buildings as communal spaces probably connected with gatherings and rituals. As evidence has accumulated, the site has become harder to reduce to its popular image as a “temple.” Non-monumental structures and artefacts also indicate everyday activities. A peer-reviewed 2019 study examined over 7,000 artefacts, finding substantial evidence for cereal processing by comparing tool forms, experimental use, wear and microscopic plant traces. These materials help researchers explore food provision and the organization of work. They do not by themselves reveal population size, political structure or whether cereals were domesticated at the site. [1, 2]"
+    },
+    "food-limits": {
+      "ar": "تكمن قوة دراسة الطحن في تقاطع أنواع أدلة مختلفة: شكل الأداة وحده لا يكفي لتمييز الحبوب من مواد أخرى؛ لذلك تقارن الدراسة آثار الاستخدام بتجارب وبمؤشرات نباتية. يدل وجود أدوات فعالة على عمليات تجهيز غذاء مهمة، لكنه لا يحول عدد الأدوات مباشرة إلى عدد أشخاص أو وجبات. وتستلزم فرضية الولائم تحديد المكان والزمن وعلاقة المخلفات بتجمعات خاصة؛ لا يكفي العثور على الغذاء وأبنية كبيرة في الموقع نفسه.",
+      "en": "The grinding-tool study is strongest where multiple types of evidence converge: tool shape alone cannot distinguish cereals from other processed materials, so use-wear, experiments and plant proxies matter. Efficient processing equipment indicates meaningful food preparation, but artefact counts cannot be converted directly into population or meal counts. A feasting hypothesis needs spatial and temporal evidence connecting food remains with particular gatherings, not merely the coexistence of food and monumental architecture."
+    },
+    "burial-material": {
+      "ar": "قدمت دراسة عام 2017 وصفاً لشظايا من ثلاث جماجم بشرية تحمل تعديلات متعمدة، فطرحت احتمال ممارسة جنائزية غير معروفة سابقاً. كانت المدافن السليمة غير مكتشفة حينها. وفي سبتمبر 2026 نشر الباحثان جوليا غريسكي ولي كلير دراسة عن اكتشاف أول مدفنين سليمين في سياقات من العصر الحجري الحديث قبل الفخار B. اقترحت الدراسة مساراً ترسيبياً قد يفسر وجود قسم من العظام المتفرقة داخل المنشآت المنخفضة؛ ربما انتقلت مواد الردم من مناطق أعلى بعد إزاحة مدافن أقدم. وهي لا تلغي إمكان وجود ممارسات جنائزية أخرى. هذا مثال مهم على أن تفسير الموقع يتغير بتغير الأدلة، وأن الدراسة الحديثة قد تعيد ترتيب الحجج السابقة دون أن تنفي كل ما اكتشفته. [3–5]",
+      "en": "A 2017 study described intentionally modified fragments from three human skulls and suggested an unusual form of mortuary practice. Intact burials had not yet been identified. In September 2026, Julia Gresky and Lee Clare published evidence for the first two intact burials, in Pre-Pottery Neolithic B contexts. Their study offers a depositional explanation for some dispersed bones in lower monumental buildings: sediments containing remains from earlier intact burials may have moved downslope. It leaves open the possibility of additional mortuary practices. The sequence illustrates how new material can reshape the interpretation of old finds without erasing the earlier physical observations. [3, 4, 5]"
+    },
+    "burial-limits": {
+      "ar": "يفرق علم التغيرات بعد الدفن بين أثر الأدوات المقصود والكسور أو النقل الطبيعي والعمليات التي حدثت بعد الإيداع. دلالة الشظية المعدلة تختلف عن دلالة عظامٍ متفرقة بلا موضع دفن واضح. وقد تكون لأجزاء المجموعة مسارات مختلفة؛ لذلك لا يفسر نموذج واحد جميع البقايا تلقائياً. الجديد في دراسة 2026 هو سياق المدفنين السليمين لا إلغاء ملاحظة التعديلات السابقة، ويظل تعميم نتائج مدفنين على مجتمع كامل سابقاً لأوانه.",
+      "en": "Taphonomic study distinguishes deliberate modification from breakage, displacement and other post-depositional processes. A modified fragment has different evidential significance from dispersed bones with no intact burial context. Different subsets may have different histories; one explanation does not automatically cover all remains. The 2026 contribution is the context of intact burials, not the erasure of earlier documented modifications, and two burials cannot represent an entire society."
+    }
+  },
+  "gobekli-hypotheses": {
+    "hypotheses-intro": {
+      "ar": "الفرضيتان الأولى والثانية ليستا متعارضتين بالضرورة؛ قد تتعايش استعمالات مختلفة أو تتعاقب في الزمن. الجدول التالي إطار من لوكسدوت لتنظيم الاختبارات، لا نتائج جديدة من التنقيب. لا نقدم التفسير الفلكي على أنه نتيجة علمية.",
+      "en": "The first and second hypotheses are not necessarily exclusive; functions can coexist or change over time. The following is LuxDot’s framework for organizing tests, not new excavation findings. The astronomical proposal is not presented as a scientific result."
+    },
+    "hypothesis-support": {
+      "ar": "ما يدعم الطرح: ",
+      "en": "Support: "
+    },
+    "hypothesis-limits": {
+      "ar": "ما لا يحسمه: ",
+      "en": "Limits: "
+    },
+    "hypothesis-test": {
+      "ar": "طريقة الاختبار: ",
+      "en": "Test: "
+    },
+    "h1-title": {
+      "ar": "H1 · المنشآت الكبرى فضاءات جماعية طقسية",
+      "en": "H1 · Large buildings served communal ritual functions"
+    },
+    "h1-support": {
+      "ar": "العمارة الخاصة والنقوش، والتفسير الوارد في اليونسكو.",
+      "en": "Distinctive architecture and imagery, and UNESCO’s interpretation."
+    },
+    "h1-limits": {
+      "ar": "لا يمكن استعادة نظام الاعتقاد أو الوظيفة الحصرية من الصورة وحدها.",
+      "en": "Imagery alone does not identify a belief system or exclusive function."
+    },
+    "h1-test": {
+      "ar": "مقارنة أنماط الاستعمال والردم والتغير عبر الزمن؛ البحث عن أدلة نشاط متكررة داخل كل مبنى.",
+      "en": "Compare use traces, deposits and changes over time; seek repeated activity evidence within each building."
+    },
+    "h2-title": {
+      "ar": "H2 · أنشطة سكنية ومعيشية إلى جانب المنشآت الخاصة",
+      "en": "H2 · Everyday or residential activity alongside special buildings"
+    },
+    "h2-support": {
+      "ar": "الأبنية الصغيرة وأدوات الغذاء والطبقات السكنية المحتملة.",
+      "en": "Smaller buildings, food-processing tools and possible domestic contexts."
+    },
+    "h2-limits": {
+      "ar": "وجود الطعام لا يحسم مدة الإشغال أو موسميته.",
+      "en": "Food processing does not establish duration or seasonality of occupation."
+    },
+    "h2-test": {
+      "ar": "ربط الأدوات واللقى بمراحل إشغال محددة وتحليل التوزع، ثم مقارنة مواقع المنطقة.",
+      "en": "Associate artefacts with occupation phases and compare distributions and regional sites."
+    },
+    "h3-title": {
+      "ar": "H3 · تجمعات غذائية مرتبطة بالعمل المشترك",
+      "en": "H3 · Food gatherings supported communal labour"
+    },
+    "h3-support": {
+      "ar": "أدوات الطحن الكثيرة والعمارة التي تتطلب تنظيماً.",
+      "en": "Abundant grinding equipment and organized construction."
+    },
+    "h3-limits": {
+      "ar": "لا يحدد ذلك إن كان الطعام للاجتماعات الخاصة أو للحياة اليومية.",
+      "en": "This does not make food provisioning exclusive to special events."
+    },
+    "h3-test": {
+      "ar": "اختبار تراكمات مخلفات الحبوب والحيوانات بحسب السياق والموسم؛ مقارنة كميات نسبية لا أعداد مفترضة.",
+      "en": "Study patterned plant and animal deposits by context and season; compare relative quantities rather than invented headcounts."
+    },
+    "h4-title": {
+      "ar": "H4 · تعديلات جنائزية خاصة مع أكثر من مسار لانتقال البقايا",
+      "en": "H4 · Distinct mortuary practices with multiple depositional pathways"
+    },
+    "h4-support": {
+      "ar": "الشظايا المعدّلة المنشورة عام 2017 والمدفنان في 2026.",
+      "en": "Modified fragments in 2017 and intact burials in 2026."
+    },
+    "h4-limits": {
+      "ar": "لا يدل كل جزء عظمي في الردم على الممارسة ذاتها.",
+      "en": "Not every bone fragment in fill indicates the same practice."
+    },
+    "h4-test": {
+      "ar": "مقارنة آثار التعديل والتآكل والتأريخ الطبقي لكل مجموعة؛ لا تعميم من المدفنين وحدهما.",
+      "en": "Compare modification, preservation and stratigraphy for different subsets; do not generalize from two burials."
+    },
+    "h5-title": {
+      "ar": "H5 · الرموز قد تشير إلى معاني فلكية",
+      "en": "H5 · Imagery may carry astronomical meanings"
+    },
+    "h5-support": {
+      "ar": "التكرار الرمزي يتيح طرح سؤال قابل للبحث، لكن ليس دليلاً مباشراً على خريطة سماوية.",
+      "en": "Recurring motifs allow a research question, not direct evidence of a celestial map."
+    },
+    "h5-limits": {
+      "ar": "يمكن انتقاء التشابهات بعد معرفة النتيجة؛ لا نملك قاموساً معاصراً يحدد معاني الرسوم.",
+      "en": "Matches can be selected retrospectively; no contemporary key fixes image meanings."
+    },
+    "h5-test": {
+      "ar": "تحديد الرموز والتأريخ والدقة الزاوية ومعيار المطابقة مسبقاً، وفحص بدائل غير فلكية ونتائج سلبية؛ لا قبول بلا دليل مستقل.",
+      "en": "Predefine selected symbols, chronology, angular tolerance and match criteria; test nonastronomical alternatives and negative matches; require independent evidence."
+    },
+    "regional-comparison": {
+      "ar": "المقارنة مع كاراهان تبه وسائر مواقع العصر الحجري الحديث في المنطقة تفيد في فصل السمات المحلية عن الأنماط المتكررة. لا يثبت تشابه قائمتين من الرموز أن السكان كانوا جماعة واحدة أو أن منشأة بعيدة نُقلت منها المعرفة مباشرة. الخطوة التالية هي بناء جدول منشأة بمنشأة يضم التأريخ، أبعاد البناء، أنواع الأعمدة، اللقى، وسياق النقوش. ولا نخلط بين موقع أثري مكشوف بالتنقيب وبين أساطير حضارات جوفية.",
+      "en": "Comparison with Karahan Tepe and other regional Neolithic sites helps distinguish local features from recurring patterns. Two similar motifs do not prove a shared population or direct transmission of knowledge. The next step is a building-by-building dataset on dates, dimensions, pillar types, finds and image context. Excavated archaeological sites are not evidence of mythical underground civilizations."
+    },
+    "ellora-comparison-link": {
+      "ar": "AS04 · إيلورا (مقارنة في البناء الحجري لا اتصال تاريخي)",
+      "en": "AS04 · Ellora (stone-work comparison, not historical contact)"
+    },
+    "conclusion-material": {
+      "ar": "تكشف غوبيكلي تبه عن قدرة المجتمعات المبكرة على البناء المنظم والتعبير الرمزي وتأمين موارد لأنشطة مشتركة قبل ظهور أشكال المدن والدول المعروفة في مراحل لاحقة. لا يلزم من ذلك أن نفترض حضارة مجهولة متقدمة تقنياً، ولا أن نرد كل الرموز إلى منظومة دينية واحدة محددة. ولا تمثل المنشآت المكشوفة بالتنقيب مدينةً جوفية. أهم الأسئلة المفتوحة هي كيفية استخدام المباني خلال مراحلها المتعددة، مقدار الاستقرار السكاني، وتنظيم الطعام والعمل، والمعاني التي حملها الفن لسكان ذلك الزمن. وهذه الأسئلة لا تُحسم بالمظهر وحده؛ يفسرها البحث الموسع عبر طبقات الموقع والأدوات والتأريخ والسياق الإقليمي، ويعرض التفسيرات المتنافسة وشروط اختبارها.",
+      "en": "Göbekli Tepe demonstrates early communities’ capacity for coordinated construction, symbolic expression and the provisioning of shared activities, well before the familiar cities and states of later eras. The remains do not require a technologically advanced unknown civilization or make every symbol part of one identifiable religion. Excavated structures are not an underground city. Important open questions include how particular buildings were used over successive phases, the extent of settlement, the organization of labour and food, and the meanings of imagery. The expanded research examines stratigraphy, artefacts, dating and regional context, and distinguishes competing interpretations from their testable evidence."
+    },
+    "conclusion-confidence": {
+      "ar": "درجة الثقة B في الملف تعكس وجود مصادر مؤسسة ودراسات منشورة عن الموقع؛ لا تعني أن كل فرضية في هذه الصفحة لها الدرجة نفسها. الإثبات يتعلق بالموقع والمنشآت واللقى المشار إليها. التفسير المقارن والتنظيم الاجتماعي مسائل مفتوحة، ويظل المطلوب إعادة قراءة النتائج عند ظهور منشورات تنقيب إضافية.",
+      "en": "The dossier’s B confidence describes the presence of institutional and published archaeological sources; it does not assign that confidence to every hypothesis on the page. Evidence supports the cited material site, structures and artefacts. Comparative interpretation and social organization remain open, and conclusions must be revisited as new excavation publications appear."
+    }
+  },
+  "gobekli-aliases": {
+    "karahan-comparison-link": {
+      "ar": "AS02 · كاراهان تبه",
+      "en": "AS02 · Karahan Tepe"
+    },
+    "acoustics-comparison-link": {
+      "ar": "PH06 · علم الآثار الصوتي",
+      "en": "PH06 · Archaeoacoustics"
+    },
+    "lab-comparison-link": {
+      "ar": "RC01 · مختبر الادعاءات الاستثنائية",
+      "en": "RC01 · Extraordinary claims lab"
+    }
+  },
+  "gobekli-media": {
+    "gallery-building": {
+      "ar": "المنشأة D والأعمدة الحجرية المركزية (صورة 2019)",
+      "en": "Building D and the central stone pillars (2019 photograph)"
+    },
+    "gallery-license": {
+      "ar": "لم تُعدل الصورة؛ قد يعاد تحجيمها للعرض.",
+      "en": "No edits; may be scaled for display."
+    },
+    "gallery-relief": {
+      "ar": "ذراع وثعلب على العمود الشرقي P18 في المبنى D (2011)",
+      "en": "Arm and fox relief on eastern central pillar P18, Building D (2011)"
+    },
+    "gallery-aerial": {
+      "ar": "مشهد علوي لحقل التنقيب الرئيسي والمنشآت المستديرة والمستطيلة؛ شكل 1 من دراسة 2019",
+      "en": "Aerial view of the principal excavation area, with circular and rectangular buildings; figure 1 from the 2019 study"
+    },
+    "gallery-context": {
+      "ar": "تغطي الصور البناء D وتفاصيل نقش على عمود والمشهد الأوسع لحقل التنقيب. التقطت في سنوات مختلفة ولا تمثل حالة التنقيب الحالية بدقة.",
+      "en": "The photographs cover Building D, a pillar relief and the broader excavation field. They were taken at different times and do not necessarily represent current excavation conditions."
+    },
+    "video-field-title": {
+      "ar": "جولة ميدانية في موقع التنقيب",
+      "en": "Field visit at the excavation"
+    },
+    "video-field-description": {
+      "ar": "The Prehistory Guys، 22 أغسطس 2026. جولة مصورة تتضمن شرحاً من الباحث لي كلير؛ مادة مساعدة على تصور الموقع، لا تحل محل المنشورات المحكّمة.",
+      "en": "The Prehistory Guys, 22 August 2026. A filmed site visit featuring researcher Lee Clare; it supports visualization, not a substitute for peer-reviewed papers."
+    },
+    "video-field-link": {
+      "ar": "شاهد الجولة على يوتيوب ↗",
+      "en": "Watch the visit on YouTube ↗"
+    },
+    "video-tour-title": {
+      "ar": "عرض سياحي للموقع والمنطقة",
+      "en": "Tourism introduction to the site and region"
+    },
+    "video-tour-description": {
+      "ar": "Go Türkiye، 21 يونيو 2025. يقدم الموقع وصوراً للعمارة. عنوان الفيديو يستخدم عبارة المعبد الأقدم؛ هذه تسمية ترويجية وليست نتيجة حاسمة للبحث.",
+      "en": "Go Türkiye, 21 June 2025. Introduces the site and its architecture. The title’s “oldest temple” framing is promotional rather than a settled research conclusion."
+    },
+    "video-tour-link": {
+      "ar": "شاهد العرض على يوتيوب ↗",
+      "en": "Watch on YouTube ↗"
+    },
+    "source1-description": {
+      "ar": "الإدراج والتأريخ، عمارة الموقع ومبانٍ غير ضخمة.",
+      "en": "Inscription, dating, monumental and non-monumental structures."
+    },
+    "source2-description": {
+      "ar": "دراسة محكّمة للأدوات والحبوب، مفتوحة الوصول.",
+      "en": "Peer-reviewed open-access tool and cereal analysis."
+    },
+    "source3-description": {
+      "ar": "التعديلات على شظايا الجماجم والتفسير الجنائزي الأولي.",
+      "en": "Modified cranial fragments and proposed mortuary interpretation."
+    },
+    "source4-description": {
+      "ar": "نُشرت في 22 سبتمبر 2026: أول مدفنين سليمين وتفسير انتقال بعض الرواسب.",
+      "en": "Published 22 September 2026: first intact burials and depositional interpretation."
+    },
+    "source5-description": {
+      "ar": "بيان المعهد في 21 سبتمبر 2026 عن الدراسة؛ ليس دليلاً مستقلاً عنها.",
+      "en": "Institute’s 21 September 2026 description of the same study, not independent evidence."
+    },
+    "source6-description": {
+      "ar": "تقييم ترشيح ملف التراث العالمي؛ مرجع سياقي من الملف التأسيسي.",
+      "en": "World Heritage nomination evaluation; contextual reference retained from foundational dossier."
+    },
+    "source-note": {
+      "ar": "ملحوظة: المرجع [5] بيان عن الدراسة [4]، وليس مصدراً مستقلاً ثانياً للمدفنين. الصور مرخصة وفق بيانات ملفاتها، والفيديوهات روابط إلى ناشريها الأصليين.",
+      "en": "Note: [5] is a report of study [4], not independent corroboration of its burials. Photo licensing follows their file records; videos are links to their original publishers."
+    },
+    "timeline-era": {
+      "ar": "9600–8200 ق.م.",
+      "en": "9600–8200 BCE"
+    },
+    "source1-label": {
+      "ar": "اليونسكو · غوبيكلي تبه",
+      "en": "UNESCO · Göbekli Tepe"
+    },
+    "source2-label": {
+      "ar": "Dietrich et al. (2019), PLOS ONE · معالجة الحبوب",
+      "en": "Dietrich et al. (2019), PLOS ONE · Cereal processing"
+    },
+    "source3-label": {
+      "ar": "Gresky, Haelm & Clare (2017), Science Advances",
+      "en": "Gresky, Haelm & Clare (2017), Science Advances"
+    },
+    "source4-label": {
+      "ar": "Gresky & Clare (2026), PLOS ONE · المدافن الأولى",
+      "en": "Gresky & Clare (2026), PLOS ONE · First burials"
+    },
+    "source5-label": {
+      "ar": "المعهد الألماني للآثار (2026) · تحديث بحثي",
+      "en": "German Archaeological Institute (2026) · Research update"
+    },
+    "source6-label": {
+      "ar": "ICOMOS · تقييم الترشيحات (2018)",
+      "en": "ICOMOS · Evaluation of nominations (2018)"
+    },
+    "meta-description": {
+      "ar": "بحث موسع عن غوبيكلي تبه: العمارة والأدلة والفن والدفن والتفسيرات والمنشورات الحديثة، مع صور مرخصة وفيديوهات.",
+      "en": "Expanded dossier on Göbekli Tepe: architecture, evidence, art, burials, interpretations and recent publications, with licensed photographs and videos."
+    }
   }
 }
