@@ -19,6 +19,11 @@ assert html_errors('test.html',html(''),html('<img alt="Changed source" data-lux
 assert html_errors('test.html',html(''),html('<img alt="الطب السريري" data-lux-alt-key="unknown.key">'),doc['strings'])
 assert html_errors('test.html',html(''),html('<img alt="" data-lux-alt-key="medical.clinical-medicine">'),doc['strings'])
 assert html_errors('test.html',html(''),html('<button data-lux-alt-key="medical.clinical-medicine">الطب السريري</button>'),doc['strings'])
+# Source-pinned input and option labels must be complete, not visitor values.
+assert not html_errors('test.html',html(''),html('<input type="search" data-lux-ui-key="eti-atlas.placeholder" data-lux-ui-attribute="placeholder" placeholder="ابحث بالاسم أو الرمز">'),doc['strings'])
+assert html_errors('test.html',html(''),html('<input data-lux-ui-key="eti-atlas.placeholder" data-lux-ui-attribute="placeholder" placeholder="wrong">'),doc['strings'])
+assert not html_errors('test.html',html(''),html('<option value="all" data-lux-ui-key="eti-atlas.all">الكل</option>'),doc['strings'])
+assert html_errors('test.html',html(''),html('<button data-lux-ui-key="eti-atlas.all">الكل</button>'),doc['strings'])
 assert data_errors('x.json','{}','{"summary":"new editorial text"}')
 assert not data_errors('x.json','{}',json.dumps({'summary': row['translations']}))
 assert len(topic_table())==242

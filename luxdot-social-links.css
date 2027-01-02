@@ -1,0 +1,14 @@
+/* Small, visible cross-platform link group in the LuxDot palette. */
+.lux-social{--lux-social-gold:#e0c882;--lux-social-border:#3b5b46;box-sizing:border-box;max-width:100%;margin:0 auto 24px;padding:13px clamp(12px,2.4vw,24px);background:#09170f;border:1px solid var(--lux-social-border);border-radius:14px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px 22px;text-align:start;color:#eaf1e9}
+.lx2-wrap>.lux-social{max-width:960px;margin-top:0}
+.mc>.lux-social{margin:18px 0 22px;padding-top:13px;border:1px solid var(--lux-social-border)}
+.lux-social .lux-social-heading{font-family:inherit;font-weight:600;line-height:1.55;font-size:clamp(14px,1.4vw,17px);margin:0;color:var(--lux-social-gold);text-align:center;overflow-wrap:anywhere}
+.lux-social-list{display:flex;align-items:stretch;justify-content:center;gap:7px;flex-wrap:wrap;list-style:none;padding:0;margin:0;max-width:100%}
+.lux-social-list li{margin:0;min-width:0}
+.lux-social-list a{display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:44px;padding:6px 15px;border:1px solid #486650;border-radius:9px;color:#eaf1e9;background:#102419;text-decoration:none;font-size:14px;font-weight:600;line-height:1.35;box-sizing:border-box;text-align:center;overflow-wrap:anywhere}
+.lux-social-list a:hover{color:var(--lux-social-gold);border-color:var(--lux-social-gold);background:#193323}
+.lux-social-list a:focus-visible{outline:2px solid var(--lux-social-gold);outline-offset:3px}
+.lux-social-secondary{display:block;color:#b8cdbd;font-size:.81em;font-weight:400;line-height:1.4}
+.lux-social [hidden]{display:none!important}
+@media(max-width:640px){.lux-social{gap:9px;justify-content:center;padding:11px 12px}.lux-social-heading{width:100%}.lux-social-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;gap:7px}.lux-social-list a{height:100%;padding:7px 10px}}
+.lux-social .lux-social-primary,.lux-social .lux-social-secondary{display:block}

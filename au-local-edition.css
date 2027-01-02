@@ -1,0 +1,11 @@
+/* AU00 adopts the source-paired locale contract without changing the atlas layout. */
+.au-local-edition:not(.hsl-english) .hsl-en,
+.au-local-edition.hsl-english .hsl-ar { display: none !important; }
+.au-local-edition [data-lux-content-key] { overflow-wrap: anywhere; min-width: 0; }
+.au-local-edition .au-sr-only { position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0 }
+.au-local-edition .au-card h3 > span,
+.au-local-edition .re-header h1 > span { font:inherit;color:inherit; }
+.au-local-edition [hidden] { display:none !important; }
+.au-local-edition .au-depth-readout { display:block;overflow-wrap:anywhere; }
+.au-local-edition .au-tabs button, .au-local-edition .au-card-footer button { overflow-wrap:anywhere;min-width:0; }
+.au-local-edition .au-toolbar select { text-overflow:ellipsis; }

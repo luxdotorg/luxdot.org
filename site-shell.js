@@ -1,5 +1,5 @@
 /* SLS v0.2 – shared site-wide loading, guarded against duplicate inclusion. */
-(()=>{const p=location.pathname.replace(/\/+$/,"");if(!p||/\/(?:index|player-shell)(?:\.html)?$/i.test(p)||window.__luxdotSLSLoader)return;window.__luxdotSLSLoader=true;const s=document.createElement("script");s.src="/luxdot-sls-spectrum.js?v=20261229c13";s.defer=true;s.dataset.luxSls="1";document.head.append(s)})();
+(()=>{const p=location.pathname.replace(/\/+$/,"");if(!p||/\/(?:index|player-shell)(?:\.html)?$/i.test(p)||window.__luxdotSLSLoader)return;window.__luxdotSLSLoader=true;const s=document.createElement("script");s.src="/luxdot-sls-spectrum.js?v=20270101eti21";s.defer=true;s.dataset.luxSls="1";document.head.append(s)})();
 (()=>{if(!document.querySelector('link[data-lux-cleanup]')){const l=document.createElement('link');l.rel='stylesheet';l.href=(location.pathname.includes('/prophets/')?'../':'')+'luxdot-cleanup-v41814.css?v=41814';l.dataset.luxCleanup='1';document.head.appendChild(l)}})();
 /* LuxDot v4.3.113 — unified ten-language header + Media/News */
 (function(){
@@ -55,7 +55,7 @@ d.querySelectorAll('body > .langbar,body > .language-bar,body > .lang-switcher')
  d.addEventListener('click',e=>{if(!h.querySelector('.lux-language').contains(e.target)){menu.classList.remove('open');lb.setAttribute('aria-expanded','false')}});
  d.body.classList.add('lux-shell-page');if(window.LuxNativeShell)window.LuxNativeShell.refresh();d.documentElement.style.setProperty('--lux-header-h',Math.ceil(h.getBoundingClientRect().height)+'px');
  if(!d.querySelector('script[data-lux-nav-tree]')){
-  const tree=d.createElement('script');tree.src=rootHref('luxdot-navigation-tree.js?v=lx28-eti19');tree.defer=true;tree.dataset.luxNavTree='1';d.head.appendChild(tree);
+  const tree=d.createElement('script');tree.src=rootHref('luxdot-navigation-tree.js?v=lx28-eti21');tree.defer=true;tree.dataset.luxNavTree='1';d.head.appendChild(tree);
  }
 }
 if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',build);else build();
@@ -197,7 +197,7 @@ function open(){if(o.open||document.querySelector('dialog[open]'))return;returnF
 
 /* LuxDot v4.14.0 — living research snapshot reports */
 /* LX-RPT-001 — print the selected cartouche or knowledge page. */
-(()=>{if(new URLSearchParams(location.search).has('lxreport')||window.__lxReportShared)return;window.__lxReportShared=true;const c=document.createElement('link');c.rel='stylesheet';c.href='/research-report.css?v=20261228rpt2';document.head.append(c);const s=document.createElement('script');s.src='/research-report.js?v=20261229-lx31';s.defer=true;document.head.append(s)})();
+(()=>{if(new URLSearchParams(location.search).has('lxreport')||window.__lxReportShared)return;window.__lxReportShared=true;const c=document.createElement('link');c.rel='stylesheet';c.href='/research-report.css?v=20261228rpt2';document.head.append(c);const s=document.createElement('script');s.src='/research-report.js?v=20270101-lx22';s.defer=true;document.head.append(s)})();
 
 // v4.17.4 universal falsification/correction layer
 (function(){try{if(!document.querySelector('link[href*="luxdot-challenge.css"]')){const l=document.createElement('link');l.rel='stylesheet';l.href='/luxdot-challenge.css?v=20261227';document.head.appendChild(l)}if(!document.querySelector('script[src*="luxdot-challenge.js"]')){const s=document.createElement('script');s.src='/luxdot-challenge.js?v=20261229-lx26';s.defer=true;document.head.appendChild(s)}}catch(e){console.warn('challenge layer',e)}})();
@@ -221,7 +221,7 @@ function open(){if(o.open||document.querySelector('dialog[open]'))return;returnF
    const l=document.createElement('link');l.rel='stylesheet';l.href='/luxdot-symbol-ui.css?v=20261228headerfit1';document.head.appendChild(l);
   }
   if(!document.querySelector('script[src*="luxdot-symbol-ui.js"]')){
-   const sc=document.createElement('script');sc.src='/luxdot-symbol-ui.js?v=20261230bifit2';sc.defer=true;document.head.appendChild(sc);
+   const sc=document.createElement('script');sc.src='/luxdot-symbol-ui.js?v=20270101eti21';sc.defer=true;document.head.appendChild(sc);
   }
  }catch(e){console.warn('symbol-ui',e)}
 })();

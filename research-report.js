@@ -2,7 +2,7 @@
 (()=>{'use strict';
 if(window.__lxReportLoader||new URLSearchParams(location.search).has('lxreport')||document.querySelector('[data-lux-private-page],main[data-lux-private]')||/\/(?:report-verify|player-shell|witness-vault|radio-studio|harm-dashboard|removing-harm-way|corrections|admin|login)(?:\.html)?\/?$/i.test(location.pathname))return;
 window.__lxReportLoader=true;
-const base='/assets/report/',version='20261228rpt2';
+const base='/assets/report/',version='20270101rpt22';
 const privatePath=/\/(?:corrections(?:\.html)?|removing-harm-way(?:\.html)?|admin(?:[/-]|$)|[^/]*(?:vault|dashboard|private|login|account|studio|submission|complaint)[^/]*)(?:\/|$)/i;
 const lex={ar:{button:'طباعة تقرير',title:'تقرير لوكسدوت',loading:'جارٍ التقاط المحتوى وإعداد التقرير…',ready:'التقرير جاهز للطباعة أو الحفظ بصيغة PDF.',print:'طباعة / حفظ PDF',manifest:'ملف التحقق JSON',verify:'التحقق من البصمة',close:'إغلاق',fail:'تعذّر إنشاء التقرير. حاول مجدداً.',fallback:'تعذّر فتح الملف المرتبط؛ تم إنشاء تقرير من محتوى الخرطوشة المتاح فقط.',page:'طباعة تقرير الصفحة'},en:{button:'Print report',title:'LuxDot report',loading:'Capturing content and preparing the report…',ready:'The report is ready to print or save as PDF.',print:'Print / save PDF',manifest:'Verification JSON',verify:'Verify fingerprint',close:'Close',fail:'Could not create the report. Try again.',fallback:'The linked dossier could not be opened; the report contains the available cartouche only.',page:'Print page report'},nl:{button:'Rapport afdrukken',title:'LuxDot-rapport',loading:'Inhoud vastleggen en rapport voorbereiden…',ready:'Rapport klaar om af te drukken of als pdf op te slaan.',print:'Afdrukken / opslaan als pdf',manifest:'Verificatie-JSON',verify:'Vingerafdruk controleren',close:'Sluiten',fail:'Het rapport kon niet worden gemaakt. Probeer opnieuw.',fallback:'Het gekoppelde dossier kon niet worden geopend; alleen de beschikbare cartouche is opgenomen.',page:'Paginarapport afdrukken'}};
 const lang=()=>{let l=(new URLSearchParams(location.search).get('lang')||window.LuxLang?.get?.()||document.documentElement.lang||'ar').split('-')[0];return /^[a-z]{2,3}$/.test(l)?l:'en'};
@@ -16,7 +16,8 @@ let ready;
 function script(src){return new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=no;document.head.append(s)})}
 function load(){return ready||=(async()=>{if(!window.LuxDotQR)await script(base+'luxdot-qr.js?v='+version);if(!window.LuxDotReportCore)await script(base+'luxdot-report-core.js?v='+version);return window.LuxDotReportCore})().catch(e=>{ready=null;throw e})}
 function node(tag,cls,value){const n=document.createElement(tag);if(cls)n.className=cls;if(value!==undefined)n.textContent=value;return n}
-function titleOf(c){return text(c.dataset.reportTitle||c.dataset.title||c.querySelector('h1,h2,h3,h4,strong,b,[data-title]')?.textContent||c.getAttribute('aria-label')||Array.from(c.childNodes).filter(x=>x.nodeType===3).map(x=>x.textContent).join(' '))||text(document.querySelector('h1')?.textContent||document.title)}
+function localizedHeading(h){if(!h)return '';const l=(h.ownerDocument.documentElement.lang||lang()).split('-')[0];const keyed=h.querySelector('[data-lux-content-key].'+(l==='ar'?'hsl-ar':'hsl-en'));return keyed?.textContent||h.innerText||h.textContent}
+function titleOf(c){return text(c.dataset.reportTitle||c.dataset.title||localizedHeading(c.querySelector('h1,h2,h3,h4,strong,b,[data-title]'))||c.getAttribute('aria-label')||Array.from(c.childNodes).filter(x=>x.nodeType===3).map(x=>x.textContent).join(' '))||text(localizedHeading(document.querySelector('h1'))||document.title)}
 function allow(raw){try{let u=new URL(raw,location.href);return u.origin===location.origin&&!privatePath.test(u.pathname)&&!(/\.(?:pdf|zip|mp4|mp3|jpg|webp|png|svg|json|docx|pptx|txt)$/i.test(u.pathname))&&!/\/(?:report-verify|player-shell)(?:\.html)?\/?$/.test(u.pathname)?u:null}catch{return null}}
 function primary(c){
  if(c.dataset.reportMode==='card'||c.matches('#nodeDrawer,.mx-drawer,.sls-page-cartouche'))return null;
@@ -47,7 +48,7 @@ async function linkedSnapshot(c,u,C,sourceLang){
   if(!r||text(r.innerText||r.textContent).length<45)throw Error('empty dossier');
   const h=u.hash?(r.querySelector('h1,h2')||doc.querySelector('h1')):(doc.querySelector('h1')||r.querySelector('h1,h2'));let meta=info(r);const fallback=info(c);
   const targetCode=doc.querySelector('[data-lki],.lki-badge')?.getAttribute('data-lki')||f.contentWindow.LuxDotLKI?.codeFor?.(u.pathname);
-  return C.capture(r,{source:pageSource(doc,u.href),base:doc.baseURI,lang:(doc.documentElement.lang||sourceLang).split('-')[0],title:text(h?.textContent||doc.title)||titleOf(c),scope:'full',code:targetCode||meta.code||fallback.code,state:meta.state||fallback.state});
+  return C.capture(r,{source:pageSource(doc,u.href),base:doc.baseURI,lang:(doc.documentElement.lang||sourceLang).split('-')[0],title:text(localizedHeading(h)||doc.title)||titleOf(c),scope:'full',code:targetCode||meta.code||fallback.code,state:meta.state||fallback.state});
  }finally{if(captureFrame===f)captureFrame=null;f.remove()}
 }
 let dialog,frame,msg,outPrint,outManifest,outVerify,activeReport,seq=0;
@@ -114,7 +115,7 @@ function pageButton(){
 function boot(){if(!document.body||privatePath.test(location.pathname))return;
  scan();setTimeout(pageButton,1200);let q=new Set(),pending=false;
  const obs=new MutationObserver(records=>{for(const r of records){if(r.target instanceof HTMLElement){const c=r.target.closest(cardSel);if(c)q.add(c)}for(const n of r.addedNodes)if(n.nodeType===1&&!n.matches('[data-lx-report-ui]'))q.add(n)}if(!pending&&q.size){pending=true;requestAnimationFrame(()=>{const batch=q;q=new Set();pending=false;for(const x of batch)if(x.isConnected)scan(x)})}});
- obs.observe(document.body,{childList:true,subtree:true});document.addEventListener('luxlang',()=>setTimeout(()=>{scan();const x=document.querySelector('.lx-report-page-trigger');if(x)setButtonLabel(x,words().page)},80));
+ obs.observe(document.body,{childList:true,subtree:true});document.addEventListener('luxdot-editorial-localized',()=>scan());document.addEventListener('luxlang',()=>setTimeout(()=>{scan();const x=document.querySelector('.lx-report-page-trigger');if(x)setButtonLabel(x,words().page)},80));
 }
 window.LuxDotReports={report:run,scan};
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>setTimeout(boot,300),{once:true});else setTimeout(boot,300);
