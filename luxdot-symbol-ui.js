@@ -71,7 +71,8 @@ function decorateHeader(){
  document.querySelectorAll('.lux-main-nav a, header nav a, .site-header nav a').forEach(a=>{
   // The shared header owns these seven text links and their locale labels.
   // Never replace them with legacy English icon markup.
-  if(a.matches('.lux-main-nav>a[data-bi-key]')||a.querySelector('[data-lux-content-key]'))return;
+  if(a.matches('.lux-main-nav>a[data-bi-key]'))return;
+  if(a.matches('[data-lx34-lens],.lx35-entry,[data-lx36-evidence],[data-lx37-review],[data-lx38-compare],[data-lx39-argument],[data-lx40-gap],[data-lx41-enrich],[data-lx42-link]')||a.querySelector('[data-lux-content-key]'))return;
   const key=keyFromHref(a.getAttribute('href'));if(!key)return;
   const [label,desc]=tx(key);a.classList.add('lux-symbol-nav','lux-color-nav');
   a.setAttribute('aria-label',label);a.setAttribute('title',label);a.innerHTML=iconHTML(key,label,desc);

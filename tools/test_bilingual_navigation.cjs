@@ -13,6 +13,32 @@ assert(css.includes('white-space:normal!important;overflow-wrap:anywhere!importa
 assert(css.includes('.lux-main-nav.open'));
 assert(symbols.includes("document.documentElement.hasAttribute('data-lux-bilingual')&&window.innerWidth>=1000"));
 assert(symbols.includes("if(a.matches('.lux-main-nav>a[data-bi-key]'))return"));
+// Advanced research controls must retain their localized feature titles, not a generic graph label.
+for(const selector of ['[data-lx34-lens]','.lx35-entry','[data-lx36-evidence]','[data-lx37-review]','[data-lx38-compare]','[data-lx39-argument]','[data-lx40-gap]','[data-lx41-enrich]','[data-lx42-link]']) assert(symbols.includes(selector));
+const vm=require('node:vm');
+for(const [file,global] of [
+ ['living-graph35-entry.js','LuxDotIntel35Locales'],
+ ['living-graph36-entry.js','LuxDotEvidence36Locales'],
+ ['review-lifecycle37-entry.js','LuxDotReview37Locales'],
+ ['comparison38-entry.js','LuxDotComparison38Locales'],
+ ['argument39-entry.js','LuxDotArgument39Locales'],
+ ['gap40-entry.js','LuxDotGap40Locales'],
+ ['enrichment41-entry.js','LuxDotEnrichment41Locales'],
+ ['local-atlas42-ui.js','LuxDotLocalAtlas42Locales']
+]){
+ const code=fs.readFileSync(file,'utf8');
+ const name=/L=window\.(\w+)/.exec(code)[1];
+ for(const lang of ['fa','zh','nl','en']){
+  const a={dataset:{},setAttribute(k,v){this[k]=v}};
+  const window={[name]:{languages:['fa','zh','nl','en'],lookup:(l,k)=>l+':'+k}};
+  const document={documentElement:{lang:'ar'},querySelectorAll:()=>[a],getElementById:()=>null};
+  vm.runInNewContext(code,{window,document,URL,URLSearchParams,location:{search:'?lang='+lang,origin:'https://luxdot.org'}});
+  assert.equal(a.textContent,lang+':title',file);
+  assert.equal(a.dataset.luxBiEnglish,'en:title',file);
+  assert.equal(a.translate,'no',file);assert.equal(a.dir,lang==='fa'?'rtl':'ltr',file);
+  assert.equal(new URL(a.href,'https://luxdot.org').searchParams.get('lang'),lang,file);
+ }
+}
 assert(engine.includes("window.LuxLang?.nav?.[l]?.[a.dataset.biKey]"));
 assert(engine.includes("(!visible(e)&&!e.matches('.lux-main-nav>a[data-bi-key]'))"));
 assert(shell.includes('luxdot-bilingual-v41840.css?v=bi3'));

@@ -1,0 +1,294 @@
+{
+  "schema": "luxdot.research-triage-locales.v1",
+  "fields": [
+    {
+      "id": "01",
+      "source": [
+        "لا يوجد دليل موضوعي يثبت هوية دينية أو دوراً نبويّاً لشخص من التشابهات أو الأسماء أو الأعداد. يُحتفظ بالبعد الشخصي بوصفه تأملاً، خارج سجل الأدلة.",
+        "Similarities, names and numbers are not objective evidence of a person’s religious or prophetic identity. Personal reflection remains outside the evidence register.",
+        "Overeenkomsten, namen en getallen zijn geen objectief bewijs van iemands religieuze of profetische identiteit. Persoonlijke reflectie valt buiten het bewijsregister."
+      ]
+    },
+    {
+      "id": "02",
+      "source": [
+        "لا تجري اختبارات للأشخاص أو تنقيطاً للهوية. إن أضيف محتوى، فليكن وصفاً تاريخياً مستقلاً للنصوص والتقاليد.",
+        "Do not test or score people for identity. Any additional work should be an independent historical account of texts and traditions.",
+        "Toets of beoordeel personen niet op identiteit. Eventueel vervolgwerk blijft een onafhankelijke historische beschrijving van teksten en tradities."
+      ]
+    },
+    {
+      "id": "03",
+      "source": [
+        "لا يُجدول إعادة اختبار الهوية؛ مراجعة المصادر التاريخية فقط عند الحاجة.",
+        "No identity retesting scheduled; review historical sources as needed.",
+        "Geen hertoetsing van identiteit gepland; controleer historische bronnen zo nodig."
+      ]
+    },
+    {
+      "id": "04",
+      "source": [
+        "تحتاج نسبة المعلومات الخاصة بالشهادات إلى سجل موثق وسياق جمعها، مع احترام الضحايا والشهود.",
+        "Attribution of testimony information requires a documented record and its collection context, respecting victims and witnesses.",
+        "Toeschrijving van getuigenisinformatie vereist een gedocumenteerd stuk en verzamelcontext, met respect voor slachtoffers en getuigen."
+      ]
+    },
+    {
+      "id": "05",
+      "source": [
+        "راجع صفحة المؤسسة وسياق جمع الشهادات، وميّز بين سجل التوثيق والرواية الفردية؛ احترم كرامة وخصوصية أصحاب الشهادات.",
+        "Check the institution’s record and the context in which testimony was collected; distinguish documentation from individual accounts and respect witnesses’ dignity and privacy.",
+        "Controleer de institutionele registratie en de context van getuigenissen; onderscheid documentatie van individuele verhalen en respecteer waardigheid en privacy."
+      ]
+    },
+    {
+      "id": "06",
+      "source": [
+        "عند إتاحة سجل مؤسسي محدد أو شهادة مأذون باستخدامها، مع سياقها.",
+        "On access to a specific institutional record or authorized testimony with context.",
+        "Bij toegang tot een specifiek institutioneel stuk of toegestane getuigenis met context."
+      ]
+    },
+    {
+      "id": "07",
+      "source": [
+        "المصادر أو الفهارس الموجودة لا تكوّن سلسلة وثائق متصلة تثبت الادعاء.",
+        "The available sources or indexes do not form a continuous documentary chain that establishes the claim.",
+        "De beschikbare bronnen of indexen vormen geen sluitende documentketen die de bewering aantoont."
+      ]
+    },
+    {
+      "id": "08",
+      "source": [
+        "طابق السجل الأصلي ورقم الأرشيف والصفحة أو القيد؛ ثم قارن الاسم والزمان والمكان والعلاقات الواردة في الوثيقة. لا تنشر بيانات الأحياء.",
+        "Match the original record, archival identifier and folio or entry; then compare the name, period, place and relationships recorded. Do not publish living persons’ data.",
+        "Vergelijk het originele stuk, archiefkenmerk en folio of akte; vergelijk daarna naam, periode, plaats en vastgelegde relaties. Publiceer geen gegevens van levende personen."
+      ]
+    },
+    {
+      "id": "09",
+      "source": [
+        "عند إتاحة وثيقة أصلية محددة، مع رقم الأرشيف والصفحة أو القيد.",
+        "On access to a specific original record with archive ID and page or entry.",
+        "Bij toegang tot een specifiek origineel stuk met archiefnummer en blad of akte."
+      ]
+    },
+    {
+      "id": "10",
+      "source": [
+        "المرجع العام لا يثبت وحده سيرة فرد أو واقعة منسوبة إليه.",
+        "A general reference alone does not establish an individual biography or attributed event.",
+        "Een algemene bron bewijst op zichzelf geen individuele biografie of toegeschreven gebeurtenis."
+      ]
+    },
+    {
+      "id": "11",
+      "source": [
+        "طابق السجل الأصلي ورقم الأرشيف وسياقه قبل نسبة أي تفصيل إلى شخص؛ لا تنشر بيانات خاصة أو شهادات غير مأذون بها.",
+        "Match the original record, archival identifier and context before attributing details to a person; do not publish private data or unauthorized testimony.",
+        "Vergelijk het originele stuk, archiefkenmerk en context voordat details aan iemand worden toegeschreven; publiceer geen privégegevens of getuigenissen zonder toestemming."
+      ]
+    },
+    {
+      "id": "12",
+      "source": [
+        "التعريف لا يحدد أمان مادة بعينها أو فعاليتها أو جرعتها أو ملاءمتها لشخص؛ لا يُستخدم الملف للتشخيص أو العلاج أو التجربة الذاتية.",
+        "This definition does not establish safety, efficacy, dosage or suitability for an individual; the dossier is not for diagnosis, treatment or self-experimentation.",
+        "Deze definitie stelt veiligheid, werking, dosering of geschiktheid voor een persoon niet vast; het dossier is niet voor diagnose, behandeling of zelfexperimenten."
+      ]
+    },
+    {
+      "id": "13",
+      "source": [
+        "لأي ادعاء صحي لاحق، استخدم توصية سريرية حديثة ومصدراً متخصصاً يحدد بصورة منفصلة السكان والنتيجة والمخاطر.",
+        "For future health claims, use current clinical guidance and specialist evidence specifying population, outcome and risks separately.",
+        "Gebruik voor toekomstige gezondheidsbeweringen actuele klinische richtlijnen en specialistisch bewijs dat populatie, uitkomst en risico’s apart aangeeft."
+      ]
+    },
+    {
+      "id": "14",
+      "source": [
+        "عند تغيّر المصدر أو إضافة ادعاء جديد.",
+        "On source change or addition of a new claim.",
+        "Bij wijziging van de bron of toevoeging van een nieuwe bewering."
+      ]
+    },
+    {
+      "id": "15",
+      "source": [
+        "وصف صنّاع الفيلم مصدر أولي عن نيتهم الفنية، لا دليل على وقوع أحداث القصة، أو انتهاء الإنتاج، أو موعد العرض.",
+        "The filmmakers’ account is a primary source for creative intent, not evidence that story events occurred, production is complete or a release date is established.",
+        "De beschrijving van de makers is een primaire bron voor de artistieke bedoeling, geen bewijs dat verhaalgebeurtenissen plaatsvonden, de productie af is of een releasedatum vaststaat."
+      ]
+    },
+    {
+      "id": "16",
+      "source": [
+        "افصل أخبار الإنتاج عن تاريخ المنطقة، ولا تثبت موعداً أو حدثاً تاريخياً إلا بمصدر مؤرخ ومستقل مناسب.",
+        "Separate production news from regional history; confirm dates or historical events only with appropriately dated independent evidence.",
+        "Scheid productienieuws van regionale geschiedenis; bevestig data of historische gebeurtenissen alleen met geschikte gedateerde onafhankelijke bronnen."
+      ]
+    },
+    {
+      "id": "17",
+      "source": [
+        "توثيق هذا المدخل البلدي لا يعني تحقق جميع جهات الخريطة أو ساعات عملها أو قدرتها الاستيعابية أو أهلية أي شخص للدعم.",
+        "Checking this municipal entry does not verify every mapped provider, opening time, capacity or anyone’s eligibility for support.",
+        "Controle van dit gemeentelijke startpunt verifieert niet alle kaartaanbieders, openingstijden, capaciteit of iemands recht op ondersteuning."
+      ]
+    },
+    {
+      "id": "18",
+      "source": [
+        "راجع كل جهة على موقعها الرسمي على حدة، وسجّل تاريخ التحقق وتغيّر طرق الاتصال؛ أحل قرار الأهلية للجهة المختصة.",
+        "Check each organisation against its own official source, record verification dates and contact changes, and leave eligibility decisions to the competent provider.",
+        "Controleer elke organisatie via haar officiële bron, noteer controledatums en contactwijzigingen, en laat besluiten over toegang aan de bevoegde instantie."
+      ]
+    },
+    {
+      "id": "19",
+      "source": [
+        "التقارب الجغرافي لا يثبت علاقة تاريخية بين المواقع.",
+        "Geographic proximity does not establish a historical relationship between sites.",
+        "Geografische nabijheid bewijst geen historische relatie tussen locaties."
+      ]
+    },
+    {
+      "id": "20",
+      "source": [
+        "قارن مواقع مطابقة مع عينة ضابطة وحدد نوع العلاقة التاريخية قبل رسم الوصلات.",
+        "Compare sites with a matched control sample and define the historical relationship before drawing connections.",
+        "Vergelijk locaties met een passende controlegroep en definieer de historische relatie voordat verbindingen worden getekend."
+      ]
+    },
+    {
+      "id": "21",
+      "source": [
+        "عند توافر سجلات تاريخية مستقلة وعينة مقارنة محددة مسبقاً.",
+        "When independent historical records and a predefined comparison sample are available.",
+        "Zodra onafhankelijke historische stukken en een vooraf bepaalde vergelijkingsgroep beschikbaar zijn."
+      ]
+    },
+    {
+      "id": "22",
+      "source": [
+        "ابحث في المواثيق التاريخية، وثّق رقم الفهرس وتاريخه وسلسلته القانونية لكل انتقال، واترك الفراغات ظاهرة.",
+        "Search historical charters; record inventory numbers, dates and legal provenance for each transfer, leaving gaps visible.",
+        "Zoek historische oorkonden; noteer inventarisnummers, datums en juridische herkomst per overdracht en laat hiaten zichtbaar."
+      ]
+    },
+    {
+      "id": "23",
+      "source": [
+        "التشابه اللفظي لا يثبت اشتقاق الاسم من العائلة أو العكس؛ يتطلب الأمر صيغاً كتابية مبكرة مؤرخة.",
+        "Sound similarity does not establish derivation of a place name from a family or vice versa; early dated written forms are needed.",
+        "Klankgelijkenis bewijst geen afleiding van een plaatsnaam uit een familie of omgekeerd; vroege gedateerde vormen zijn nodig."
+      ]
+    },
+    {
+      "id": "24",
+      "source": [
+        "ابحث عن أقدم الصيغ المكتوبة المؤرخة لكل اسم وقارنها بالمراجع اللغوية والإقليمية.",
+        "Find the earliest dated written forms of each name and compare linguistic and regional sources.",
+        "Zoek de vroegste gedateerde geschreven vormen van beide namen en vergelijk taalkundige en regionale bronnen."
+      ]
+    }
+  ],
+  "records": {
+    "chosen-balance.html": {
+      "reason": "01",
+      "action": "02",
+      "trigger": "03"
+    },
+    "chosen-falsification.html": {
+      "reason": "01",
+      "action": "02",
+      "trigger": "03"
+    },
+    "chosen-hypothesis.html": {
+      "reason": "01",
+      "action": "02",
+      "trigger": "03"
+    },
+    "ghouta-chemical-memory.html": {
+      "reason": "04",
+      "action": "05",
+      "trigger": "06"
+    },
+    "jansen-de-koning-network.html": {
+      "reason": "07",
+      "action": "08",
+      "trigger": "09"
+    },
+    "messianic-names-numbers-atlas.html": {
+      "reason": "01",
+      "action": "02",
+      "trigger": "03"
+    },
+    "name-date-matrix.html": {
+      "reason": "01",
+      "action": "02",
+      "trigger": "03"
+    },
+    "paulina-withagen-rescue.html": {
+      "reason": "10",
+      "action": "11",
+      "trigger": "06"
+    },
+    "psychoactive-substances.html": {
+      "reason": "12",
+      "action": "13",
+      "trigger": "14"
+    },
+    "reiderland-live.html": {
+      "reason": "15",
+      "action": "16",
+      "trigger": "14"
+    },
+    "research/circle-of-care-25km-original.html": {
+      "reason": "17",
+      "action": "18",
+      "trigger": "14"
+    },
+    "sacred-120km-network.html": {
+      "reason": "19",
+      "action": "20",
+      "trigger": "21"
+    },
+    "templar-land-chain.html": {
+      "reason": "07",
+      "action": "22",
+      "trigger": "09"
+    },
+    "van-velthoven-family.html": {
+      "reason": "07",
+      "action": "08",
+      "trigger": "09"
+    },
+    "west-brabant-family-memory-network.html": {
+      "reason": "07",
+      "action": "11",
+      "trigger": "06"
+    },
+    "withagen-chaam-toponym.html": {
+      "reason": "23",
+      "action": "24",
+      "trigger": "09"
+    },
+    "withagen-family.html": {
+      "reason": "07",
+      "action": "08",
+      "trigger": "09"
+    },
+    "withagen-van-den-boom.html": {
+      "reason": "07",
+      "action": "08",
+      "trigger": "09"
+    },
+    "withagen-wwii.html": {
+      "reason": "07",
+      "action": "11",
+      "trigger": "06"
+    }
+  }
+}

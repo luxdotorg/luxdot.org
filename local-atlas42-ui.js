@@ -4,7 +4,7 @@ const A=window.LuxDotLocalAtlas42,L=window.LuxDotLocalAtlas42Locales,G=window.Lu
 if(!L)return;
 const params=new URLSearchParams(location.search),requested=params.get('lang')||window.LuxLang?.get?.()||document.documentElement.lang,lang=L.languages.includes(requested)?requested:'en',dir=['ar','he','fa'].includes(lang)?'rtl':'ltr',i={ar:0,en:1,nl:2}[lang]??1,srcLang=['ar','en','nl'][i],t=k=>L.lookup(lang,k),gt=k=>G?.packs[lang]?.[k]||G?.packs.en[k]||k,et=k=>E?.lookup(lang,k)||k,xt=k=>X?.lookup(lang,k)||k;
 function url(path,args={},hash=''){const u=new URL('/'+path,location.origin);u.searchParams.set('lang',lang);for(const [k,v] of Object.entries(args))u.searchParams.set(k,v);return u.pathname+u.search+hash}
-for(const a of document.querySelectorAll('[data-lx42-link]')){a.textContent=t('title');a.lang=lang;a.dir=dir;a.dataset.luxLocalized=lang;a.href=url('shaam-breda.html',a.dataset.record?{atlasRecord:a.dataset.record}:{},'#lx42')}
+for(const a of document.querySelectorAll('[data-lx42-link]')){a.textContent=t('title');a.lang=lang;a.dir=dir;a.dataset.luxLocalized=lang;a.dataset.luxBiEnglish=L.lookup('en','title');a.setAttribute('translate','no');a.href=url('shaam-breda.html',a.dataset.record?{atlasRecord:a.dataset.record}:{},'#lx42')}
 const host=document.getElementById('lx42');if(!host||!A)return;
 host.lang=lang;host.dir=dir;host.dataset.luxLocalized=lang;host.setAttribute('translate','no');
 const el=(tag,cls='',txt)=>{const a=document.createElement(tag);if(cls)a.className=cls;if(txt!==undefined)a.textContent=txt;return a};

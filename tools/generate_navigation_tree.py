@@ -357,8 +357,10 @@ for node in nodes.values():
         titlekey='au-atlas.title'
     elif key=='mysterious-islands-atlas.html':
         titlekey='gi-atlas.title'
-    elif key in {'island-rapa-nui.html','island-hashima.html','island-sable.html','island-island-of-dolls.html','island-java.html','island-hy-brasil.html'}:
-        code={'island-rapa-nui.html':'gi02','island-hashima.html':'gi03','island-sable.html':'gi04','island-island-of-dolls.html':'gi05','island-java.html':'gi06','island-hy-brasil.html':'gi14'}[key]
+    elif key=='island-socotra.html':
+        titlekey='gi-socotra.04'
+    elif key in {'island-rapa-nui.html','island-hashima.html','island-sable.html','island-island-of-dolls.html','island-java.html','island-hy-brasil.html','island-bla-jungfrun.html','island-hormuz.html','island-isle-of-wight.html','island-euboea.html','island-mannar.html','island-pitcairn.html','island-mangareva.html','island-borneo.html','island-bikini-atoll.html','island-tarawa.html','island-iwo-to.html','island-okinawa.html','island-daksa.html'}:
+        code={'island-rapa-nui.html':'gi02','island-hashima.html':'gi03','island-sable.html':'gi04','island-island-of-dolls.html':'gi05','island-java.html':'gi06','island-hy-brasil.html':'gi14','island-bla-jungfrun.html':'gi11','island-hormuz.html':'gi12','island-isle-of-wight.html':'gi13','island-euboea.html':'gi21','island-mannar.html':'gi17','island-pitcairn.html':'gi18','island-mangareva.html':'gi19','island-borneo.html':'gi20','island-bikini-atoll.html':'gi07','island-tarawa.html':'gi08','island-iwo-to.html':'gi09','island-okinawa.html':'gi10','island-daksa.html':'gi16'}[key]
         titlekey='gi-atlas.'+code+'.title'
     else:
         match=re.fullmatch(r'eti-(\d{2})\.html(?:#(r\d+))?',key)

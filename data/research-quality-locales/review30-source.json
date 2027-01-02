@@ -1,0 +1,356 @@
+{
+  "schema": "luxdot.research-review-locales.v1",
+  "fields": [
+    {
+      "id": "01",
+      "source": [
+        "المواد المؤثرة في النفس · تعريف صحي",
+        "Psychoactive substances · health definition",
+        "Psychoactieve stoffen · gezondheidsdefinitie"
+      ]
+    },
+    {
+      "id": "02",
+      "source": [
+        "كيف تميّز منظمة الصحة العالمية مفهوم التأثير النفسي عن الاعتماد؟",
+        "How does WHO distinguish psychoactivity from dependence?",
+        "Hoe onderscheidt de WHO psychoactiviteit van afhankelijkheid?"
+      ]
+    },
+    {
+      "id": "03",
+      "source": [
+        "تعرّف منظمة الصحة العالمية المواد المؤثرة في النفس بحسب أثرها في العمليات العقلية، وتوضح أن وصف المادة بأنها مؤثرة نفسياً لا يعني بالضرورة أنها تسبب الاعتماد.",
+        "WHO defines psychoactive substances by their effects on mental processes and distinguishes psychoactivity from necessarily producing dependence.",
+        "De WHO definieert psychoactieve stoffen aan de hand van hun invloed op mentale processen en stelt dat psychoactiviteit niet noodzakelijk afhankelijkheid betekent."
+      ]
+    },
+    {
+      "id": "04",
+      "source": [
+        "التعريف لا يحدد أمان مادة بعينها أو فعاليتها أو جرعتها أو ملاءمتها لشخص؛ لا يُستخدم الملف للتشخيص أو العلاج أو التجربة الذاتية.",
+        "This definition does not establish safety, efficacy, dosage or suitability for an individual; the dossier is not for diagnosis, treatment or self-experimentation.",
+        "Deze definitie stelt veiligheid, werking, dosering of geschiktheid voor een persoon niet vast; het dossier is niet voor diagnose, behandeling of zelfexperimenten."
+      ],
+      "triage_alias": "12"
+    },
+    {
+      "id": "05",
+      "source": [
+        "لأي ادعاء صحي لاحق، استخدم توصية سريرية حديثة ومصدراً متخصصاً يحدد بصورة منفصلة السكان والنتيجة والمخاطر.",
+        "For future health claims, use current clinical guidance and specialist evidence specifying population, outcome and risks separately.",
+        "Gebruik voor toekomstige gezondheidsbeweringen actuele klinische richtlijnen en specialistisch bewijs dat populatie, uitkomst en risico’s apart aangeeft."
+      ],
+      "triage_alias": "13"
+    },
+    {
+      "id": "06",
+      "source": [
+        "رايدرلانْد · الفيلم والتاريخ",
+        "Reiderland · film and history",
+        "Reiderland · film en geschiedenis"
+      ]
+    },
+    {
+      "id": "07",
+      "source": [
+        "ما الذي يصفه الموقع الرسمي للفيلم عن نوع القصة؟",
+        "What does the official film website say about the kind of story?",
+        "Wat zegt de officiële filmwebsite over het soort verhaal?"
+      ]
+    },
+    {
+      "id": "08",
+      "source": [
+        "تعرض صفحة القصة الرسمية للعمل تصوراً لفيلم مغامرات يستلهم تقاليد سينمائية وخلفية تاريخية وأسطورية.",
+        "The official story page presents an adventure film concept drawing on cinematic traditions, historical background and mythology.",
+        "De officiële verhaalpagina presenteert een avonturenfilmconcept met filmtradities, historische achtergrond en mythologie als inspiratie."
+      ]
+    },
+    {
+      "id": "09",
+      "source": [
+        "وصف صنّاع الفيلم مصدر أولي عن نيتهم الفنية، لا دليل على وقوع أحداث القصة، أو انتهاء الإنتاج، أو موعد العرض.",
+        "The filmmakers’ account is a primary source for creative intent, not evidence that story events occurred, production is complete or a release date is established.",
+        "De beschrijving van de makers is een primaire bron voor de artistieke bedoeling, geen bewijs dat verhaalgebeurtenissen plaatsvonden, de productie af is of een releasedatum vaststaat."
+      ],
+      "triage_alias": "15"
+    },
+    {
+      "id": "10",
+      "source": [
+        "افصل أخبار الإنتاج عن تاريخ المنطقة، ولا تثبت موعداً أو حدثاً تاريخياً إلا بمصدر مؤرخ ومستقل مناسب.",
+        "Separate production news from regional history; confirm dates or historical events only with appropriately dated independent evidence.",
+        "Scheid productienieuws van regionale geschiedenis; bevestig data of historische gebeurtenissen alleen met geschikte gedateerde onafhankelijke bronnen."
+      ],
+      "triage_alias": "16"
+    },
+    {
+      "id": "11",
+      "source": [
+        "دائرة الرعاية · مرجع بلدي",
+        "Circle of care · municipal reference",
+        "Zorgcirkel · gemeentelijke verwijzing"
+      ]
+    },
+    {
+      "id": "12",
+      "source": [
+        "هل توفر البلدية نقطة بداية للاستفسار عن الدعم؟",
+        "Does the municipality provide a starting point for support enquiries?",
+        "Biedt de gemeente een startpunt voor vragen over ondersteuning?"
+      ]
+    },
+    {
+      "id": "13",
+      "source": [
+        "تعرض بلدية ألفن-شام صفحة للدعم والرعاية، وتذكر فريق القرية وغيره من نقاط المعلومات والمشورة الاجتماعية.",
+        "Alphen-Chaam municipality provides a care and support information page and identifies the Dorpsteam and other social advice contacts.",
+        "De gemeente Alphen-Chaam biedt een informatiepagina over zorg en ondersteuning en noemt het Dorpsteam en andere sociale adviespunten."
+      ]
+    },
+    {
+      "id": "14",
+      "source": [
+        "توثيق هذا المدخل البلدي لا يعني تحقق جميع جهات الخريطة أو ساعات عملها أو قدرتها الاستيعابية أو أهلية أي شخص للدعم.",
+        "Checking this municipal entry does not verify every mapped provider, opening time, capacity or anyone’s eligibility for support.",
+        "Controle van dit gemeentelijke startpunt verifieert niet alle kaartaanbieders, openingstijden, capaciteit of iemands recht op ondersteuning."
+      ],
+      "triage_alias": "17"
+    },
+    {
+      "id": "15",
+      "source": [
+        "راجع كل جهة على موقعها الرسمي على حدة، وسجّل تاريخ التحقق وتغيّر طرق الاتصال؛ أحل قرار الأهلية للجهة المختصة.",
+        "Check each organisation against its own official source, record verification dates and contact changes, and leave eligibility decisions to the competent provider.",
+        "Controleer elke organisatie via haar officiële bron, noteer controledatums en contactwijzigingen, en laat besluiten over toegang aan de bevoegde instantie."
+      ],
+      "triage_alias": "18"
+    },
+    {
+      "id": "16",
+      "source": [
+        "مجرة العلوم · النظرية والدليل",
+        "Science galaxy · theory and evidence",
+        "Wetenschapsstelsel · theorie en bewijs"
+      ]
+    },
+    {
+      "id": "17",
+      "source": [
+        "كيف تُختبر التفسيرات العلمية؟",
+        "How are scientific explanations tested?",
+        "Hoe worden wetenschappelijke verklaringen getoetst?"
+      ]
+    },
+    {
+      "id": "18",
+      "source": [
+        "تقدم الأكاديميات الوطنية الأمريكية دليلاً لتدريس التطور وطبيعة العلم، مع شرح دور التفسير العلمي المستند إلى الأدلة وإمكان مراجعته عند ظهور أدلة جديدة.",
+        "The US National Academies’ Teaching About Evolution and the Nature of Science explains evidence-based scientific explanation and the possibility of revision in light of new evidence.",
+        "Teaching About Evolution and the Nature of Science van de Amerikaanse National Academies bespreekt wetenschappelijke verklaring op basis van bewijs en herziening bij nieuw bewijs."
+      ]
+    },
+    {
+      "id": "19",
+      "source": [
+        "هذا معيار للبحث العلمي، لا اختبار لصحة المعتقدات الدينية أو المعاني الأخلاقية أو التجارب الشخصية بحد ذاتها؛ يجب تحديد ادعاء قابل للاختبار.",
+        "This is a scientific research standard, not a test of religious beliefs, ethical meanings or personal experiences as such; specify a testable claim.",
+        "Dit is een standaard voor wetenschappelijk onderzoek, geen toets van religieuze overtuigingen, ethische betekenissen of persoonlijke ervaringen als zodanig; formuleer een toetsbare bewering."
+      ]
+    },
+    {
+      "id": "20",
+      "source": [
+        "حدد الفرضية وتوقعاً قابلاً للقياس وما قد يفندها؛ اختر طريقة قابلة للتكرار وسجّل النتائج المخالفة قبل تعديل الادعاء.",
+        "Set a hypothesis, measurable prediction and possible falsifier; choose a reproducible method and record disconfirming results before revising the claim.",
+        "Formuleer hypothese, meetbare voorspelling en mogelijke weerlegging; kies een herhaalbare methode en noteer tegenbewijs vóór herziening."
+      ]
+    },
+    {
+      "id": "21",
+      "source": [
+        "منهج بحثي أو نموذج تفسيري",
+        "Research method or explanatory model",
+        "Onderzoeksmethode of verklaringsmodel"
+      ]
+    },
+    {
+      "id": "22",
+      "source": [
+        "National Academies · Teaching About Evolution and the Nature of Science",
+        "National Academies · Teaching About Evolution and the Nature of Science",
+        "National Academies · Teaching About Evolution and the Nature of Science"
+      ]
+    },
+    {
+      "id": "23",
+      "source": [
+        "يوفر مرجع الأكاديميات الوطنية مادة تعليمية عن طبيعة العلم والتمييز بين التفسيرات العلمية وغيرها.",
+        "A National Academies reference provides educational material on the nature of science and scientific explanations.",
+        "Een bron van de National Academies biedt onderwijsmateriaal over de aard van wetenschap en wetenschappelijke verklaringen."
+      ]
+    },
+    {
+      "id": "24",
+      "source": [
+        "هذا مدخل منهجي وليس تصديقاً لجميع الادعاءات المعروضة في المجرة.",
+        "This is a methodological introduction, not validation of all gallery claims.",
+        "Dit is een methodologische inleiding, geen validatie van alle beweringen in de galaxie."
+      ]
+    },
+    {
+      "id": "25",
+      "source": [
+        "مجرة التاريخ · قراءة المصادر الأصلية",
+        "History galaxy · reading primary sources",
+        "Geschiedenisstelsel · primaire bronnen lezen"
+      ]
+    },
+    {
+      "id": "26",
+      "source": [
+        "كيف نميز الوثيقة التاريخية من الاستنتاج المعاصر؟",
+        "How do we distinguish historical evidence from contemporary inference?",
+        "Hoe onderscheiden we historisch bewijs van hedendaagse gevolgtrekking?"
+      ]
+    },
+    {
+      "id": "27",
+      "source": [
+        "تصف مكتبة الكونغرس المصادر الأصلية بأنها وثائق وأشياء من الفترة موضوع الدراسة، وتوفر دليلاً لتحليل المخطوطات عبر الملاحظة والتأمل وطرح الأسئلة.",
+        "The Library of Congress defines primary sources as documents and objects from the period under study and provides a manuscript analysis guide based on observation, reflection and questioning.",
+        "De Library of Congress definieert primaire bronnen als documenten en objecten uit de onderzochte periode en biedt een handleiding voor handschriftanalyse door observatie, reflectie en vragen."
+      ]
+    },
+    {
+      "id": "28",
+      "source": [
+        "كون الوثيقة أصلية لا يجعل كل ما ورد فيها صحيحاً؛ افحص منظور المؤلف وظروف إنتاجها وقارنها بمصادر أخرى.",
+        "Primary status does not guarantee that all its contents are correct; assess authorship, production context and other records.",
+        "Een primaire bron garandeert niet dat alles erin juist is; beoordeel auteurschap, ontstaanscontext en andere bronnen."
+      ]
+    },
+    {
+      "id": "29",
+      "source": [
+        "لكل وثيقة، سجل منشئها والتاريخ والمرجع، وافصل ما تلاحظه مباشرةً عما تستنتجه، ثم اختبر الاستنتاج بوثيقة مستقلة.",
+        "For each document record creator, date and reference; separate direct observation from inference and test the inference against an independent record.",
+        "Noteer per document maker, datum en verwijzing; onderscheid observatie van gevolgtrekking en toets die met een onafhankelijke bron."
+      ]
+    },
+    {
+      "id": "30",
+      "source": [
+        "Library of Congress · Getting Started with Primary Sources؛ Analyzing Manuscripts",
+        "Library of Congress · Getting Started with Primary Sources; Analyzing Manuscripts",
+        "Library of Congress · Getting Started with Primary Sources; Analyzing Manuscripts"
+      ]
+    },
+    {
+      "id": "31",
+      "source": [
+        "يقدم دليل مكتبة الكونغرس طريقة للبدء بالمصادر الأولية وقراءتها في سياقها.",
+        "The Library of Congress guide introduces primary sources and analysis in context.",
+        "De Library of Congress biedt een inleiding tot primaire bronnen en contextanalyse."
+      ]
+    },
+    {
+      "id": "32",
+      "source": [
+        "يحتاج كل حدث إلى وثائقه الخاصة؛ الدليل لا يثبت صحة التسلسل التاريخي للمجرة.",
+        "Each event needs its own documentation; the guide does not validate the atlas chronology.",
+        "Elke gebeurtenis vergt eigen documentatie; de gids valideert de tijdlijn niet."
+      ]
+    }
+  ],
+  "records": {
+    "psychoactive-substances.html": {
+      "comparison": {
+        "title": "01",
+        "question": "02",
+        "context": "03",
+        "counter": "04",
+        "test": "05"
+      },
+      "claims": [
+        {
+          "claim": "03",
+          "scope": "04"
+        }
+      ]
+    },
+    "reiderland-live.html": {
+      "comparison": {
+        "title": "06",
+        "question": "07",
+        "context": "08",
+        "counter": "09",
+        "test": "10"
+      },
+      "claims": [
+        {
+          "claim": "08",
+          "scope": "09"
+        }
+      ]
+    },
+    "research/circle-of-care-25km-original.html": {
+      "comparison": {
+        "title": "11",
+        "question": "12",
+        "context": "13",
+        "counter": "14",
+        "test": "15"
+      },
+      "claims": [
+        {
+          "claim": "13",
+          "scope": "14"
+        }
+      ]
+    },
+    "science-galaxy.html": {
+      "comparison": {
+        "title": "16",
+        "question": "17",
+        "context": "18",
+        "counter": "19",
+        "test": "20",
+        "reading_note": "21",
+        "text_locator": "22"
+      },
+      "claims": [
+        {
+          "claim": "18",
+          "scope": "19"
+        }
+      ],
+      "foundation": {
+        "statement": "23",
+        "scope": "24"
+      }
+    },
+    "history-galaxy.html": {
+      "comparison": {
+        "title": "25",
+        "question": "26",
+        "context": "27",
+        "counter": "28",
+        "test": "29",
+        "reading_note": "21",
+        "text_locator": "30"
+      },
+      "claims": [
+        {
+          "claim": "27",
+          "scope": "28"
+        }
+      ],
+      "foundation": {
+        "statement": "31",
+        "scope": "32"
+      }
+    }
+  }
+}
