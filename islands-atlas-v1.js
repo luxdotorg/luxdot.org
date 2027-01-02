@@ -7,10 +7,67 @@ const clamp=(x,a,b)=>Math.max(a,Math.min(x,b));
 function update(){view.x=clamp(view.x,0,1200-view.w);view.y=clamp(view.y,0,600-view.h);map.setAttribute('viewBox',[view.x,view.y,view.w,view.h].join(' '));const k=Math.max(.16,view.w/1200);map.querySelectorAll('.gi-pin-glyph').forEach(g=>g.setAttribute('transform','scale('+k+')'));}
 function zoom(f){const w=clamp(view.w*f,100,1200),h=w/2;view={x:view.x+(view.w-w)/2,y:view.y+(view.h-h)/2,w,h};update();}
 function focusPoint(d){const w=300,h=150;const x=(d.lon+180)*1200/360,y=(90-d.lat)*600/180;view={x:x-w/2,y:y-h/2,w,h};update();}
-function el(tag,txt,cls){const node=document.createElement(tag);if(txt)node.textContent=txt;if(cls)node.className=cls;return node;}
-function select(code,focus){const d=byCode.get(code);if(!d)return;chosen=code;pins.forEach(p=>{p.classList.toggle('gi-active',p.dataset.pin===code);p.setAttribute('aria-pressed',String(p.dataset.pin===code))});cards.forEach(c=>c.classList.toggle('gi-card-active',c.dataset.giCode===code));
- selected.replaceChildren();const info=el('div'),id=el('span',d.code,'re-code');id.setAttribute('translate','no');info.append(id,el('h3',d.ar),el('p',d.location+' — '+d.summary));const links=el('div','','gi-selected-links'),open=el('a','افتح ملف البحث','gi-open');open.href=d.href;links.append(open);if(d.lat!==null){const osm=el('a','الخريطة التفصيلية');osm.target='_blank';osm.rel='noopener noreferrer';osm.href='https://www.openstreetmap.org/?mlat='+d.lat+'&mlon='+d.lon+'#map=9/'+d.lat+'/'+d.lon;links.append(osm)}selected.append(info,links);if(focus&&d.lat!==null)focusPoint(d);}
-function filter(){const q=search.value.trim().toLowerCase(),t=theme.value,r=region.value;const matches=new Set(data.filter(d=>(!q||[d.code,d.ar,d.en,d.location,d.summary].join(' ').toLowerCase().includes(q))&&(!t||d.theme===t)&&(!r||d.region===r)).map(d=>d.code));cards.forEach(c=>c.hidden=!matches.has(c.dataset.giCode));pins.forEach(p=>p.style.display=matches.has(p.dataset.pin)?'':'none');count.textContent=matches.size+' ملفاً';empty.hidden=matches.size!==0;if(chosen&&!matches.has(chosen)){chosen='';selected.replaceChildren(el('strong','اختر نقطة أو ملفاً من النتائج'));pins.forEach(p=>{p.classList.remove('gi-active');p.setAttribute('aria-pressed','false')});cards.forEach(c=>c.classList.remove('gi-card-active'))}}
+// Persistent, source-pinned leaves in the page own translations. Use only their
+// current localized values for visible map labels and dynamically generated content.
+const main=map.closest('main'),byCard=new Map(cards.map(c=>[c.dataset.giCode,c]));
+const copies=new Map([...main.querySelectorAll('[data-gi-copy]')].map(e=>[e.dataset.giCopy,e]));
+const activeLocale=()=>main.dataset.luxEditorialLocale||(main.classList.contains('hsl-english')?'en':'ar');
+const bilingual=()=>document.documentElement.dataset.luxBilingual==='on'&&activeLocale()!=='en';
+function parts(e){
+ const active=e.querySelector(main.classList.contains('hsl-english')?'.hsl-en':'.hsl-ar');
+ const english=e.querySelector('.hsl-en');
+ const primary=active?.textContent||e.textContent;
+ return {primary,english:active?.dataset.luxBiEnglish||english?.dataset.luxBiEnglish||english?.textContent||primary};
+}
+function label(e){const {primary,english}=parts(e);return bilingual()&&primary!==english?primary+' · '+english:primary}
+function copy(key){return label(copies.get(key))}
+function el(tag,txt,cls){const node=document.createElement(tag);if(txt)node.textContent=txt;if(cls)node.className=cls;node.setAttribute('translate','no');node.setAttribute('data-lux-bi-ignore','');node.setAttribute('lang',activeLocale());node.setAttribute('dir','auto');return node}
+function cardParts(c){
+ return {title:c.querySelector('h3'),location:c.querySelector('.gi-location'),summary:c.querySelector('p:not(.gi-location)')};
+}
+let filteredSelection=false;
+function renderSelection(){
+ selected.replaceChildren();
+ if(!chosen){
+  const info=el('div');info.append(el('strong',copy(filteredSelection?'reset-selection':'choose')));
+  if(!filteredSelection)info.append(el('p',copy('hover')));
+  selected.append(info);return;
+ }
+ const d=byCode.get(chosen),c=byCard.get(chosen),fields=cardParts(c);
+ const info=el('div'),id=el('span',d.code,'re-code');id.dir='ltr';
+ info.append(id,el('h3',label(fields.title)),el('p',label(fields.location)+' — '+label(fields.summary)));
+ const links=el('div','','gi-selected-links'),open=el('a',copy('open-file'),'gi-open');
+ const u=new URL(d.href,location.href);u.searchParams.set('lang',activeLocale());open.href=u.pathname+u.search;links.append(open);
+ if(d.lat!==null){const osm=el('a',copy('detail-map'));osm.target='_blank';osm.rel='noopener noreferrer';osm.href='https://www.openstreetmap.org/?mlat='+d.lat+'&mlon='+d.lon+'#map=9/'+d.lat+'/'+d.lon;links.append(osm)}
+ else info.append(el('p',label(c.querySelector('.gi-card-actions span'))));
+ selected.append(info,links);
+}
+function setActive(){pins.forEach(p=>{p.classList.toggle('gi-active',p.dataset.pin===chosen);p.setAttribute('aria-pressed',String(p.dataset.pin===chosen))});cards.forEach(c=>c.classList.toggle('gi-card-active',c.dataset.giCode===chosen))}
+function select(code,focus){const d=byCode.get(code);if(!d)return;chosen=code;filteredSelection=false;setActive();renderSelection();if(focus&&d.lat!==null)focusPoint(d)}
+function filter(){
+ const q=search.value.trim().toLocaleLowerCase(),t=theme.value,r=region.value;
+ const matches=new Set(data.filter(d=>{
+  const c=byCard.get(d.code),f=cardParts(c);
+  const local=Object.values(f).flatMap(e=>{let p=parts(e);return [p.primary,p.english]});
+  return (!q||[d.code,d.ar,d.en,d.location,d.summary,...local].join(' ').toLocaleLowerCase().includes(q))&&(!t||d.theme===t)&&(!r||d.region===r)
+ }).map(d=>d.code));
+ cards.forEach(c=>c.hidden=!matches.has(c.dataset.giCode));pins.forEach(p=>p.style.display=matches.has(p.dataset.pin)?'':'none');
+ count.querySelector('[data-gi-total]').textContent=String(matches.size);empty.hidden=matches.size!==0;
+ if(chosen&&!matches.has(chosen)){chosen='';filteredSelection=true;setActive();renderSelection()}
+}
+function localizeMap(){
+ map.setAttribute('aria-label',copy('map-label'));
+ main.querySelector('.gi-controls').setAttribute('aria-label',copy('map-tools'));
+ main.querySelector('#gi-zoom-in').setAttribute('aria-label',copy('zoom-in'));
+ main.querySelector('#gi-zoom-out').setAttribute('aria-label',copy('zoom-out'));
+ for(const pin of pins){const value=pin.dataset.pin+' · '+label(cardParts(byCard.get(pin.dataset.pin)).title);pin.setAttribute('aria-label',value);pin.querySelector('title').textContent=value}
+ for(const ocean of map.querySelectorAll('[data-gi-ocean]')){
+  const {primary,english}=parts(copies.get(ocean.dataset.giOcean));
+  const values=bilingual()&&primary!==english?[primary,english]:[primary];
+  ocean.replaceChildren(...values.map((v,i)=>{const span=document.createElementNS('http://www.w3.org/2000/svg','tspan');span.setAttribute('x',ocean.getAttribute('x'));span.setAttribute('dy',i?'13':'0');span.setAttribute('direction',i?'ltr':(['ar','he','fa'].includes(activeLocale())?'rtl':'ltr'));span.textContent=v;return span}));
+ }
+}
+function refreshLocale(){localizeMap();filter();renderSelection()}
 search.addEventListener('input',filter);theme.addEventListener('change',filter);region.addEventListener('change',filter);
 pins.forEach(p=>{p.addEventListener('click',()=>select(p.dataset.pin,false));p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select(p.dataset.pin,false)}})});
 document.querySelectorAll('[data-gi-locate]').forEach(b=>b.addEventListener('click',()=>{select(b.dataset.giLocate,true);document.getElementById('gi-map-heading').scrollIntoView({block:'start',behavior:'smooth'})}));
@@ -19,5 +76,9 @@ map.addEventListener('pointerdown',e=>{if(e.target.closest('[data-pin]')||e.butt
 map.addEventListener('pointermove',e=>{if(!drag||drag.id!==e.pointerId)return;const rect=map.getBoundingClientRect(),scale=Math.min(rect.width/view.w,rect.height/view.h);if(!scale)return;view.x=drag.vx-(e.clientX-drag.x)/scale;view.y=drag.vy-(e.clientY-drag.y)/scale;update()});
 function finish(){drag=null;map.classList.remove('gi-dragging')}map.addEventListener('pointerup',finish);map.addEventListener('pointercancel',finish);map.addEventListener('lostpointercapture',finish);
 map.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();zoom(e.deltaY<0?.85:1.18)},{passive:false});
+// Language changes retain the selected island, current camera and filters.
+document.addEventListener('luxdot-editorial-localized',refreshLocale);
+new MutationObserver(refreshLocale).observe(document.documentElement,{attributes:true,attributeFilter:['data-lux-bilingual']});
 const initial=new URLSearchParams(location.search).get('island');if(byCode.has(initial))select(initial,true);
+refreshLocale();
 })();

@@ -35,13 +35,15 @@ class Scan(HTMLParser):
         if ancestor:self.invalid_keys.append(ancestor)
         if a.get('data-lux-content-key') and tag in VOID:self.invalid_keys.append(a['data-lux-content-key'])
         if a.get('data-lux-alt-key') and (tag!='img' or not norm(a.get('alt',''))):self.invalid_keys.append(a['data-lux-alt-key'])
+        if a.get('data-lux-ui-key') and not (tag=='option' and not a.get('data-lux-ui-attribute') or tag=='input' and a.get('data-lux-ui-attribute')=='placeholder' and norm(a.get('placeholder',''))):
+            self.invalid_keys.append(a['data-lux-ui-key'])
         panel=a.get('data-locale') or a.get('data-lang-panel')
         if panel in LANGS:self.panels.add(panel)
         if tag not in VOID:self.stack.append((tag,a))
         if tag in {'img','button','input','textarea','a'}:
             for k in ('alt','aria-label','placeholder','title'):
                 v=a.get(k)
-                if v:self.record(v,extra=a,attribute=k,attribute_key=a.get("data-lux-alt-key") if tag=="img" and k=="alt" else None)
+                if v:self.record(v,extra=a,attribute=k,attribute_key=a.get("data-lux-alt-key") if tag=="img" and k=="alt" else a.get("data-lux-ui-key") if tag=="input" and k=="placeholder" and a.get("data-lux-ui-attribute")==k else None)
     def handle_startendtag(self,tag,attrs):
         self.handle_starttag(tag,attrs)
         if tag not in VOID:self.handle_endtag(tag)
@@ -56,7 +58,7 @@ class Scan(HTMLParser):
         panel=next((a.get('data-locale') or a.get('data-lang-panel') for a in reversed(attrs) if (a.get('data-locale') or a.get('data-lang-panel')) in LANGS),None)
         original=any('data-lux-original' in a and a.get('lang') in LANGS and a.get('data-lux-source-ref') for a in attrs)
         hidden=any(('hidden' in a or a.get('aria-hidden')=='true') and not (a.get('data-locale') in LANGS or a.get('data-lang-panel') in LANGS) for a in attrs)
-        key=attribute_key or next((a.get('data-lux-content-key') for a in reversed(attrs) if a.get('data-lux-content-key')),None)
+        key=attribute_key or next(((a.get('data-lux-content-key') or a.get('data-lux-ui-key')) for a in reversed(attrs) if a.get('data-lux-content-key') or a.get('data-lux-ui-key')),None)
         self.fragments.append(dict(text=s,panel=panel,original=original,hidden=hidden,key=key,attribute=attribute,attributeKey=attribute_key))
     def handle_data(self,data):self.record(data)
 def scan(source):
@@ -163,8 +165,8 @@ def html_errors(path,before,after,pack):
             row=pack.get(f['key'],{}).get('translations',{})
             if f.get('attributeKey'):
                 src=pack.get(f['key'],{}).get('source')
-                if f['attribute']!='alt' or not full(row) or f['text']!=norm(row.get(src,'')):
-                    errors.append(f'{path}: invalid keyed image alternative {f["key"]} (requires exact source and 18 locales)')
+                if f['attribute'] not in ('alt','placeholder') or not full(row) or f['text']!=norm(row.get(src,'')):
+                    errors.append(f'{path}: invalid keyed localized attribute {f["key"]} (requires exact source and 18 locales)')
             elif f['attribute'] or not full(row) or f['text'] not in {norm(v) for v in row.values()}:
                 errors.append(f'{path}: invalid keyed content {f["key"]} (keyed text must be a complete local pack and a leaf text node)')
             continue

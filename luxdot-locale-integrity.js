@@ -32,7 +32,7 @@ function read(file){
  }).finally(()=>clearTimeout(timeout));
  cache.set(file,p);return p;
 }
-function dictionaryFiles(l){return ['data/bilingual/ar.json',...(l==='en'||l==='ar'?[]:['data/bilingual/'+l+'.json']),'data/content-locales/index.json?v=13','data/locale-corrections.json?v=6']}
+function dictionaryFiles(l){return ['data/bilingual/ar.json',...(l==='en'||l==='ar'?[]:['data/bilingual/'+l+'.json']),'data/content-locales/index.json?v=17','data/locale-corrections.json?v=6']}
 function retryAt(files,automatic=false){return Math.min(Infinity,...files.map(f=>failures.get(f)).filter(x=>x&&(!automatic||x.attempts<MAX_AUTO_ATTEMPTS)).map(x=>x.retryAt))}
 function unique(pairs){const m=new Map();for(const [a,b] of pairs){const k=norm(a),v=norm(b);if(!k||!v)continue;if(!m.has(k))m.set(k,v);else if(m.get(k)!==v)m.set(k,null)}return m}
 function visible(e,editorial=false){
@@ -49,13 +49,23 @@ function mark(e,l,en){setAttr(e,'lang',l);setAttr(e,'dir',['ar','he','fa'].inclu
 function setText(e,v,l,en){if(norm(e.textContent)!==norm(v))e.textContent=v;mark(e,l,en)}
 function validLocaleRow(row,l){return row&&typeof row[l]==='string'&&norm(row[l])}
 // Paired dossiers retain an Arabic and English source leaf for each instance.
-function pairedComplete(main,keys,active,alts,meta,pack,l){
+// Source-keyed options and placeholders are plain controls, never user-entered values.
+const uiLabel=(row,l)=>d.documentElement.dataset.luxBilingual==='on'&&l!=='en'&&row[l]!==row.en?row[l]+' · '+row.en:row[l];
+const uiValue=e=>e.matches('input[data-lux-ui-attribute="placeholder"]')?e.getAttribute('placeholder'):e.textContent;
+function applyUi(e,row,l){
+ if(!validLocaleRow(row,l)||!validLocaleRow(row,'en')||!e.matches('option[value],input[data-lux-ui-attribute="placeholder"]'))return;
+ const value=uiLabel(row,l);
+ if(e.tagName==='INPUT')setAttr(e,'placeholder',value);else if(e.textContent!==value)e.textContent=value;
+ setAttr(e,'data-lux-ui-localized',l);setAttr(e,'lang',l);setAttr(e,'dir',['ar','he','fa'].includes(l)?'rtl':'ltr');
+}
+function pairedComplete(main,keys,active,alts,meta,pack,l,ui=[]){
  const total=Number(main.dataset.luxEditorialCount),altCount=Number(main.dataset.luxEditorialAltCount);
  const rowFor=k=>pack.strings?.[k]?.translations,valid=k=>langs.every(t=>validLocaleRow(rowFor(k),t));
- if(!total||keys.length!==total||active.length*2!==total||alts.length!==altCount||!meta||!valid(main.dataset.luxMetaKey))return false;
+ if(!total||keys.length!==total||active.length*2!==total||alts.length!==altCount||ui.length!==Number(main.dataset.luxEditorialUiCount||0)||!meta||!valid(main.dataset.luxMetaKey))return false;
  if(!keys.every(e=>!e.children.length&&valid(e.dataset.luxContentKey)))return false;
  return active.every(e=>e.dataset.luxLocalized===l&&norm(e.textContent)===norm(rowFor(e.dataset.luxContentKey)[l]))&&
   alts.every(e=>valid(e.dataset.luxAltKey)&&e.dataset.luxLocalizedAlt===l&&norm(e.getAttribute('alt'))===norm(rowFor(e.dataset.luxAltKey)[l]))&&
+  ui.every(e=>valid(e.dataset.luxUiKey)&&e.dataset.luxUiLocalized===l&&norm(uiValue(e))===norm(uiLabel(rowFor(e.dataset.luxUiKey),l)))&&
   norm(meta.getAttribute('content'))===norm(rowFor(main.dataset.luxMetaKey)[l]);
 }
 function curatedMap(page,l){
@@ -151,9 +161,11 @@ function process(main,l,index){
    const row=pack.strings?.[image.dataset.luxAltKey]?.translations;
    if(validLocaleRow(row,l)){setAttr(image,'alt',row[l]);setAttr(image,'lang',l);setAttr(image,'translate','no');setAttr(image,'data-lux-localized-alt',l)}
   }
+  const ui=[...main.querySelectorAll('[data-lux-ui-key]')];
+  for(const e of ui)applyUi(e,pack.strings?.[e.dataset.luxUiKey]?.translations,l);
   const row=pack.strings?.[main.dataset.luxMetaKey]?.translations;
   if(meta&&validLocaleRow(row,l))setAttr(meta,'content',row[l]);
-  if(index.complete&&pairedComplete(main,keys,active,alts,meta,pack,l)){
+  if(index.complete&&pairedComplete(main,keys,active,alts,meta,pack,l,ui)){
    const changed=main.dataset.luxLocalPage!=='all'||main.dataset.luxEditorialLocale!==l;
    setAttr(main,'data-lux-local-page','all');setAttr(main,'data-lux-editorial-locale',l);
    if(changed)d.dispatchEvent(new CustomEvent('luxdot-editorial-localized'));
@@ -220,5 +232,6 @@ function relevant(m){const e=m.target.nodeType===1?m.target:m.target.parentEleme
 function boot(){if(sensitive()||!d.body)return;schedule();observer=new MutationObserver(records=>{if(records.some(relevant))schedule()});observer.observe(d.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['hidden','aria-hidden','data-locale','data-lang-panel','open']});}
 window.LuxLocaleIntegrity={apply};
 if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',boot,{once:true});else boot();
-d.addEventListener('luxdot-content-language-ready',schedule);d.addEventListener('luxdot-language-ready',schedule);
+d.addEventListener('luxdot-content-language-ready',schedule);d.addEventListener('luxdot-bilingual-change',schedule);
+if(d.querySelector('[data-lux-ui-key]'))new MutationObserver(schedule).observe(d.documentElement,{attributes:true,attributeFilter:['data-lux-bilingual']});d.addEventListener('luxdot-language-ready',schedule);
 })();

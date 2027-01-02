@@ -5,9 +5,9 @@ const read=f=>fs.readFileSync(f,'utf8');
 const profile={dataset:{luxProfileTopicStatus:'translated'},closest:()=>null,getClientRects:()=>[1],contains:()=>false,hasAttribute:k=>k==='data-lux-profile28'};
 const hidden={closest:()=>({hidden:true}),getClientRects:()=>[],contains:()=>false};
 const listeners={},window={LuxLang:{get:()=> 'en'}};
-let fetchCount=0;const document={readyState:'loading',currentScript:{src:'https://test.invalid/luxdot-locale-integrity.js'},querySelector:()=>null,querySelectorAll:()=>[hidden,profile],addEventListener:(k,v)=>listeners[k]=v};
+let fetchCount=0;const document={documentElement:{dataset:{}},readyState:'loading',currentScript:{src:'https://test.invalid/luxdot-locale-integrity.js'},querySelector:()=>null,querySelectorAll:()=>[hidden,profile],addEventListener:(k,v)=>listeners[k]=v};
 const context={window,document,URL,URLSearchParams,location:new URL('https://test.invalid/transformers/test.html?lang=en'),fetch:()=>{fetchCount++;throw Error('profile must not fetch')},getComputedStyle:()=>({visibility:'visible',display:'block'}),setTimeout,clearTimeout,AbortController,Map,Set,WeakMap};
-vm.runInNewContext(src.slice(0,src.indexOf('window.LuxLocaleIntegrity={apply};'))+'window.LuxLocaleIntegrity={apply,unique,activeRoots,curatedMap,correctionsFor,curatedMatch,pairedComplete};})();',context);
+vm.runInNewContext(src.slice(0,src.indexOf('window.LuxLocaleIntegrity={apply};'))+'window.LuxLocaleIntegrity={apply,unique,activeRoots,curatedMap,correctionsFor,curatedMatch,pairedComplete,applyUi};})();',context);
 const lib=window.LuxLocaleIntegrity;
 assert.equal(lib.unique([['same','A'],['same','B']]).get('same'),null);
 assert.equal(lib.unique([[' same ','A'],['same','A']]).get('same'),'A');
@@ -37,6 +37,18 @@ assert.equal(lib.pairedComplete(main,[active,inactive],[active],[alt],{getAttrib
 active.textContent='wrong';assert.equal(complete(),false);active.textContent='de text';
 alt.dataset.luxLocalizedAlt='en';assert.equal(complete(),false);alt.dataset.luxLocalizedAlt='de';
 delete row.fa;assert.equal(complete(),false);row.fa='fa text';assert.equal(complete(),true);
+const option={tagName:'OPTION',textContent:'ar text',dataset:{luxUiKey:'body'},matches:q=>q.startsWith('option'),attrs:{},getAttribute(k){return this.attrs[k]},setAttribute(k,v){this.attrs[k]=v;if(k==='data-lux-ui-localized')this.dataset.luxUiLocalized=v}};
+main.dataset.luxEditorialUiCount='1';
+lib.applyUi(option,row,'de');assert.equal(option.textContent,'de text');
+const withUI=()=>lib.pairedComplete(main,[active,inactive],[active],[alt],meta,pack,'de',[option]);
+assert.equal(withUI(),true);assert.equal(complete(),false);
+document.documentElement.dataset.luxBilingual='on';lib.applyUi(option,row,'de');assert.equal(option.textContent,'de text · en text');assert.equal(withUI(),true);
+document.documentElement.dataset.luxBilingual='off';lib.applyUi(option,row,'de');assert.equal(option.textContent,'de text');assert.equal(withUI(),true);
+option.textContent='wrong';assert.equal(withUI(),false);
+const field={...option,tagName:'INPUT',value:'visitor search',attrs:{placeholder:'ar text'},matches:q=>q.includes('input')};
+lib.applyUi(field,row,'de');assert.equal(field.attrs.placeholder,'de text');assert.equal(field.value,'visitor search');
+main.dataset.luxEditorialUiCount='0';
+
 async function retryAndRouteTests(){
  let now=10000,attempt=0,work=0,release,counts={};
  const location=new URL('https://test.invalid/research.html?lang=de');

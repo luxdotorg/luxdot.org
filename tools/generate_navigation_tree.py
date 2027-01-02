@@ -346,6 +346,28 @@ for node in nodes.values():
         if node.get('canonical'):used.add(key)
         if not node['labels'][2]:node['labels'][2]=overrides[key]
 assert used==set(overrides), sorted(set(overrides)-used)
+# ETI atlas routes carry the exact title of the underlying authored record,
+# including anchors. Do not use the generic "Read research" link caption.
+pack=read_json('data/content-locales/index.json')['strings']
+for node in nodes.values():
+    key=(node.get('href') or '').lstrip('/')
+    if key=='extraterrestrial-intelligence-atlas.html':
+        titlekey='eti-atlas.title'
+    elif key=='underground-world-atlas.html':
+        titlekey='au-atlas.title'
+    elif key=='mysterious-islands-atlas.html':
+        titlekey='gi-atlas.title'
+    elif key in {'island-rapa-nui.html','island-hashima.html','island-sable.html','island-island-of-dolls.html','island-java.html','island-hy-brasil.html'}:
+        code={'island-rapa-nui.html':'gi02','island-hashima.html':'gi03','island-sable.html':'gi04','island-island-of-dolls.html':'gi05','island-java.html':'gi06','island-hy-brasil.html':'gi14'}[key]
+        titlekey='gi-atlas.'+code+'.title'
+    else:
+        match=re.fullmatch(r'eti-(\d{2})\.html(?:#(r\d+))?',key)
+        if not match:continue
+        titlekey='eti.'+match[1]+'.'+(match[2] or 'title')
+    if titlekey in pack:
+        row=pack[titlekey]['translations']
+        node['labels']=[row[l] for l in ('ar','en','nl')]
+        node['locales']=row
 data={'version':'LX-NAV-TREE-001','root':HOME,'nodes':list(nodes.values())}
 payload=json.dumps(data,ensure_ascii=False,separators=(',',':'))+'\n'
 if '--check' in sys.argv:

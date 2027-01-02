@@ -1,0 +1,13 @@
+/* GI00 follows the existing paired-content locale contract and atlas styling. */
+.gi-local-edition:not(.hsl-english) .hsl-en,
+.gi-local-edition.hsl-english .hsl-ar { display:none !important; }
+.gi-local-edition [data-lux-content-key] { overflow-wrap:anywhere; min-width:0; }
+.gi-local-edition .gi-card h3 a > span,
+.gi-local-edition .re-header h1 > span { font:inherit; color:inherit; }
+.gi-local-edition [hidden] { display:none !important; }
+.gi-local-edition .gi-legend [data-lux-content-key] { display:block; }
+.gi-local-edition .gi-ocean-labels { letter-spacing:.25px; }
+.gi-local-edition .gi-ocean-labels tspan { unicode-bidi:isolate; }
+.gi-local-edition .gi-filters select { text-overflow:ellipsis; }
+.gi-local-edition .gi-card-actions a,.gi-local-edition .gi-card-actions button { min-width:0;overflow-wrap:anywhere; }
+.gi-local-edition #gi-count { white-space:normal; }

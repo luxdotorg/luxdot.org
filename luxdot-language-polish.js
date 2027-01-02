@@ -14,7 +14,7 @@ const L={
  tr:{HOME:'Ana sayfa',LIBRARY:'Kütüphane',RESEARCH:'Araştırma',PROJECTS:'Projeler'}
 };
 const lang=()=>new URLSearchParams(location.search).get('lang')||document.documentElement.lang||'ar';
-const preserve=e=>e.closest('main,article,.content,.page-content,[data-locale],code,pre,kbd,samp,[translate="no"],.notranslate,.native,.original-script,.transliteration,.formula') || /^(https?:|www\.|[\w.+-]+@)/i.test((e.nodeValue||'').trim());
+const preserve=e=>e.parentElement?.closest('main,article,.content,.page-content,[data-locale],code,pre,kbd,samp,[translate="no"],.notranslate,.native,.original-script,.transliteration,.formula') || /^(https?:|www\.|[\w.+-]+@)/i.test((e.nodeValue||'').trim());
 function translateExact(text,l){const d=L[l]||{},t=text.trim();if(d[t])return text.replace(t,d[t]);const m=t.match(/^(.*?)(?:\s*·\s*v[\d.]+)$/i);if(m&&d[m[1]])return text.replace(t,d[m[1]]);return text}
 function polish(){
  const l=lang();document.documentElement.lang=l;document.documentElement.dir=(['ar','he','fa'].includes(l))?'rtl':'ltr';if(document.body)document.body.dir=document.documentElement.dir;

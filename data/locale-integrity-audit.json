@@ -24,9 +24,9 @@
   "totals": {
     "staticPages": 485,
     "pagesWithArabicCandidates": 449,
-    "pagesWithUnpairedArabicCandidates": 390,
-    "exactCandidateFragments": 4806,
-    "unpairedCandidateFragments": 11376,
+    "pagesWithUnpairedArabicCandidates": 381,
+    "exactCandidateFragments": 5508,
+    "unpairedCandidateFragments": 10698,
     "localOnlySensitive": 31,
     "profilePages": 242,
     "profileEnglishTopics": 242,
@@ -773,9 +773,9 @@
       "englishRegistered": false,
       "registeredLocaleCount": 0,
       "audit": "static-candidate",
-      "arabicCandidateFragments": 318,
-      "exactLocalEnglishPairs": 0,
-      "unpairedArabicCandidates": 318
+      "arabicCandidateFragments": 332,
+      "exactLocalEnglishPairs": 332,
+      "unpairedArabicCandidates": 0
     },
     "faith.html": {
       "source": "en",
@@ -1034,8 +1034,8 @@
       "englishRegistered": true,
       "registeredLocaleCount": 18,
       "audit": "static-candidate",
-      "arabicCandidateFragments": 15,
-      "exactLocalEnglishPairs": 15,
+      "arabicCandidateFragments": 20,
+      "exactLocalEnglishPairs": 20,
       "unpairedArabicCandidates": 0
     },
     "hoogstraten.html": {
@@ -1284,8 +1284,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 22,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 11
+      "exactLocalEnglishPairs": 22,
+      "unpairedArabicCandidates": 0
     },
     "island-hormuz.html": {
       "source": "ar",
@@ -1302,8 +1302,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 20,
-      "exactLocalEnglishPairs": 9,
-      "unpairedArabicCandidates": 11
+      "exactLocalEnglishPairs": 20,
+      "unpairedArabicCandidates": 0
     },
     "island-island-of-dolls.html": {
       "source": "ar",
@@ -1311,8 +1311,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 21,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 10
+      "exactLocalEnglishPairs": 21,
+      "unpairedArabicCandidates": 0
     },
     "island-isle-of-wight.html": {
       "source": "ar",
@@ -1338,8 +1338,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 22,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 11
+      "exactLocalEnglishPairs": 22,
+      "unpairedArabicCandidates": 0
     },
     "island-mangareva.html": {
       "source": "ar",
@@ -1383,8 +1383,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 21,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 10
+      "exactLocalEnglishPairs": 21,
+      "unpairedArabicCandidates": 0
     },
     "island-sable.html": {
       "source": "ar",
@@ -1392,8 +1392,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 22,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 11
+      "exactLocalEnglishPairs": 22,
+      "unpairedArabicCandidates": 0
     },
     "island-socotra.html": {
       "source": "ar",
@@ -1979,8 +1979,8 @@
       "englishRegistered": false,
       "registeredLocaleCount": 0,
       "audit": "static-candidate",
-      "arabicCandidateFragments": 48,
-      "exactLocalEnglishPairs": 1,
+      "arabicCandidateFragments": 53,
+      "exactLocalEnglishPairs": 6,
       "unpairedArabicCandidates": 47
     },
     "media-observatory.html": {
@@ -2078,9 +2078,9 @@
       "englishRegistered": false,
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
-      "arabicCandidateFragments": 168,
-      "exactLocalEnglishPairs": 27,
-      "unpairedArabicCandidates": 141
+      "arabicCandidateFragments": 166,
+      "exactLocalEnglishPairs": 166,
+      "unpairedArabicCandidates": 0
     },
     "nabd.html": {
       "source": "ar",
@@ -6284,9 +6284,9 @@
       "englishRegistered": false,
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
-      "arabicCandidateFragments": 195,
-      "exactLocalEnglishPairs": 40,
-      "unpairedArabicCandidates": 155
+      "arabicCandidateFragments": 197,
+      "exactLocalEnglishPairs": 197,
+      "unpairedArabicCandidates": 0
     },
     "universal-saviour.html": {
       "source": "ar",

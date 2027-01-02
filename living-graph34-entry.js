@@ -6,7 +6,7 @@ const lang=new URLSearchParams(location.search).get('lang')||window.LuxLang?.get
 for(const a of document.querySelectorAll('a[data-lx34-lens]')){
  const u=new URL('/knowledge-graph.html',location.origin),ds=a.dataset;u.searchParams.set('lang',locale);u.searchParams.set('lens',ds.lx34Lens);
  for(const k of ['cluster','domain','collection','focus']){const v=ds['lx34'+k.charAt(0).toUpperCase()+k.slice(1)];if(v)u.searchParams.set(k,v)}
- a.href=u.pathname+u.search;a.textContent=L.lookup(locale,ds.lx34Label||ds.lx34Lens);a.lang=locale;a.dir=dir;a.setAttribute('translate','no');a.dataset.luxLocalized=locale;
+ a.href=u.pathname+u.search;if(!a.querySelector('[data-lux-content-key]')){a.textContent=L.lookup(locale,ds.lx34Label||ds.lx34Lens);a.dataset.luxBiEnglish=L.lookup('en',ds.lx34Label||ds.lx34Lens)}a.lang=locale;a.dir=dir;a.setAttribute('translate','no');a.dataset.luxLocalized=locale;
 }
 const nav=document.querySelector('[data-lx34-main]');if(nav){nav.setAttribute('aria-label',L.lookup(locale,'lenses'));nav.lang=locale;nav.dir=dir;nav.dataset.luxLocalized=locale}
 const archive=document.getElementById('lx34-archive');if(archive){const summary=archive.querySelector('summary');summary.textContent=L.lookup(locale,'archive');summary.lang=locale;summary.dir=dir;summary.dataset.luxLocalized=locale;summary.setAttribute('translate','no');

@@ -22,6 +22,14 @@ function capture(root,{source,lang='ar',title='',scope='card',code='',state='',b
   if(n.nodeType!==1)return '';
   const tag=n.tagName.toLowerCase();
   if(n.matches(skip)||n.matches('.lux-correction,.luxdot-claim-actions,.lux-claim-actions,[data-private]'))return '';
+  // Paired editorial pages keep both source spans in the DOM. Capture only
+  // the active localized span, and include English explicitly in bilingual mode.
+  if(n.hasAttribute('data-lux-content-key')&&(n.classList.contains('hsl-ar')||n.classList.contains('hsl-en'))&&n.closest('[data-lux-local-editorial="paired"]')){
+   if(!n.classList.contains(lang==='ar'?'hsl-ar':'hsl-en'))return '';
+   const value=esc(n.textContent),en=n.getAttribute('data-lux-bi-english');
+   const both=n.ownerDocument.documentElement.dataset.luxBilingual==='on'&&lang!=='en'&&en&&en!==n.textContent;
+   return '<span lang="'+esc(lang)+'" dir="'+(['ar','he','fa'].includes(lang)?'rtl':'ltr')+'">'+value+'</span>'+(both?' <span lang="en" dir="ltr">'+esc(en)+'</span>':'');
+  }
   const explicit=n.getAttribute('data-lang');if(explicit&&/^[a-z]{2}$/i.test(explicit)&&explicit!==lang)return '';
   if(tag==='img'){
    const raw=n.getAttribute('src')||n.getAttribute('data-src')||n.currentSrc,href=raw&&urlOf(raw,base),alt=clean(n.getAttribute('alt')||n.getAttribute('title'));
@@ -37,7 +45,9 @@ function capture(root,{source,lang='ar',title='',scope='card',code='',state='',b
   for(const name of ['dir','lang']){const value=n.getAttribute(name);if(value&&/^[a-zA-Z0-9-]{2,20}$/.test(value))attr+=' '+name+'="'+esc(value)+'"'}
   if(tag==='a'){
    const href=urlOf(n.getAttribute('href')||'',base);if(!n.getAttribute('href')||!href)return body;
-   remember(href,n.textContent);attr+=' href="'+esc(href)+'"';
+   const active=n.querySelector('[data-lux-content-key].'+(lang==='ar'?'hsl-ar':'hsl-en'));
+   const en=active?.getAttribute('data-lux-bi-english'),both=active&&n.ownerDocument.documentElement.dataset.luxBilingual==='on'&&lang!=='en'&&en&&en!==active.textContent;
+   remember(href,active?(active.textContent+(both?' · '+en:'')):(n.innerText||n.textContent));attr+=' href="'+esc(href)+'"';
   }
   if(tag==='th'||tag==='td')for(const k of ['colspan','rowspan']){const v=n.getAttribute(k);if(v&&/^\d{1,2}$/.test(v)&&Number(v)>0)attr+=' '+k+'="'+v+'"'}
   if(tag==='details')attr+=' open';

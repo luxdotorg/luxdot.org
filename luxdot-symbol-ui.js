@@ -71,12 +71,12 @@ function decorateHeader(){
  document.querySelectorAll('.lux-main-nav a, header nav a, .site-header nav a').forEach(a=>{
   // The shared header owns these seven text links and their locale labels.
   // Never replace them with legacy English icon markup.
-  if(a.matches('.lux-main-nav>a[data-bi-key]'))return;
+  if(a.matches('.lux-main-nav>a[data-bi-key]')||a.querySelector('[data-lux-content-key]'))return;
   const key=keyFromHref(a.getAttribute('href'));if(!key)return;
   const [label,desc]=tx(key);a.classList.add('lux-symbol-nav','lux-color-nav');
   a.setAttribute('aria-label',label);a.setAttribute('title',label);a.innerHTML=iconHTML(key,label,desc);
  });
- document.querySelectorAll('[data-lang-switch],.language-switcher,.lang-switcher,button[aria-label*="language" i]:not(.lux-lang-btn)').forEach(b=>{
+ document.querySelectorAll('[data-lang-switch],.language-switcher,.lang-switcher,button[aria-label*="language" i]:not(.lux-lang-btn):not(.lux-bi-toggle)').forEach(b=>{
   const [label,desc]=tx('language');b.classList.add('lux-symbol-nav','lux-color-nav','lux-symbol-control');
   b.setAttribute('aria-label',label);b.setAttribute('title',label);b.innerHTML=iconHTML('language',label,desc);
  });
