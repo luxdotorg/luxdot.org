@@ -10,7 +10,7 @@ from generate_islands_atlas_locales import ROOT, PACK, LANGS, AR, pair, record, 
 
 DIR=ROOT/'data/island-locales'
 PREFIX='gi-dossier.'
-NAMES={'gi02':'rapa-nui','gi03':'hashima','gi04':'sable','gi05':'island-of-dolls','gi06':'java','gi14':'hy-brasil'}
+NAMES={'gi02':'rapa-nui','gi03':'hashima','gi04':'sable','gi05':'island-of-dolls','gi06':'java','gi14':'hy-brasil','gi11':'bla-jungfrun','gi12':'hormuz','gi13':'isle-of-wight','gi21':'euboea','gi17':'mannar','gi18':'pitcairn','gi19':'mangareva','gi20':'borneo','gi07':'bikini-atoll','gi08':'tarawa','gi09':'iwo-to','gi10':'okinawa','gi16':'daksa'}
 SHARED={
  'atlas-show':'اعرض على أطلس LuxDot',
  'detail-map':'الخريطة التفصيلية · OpenStreetMap',
@@ -66,7 +66,7 @@ def bind(s,code,rows):
     out=s.replace(main,b)
     out=out.replace('</head>','<link rel="stylesheet" href="gi-local-edition.css?v=1"></head>')
     # Explicit loader precedes general deferred content loader.
-    out=out.replace('<script defer src="content-language-core.js?v=lx28">','<script defer src="luxdot-locale-integrity.js?v=21"></script><script defer src="content-language-core.js?v=lx28">')
+    out=out.replace('<script defer src="content-language-core.js?v=lx28">','<script defer src="luxdot-locale-integrity.js?v=24"></script><script defer src="content-language-core.js?v=lx28">')
     assert all(x in LINKS.findall(out) for x in LINKS.findall(s)),code
     assert re.findall(r'<a\b[^>]*href="([^"]+)"',out)==re.findall(r'<a\b[^>]*href="([^"]+)"',s)
     return out
@@ -85,7 +85,7 @@ def validate(s,code,rows,baseline):
     assert not AR.search(re.sub(r'<[^>]+>','',rest)),code
     assert {PREFIX+code+'.'+f for f in ('documented','limits','plan')}<={m[1] for m in pairs}
     assert '<p class="re-original"' not in main
-    assert s.index('luxdot-locale-integrity.js?v=21')<s.index('content-language-core.js')
+    assert re.search(r'luxdot-locale-integrity\.js\?v=2[1234]',s).start()<s.index('content-language-core.js')
     assert re.findall(r'<a\b[^>]*href="([^"]+)"',main)==baseline['links']
     assert [html.unescape(m[2]) for m in pairs]==baseline['arabic'],(code,'source order changed')
     assert re.findall(r'<a\b[^>]*translate="no"[^>]*>([^<>]+)</a>',main)==baseline['citations']
@@ -112,7 +112,8 @@ def main():
     if '--bind' in sys.argv:baseline_file.write_text(json.dumps(baseline,ensure_ascii=False,indent=2)+'\n')
     assert set(baseline)==set(NAMES)
     target={k:v for k,v in doc['strings'].items() if not k.startswith(PREFIX)}
-    target.update({k:record(rows[k]) for k in used if k.startswith(PREFIX)})
+    ordered=[k for k in doc['strings'] if k.startswith(PREFIX) and k in used]+sorted(k for k in used if k.startswith(PREFIX) and k not in doc['strings'])
+    target.update({k:record(rows[k]) for k in ordered})
     assert all(PREFIX+line.split('|')[0] in target for line in (DIR/'dossiers.tsv').read_text().splitlines())
     if '--check' in sys.argv:assert doc['strings']==target,'stale GI dossier locale pack'
     else:doc['strings']=target;PACK.write_text(json.dumps(doc,ensure_ascii=False,indent=2)+'\n')

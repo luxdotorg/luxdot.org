@@ -24,9 +24,9 @@
   "totals": {
     "staticPages": 485,
     "pagesWithArabicCandidates": 449,
-    "pagesWithUnpairedArabicCandidates": 381,
-    "exactCandidateFragments": 5508,
-    "unpairedCandidateFragments": 10698,
+    "pagesWithUnpairedArabicCandidates": 368,
+    "exactCandidateFragments": 5717,
+    "unpairedCandidateFragments": 10489,
     "localOnlySensitive": 31,
     "profilePages": 242,
     "profileEnglishTopics": 242,
@@ -1239,8 +1239,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 22,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 11
+      "exactLocalEnglishPairs": 22,
+      "unpairedArabicCandidates": 0
     },
     "island-bla-jungfrun.html": {
       "source": "ar",
@@ -1248,8 +1248,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 22,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 11
+      "exactLocalEnglishPairs": 22,
+      "unpairedArabicCandidates": 0
     },
     "island-borneo.html": {
       "source": "ar",
@@ -1257,8 +1257,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 21,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 10
+      "exactLocalEnglishPairs": 21,
+      "unpairedArabicCandidates": 0
     },
     "island-daksa.html": {
       "source": "ar",
@@ -1266,8 +1266,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 22,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 11
+      "exactLocalEnglishPairs": 22,
+      "unpairedArabicCandidates": 0
     },
     "island-euboea.html": {
       "source": "ar",
@@ -1275,8 +1275,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 22,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 11
+      "exactLocalEnglishPairs": 22,
+      "unpairedArabicCandidates": 0
     },
     "island-hashima.html": {
       "source": "ar",
@@ -1293,8 +1293,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 21,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 10
+      "exactLocalEnglishPairs": 21,
+      "unpairedArabicCandidates": 0
     },
     "island-hy-brasil.html": {
       "source": "ar",
@@ -1320,8 +1320,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 22,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 11
+      "exactLocalEnglishPairs": 22,
+      "unpairedArabicCandidates": 0
     },
     "island-iwo-to.html": {
       "source": "ar",
@@ -1329,8 +1329,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 21,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 10
+      "exactLocalEnglishPairs": 21,
+      "unpairedArabicCandidates": 0
     },
     "island-java.html": {
       "source": "ar",
@@ -1347,8 +1347,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 21,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 10
+      "exactLocalEnglishPairs": 21,
+      "unpairedArabicCandidates": 0
     },
     "island-mannar.html": {
       "source": "ar",
@@ -1356,8 +1356,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 22,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 11
+      "exactLocalEnglishPairs": 22,
+      "unpairedArabicCandidates": 0
     },
     "island-okinawa.html": {
       "source": "ar",
@@ -1365,8 +1365,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 22,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 11
+      "exactLocalEnglishPairs": 22,
+      "unpairedArabicCandidates": 0
     },
     "island-pitcairn.html": {
       "source": "ar",
@@ -1374,8 +1374,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 21,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 10
+      "exactLocalEnglishPairs": 21,
+      "unpairedArabicCandidates": 0
     },
     "island-rapa-nui.html": {
       "source": "ar",
@@ -1401,8 +1401,8 @@
       "registeredLocaleCount": 2,
       "audit": "static-candidate",
       "arabicCandidateFragments": 85,
-      "exactLocalEnglishPairs": 2,
-      "unpairedArabicCandidates": 83
+      "exactLocalEnglishPairs": 73,
+      "unpairedArabicCandidates": 12
     },
     "island-tarawa.html": {
       "source": "ar",
@@ -1410,8 +1410,8 @@
       "registeredLocaleCount": 1,
       "audit": "static-candidate",
       "arabicCandidateFragments": 22,
-      "exactLocalEnglishPairs": 11,
-      "unpairedArabicCandidates": 11
+      "exactLocalEnglishPairs": 22,
+      "unpairedArabicCandidates": 0
     },
     "ismaili-qaim-mahdi.html": {
       "source": "ar",

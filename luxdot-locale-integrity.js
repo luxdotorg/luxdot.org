@@ -32,7 +32,7 @@ function read(file){
  }).finally(()=>clearTimeout(timeout));
  cache.set(file,p);return p;
 }
-function dictionaryFiles(l){return ['data/bilingual/ar.json',...(l==='en'||l==='ar'?[]:['data/bilingual/'+l+'.json']),'data/content-locales/index.json?v=17','data/locale-corrections.json?v=6']}
+function dictionaryFiles(l){return ['data/bilingual/ar.json',...(l==='en'||l==='ar'?[]:['data/bilingual/'+l+'.json']),'data/content-locales/index.json?v=21','data/locale-corrections.json?v=6']}
 function retryAt(files,automatic=false){return Math.min(Infinity,...files.map(f=>failures.get(f)).filter(x=>x&&(!automatic||x.attempts<MAX_AUTO_ATTEMPTS)).map(x=>x.retryAt))}
 function unique(pairs){const m=new Map();for(const [a,b] of pairs){const k=norm(a),v=norm(b);if(!k||!v)continue;if(!m.has(k))m.set(k,v);else if(m.get(k)!==v)m.set(k,null)}return m}
 function visible(e,editorial=false){

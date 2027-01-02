@@ -1,4 +1,4 @@
 (function(){
 const L=window.LuxDotEvidence36Locales;if(!L)return;const q=new URLSearchParams(location.search),requested=q.get('lang')||window.LuxLang?.get?.()||document.documentElement.lang,l=L.languages.includes(requested)?requested:'en';
-for(const a of document.querySelectorAll('[data-lx36-evidence]')){a.textContent=L.lookup(l,'title');a.lang=l;a.dir=['ar','he','fa'].includes(l)?'rtl':'ltr';a.dataset.luxLocalized=l;a.href='/knowledge-graph.html?evidence=1&lang='+encodeURIComponent(l)}
+for(const a of document.querySelectorAll('[data-lx36-evidence]')){a.textContent=L.lookup(l,'title');a.lang=l;a.dir=['ar','he','fa'].includes(l)?'rtl':'ltr';a.dataset.luxLocalized=l;a.dataset.luxBiEnglish=L.lookup('en','title');a.setAttribute('translate','no');a.href='/knowledge-graph.html?evidence=1&lang='+encodeURIComponent(l)}
 })();

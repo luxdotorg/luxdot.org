@@ -221,7 +221,7 @@ function open(){if(o.open||document.querySelector('dialog[open]'))return;returnF
    const l=document.createElement('link');l.rel='stylesheet';l.href='/luxdot-symbol-ui.css?v=20261228headerfit1';document.head.appendChild(l);
   }
   if(!document.querySelector('script[src*="luxdot-symbol-ui.js"]')){
-   const sc=document.createElement('script');sc.src='/luxdot-symbol-ui.js?v=20270101eti21';sc.defer=true;document.head.appendChild(sc);
+   const sc=document.createElement('script');sc.src='/luxdot-symbol-ui.js?v=20270102r28';sc.defer=true;document.head.appendChild(sc);
   }
  }catch(e){console.warn('symbol-ui',e)}
 })();
@@ -239,7 +239,7 @@ function open(){if(o.open||document.querySelector('dialog[open]'))return;returnF
 (()=>{if(!document.head||window.__lxCartoucheLoader)return;window.__lxCartoucheLoader=true;const l=document.createElement('link');l.rel='stylesheet';l.href='/luxdot-cartouche-art.css?v=20261227';document.head.append(l);const s=document.createElement('script');s.src='/luxdot-cartouche-art.js?v=20261227';s.defer=true;document.head.append(s)})();
 
 /* LX-RESEARCH-QUALITY-001: lazy-load only public research-record routes. */
-(()=>{if(document.querySelector('script[data-rq-routes]'))return;const s=document.createElement('script');s.src='/research-quality-routes.js?v=cycle21';s.defer=true;s.dataset.rqRoutes='1';document.head.append(s)})();
+(()=>{if(document.querySelector('script[data-rq-routes]'))return;const s=document.createElement('script');s.src='/research-quality-routes.js?v=cycle30';s.defer=true;s.dataset.rqRoutes='1';document.head.append(s)})();
 
 /* LX-PERF-001 responsive and reduced-motion safeguards */
 (()=>{if(document.querySelector('link[data-lx-perf]'))return;const l=document.createElement('link');l.rel='stylesheet';l.href='/luxdot-performance.css?v=1';l.media='(max-width:760px), (prefers-reduced-motion:reduce)';l.dataset.lxPerf='1';document.head.append(l)})();

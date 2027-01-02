@@ -1,0 +1,588 @@
+{
+  "fields": [
+    {
+      "id": "01",
+      "ar": "شبكة الأبحاث",
+      "en": "Research graph"
+    },
+    {
+      "id": "02",
+      "ar": "GI00 · أطلس الجزر الغامضة",
+      "en": "GI00 · Mysterious Islands Atlas"
+    },
+    {
+      "id": "03",
+      "ar": "بحث موسّع · نسخة 18 ديسمبر 2026",
+      "en": "Expanded dossier · 18 December 2026"
+    },
+    {
+      "id": "04",
+      "ar": "أرخبيل سقطرى",
+      "en": "Socotra Archipelago"
+    },
+    {
+      "id": "05",
+      "ar": "تاريخ طبيعي وثقافي يلتقي فيه التطور والعزلة الجغرافية والملاحة والتراث الشفوي والحفاظ على الحياة.",
+      "en": "Natural and cultural history where evolution, geographic isolation, seafaring, oral heritage and conservation meet."
+    },
+    {
+      "id": "06",
+      "ar": "الفرادة هنا علمية موثّقة. لا تثبت أسماء النباتات الشعبية أو رواياتها خصائص علاجية أو خارقة. الأرقام الحيوية من ملف 2008 وليست جرداً لعام 2026؛ وُثقت حالة الحماية بقرار 2026. الصور تاريخية لا تمثل الوضع الحالي بالضرورة.",
+      "en": "Natural distinctiveness is documented. Folk names and stories do not establish medicinal or extraordinary properties. Biodiversity counts are from the 2008 listing, not a 2026 census; conservation status is updated from the 2026 decision. Historical photos do not necessarily show current conditions."
+    },
+    {
+      "id": "07",
+      "ar": "المعرض المصوّر",
+      "en": "Image gallery"
+    },
+    {
+      "id": "08",
+      "ar": "شجرة دم الأخوين في سقطرى، 2008",
+      "en": "Dragon’s blood tree in Socotra, 2008"
+    },
+    {
+      "id": "09",
+      "ar": "لم تُعدل الصورة؛ قد يعاد تحجيمها للعرض.",
+      "en": "No edits; may be scaled for display."
+    },
+    {
+      "id": "10",
+      "ar": "بحيرة قلنسية الساحلية غربي سقطرى، 2013",
+      "en": "Qalansiyah lagoon, western Socotra, 2013"
+    },
+    {
+      "id": "11",
+      "ar": "أشجار العدنة ذات الجذوع المنتفخة، 2013",
+      "en": "Adenium bottle trees, 2013"
+    },
+    {
+      "id": "12",
+      "ar": "توضح الصور أشكالاً نباتية ومشهداً ساحلياً في سنوات مختلفة. حقوق الصور موثقة تحت كل صورة.",
+      "en": "Photos show plants and a coastal landscape at different dates. Image rights are provided with each caption."
+    },
+    {
+      "id": "13",
+      "ar": "الجغرافيا والخرائط",
+      "en": "Geography & maps"
+    },
+    {
+      "id": "14",
+      "ar": "البيئة والتنوع",
+      "en": "Ecology"
+    },
+    {
+      "id": "15",
+      "ar": "الإنسان والتاريخ",
+      "en": "People & history"
+    },
+    {
+      "id": "16",
+      "ar": "الحماية والفرضيات",
+      "en": "Conservation & hypotheses"
+    },
+    {
+      "id": "17",
+      "ar": "الفيديوهات",
+      "en": "Videos"
+    },
+    {
+      "id": "18",
+      "ar": "المصادر",
+      "en": "Sources"
+    },
+    {
+      "id": "19",
+      "ar": "1. الجغرافيا والمشهد الطبيعي",
+      "en": "1. Geography and landscapes"
+    },
+    {
+      "id": "20",
+      "ar": "سقطرى اسم للجزيرة الرئيسية وللأرخبيل اليمني الذي تقع ضمنه، في شمال غرب المحيط الهندي عند ملتقى بحر العرب وخليج عدن، قبالة القرن الأفريقي. يضم الأرخبيل أربع جزر رئيسية: سقطرى وعبد الكوري وسمحة ودرسة، إضافة إلى جزيرتين صخريتين صغيرتين. تجمع الجزيرة الكبرى جبال حجهر وهضاباً من الصخور الجيرية وسهولاً ساحلية وودياناً وخلجاناً. ويختلف المناخ والغطاء النباتي بين السواحل والمناطق الجبلية، مما يخلق موائل متباينة في مساحة جغرافية محدودة. ومن المهم التمييز بين حدود الأرخبيل وحدود موقع التراث العالمي ومناطقه البحرية المحمية؛ تقدم خرائط اليونسكو بيانات كل مكوّن منها. [1، 2]",
+      "en": "Socotra is the name of the main island and of its Yemeni archipelago, in the northwestern Indian Ocean near the Gulf of Aden, off the Horn of Africa. The archipelago includes Socotra, Abd al-Kuri, Samha and Darsa, plus two rocky islets. On the largest island, the Haggeher mountains, limestone plateaus, coastal plains, wadis and lagoons form sharply different habitats. Differences in conditions between mountains and sea help sustain varied ecosystems across a relatively small area. The whole archipelago should not be confused with the boundaries of the World Heritage property and marine components; UNESCO maps provide each component’s geographic data. [1, 2]"
+    },
+    {
+      "id": "21",
+      "ar": "الجزيرة الرئيسية ذات ثلاثة أنماط تضاريس كبرى: جبال حجهر، الهضاب الجيرية والسهول الساحلية. كما توجد أحواض داخلية ترتبط بها الوديان. تشرح هذه التضاريس اختلاف الموائل دون أن تجعل كل جزء من الجزيرة نظاماً مستقلاً تماماً. ويجب الفصل بين مساحة اليابسة ومساحة المناطق البحرية في أرقام المحمية؛ الخريطة الرسمية تبيّن 18 مكوّناً من موقع التراث. لم نجمع هنا مسحاً جيولوجياً طبقياً جديداً، ولذلك لا نقدم عمراً رقمياً لتشكل الجزيرة أو لكل مجموعة صخرية.",
+      "en": "The principal island contains the Haggeher mountains, limestone plateaus and coastal plains, with interior basins and wadis. These topographic features help explain different habitats without implying that each zone is entirely independent. Land and marine conservation areas need separate treatment in area statistics; the official maps list 18 World Heritage components. We do not present new stratigraphic fieldwork or assert a numerical age for island formation or individual rock units."
+    },
+    {
+      "id": "22",
+      "ar": "الخرائط والحدود الرسمية · اليونسكو",
+      "en": "Official maps and boundaries · UNESCO"
+    },
+    {
+      "id": "23",
+      "ar": "الخريطة التفصيلية · OpenStreetMap",
+      "en": "Detailed map · OpenStreetMap"
+    },
+    {
+      "id": "24",
+      "ar": "الخريطة في أطلس لوكسدوت",
+      "en": "Map in LuxDot Island Atlas"
+    },
+    {
+      "id": "25",
+      "ar": "2. التنوع الحيوي والعزلة",
+      "en": "2. Biodiversity and isolation"
+    },
+    {
+      "id": "26",
+      "ar": "أُدرج أرخبيل سقطرى ضمن التراث العالمي الطبيعي عام 2008 تقديراً لتنوعه الحيوي وارتفاع نسبة الأنواع المتوطنة. ووفق ملف الإدراج، كان نحو 307 أنواع من أصل 825 نوعاً نباتياً متوطناً، أي قرابة 37%، كما سجل الملف نحو 90% من الزواحف و95% من القواقع البرية بوصفها متوطنة. هذه الأرقام مرجع تاريخي للإدراج وليست تعداداً جديداً لعام 2026. كلمة متوطن تعني انحصار الانتشار الطبيعي المعروف في المكان المعني؛ ولا تعني أن كل نوع في الجزيرة فريد أو أن بيئة الأرخبيل لم تتغير. وتشمل القيمة الطبيعية أيضاً البيئات البحرية والشعاب المرجانية والطيور المقيمة والمهاجرة. [1، 3]",
+      "en": "The archipelago was inscribed as natural World Heritage in 2008 because of biodiversity and a high concentration of endemic species. The nomination recorded roughly 307 of 825 plant species as endemic (about 37%), with approximately 90% endemism in reptiles and 95% in land snails. These are historical inscription figures, not a fresh 2026 inventory. Endemic describes a known natural distribution restricted to a particular area; it does not mean every organism on the island is unique or that environments have remained unchanged. Marine habitats, reef-building corals, resident and migrant birds are part of the archipelago’s natural significance as well. [1, 3]"
+    },
+    {
+      "id": "27",
+      "ar": "الأنواع النباتية المتوطنة من نحو 825 نوعاً في ملف الإدراج.",
+      "en": "Endemic plants among roughly 825 recorded at inscription."
+    },
+    {
+      "id": "28",
+      "ar": "الزواحف المتوطنة في ملف الإدراج.",
+      "en": "Reptile endemism at inscription."
+    },
+    {
+      "id": "29",
+      "ar": "القواقع البرية المتوطنة في ملف الإدراج.",
+      "en": "Land snail endemism at inscription."
+    },
+    {
+      "id": "30",
+      "ar": "العزلة الجغرافية ليست التفسير الوحيد للأنواع المتوطنة، لكنها تحد من التبادل في بعض الظروف. تؤدي الفروق في المناخ والتضاريس والموائل وديناميات الجماعات والتاريخ التطوري دوراً أيضاً؛ يلزم تحليل وراثي ومقارنة بمناطق مجاورة لتقدير دور كل عامل. وتوثق اليونسكو كذلك نحو 253 نوعاً من المرجان البنّاء للشعاب و730 نوعاً من أسماك السواحل في سياق الإدراج. هذه فئات منفصلة لا تجمع لإنتاج نسبة شاملة للتوطن، ولا تقيس بحد ذاتها وفرة الأفراد أو صحة الموائل اليوم.",
+      "en": "Geographic isolation is not the only driver of endemism, although under some conditions it limits exchange. Climate, terrain, habitat differences, population dynamics and evolutionary history matter too; genetic and regional comparisons are needed to distinguish their relative roles. UNESCO also records around 253 reef-building coral species and 730 coastal fish species in the listing context. The categories should not be added into one overall endemism rate, and species counts do not measure present-day individual abundance or habitat condition."
+    },
+    {
+      "id": "31",
+      "ar": "3. شجرة دم الأخوين: من الصورة إلى الدراسة",
+      "en": "3. Dragon’s blood tree: from photograph to research"
+    },
+    {
+      "id": "32",
+      "ar": "من أشهر أيقونات الجزيرة شجرة دم الأخوين Dracaena cinnabari، بمظلتها المتفرعة التي تظهر فوق الهضاب الصخرية. وينبغي عدم الخلط بين شهرتها وبين وضع تجددها الطبيعي. تناولت دراسة منشورة سنة 2023 بيانات 1077 شجرة في هضبة فرمهين من قياسات أعيدت بعد نحو عقد، وناقشت تقدير العمر في نوع لا يكوّن حلقات نمو سنوية منتظمة كالأشجار المعتادة. وتلفت الدراسة إلى ندرة الأفراد الصغيرة المرتبطة على الأرجح بالرعي المفرط. وتبرز العدنة ذات الجذوع المنتفخة مثالاً بصرياً آخر على النباتات المتكيفة مع ظروف المكان. الصور توثق شكل النبات في زمان ومكان بعينهما ولا تصلح وحدها لقياس تغير حجم تجمعاته. [4]",
+      "en": "An iconic plant is the dragon’s blood tree, Dracaena cinnabari, whose branching canopy is visible on the rocky plateaus. Its visual prominence should not be mistaken for healthy regeneration. A 2023 study used repeated measurements of 1,077 trees on the Firmihin plateau about a decade apart, addressing age estimation in a monocot that lacks ordinary annual tree rings. It describes the scarcity of young trees, most likely associated with excessive grazing. The swollen-stemmed Adenium provides another striking example of plants suited to local conditions. Photographs document appearance at specific times and places, not population trends on their own. [4]"
+    },
+    {
+      "id": "33",
+      "ar": "دراسة 2023 تستفيد من قياسات قطر جذوع الأفراد نفسها عبر الزمن لتقدير النمو والعمر. لهذا ينبغي قراءة العمر المقدّر مع منهج القياس وعدم معاملته كسنة إنبات مؤكدة. وفي دراسة عام 2007، استخدم باحثون عينات من تجمعات الشجرة ونموذجاً يربط توزعها بالمتغيرات البيئية، ثم حسبوا توزيعاً محتملاً وفق سيناريو مناخي يقارب 2080. هذه إسقاطات مشروطة بمقدمات النموذج، لا شهادة قطعية حول مكان كل شجرة في المستقبل. الدراسات الميدانية المتكررة تساعد على التمييز بين بطء النمو وبين انعدام الشتلات، وبين أثر الرعي والمناخ وعوامل أخرى.",
+      "en": "The 2023 study uses repeated trunk-diameter measurements on the same individuals to estimate growth and age. Estimated age should be interpreted with the method rather than as an exact germination date. In 2007 a study sampled remnant populations and modeled distribution in relation to environmental variables, then estimated potential distribution for an approximately 2080 climate scenario. These are conditional projections, not certain statements about future locations of every tree. Repeat field surveys can distinguish slow growth from absent recruitment, and separate grazing, climate and other pressures."
+    },
+    {
+      "id": "34",
+      "ar": "4. الإنسان واللغة والملاحة",
+      "en": "4. Human heritage, language and navigation"
+    },
+    {
+      "id": "35",
+      "ar": "سقطرى ليست محمية منفصلة عن الحياة الإنسانية. تشير اليونسكو إلى تراث ثقافي خاص ولغة سقطرية مميزة، ويُدرجها التصنيف اللساني ضمن اللغات العربية الجنوبية الحديثة في العائلة السامية. وثّقت أعمال لغوية منشورة نصوصاً من الأدب الشفوي، مع نسخ وترجمات وشروح معجمية. كما يكشف التراث الكتابي في كهف هوق عن اتصال الجزيرة بعالم الملاحة القديمة؛ جمع مجلد أكاديمي حرره إنغو شتراوخ عام 2012 نقوشاً ورسومات الكهف. وجود نقوش متعددة المنشأ يدل على مسارات اتصال ينبغي دراستها عبر اللغة والسياق والتأريخ، لا على أن كل زائر أقام في الجزيرة أو أن سكانها الحاليين ينحدرون من مجموعة واحدة بعينها. [5–7]",
+      "en": "Socotra is not a conservation site detached from human life. UNESCO recognizes its cultural heritage and distinctive Soqotri language. Linguistic classification places Soqotri in Modern South Arabian, within the Semitic family. Published language documentation preserves oral literature with transcription, translation and lexical commentary. The inscriptions in Hoq Cave also reveal encounters with ancient seafaring worlds; a scholarly volume edited by Ingo Strauch in 2012 collected and studied its inscriptions and drawings. Materials of multiple origins indicate connections to investigate through languages, archaeological contexts and dates, not that every visitor settled on the island or that present inhabitants descend from a single identifiable group. [5–7]"
+    },
+    {
+      "id": "36",
+      "ar": "ينبغي دراسة اللغة السقطرية من داخلها: النص الأصلي ثم النسخ الصوتي والترجمة، وإرفاق شرح للمفردة عند الحاجة. لا يعني احتفاظ لغة بخصائص تاريخية أن سكانها «بقايا من عصر آخر». الكتاب الذي نشرته بريل عام 2014 مثال على جمع النصوص الشفوية في صيغة علمية تشمل ترجمات عربية وإنكليزية وشروحاً؛ بيانات الناشر تؤكد بنية المجلد، لا كل تفسير محتمل لكل قصة فيه. أما كهف هوق فيوفر مادة كتابية قابلة للفهرسة بحسب اللغة والخط والتأريخ وسياق النقش؛ يسجل الفهرس الببليوغرافي مجلداً أكاديمياً شاملاً، ويجب الرجوع إلى النصوص الكاملة قبل تحليل نقوش محددة أو توظيفها في فرضية تاريخية.",
+      "en": "Soqotri should be studied from its own linguistic material: original text, transcription and translation, with vocabulary commentary where warranted. Retaining historical linguistic features does not make speakers relics of another era. Brill’s 2014 volume illustrates scientific preservation through Arabic and English translations and annotations; the publisher’s description establishes the volume’s format, not a settled interpretation of every story. Hoq Cave supplies written material that can be catalogued by language, script, date and context. The bibliographic record establishes a scholarly volume; the full primary readings are required before analyzing a particular inscription or invoking it in a historical theory."
+    },
+    {
+      "id": "37",
+      "ar": "5. الحماية وفرضيات البحث",
+      "en": "5. Conservation and research hypotheses"
+    },
+    {
+      "id": "38",
+      "ar": "تفصل الصورة العلمية بين فرادة الأرخبيل الطبيعية وبين التحديات التي تواجهها. وفي قرار لجنة التراث العالمي 48 COM 7B.68 لعام 2026، أشير إلى نتائج بعثة متابعة مشتركة من مركز التراث العالمي والاتحاد الدولي لحفظ الطبيعة في 2025: ما زالت القيمة الحيوية الفريدة موجودة، لكن أجزاء مهمة من النظم البرية والبحرية تتدهور بفعل ضغوط متراكمة تشمل التطوير والأنواع الدخيلة والتلوث وتغير المناخ والاستخدام غير المستدام للموارد. وتبرز مسؤولية البحث في متابعة المؤشرات بمشاركة السكان المحليين؛ لا في وصف الجزيرة بعالم غامض ينعزل عن التاريخ والبيئة. وتبقى نسب الأنواع الحالية، واتجاهات تجدد الأشجار، وتغير الموائل من الأسئلة التي تحتاج إلى مسوح موثقة ومتكررة. [8]",
+      "en": "The scientific account separates natural distinctiveness from the conservation challenges. In 2026, World Heritage Committee Decision 48 COM 7B.68 reported findings from a joint World Heritage Centre/IUCN monitoring mission in 2025: exceptional biodiversity persists, but important terrestrial and marine systems are deteriorating under cumulative development, invasive species, pollution, climate change and unsustainable resource-use pressures. Research should therefore follow indicators with the participation of local people rather than portraying the island as an inexplicable world outside history and nature. Present-day species figures, tree regeneration and habitat trends require repeated documented surveys. [8]"
+    },
+    {
+      "id": "39",
+      "ar": "يجب مراجعة وضع الحماية دورياً من خلال القرارات الرسمية والدراسات الميدانية. تشير وثيقة 2026 إلى تداخل ضغوط التطوير والأنواع الدخيلة والتلوث والمناخ والموارد، دون أن تجعل كل أثر نتيجة سبب واحد. نرفض القفز من صور المناظر الغريبة إلى ادعاء أن الجزيرة معزولة عن تاريخ العالم أو أن أصلها خارج الأرض؛ لا تقدم المصادر المذكورة دليلاً على ذلك. المقارنات التالية برنامج اختبار بحثي، وليست نتائج جديدة من لوكسدوت.",
+      "en": "Conservation needs periodic review through official decisions and field studies. The 2026 document records interacting development, invasive species, pollution, climate and resource pressures rather than attributing each impact to a single cause. Unusual landscapes are not evidence that the island is outside world history or extraterrestrial; the cited evidence does not establish such claims. The following comparisons are a research agenda, not new LuxDot field results."
+    },
+    {
+      "id": "40",
+      "ar": "H1 · العزلة وتنوع الموائل يساهمان في التوطن",
+      "en": "H1 · Isolation and habitat diversity contribute to endemism"
+    },
+    {
+      "id": "41",
+      "ar": "الدليل المتاح: ",
+      "en": "Available evidence: "
+    },
+    {
+      "id": "42",
+      "ar": "ارتفاع نسب التوطن واختلاف التضاريس.",
+      "en": "High endemism and habitat differences."
+    },
+    {
+      "id": "43",
+      "ar": "الحدود: ",
+      "en": "Limits: "
+    },
+    {
+      "id": "44",
+      "ar": "النسب وحدها لا تقسم أثر التاريخ والمناخ والتبادل الجيني.",
+      "en": "Percentages do not partition history, climate and gene flow."
+    },
+    {
+      "id": "45",
+      "ar": "الاختبار المقترح: ",
+      "en": "Proposed test: "
+    },
+    {
+      "id": "46",
+      "ar": "مقارنات جينية وجغرافية بين الجزر والمناطق القارية مع نماذج تطورية مستقلة.",
+      "en": "Genetic and geographic comparisons between islands and continental regions, with independent evolutionary models."
+    },
+    {
+      "id": "47",
+      "ar": "H2 · تعثر تجدد دم الأخوين مرتبط جزئياً بالرعي",
+      "en": "H2 · Grazing contributes to poor dragon tree recruitment"
+    },
+    {
+      "id": "48",
+      "ar": "ندرة الأشجار الصغيرة ودراسة القياس في فرمهين.",
+      "en": "Scarce young trees and field measurements at Firmihin."
+    },
+    {
+      "id": "49",
+      "ar": "لا تكفي علاقة رصدية لإقصاء أثر الجفاف والعوامل الأخرى.",
+      "en": "Observation alone does not exclude drought or other factors."
+    },
+    {
+      "id": "50",
+      "ar": "مراقبة طويلة الأجل لشتلات في سياقات متقاربة، مع رصد الرعي والرطوبة والحماية بالتنسيق مع السكان والمختصين.",
+      "en": "Long-term monitoring of seedlings in similar contexts, recording grazing, moisture and protection with residents and specialists."
+    },
+    {
+      "id": "51",
+      "ar": "H3 · تغير المناخ يبدل ملاءمة الموائل",
+      "en": "H3 · Climate change shifts habitat suitability"
+    },
+    {
+      "id": "52",
+      "ar": "النموذج المناخي المنشور عام 2007 وقلق لجنة التراث.",
+      "en": "The 2007 climate model and World Heritage Committee concerns."
+    },
+    {
+      "id": "53",
+      "ar": "الإسقاط ليس توقعاً يقينياً أو قياساً مباشراً لحجم التجمع في 2026.",
+      "en": "A projection is neither a certain prediction nor a 2026 population measurement."
+    },
+    {
+      "id": "54",
+      "ar": "مقارنة نماذج متعددة واستكمالها بقياسات فعلية وإعلان عدم اليقين.",
+      "en": "Compare multiple models against observed monitoring data and report uncertainty."
+    },
+    {
+      "id": "55",
+      "ar": "H4 · سقطرى جزء من شبكات ملاحية قديمة",
+      "en": "H4 · Socotra formed part of historical seafaring networks"
+    },
+    {
+      "id": "56",
+      "ar": "وجود مواد كتابية ونقوش كهف هوق.",
+      "en": "Written materials and inscriptions at Hoq Cave."
+    },
+    {
+      "id": "57",
+      "ar": "لا يحدد وجود النقش هوية جميع السكان أو الطريق المتبع من كل زائر.",
+      "en": "Inscriptions do not establish the identity of all residents or each visitor’s route."
+    },
+    {
+      "id": "58",
+      "ar": "دراسة القراءات والتأريخ ووثائق التجارة والسياق المكاني؛ تفريق الشاهد عن التأويل.",
+      "en": "Study readings, dates, trade records and context; distinguish evidence from interpretation."
+    },
+    {
+      "id": "59",
+      "ar": "6. خلاصة وآفاق التوسّع",
+      "en": "6. Findings and future research"
+    },
+    {
+      "id": "60",
+      "ar": "الفرادة الحيوية والجغرافية واللغوية حقيقة قابلة للدراسة. نحتاج إلى فصل المعطيات التاريخية عن التعداد المعاصر، وحماية الموائل مع إشراك السكان وعدم التعامل مع الثقافة المحلية كزينة سياحية. البحث التالي يمكن أن يفرد ملفات للنباتات المتوطنة، اللغة السقطرية، نقوش هوق والملاحة، مع قوائم عيّنات مرجعية وخرائط ومصادر كاملة. لا نزعم هنا اكتمال قائمة الأنواع أو فحص كل وثيقة في الكتب المفهرسة.",
+      "en": "Geographic, ecological and linguistic distinctiveness is a researchable reality. Historical baselines must be separated from contemporary inventories, habitats protected with local participation, and local culture treated as more than tourist imagery. Further dossiers can address endemic plants, Soqotri, Hoq inscriptions and navigation with specimen inventories, maps and full primary references. We do not claim a complete species list or to have examined every document in catalogued books."
+    },
+    {
+      "id": "61",
+      "ar": "GI00 · أطلس الجزر",
+      "en": "GI00 · Island atlas"
+    },
+    {
+      "id": "62",
+      "ar": "مقارنة جغرافية بجزيرة بورنيو",
+      "en": "Geographic comparison with Borneo"
+    },
+    {
+      "id": "63",
+      "ar": "مقارنة مع رابا نوي دون افتراض اتصال تاريخي",
+      "en": "Compare Rapa Nui without assuming historical connection"
+    },
+    {
+      "id": "64",
+      "ar": "GI12 · هرمز",
+      "en": "GI12 · Hormuz"
+    },
+    {
+      "id": "65",
+      "ar": "RC01 · منهج التحقق",
+      "en": "RC01 · Claims method"
+    },
+    {
+      "id": "66",
+      "ar": "7. مواد مرئية من اليونسكو",
+      "en": "7. UNESCO video resources"
+    },
+    {
+      "id": "67",
+      "ar": "فيديو من قناة اليونسكو الرسمية عن الموقع الطبيعي. نضع رابط الناشر ولا نعيد نشر المادة المحمية.",
+      "en": "Video from UNESCO’s official channel about the natural property. Link to publisher; no re-upload of protected material."
+    },
+    {
+      "id": "68",
+      "ar": "شاهد الفيديو ↗",
+      "en": "Watch video ↗"
+    },
+    {
+      "id": "69",
+      "ar": "عرض مرئي إضافي للأرخبيل من اليونسكو؛ لا يمثل مسحاً جديداً لحالة 2026.",
+      "en": "Additional UNESCO visual introduction; not a new survey of the 2026 condition."
+    },
+    {
+      "id": "70",
+      "ar": "8. المصادر ومراجع التوسّع",
+      "en": "8. Sources and further reading"
+    },
+    {
+      "id": "71",
+      "ar": "ملف التراث الطبيعي، الأهمية الحيوية وأرقام الإدراج.",
+      "en": "World Heritage natural property, biodiversity and baseline figures."
+    },
+    {
+      "id": "72",
+      "ar": "المكونات الرسمية للموقع وخرائط وحدود المناطق.",
+      "en": "Official components, maps and boundaries."
+    },
+    {
+      "id": "73",
+      "ar": "قرار الإدراج ومرجع الأرقام التاريخية.",
+      "en": "Inscription decision and historical baseline figures."
+    },
+    {
+      "id": "74",
+      "ar": "قياسات أشجار فرمهين وتقدير الأعمار وتجدد التجمعات.",
+      "en": "Field measurements, age estimation and tree regeneration."
+    },
+    {
+      "id": "75",
+      "ar": "سياق محمية المحيط الحيوي واللغة والثقافة.",
+      "en": "Biosphere reserve, language and cultural context."
+    },
+    {
+      "id": "76",
+      "ar": "بيانات الناشر عن المجلد الأول ومحتواه اللغوي؛ لا نزعم إتاحة نص الكتاب كاملاً.",
+      "en": "Publisher’s description of volume 1 and its linguistic contents; full book not claimed to be open."
+    },
+    {
+      "id": "77",
+      "ar": "فهرسة أكاديمية لمجلد نقوش ورسومات كهف هوق؛ لا ندّعي قراءة الكتاب كله.",
+      "en": "Bibliographic record for the Hoq inscription and drawing volume; full volume not claimed to be reviewed."
+    },
+    {
+      "id": "78",
+      "ar": "رصد وضع الحماية وأثر بعثة 2025.",
+      "en": "Conservation situation and 2025 monitoring mission findings."
+    },
+    {
+      "id": "79",
+      "ar": "نموذج توزع محتمل لشجرة دم الأخوين في سيناريو مناخي؛ ليس توقعاً مؤكداً.",
+      "en": "Potential distribution model under a climate scenario; not a certain prediction."
+    },
+    {
+      "id": "80",
+      "ar": "تصنيف اللغة وفهرسة المصادر اللسانية.",
+      "en": "Language classification and linguistic bibliography."
+    },
+    {
+      "id": "81",
+      "ar": "مرجع جغرافي وبيئي للأرخبيل؛ الأرقام التاريخية مأخوذة من الإدراج.",
+      "en": "Geographic and ecological context; historic values derive from the listing."
+    },
+    {
+      "id": "82",
+      "ar": "بحث موسع عن سقطرى: جغرافيا وتنوع حيوي، لغة وملاحة، حفظ الطبيعة وقرار اليونسكو 2026، صور مرخصة وفيديوهات.",
+      "en": "Expanded research on Socotra: geography, biodiversity, language and navigation, conservation and the 2026 UNESCO decision, licensed images and videos."
+    }
+  ],
+  "instances": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "09",
+    "11",
+    "09",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "41",
+    "48",
+    "43",
+    "49",
+    "45",
+    "50",
+    "51",
+    "41",
+    "52",
+    "43",
+    "53",
+    "45",
+    "54",
+    "55",
+    "41",
+    "56",
+    "43",
+    "57",
+    "45",
+    "58",
+    "59",
+    "60",
+    "61",
+    "62",
+    "63",
+    "64",
+    "65",
+    "66",
+    "67",
+    "68",
+    "69",
+    "68",
+    "70",
+    "71",
+    "72",
+    "73",
+    "74",
+    "75",
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81"
+  ],
+  "links": [
+    "href=\"research.html?cluster=GI00\"",
+    "href=\"mysterious-islands-atlas.html?island=GI01#gi-map-heading\"",
+    "href=\"https://commons.wikimedia.org/wiki/File:Socotra_dragon_tree.JPG\"",
+    "src=\"https://upload.wikimedia.org/wikipedia/commons/8/83/Socotra_dragon_tree.JPG\"",
+    "href=\"https://creativecommons.org/licenses/by-sa/4.0/\"",
+    "href=\"https://commons.wikimedia.org/wiki/File:Socotra_dragon_tree.JPG\"",
+    "href=\"https://commons.wikimedia.org/wiki/File:Sokotra.JPG\"",
+    "src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Sokotra.JPG/960px-Sokotra.JPG\"",
+    "href=\"https://creativecommons.org/licenses/by/3.0/\"",
+    "href=\"https://commons.wikimedia.org/wiki/File:Sokotra.JPG\"",
+    "href=\"https://commons.wikimedia.org/wiki/File:Socotran_Bottle_Trees_(54509110469).jpg\"",
+    "src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Socotran_Bottle_Trees_%2854509110469%29.jpg/960px-Socotran_Bottle_Trees_%2854509110469%29.jpg\"",
+    "href=\"https://creativecommons.org/licenses/by-sa/2.0/\"",
+    "href=\"https://commons.wikimedia.org/wiki/File:Socotran_Bottle_Trees_(54509110469).jpg\"",
+    "href=\"#gi01-place\"",
+    "href=\"#gi01-eco\"",
+    "href=\"#gi01-culture\"",
+    "href=\"#gi01-conservation\"",
+    "href=\"#gi01-media\"",
+    "href=\"#gi01-sources\"",
+    "href=\"#gi01-source-2\"",
+    "href=\"#gi01-source-11\"",
+    "href=\"https://whc.unesco.org/en/list/1263/maps/\"",
+    "href=\"https://www.openstreetmap.org/?mlat=12.5&amp;mlon=53.833#map=9/12.5/53.833\"",
+    "href=\"mysterious-islands-atlas.html?island=GI01#gi-map-heading\"",
+    "href=\"#gi01-source-1\"",
+    "href=\"#gi01-source-3\"",
+    "href=\"#gi01-source-4\"",
+    "href=\"#gi01-source-9\"",
+    "href=\"#gi01-source-5\"",
+    "href=\"#gi01-source-6\"",
+    "href=\"#gi01-source-7\"",
+    "href=\"#gi01-source-10\"",
+    "href=\"#gi01-source-8\"",
+    "href=\"mysterious-islands-atlas.html?island=GI01#gi-map-heading\"",
+    "href=\"island-borneo.html\"",
+    "href=\"island-rapa-nui.html\"",
+    "href=\"island-hormuz.html\"",
+    "href=\"extraordinary-claims-lab.html\"",
+    "href=\"https://www.youtube.com/watch?v=JH7AkX0Egk8\"",
+    "href=\"https://www.youtube.com/watch?v=KVzpQ2yWMtU\"",
+    "href=\"https://whc.unesco.org/en/list/1263/\"",
+    "href=\"https://whc.unesco.org/en/list/1263/maps/\"",
+    "href=\"https://whc.unesco.org/en/decisions/1463/\"",
+    "href=\"https://doi.org/10.3390/f14040840\"",
+    "href=\"https://www.unesco.org/en/mab/socotra-archipelago\"",
+    "href=\"https://brill.com/flyer/title/26374?pdfGenerator=headless_chrome&print=pdf\"",
+    "href=\"https://catalogue.bnf.fr/ark:/12148/cb45592245w\"",
+    "href=\"https://whc.unesco.org/en/decisions/9107/\"",
+    "href=\"https://doi.org/10.1016/j.biocon.2007.05.009\"",
+    "href=\"https://glottolog.org/resource/languoid/id/soqo1240\"",
+    "href=\"https://world-heritage-datasheets.unep-wcmc.org/datasheet/output/site/socotra-archipelago/\""
+  ],
+  "ids": [
+    "id=\"hsl-main\"",
+    "id=\"gi01-place\"",
+    "id=\"gi01-eco\"",
+    "id=\"gi01-culture\"",
+    "id=\"gi01-conservation\"",
+    "id=\"gi01-media\"",
+    "id=\"gi01-sources\"",
+    "id=\"gi01-source-1\"",
+    "id=\"gi01-source-2\"",
+    "id=\"gi01-source-3\"",
+    "id=\"gi01-source-4\"",
+    "id=\"gi01-source-5\"",
+    "id=\"gi01-source-6\"",
+    "id=\"gi01-source-7\"",
+    "id=\"gi01-source-8\"",
+    "id=\"gi01-source-9\"",
+    "id=\"gi01-source-10\"",
+    "id=\"gi01-source-11\""
+  ],
+  "alt": [
+    "08",
+    "10",
+    "11"
+  ]
+}
